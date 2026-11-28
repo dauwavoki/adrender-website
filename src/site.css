@@ -2941,16 +2941,66 @@ html.dark .site-segment.is-inline button[aria-checked='true'] {
   }
 }
 
-@media (min-width: 900px) {
+/* Pricing cards: three equal columns (Image + Included stacked | Video | Top-ups),
+   then Video upscale full width. Cards stretch so each row's cards are equal height. */
+.site-token-grid > div {
+  display: flex;
+}
+
+.site-token-grid > div > .site-plan {
+  flex: 1;
+}
+
+@media (min-width: 1000px) {
   .site-token-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+      'image video topups'
+      'included video topups'
+      'upscale upscale upscale';
+  }
+
+  .site-token-area-image {
+    grid-area: image;
+  }
+
+  .site-token-area-included {
+    grid-area: included;
+  }
+
+  .site-token-area-video {
+    grid-area: video;
+  }
+
+  .site-token-area-topups {
+    grid-area: topups;
+  }
+
+  .site-token-area-upscale {
+    grid-area: upscale;
   }
 }
 
-@media (min-width: 1280px) {
-  .site-token-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
+.site-table-upscale .site-upscale-group {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.site-table-upscale .site-upscale-target {
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.site-table-upscale td.num:nth-of-type(4) {
+  border-left: 1px solid var(--hairline);
+}
+
+.site-table-upscale th.site-upscale-group:nth-of-type(3),
+.site-table-upscale .site-upscale-target:nth-of-type(4) {
+  border-left: 1px solid var(--hairline);
+}
+
+.site-muted {
+  color: var(--text-secondary);
 }
 
 .site-plan {
@@ -3087,9 +3137,6 @@ html.dark .site-segment.is-inline button[aria-checked='true'] {
   margin-left: 0;
 }
 
-.site-token-included {
-  margin-top: 12px;
-}
 
 .site-token-included-body {
   display: grid;

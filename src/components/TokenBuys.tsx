@@ -38,7 +38,14 @@ type TokenBuysContent = {
   heading: string
   subline: string
   imageAds: RateTable
-  videoUpscale: RateTable & { notes: string[] }
+  videoUpscale: {
+    title: string
+    accent: Accent
+    targets: string[]
+    /** Per source render: price per second to reach each target. null = not an upscale. */
+    rows: { from: string; standard: (number | null)[]; pro: (number | null)[] }[]
+    notes: string[]
+  }
   videoAds: RateTable & {
     duration: {
       standardMaxSeconds: number
@@ -94,23 +101,16 @@ const TOKEN_BUYS: TokenBuysContent = {
   videoUpscale: {
     title: 'Video upscale',
     accent: { from: '#7b4fd4', to: '#00e5ff' },
-    columns: { resolution: 'From → to', standard: 'Standard', pro: 'Pro' },
-    unitLabel: 'tokens per second',
+    targets: ['720p', '1080p', '4K'],
     // Upscale = native price at the target (same tier) − price paid for the render.
     rows: [
-      { resolution: '480p Flash → 720p', standard: 5, pro: 5 },
-      { resolution: '480p → 720p', standard: 3, pro: 4 },
-      { resolution: '480p Flash → 1080p', standard: 10, pro: 10 },
-      { resolution: '480p → 1080p', standard: 8, pro: 9 },
-      { resolution: '720p Flash → 1080p', standard: 7, pro: 7 },
-      { resolution: '720p → 1080p', standard: 5, pro: 5 },
-      { resolution: '480p Flash → 4K', standard: 19, pro: 21 },
-      { resolution: '480p → 4K', standard: 17, pro: 20 },
-      { resolution: '720p Flash → 4K', standard: 16, pro: 18 },
-      { resolution: '720p → 4K', standard: 14, pro: 16 },
+      { from: '480p Flash', standard: [5, 10, 19], pro: [5, 10, 21] },
+      { from: '480p', standard: [3, 8, 17], pro: [4, 9, 20] },
+      { from: '720p Flash', standard: [null, 7, 16], pro: [null, 7, 18] },
+      { from: '720p', standard: [null, 5, 14], pro: [null, 5, 16] },
     ],
     notes: [
-      'You only pay the difference: the price at the new resolution minus what you paid for the render.',
+      'Tokens per second. You only pay the difference: the price at the new resolution minus what you paid for the render.',
       'So a render plus its upscale always costs the same as rendering at that resolution in the first place.',
     ],
   },
@@ -165,9 +165,60 @@ function listNames(names: string[]) {
   return `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
 }
 
+function UpscaleCard({ upscale, signupUrl }: { upscale: TokenBuysContent['videoUpscale']; signupUrl: string }) {
+  const cell = (value: number | null, key: string) => (
+    <td key={key} className="num">
+      {value === null ? <span className="site-muted" aria-label="not an upscale">–</span> : <TokenFigure value={value} />}
+    </td>
+  )
+  return (
+    <BuyCard title={upscale.title} signupUrl={signupUrl} tone="violet" icon={ArrowsOut}>
+      <table className="site-table site-table-upscale">
+        <caption className="sr-only">Video upscale, tokens per second, by source render and target resolution</caption>
+        <thead>
+          <tr>
+            <th scope="col" rowSpan={2}>
+              From
+            </th>
+            <th scope="colgroup" colSpan={upscale.targets.length} className="num site-upscale-group">
+              Standard
+            </th>
+            <th scope="colgroup" colSpan={upscale.targets.length} className="num site-upscale-group">
+              Pro
+            </th>
+          </tr>
+          <tr>
+            {['standard', 'pro'].flatMap((tier) =>
+              upscale.targets.map((target) => (
+                <th key={`${tier}-${target}`} scope="col" className="num site-upscale-target">
+                  to {target}
+                </th>
+              )),
+            )}
+          </tr>
+        </thead>
+        <tbody>
+          {upscale.rows.map((row) => (
+            <tr key={row.from}>
+              <th scope="row">{row.from}</th>
+              {row.standard.map((value, index) => cell(value, `s-${index}`))}
+              {row.pro.map((value, index) => cell(value, `p-${index}`))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <div className="site-buy-notes">
+        {upscale.notes.map((note) => (
+          <p key={note}>{note}</p>
+        ))}
+      </div>
+    </BuyCard>
+  )
+}
+
 function IncludedCard({ included }: { included: TokenBuysContent['included'] }) {
   return (
-    <article className="site-plan site-token-included">
+    <article className="site-plan site-token-included site-token-area-included">
       <div className="site-plan-head">
         <IconTile tone="blue" size={32}>
           <Sparkle size={16} />
@@ -306,12 +357,20 @@ export function TokenBuys() {
       <h3 className="site-h3">{TOKEN_BUYS.heading}</h3>
       <p className="site-lead">{TOKEN_BUYS.subline}</p>
       <div className="site-token-grid">
-        <RateCard table={TOKEN_BUYS.imageAds} signupUrl={signupUrl} tone="blue" icon={Image} />
-        <RateCard table={TOKEN_BUYS.videoAds} notes={videoNotes} signupUrl={signupUrl} tone="violet" icon={VideoCamera} />
-        <RateCard table={TOKEN_BUYS.videoUpscale} notes={TOKEN_BUYS.videoUpscale.notes} signupUrl={signupUrl} tone="violet" icon={ArrowsOut} />
-        <TopUpsCard topUps={TOKEN_BUYS.topUps} signupUrl={signupUrl} />
+        <div className="site-token-area-image">
+          <RateCard table={TOKEN_BUYS.imageAds} signupUrl={signupUrl} tone="blue" icon={Image} />
+        </div>
+        <IncludedCard included={TOKEN_BUYS.included} />
+        <div className="site-token-area-video">
+          <RateCard table={TOKEN_BUYS.videoAds} notes={videoNotes} signupUrl={signupUrl} tone="violet" icon={VideoCamera} />
+        </div>
+        <div className="site-token-area-topups">
+          <TopUpsCard topUps={TOKEN_BUYS.topUps} signupUrl={signupUrl} />
+        </div>
+        <div className="site-token-area-upscale">
+          <UpscaleCard upscale={TOKEN_BUYS.videoUpscale} signupUrl={signupUrl} />
+        </div>
       </div>
-      <IncludedCard included={TOKEN_BUYS.included} />
     </div>
   )
 }
