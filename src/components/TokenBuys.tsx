@@ -84,7 +84,7 @@ const TOKEN_BUYS: TokenBuysContent = {
     rows: [
       { resolution: '480p Flash', standard: 3, pro: 6 },
       { resolution: '480p', standard: 5, pro: 7 },
-      { resolution: '720p Flash', standard: 5, pro: 9 },
+      { resolution: '720p Flash', standard: 6, pro: 9 },
       { resolution: '720p', standard: 8, pro: 11 },
       { resolution: '1080p', standard: 13, pro: 16 },
       { resolution: '4K', standard: 22, pro: 27 },
@@ -96,11 +96,17 @@ const TOKEN_BUYS: TokenBuysContent = {
     accent: { from: '#7b4fd4', to: '#00e5ff' },
     columns: { resolution: 'From → to', standard: 'Standard', pro: 'Pro' },
     unitLabel: 'tokens per second',
+    // Upscale = native price at the target (same tier) − price paid for the render.
     rows: [
+      { resolution: '480p Flash → 720p', standard: 5, pro: 5 },
       { resolution: '480p → 720p', standard: 3, pro: 4 },
+      { resolution: '480p Flash → 1080p', standard: 10, pro: 10 },
       { resolution: '480p → 1080p', standard: 8, pro: 9 },
+      { resolution: '720p Flash → 1080p', standard: 7, pro: 7 },
       { resolution: '720p → 1080p', standard: 5, pro: 5 },
+      { resolution: '480p Flash → 4K', standard: 19, pro: 21 },
       { resolution: '480p → 4K', standard: 17, pro: 20 },
+      { resolution: '720p Flash → 4K', standard: 16, pro: 18 },
       { resolution: '720p → 4K', standard: 14, pro: 16 },
     ],
     notes: [
