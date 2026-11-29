@@ -307,7 +307,12 @@ export function KitScreen({ state, phone = false }: { state: SceneState; phone?:
           )}
           <h2 className="sc-truncate">{title}</h2>
         </div>
-        {connected && !phone ? <Badge tone="success">Connected to {SHOP_DOMAIN}</Badge> : phone ? null : <p className="sc-muted-sm">Changes save automatically</p>}
+        {phone ? null : (
+          <div className="sc-brand-header-right">
+            {connected ? <Badge tone="success">Connected to {SHOP_DOMAIN}</Badge> : <p className="sc-muted-sm">Changes save automatically</p>}
+            <PageNav state={state} current="brands" />
+          </div>
+        )}
       </header>
 
       <div className="sc-brand-body">

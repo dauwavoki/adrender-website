@@ -845,9 +845,11 @@ export function Cockpit({ state }: { state: SceneState }) {
           </div>
         </div>
       ) : (
-        <span className="cockpit-orb sc-help-solo">
-          <HelpBubble />
-        </span>
+        <div className="sc-help-rail">
+          <span className="cockpit-orb sc-help-solo">
+            <HelpBubble />
+          </span>
+        </div>
       )}
     </div>
   )

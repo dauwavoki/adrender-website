@@ -2068,3 +2068,56 @@
 .sc-home-v2 {
   display: contents;
 }
+
+/* ── Nov 30 UI match: brand page icon row, closed bar, Ready tab ───────── */
+
+/* Brand or campaign page: the same top-right icon row as every other page, right of "Changes save automatically". */
+.sc-v2 .sc-brand-header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Closed bar: Render is a pill. The right rail keeps the open mini panel's width (76px),
+   so the gap to the chat button is wider than when open and nothing slides sideways. */
+.sc-v2 .sc-dock-bar .cockpit-render {
+  border-radius: 999px;
+}
+.sc-v2 .sc-help-rail {
+  display: flex;
+  width: 76px;
+  flex: none;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+/* Ready on the My Ads Library tab: plain green text, no pill, no gradient border.
+   A lighter green shine runs through it every 3.2s (the gradient repeats sideways, so the word never disappears). */
+.sc-v2 .cockpit-tab-text.is-ready-pill.is-ready-pill {
+  border-radius: 0;
+  padding: 0;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(
+    90deg,
+    var(--success) 0%,
+    var(--success) 35%,
+    color-mix(in srgb, var(--success) 55%, #fff) 50%,
+    var(--success) 65%,
+    var(--success) 100%
+  );
+  background-size: 200% 100%;
+  background-repeat: repeat-x;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: scv2-ready-shine 3.2s ease-in-out infinite;
+}
+.sc-v2 .cockpit-tab-text.is-ready-pill.is-ready-pill::before {
+  content: none;
+  display: none;
+  animation: none;
+}
+@keyframes scv2-ready-shine {
+  from { background-position: 0 0; }
+  to { background-position: 200% 0; }
+}
