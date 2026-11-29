@@ -1,6 +1,8 @@
 # AdRender website — SITE-DESIGN.md (redesign spec)
 
-Version 1.0 · Nov 8, 2026 · Branch `site-redesign` · Single source of truth for the website redesign.
+Version 1.1 · Nov 11, 2026 · Live on `main` (squash commit 91d0cfc, FAQ hydration fix 410f612) · Single source of truth for the website.
+
+Status: shipped Nov 10, 2026. Old site archived as branch `archive/site-v1` and tag `site-v1-before-redesign` (eee20ff). Before merging any future site work: `npm run build`, the route/SEO check, and `npm run check:hydration` (all pages must pass). Proof screenshots are generated locally into docs/redesign/proof/ and are not committed.
 When anything else (old CSS, old components, a reference) disagrees with this file, this file wins.
 
 Files next to this one:
