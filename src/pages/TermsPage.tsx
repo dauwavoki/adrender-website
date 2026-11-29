@@ -19,7 +19,7 @@ export function TermsPage() {
             Terms and Conditions
           </h1>
           <p className="mt-2 text-sm text-zinc-500">
-            Last updated: 28 November 2026 &nbsp;·&nbsp; Effective: 28 November 2026
+            Last updated: 29 November 2026 &nbsp;·&nbsp; Effective: 29 November 2026
           </p>
         </div>
 
@@ -140,7 +140,7 @@ export function TermsPage() {
             <div className="space-y-3">
             <p>On a monthly plan billed in the AdRender web app, unused plan tokens reset to that plan's allowance each billing cycle.</p>
             <p>On a yearly plan billed in the AdRender web app, and on a paid Shopify plan (monthly or yearly), unused plan tokens carry forward. You may carry forward up to two months' worth. The balance is never more than three months' worth. When the next month's tokens are added, anything above that ceiling is trimmed. The trim happens when the next grant is added. There is no separate end-of-month forfeiture.</p>
-            <p>The Free plan does not use this carry-forward. Free includes up to 10 plan tokens. Every 30 days from the day the workspace was created, plan tokens are topped back up to 10. Missed periods are not paid back. The refill never changes top-up tokens. Free tokens do not stack above 10.</p>
+            <p>The Free plan does not use this carry-forward. Free includes up to 12 plan tokens. Every 30 days from the day the workspace was created, plan tokens are topped back up to 12. Missed periods are not paid back. The refill never changes top-up tokens. Free tokens do not stack above 12.</p>
             <p>Top-up tokens never expire while the account exists. They stay until you use them or the account is deleted. All tokens are removed when the account is deleted or terminated, except where required by law.</p>
             <p>On a Free workspace older than 30 days, template search locks until you upgrade.</p>
             </div>

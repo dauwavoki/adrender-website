@@ -336,7 +336,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
             <p className="sc-muted-sm">{ACCOUNT.plan.meta}</p>
           </div>
         </div>
-        <p className="sc-muted-sm sc-grow">Up to 1,000 image ads, or at least 50 video ads every month</p>
+        <p className="sc-muted-sm sc-grow">Up to 1,000 image ads, or up to 83 video ads every month</p>
         <Button>Plans and billing</Button>
         <Button icon={<Plus size={16} />}>Top up</Button>
       </section>

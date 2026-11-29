@@ -29,7 +29,7 @@ export const comparisons: ComparisonConfig[] = [
       'Compare AdRender vs AdCreative.ai: half the price, no billing traps, Shopify-native sync, and ads from 100M+ real templates. Free to start, no watermarks.',
     rows: [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$39/mo (10 credits only)' },
-      { label: 'Free tier', adrender: '✅ 10 tokens, no card required', competitor: 'Trial only — card required' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: 'Trial only — card required' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: '❌ Yes, on Free' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: '❌ None' },
       { label: 'Real ad templates (source)', adrender: '✅ 100M+ real ads currently running', competitor: 'Library only — no live ad data' },
@@ -68,7 +68,7 @@ export const comparisons: ComparisonConfig[] = [
       'AdRender vs Canva: AI generates on-brand ads from real winning templates—not a design editor. Shopify sync, auto copy, ready in minutes. Free to start.',
     rows: [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$15/mo (Canva Pro)' },
-      { label: 'Free tier', adrender: '✅ 10 tokens, no card required', competitor: '✅ Limited' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '✅ Limited' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: '❌ Yes, on Free' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: '❌ None' },
       { label: 'Real ad templates (source)', adrender: '✅ 100M+ real ads currently running', competitor: 'Generic design templates — no ad performance data' },
@@ -107,7 +107,7 @@ export const comparisons: ComparisonConfig[] = [
       'AdRender vs Predis: built for paid ads, not social posts. Real ad templates, Shopify sync, brand auto-setup, no prompt required. Free to start, no watermarks.',
     rows: [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$32/mo' },
-      { label: 'Free tier', adrender: '✅ 10 tokens, no card required', competitor: '✅ Limited' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '✅ Limited' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: '❌ Yes, on Free' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: 'Manual import only' },
       { label: 'Real ad templates (source)', adrender: '✅ 100M+ real ads currently running', competitor: '❌ Social post templates only' },
@@ -146,7 +146,7 @@ export const comparisons: ComparisonConfig[] = [
       'AdRender vs AdScale: creative-first, not ad-spend-gated. Real ad templates, Shopify sync, no ad spend commitment required. Free to start, no watermarks.',
     rows: [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$149/mo (Basic, up to $1,000 ad spend)' },
-      { label: 'Free tier', adrender: '✅ 10 tokens, no card required', competitor: '14-day trial only' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '14-day trial only' },
       { label: 'Pricing model', adrender: 'Flat token pricing', competitor: 'Scales with your monthly ad spend tier' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: 'N/A' },
       {
@@ -194,7 +194,7 @@ export const comparisons: ComparisonConfig[] = [
       'AdRender vs Madgicx: creative built for every platform, not just Meta. Real ad templates, Shopify sync, flat pricing not tied to ad spend. Free to start.',
     rows: [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '~$45–99/mo, scales with your Meta ad spend' },
-      { label: 'Free tier', adrender: '✅ 10 tokens, no card required', competitor: '7-day trial only' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '7-day trial only' },
       { label: 'Platform coverage', adrender: 'Every platform — static and video for any ad channel', competitor: 'Meta (Facebook/Instagram) only' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: 'N/A' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: 'Reporting/attribution only, not creative generation' },
@@ -237,7 +237,7 @@ export const comparisons: ComparisonConfig[] = [
       'AdRender vs Quickads: real winning ad templates, native Shopify sync, transparent flat pricing. Free to start, no watermarks, no surprise billing.',
     rows: [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Varies by tier, up to $99/mo for full access' },
-      { label: 'Free tier', adrender: '✅ 10 tokens, no card required', competitor: 'Trial only' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: 'Trial only' },
       { label: 'Pricing clarity', adrender: 'One flat price per tier, always visible', competitor: 'Pricing varies significantly across sources/tiers' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: 'Varies by plan' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: 'Manual product entry / URL-based' },
@@ -327,7 +327,7 @@ export const comparisons: ComparisonConfig[] = [
         adrender: '$0 free / $19 paid',
         competitor: '$0 free (40 images total, one-time, not recurring) / $15–32/mo paid',
       },
-      { label: 'Free tier', adrender: '✅ 10 tokens every month, no card required', competitor: '40 images total — once used, you\u2019re on a paid plan' },
+      { label: 'Free tier', adrender: '✅ 12 tokens every month, no card required', competitor: '40 images total — once used, you\u2019re on a paid plan' },
       {
         label: 'What it actually does',
         adrender: 'Complete ad creative — layout, copy, and product imagery',
@@ -351,7 +351,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         title: 'A free tier that\u2019s actually free, every month',
-        body: 'Pebblely\u2019s \u201cfree\u201d tier is 40 images total, one time — not a monthly allowance. Once they\u2019re used, you\u2019re on a paid plan. AdRender\u2019s free tier renews every month: 10 tokens, no card required, ongoing.',
+        body: 'Pebblely\u2019s \u201cfree\u201d tier is 40 images total, one time — not a monthly allowance. Once they\u2019re used, you\u2019re on a paid plan. AdRender\u2019s free tier renews every month: 12 tokens, no card required, ongoing.',
       },
       {
         title: 'Real ad templates vs. generic themes',
@@ -371,7 +371,7 @@ export const comparisons: ComparisonConfig[] = [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$12–20/mo (sale pricing), no free tier' },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, no card required, renews monthly',
+        adrender: '✅ 12 tokens every month, no card required, renews monthly',
         competitor: '❌ None — only a 7-day refund window on unused credits',
       },
       {
@@ -414,7 +414,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         title: 'A free tier that actually renews',
-        body: 'Holo doesn\u2019t offer a free tier at all — only a 7-day refund window if you don\u2019t use your credits. AdRender\u2019s free tier renews every month: 10 tokens, no card required, ongoing for as long as you want to use it.',
+        body: 'Holo doesn\u2019t offer a free tier at all — only a 7-day refund window if you don\u2019t use your credits. AdRender\u2019s free tier renews every month: 12 tokens, no card required, ongoing for as long as you want to use it.',
       },
       {
         title: 'Built for e-commerce catalogs',
@@ -486,7 +486,7 @@ export const comparisons: ComparisonConfig[] = [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free (watermarked) / $17-20/mo paid' },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens/month, no watermarks on any plan, renews monthly',
+        adrender: '✅ 12 tokens/month, no watermarks on any plan, renews monthly',
         competitor: 'Limited AI minutes, watermarked exports',
       },
       {
@@ -539,7 +539,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, renews monthly',
+        adrender: '✅ 12 tokens every month, renews monthly',
         competitor: '❌ None — trial credits only',
       },
       { label: 'Output format', adrender: 'Static and video', competitor: 'Video only (AI avatar/UGC-style)' },
@@ -606,7 +606,7 @@ export const comparisons: ComparisonConfig[] = [
         adrender: '✅ 100M+ real ads currently running',
         competitor: '❌ No template library',
       },
-      { label: 'Free tier', adrender: '✅ 10 tokens/month, no card required', competitor: 'Trial only' },
+      { label: 'Free tier', adrender: '✅ 12 tokens/month, no card required', competitor: 'Trial only' },
     ],
     cards: [
       {
@@ -746,7 +746,7 @@ export const comparisons: ComparisonConfig[] = [
         adrender: 'Available per tier',
         competitor: 'One brand per workspace — separate workspace needed per brand',
       },
-      { label: 'Free tier', adrender: '✅ 10 tokens/month, no card required', competitor: '❌ None at this price point' },
+      { label: 'Free tier', adrender: '✅ 12 tokens/month, no card required', competitor: '❌ None at this price point' },
     ],
     cards: [
       {
@@ -784,7 +784,7 @@ export const comparisons: ComparisonConfig[] = [
       { label: 'Pricing model', adrender: 'Flat monthly tiers', competitor: 'Pay-per-video' },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, renews monthly',
+        adrender: '✅ 12 tokens every month, renews monthly',
         competitor: '❌ None',
       },
     ],
@@ -811,7 +811,7 @@ export const comparisons: ComparisonConfig[] = [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$9–169/mo depending on tier' },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, no card required',
+        adrender: '✅ 12 tokens every month, no card required',
         competitor: '❌ Not offered',
       },
       {
@@ -854,7 +854,7 @@ export const comparisons: ComparisonConfig[] = [
       { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Custom/subscription — not publicly listed' },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, no card required',
+        adrender: '✅ 12 tokens every month, no card required',
         competitor: '❌ Not publicly offered',
       },
       {
@@ -912,7 +912,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, no card required',
+        adrender: '✅ 12 tokens every month, no card required',
         competitor: '❌ Not publicly offered',
       },
       {
@@ -1022,7 +1022,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, no card required',
+        adrender: '✅ 12 tokens every month, no card required',
         competitor: '❌ Not offered',
       },
     ],
@@ -1053,7 +1053,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, no card required',
+        adrender: '✅ 12 tokens every month, no card required',
         competitor: 'Free trial only, 7-day partial refund window on unused credits',
       },
       {
@@ -1157,7 +1157,7 @@ export const comparisons: ComparisonConfig[] = [
         adrender: '✅ Scans site, pulls colors/logo/voice/products',
         competitor: 'Manual setup per project',
       },
-      { label: 'Free tier', adrender: '✅ 10 tokens every month, no card required', competitor: '❌ None' },
+      { label: 'Free tier', adrender: '✅ 12 tokens every month, no card required', competitor: '❌ None' },
     ],
     cards: [
       {
@@ -1307,7 +1307,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, no watermarks on any plan, renews monthly',
+        adrender: '✅ 12 tokens every month, no watermarks on any plan, renews monthly',
         competitor: 'Free tier watermarked; ~2 videos/month on free plan',
       },
       {
@@ -1374,7 +1374,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, renews monthly',
+        adrender: '✅ 12 tokens every month, renews monthly',
         competitor: '5 free creatives total, one-time',
       },
     ],
@@ -1587,7 +1587,7 @@ export const comparisons: ComparisonConfig[] = [
         adrender: '✅ Scans site, pulls colors/logo/voice/products',
         competitor: 'Manual setup per project',
       },
-      { label: 'Free tier', adrender: '✅ 10 tokens every month, no card required', competitor: '❌ Not offered' },
+      { label: 'Free tier', adrender: '✅ 12 tokens every month, no card required', competitor: '❌ Not offered' },
     ],
     cards: [
       {
@@ -1666,7 +1666,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Free tier',
-        adrender: '✅ 10 tokens every month, no card required',
+        adrender: '✅ 12 tokens every month, no card required',
         competitor: '$1 trial only, not a renewing free tier',
       },
       { label: 'Batch rendering', adrender: 'Hundreds of ads per batch', competitor: 'Batch generation available on paid plans' },
@@ -1708,7 +1708,7 @@ export const comparisons: ComparisonConfig[] = [
         adrender: '✅ Scans site, pulls colors/logo/voice/products',
         competitor: 'Manual setup per project',
       },
-      { label: 'Free tier', adrender: '✅ 10 tokens every month, no card required', competitor: 'Not consistently offered' },
+      { label: 'Free tier', adrender: '✅ 12 tokens every month, no card required', competitor: 'Not consistently offered' },
     ],
     cards: [
       {

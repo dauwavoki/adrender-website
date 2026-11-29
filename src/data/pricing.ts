@@ -23,7 +23,7 @@ export const tiers: Tier[] = [
     monthly: 0,
     annual: null,
     features: [
-      '10 tokens/mo',
+      '12 tokens/mo',
       '1 Brand & Campaign',
       'Team workspaces: No',
       'Concurrent renders: 10',
@@ -37,7 +37,7 @@ export const tiers: Tier[] = [
     tagline: 'For solo founders',
     monthly: 19,
     annual: 182,
-    outputLine: 'Up to 150 image ads, or at least 7 video ads every month',
+    outputLine: 'Up to 150 image ads, or up to 12 video ads every month',
     features: [
       '150 tokens/mo',
       '20 Brands & Campaigns',
@@ -53,7 +53,7 @@ export const tiers: Tier[] = [
     tagline: 'For growing DTC brands',
     monthly: 49,
     annual: 470,
-    outputLine: 'Up to 400 image ads, or at least 20 video ads every month',
+    outputLine: 'Up to 400 image ads, or up to 33 video ads every month',
     features: [
       '400 tokens/mo',
       '40 Brands & Campaigns',
@@ -69,7 +69,7 @@ export const tiers: Tier[] = [
     tagline: 'For agencies & freelancers',
     monthly: 99,
     annual: 950,
-    outputLine: 'Up to 1,000 image ads, or at least 50 video ads every month',
+    outputLine: 'Up to 1,000 image ads, or up to 83 video ads every month',
     features: [
       '1,000 tokens/mo',
       '60 Brands & Campaigns',
@@ -86,7 +86,7 @@ export const tiers: Tier[] = [
     tagline: 'For teams running at full volume',
     monthly: 299,
     annual: 2870,
-    outputLine: 'Up to 3,500 image ads, or at least 175 video ads every month',
+    outputLine: 'Up to 3,500 image ads, or up to 291 video ads every month',
     features: [
       '3,500 tokens/mo',
       'Unlimited Brands & Campaigns',

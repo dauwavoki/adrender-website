@@ -326,8 +326,8 @@ function SettingsPanel({ state, ads, price }: { state: SceneState; ads: number; 
     ? [
         ['480p', '5 tokens/s'],
         ['720p', '8 tokens/s'],
-        ['1080p', '10 tokens/s'],
-        ['4K', '11 tokens/s'],
+        ['1080p', '13 tokens/s'],
+        ['4K', '22 tokens/s'],
       ]
     : [
         ['1K', '1 token'],

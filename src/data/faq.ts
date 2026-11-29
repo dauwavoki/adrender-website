@@ -102,7 +102,7 @@ const WATERMARK = item(
 
 const CREDIT_CARD = item(
   'Do I need a credit card to start?',
-  'No. You can start for free with no credit card. You get 10 free tokens each month to test AdRender with, so you can try it for yourself before choosing a plan.',
+  'No. You can start for free with no credit card. You get 12 free tokens each month to test AdRender with — enough for 12 image ads or a short video, so you can try it for yourself before choosing a plan.',
 )
 
 const SIZES = item(

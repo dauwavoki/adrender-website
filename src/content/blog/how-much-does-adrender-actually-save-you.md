@@ -42,9 +42,9 @@ That's a full month of work hours a year, and $36,000, just to keep a steady str
 
 A single hired video ad runs $1,000+. Twenty a month — a realistic testing cadence — runs $20,000+, plus real turnaround time waiting on edits.
 
-On AdRender's Pro plan, the same $99/mo that produces your static ads also covers up to 25 video ads a month* — no separate subscription, no separate bill.
+On AdRender's Pro plan, the same $99/mo that produces your static ads also covers up to 83 video ads a month* — no separate subscription, no separate bill.
 
-*Based on Standard-tier 10-second clips at 720p; higher resolutions or the Pro model draw more tokens per video — see pricing for exact costs.
+*Based on 4-second Standard Flash clips at 480p; longer clips, higher resolutions or the Pro model draw more tokens per video — see pricing for exact costs.
 
 ## Why it's this different
 
