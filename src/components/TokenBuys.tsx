@@ -42,8 +42,12 @@ type TokenBuysContent = {
     title: string
     accent: Accent
     targets: string[]
-    /** Per source render: price per second to reach each target. null = not an upscale. */
-    rows: { from: string; standard: (number | null)[]; pro: (number | null)[] }[]
+    /**
+     * Per source render (grouped by the tier it was rendered on): price per
+     * second to reach each target when upscaling with Standard or with Pro.
+     * null = not an upscale.
+     */
+    groups: { renderedOn: string; rows: { from: string; standard: (number | null)[]; pro: (number | null)[] }[] }[]
     notes: string[]
   }
   videoAds: RateTable & {
@@ -102,16 +106,33 @@ const TOKEN_BUYS: TokenBuysContent = {
     title: 'Video upscale',
     accent: { from: '#7b4fd4', to: '#00e5ff' },
     targets: ['720p', '1080p', '4K'],
-    // Upscale = native price at the target (same tier) − price paid for the render.
-    rows: [
-      { from: '480p Flash', standard: [5, 10, 19], pro: [5, 10, 21] },
-      { from: '480p', standard: [3, 8, 17], pro: [4, 9, 20] },
-      { from: '720p Flash', standard: [null, 7, 16], pro: [null, 7, 18] },
-      { from: '720p', standard: [null, 5, 14], pro: [null, 5, 16] },
+    // Upscale = native price at the target on the tier picked for the upscale
+    // (Standard 8/13/22, Pro 11/16/27) − price per second paid for the render.
+    groups: [
+      {
+        renderedOn: 'Rendered on Standard',
+        rows: [
+          { from: '480p Flash', standard: [5, 10, 19], pro: [8, 13, 24] },
+          { from: '480p', standard: [3, 8, 17], pro: [6, 11, 22] },
+          { from: '720p Flash', standard: [null, 7, 16], pro: [null, 10, 21] },
+          { from: '720p', standard: [null, 5, 14], pro: [null, 8, 19] },
+          { from: '1080p', standard: [null, null, 9], pro: [null, null, 14] },
+        ],
+      },
+      {
+        renderedOn: 'Rendered on Pro',
+        rows: [
+          { from: '480p Flash', standard: [2, 7, 16], pro: [5, 10, 21] },
+          { from: '480p', standard: [1, 6, 15], pro: [4, 9, 20] },
+          { from: '720p Flash', standard: [null, 4, 13], pro: [null, 7, 18] },
+          { from: '720p', standard: [null, 2, 11], pro: [null, 5, 16] },
+          { from: '1080p', standard: [null, null, 6], pro: [null, null, 11] },
+        ],
+      },
     ],
     notes: [
-      'Tokens per second. You only pay the difference: the price at the new resolution minus what you paid for the render.',
-      'So a render plus its upscale always costs the same as rendering at that resolution in the first place.',
+      'Tokens per second. Pick Standard or Pro when you upscale. You pay the price of the new resolution on the tier you pick, minus what you paid for the render.',
+      'So a render plus its upscale costs the same as rendering at that resolution on the tier you upscaled with.',
     ],
   },
   topUps: {
@@ -174,17 +195,17 @@ function UpscaleCard({ upscale, signupUrl }: { upscale: TokenBuysContent['videoU
   return (
     <BuyCard title={upscale.title} signupUrl={signupUrl} tone="violet" icon={ArrowsOut}>
       <table className="site-table site-table-upscale">
-        <caption className="sr-only">Video upscale, tokens per second, by source render and target resolution</caption>
+        <caption className="sr-only">Video upscale, tokens per second, by the render you start from and the tier and resolution you upscale to</caption>
         <thead>
           <tr>
             <th scope="col" rowSpan={2}>
               From
             </th>
             <th scope="colgroup" colSpan={upscale.targets.length} className="num site-upscale-group">
-              Standard
+              Upscale with Standard
             </th>
             <th scope="colgroup" colSpan={upscale.targets.length} className="num site-upscale-group">
-              Pro
+              Upscale with Pro
             </th>
           </tr>
           <tr>
@@ -197,15 +218,22 @@ function UpscaleCard({ upscale, signupUrl }: { upscale: TokenBuysContent['videoU
             )}
           </tr>
         </thead>
-        <tbody>
-          {upscale.rows.map((row) => (
-            <tr key={row.from}>
-              <th scope="row">{row.from}</th>
-              {row.standard.map((value, index) => cell(value, `s-${index}`))}
-              {row.pro.map((value, index) => cell(value, `p-${index}`))}
+        {upscale.groups.map((group) => (
+          <tbody key={group.renderedOn}>
+            <tr className="site-upscale-section">
+              <th scope="rowgroup" colSpan={1 + upscale.targets.length * 2}>
+                {group.renderedOn}
+              </th>
             </tr>
-          ))}
-        </tbody>
+            {group.rows.map((row) => (
+              <tr key={`${group.renderedOn}-${row.from}`}>
+                <th scope="row">{row.from}</th>
+                {row.standard.map((value, index) => cell(value, `s-${index}`))}
+                {row.pro.map((value, index) => cell(value, `p-${index}`))}
+              </tr>
+            ))}
+          </tbody>
+        ))}
       </table>
       <div className="site-buy-notes">
         {upscale.notes.map((note) => (

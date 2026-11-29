@@ -2999,6 +2999,20 @@ html.dark .site-segment.is-inline button[aria-checked='true'] {
   border-left: 1px solid var(--hairline);
 }
 
+.site-table-upscale .site-upscale-section th {
+  padding-top: 14px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  text-align: left;
+}
+
+.site-table-upscale tbody + tbody .site-upscale-section th {
+  border-top: 1px solid var(--hairline);
+}
+
 .site-muted {
   color: var(--text-secondary);
 }
