@@ -28,7 +28,7 @@ const DELETE_ACCOUNT = item(
 
 const VIDEO_SUPPORT = item(
   'Do you support video ads?',
-  'Yes. AdRender renders static and video ads from real winning templates, converted into your brand — included on every tier, right from Free.',
+  'Yes. AdRender renders static and video ads from real winning templates, converted into your brand — included on every tier, right from Free. For video, Clone remakes a template video for your brand, and Playground makes a new video from your prompt, with a template optional.',
 )
 
 const VIDEO_LENGTH = item(
