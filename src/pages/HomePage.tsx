@@ -12,7 +12,7 @@ import { SectionErrorBoundary } from '../components/SectionErrorBoundary'
 import { HOME_FAQ_ITEMS } from '../data/faq'
 import { FaqTwoColumn } from '../components/site/FaqTwoColumn'
 import { ClosingCta } from '../components/site/ClosingCta'
-import { SecondaryLink, TextLink } from '../components/site/Buttons'
+import { SecondaryLink } from '../components/site/Buttons'
 import { getSignupUrl } from '../lib/appUrl'
 
 const TITLE = 'AdRender — AI Ad Generator | 100M+ Real Ad Templates'
@@ -57,9 +57,9 @@ export function HomePage() {
               items={HOME_FAQ_ITEMS}
               lead="Questions,"
               rest="answered."
+              more={{ href: '/faq', label: 'More FAQs' }}
             />
             <div className="site-hero-actions">
-              <TextLink href="/faq">See all FAQs</TextLink>
               <SecondaryLink href="https://app.adrender.app/signup">Chat with our in-app support</SecondaryLink>
             </div>
           </div>

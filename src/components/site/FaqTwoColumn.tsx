@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { Plus, X } from '@phosphor-icons/react'
+import { ArrowRight, Plus, X } from '@phosphor-icons/react'
+import { Link } from 'react-router-dom'
 import type { FaqEntry } from '../../data/faq'
 import { faqAnchorId } from '../../data/faq'
 import { SplitTitle } from './SplitTitle'
@@ -9,9 +10,11 @@ type FaqTwoColumnProps = {
   lead?: string
   rest?: string
   title?: string
+  /** Optional last row, styled like a question, linking to the full FAQ. */
+  more?: { href: string; label: string }
 }
 
-export function FaqTwoColumn({ items, lead, rest, title }: FaqTwoColumnProps) {
+export function FaqTwoColumn({ items, lead, rest, title, more }: FaqTwoColumnProps) {
   const first = items[0] ? faqAnchorId(items[0]) : ''
   const [openId, setOpenId] = useState(first)
 
@@ -48,6 +51,14 @@ export function FaqTwoColumn({ items, lead, rest, title }: FaqTwoColumnProps) {
             </div>
           )
         })}
+        {more ? (
+          <div className="site-faq-item site-faq-more">
+            <Link to={more.href} className="site-faq-q">
+              <span>{more.label}</span>
+              <ArrowRight size={20} aria-hidden />
+            </Link>
+          </div>
+        ) : null}
       </div>
     </div>
   )
