@@ -14,6 +14,7 @@ import {
 import { Player } from "./engine/Player";
 import { DesktopApp } from "./desktop/DesktopApp";
 import { PhoneApp } from "./phone/PhoneApp";
+import { PhoneOS } from "./phone/PhoneOS";
 import type { SceneState } from "./engine/story";
 import { CAPTIONS } from "./showcaseData";
 import { SpotScene } from "./SpotScene";
@@ -39,7 +40,7 @@ const VIEWS: { id: View; label: string; icon: typeof Desktop }[] = [
 ];
 
 const desktopApp = (state: SceneState) => <DesktopApp state={state} />;
-const phoneApp = (state: SceneState) => <PhoneApp state={state} />;
+const phoneApp = (state: SceneState) => (state.os ? <PhoneOS state={state} /> : <PhoneApp state={state} />);
 const spotOverlay = () => (
   <div className="sc-ad-brandbar">
     <img src="/brand/icons/icon-color.svg" alt="" />
@@ -143,7 +144,7 @@ function TutorialPlayer({
         story={stories.phone}
         app={PHONE_APP}
         renderApp={phoneApp}
-        captions={tutorial.captions ?? CAPTIONS}
+        captions={tutorial.phoneCaptions ?? tutorial.captions ?? CAPTIONS}
         touch
         contain={contain}
         upscale

@@ -79,6 +79,10 @@ export type SceneState = {
   modal: 'tokens' | 'workspace' | 'phoneapp' | null
   /** Phone Home install card: 0 card shown · 1 How sheet open · 2 card gone (opened from the Home Screen). */
   install: 0 | 1 | 2
+  /** The phone's own screen (Android Chrome, Home Screen, installed app). null = the app fills the screen. */
+  os: OsState | null
+  /** Show the touch dot instead of the arrow, even in the desktop view. */
+  touchMode: boolean
   /** Affiliate: 0 empty form · 1–3 fields filled · 4 terms ticked · 5 sending · 6 received · 7 payouts · 8 dashboard. */
   aff: number
   /** Workspace: 0 Personal only · 1 Studio Team created and active. */
@@ -110,6 +114,42 @@ export type SceneState = {
   bk: KitState
   /** Browse Templates page. */
   bt: BrowseState
+}
+
+/** What is on the phone's screen when a tutorial shows the phone itself, not just the app. */
+export type OsState = {
+  at: 'camera' | 'launcher' | 'chrome' | 'app'
+  /** Desktop view: 0 no phone · 1 phone over the QR code · 2 phone in focus, computer blurred. */
+  stage: 0 | 1 | 2
+  /** Camera: 0 looking · 1 locked on the code, link chip shown. */
+  lock: 0 | 1
+  /** Chrome: which page is open. The address bar text is the scene's url and urlFocus. */
+  page: 'ntp' | 'app'
+  /** Chrome ⋮ menu: 0 closed · 1 open · 2 scrolled down to Install. */
+  menu: 0 | 1 | 2
+  /** Chrome's "Install app?" box. */
+  prompt: boolean
+  /** Home Screen: 0 no AdRender icon · 1 icon popping in · 2 icon in place. */
+  icon: 0 | 1 | 2
+  /** The installed app's opening splash. */
+  splash: boolean
+}
+
+export const INITIAL_OS: OsState = {
+  at: 'launcher',
+  stage: 0,
+  lock: 0,
+  page: 'ntp',
+  menu: 0,
+  prompt: false,
+  icon: 0,
+  splash: false,
+}
+
+export function os(patch: Partial<OsState> | ((os: OsState) => Partial<OsState>)) {
+  return (s: SceneState): Partial<SceneState> => ({
+    os: { ...(s.os ?? INITIAL_OS), ...(typeof patch === 'function' ? patch(s.os ?? INITIAL_OS) : patch) },
+  })
 }
 
 /** Browse Templates page (search and filters). */
@@ -419,6 +459,8 @@ export const INITIAL: SceneState = {
   menu: false,
   modal: null,
   install: 0,
+  os: null,
+  touchMode: false,
   aff: 0,
   ws: 0,
   team: 0,

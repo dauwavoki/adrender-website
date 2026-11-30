@@ -1,5 +1,5 @@
 import { withBookends, type Story } from './engine/story'
-import { PHONEAPP_CAPTIONS, PHONEAPP_DESKTOP, PHONEAPP_PHONE } from './stories/phoneapp'
+import { PHONEAPP_CAPTIONS, PHONEAPP_DESKTOP, PHONEAPP_PHONE, PHONEAPP_PHONE_CAPTIONS } from './stories/phoneapp'
 import { AFFILIATES_CAPTIONS, AFFILIATES_DESKTOP, AFFILIATES_PHONE, WORKSPACES_CAPTIONS, WORKSPACES_DESKTOP, WORKSPACES_PHONE } from './stories/account'
 import { SAVED_CAPTIONS, SAVED_DESKTOP, SAVED_PHONE } from './stories/saved'
 import { SEARCH_DESKTOP, SEARCH_PHONE } from './stories/search'
@@ -29,6 +29,8 @@ export type Tutorial = {
   spot?: boolean
   /** Step captions shown over the video. */
   captions?: readonly string[]
+  /** Phone view captions, when they differ from the desktop ones. */
+  phoneCaptions?: readonly string[]
   learn?: string[]
   steps?: string[]
   /** Opening line under the title (defaults to the summary). */
@@ -208,13 +210,14 @@ const LIST: Tutorial[] = [
     id: "phone-app",
     category: "Getting started",
     title: "The phone app: add it to your Home Screen",
-    summary: "Scan the code from your computer, add AdRender to your phone's Home Screen, then open it and make ads.",
-    tags: ["phone", "app", "install", "home screen", "iphone", "android", "mobile"],
+    summary: "Open AdRender in Chrome on your phone, add it to your Home Screen, then open it as an app with no address bar.",
+    tags: ["phone", "app", "install", "home screen", "iphone", "android", "mobile", "chrome"],
     test: true,
     stories: { desktop: PHONEAPP_DESKTOP, phone: PHONEAPP_PHONE },
     captions: PHONEAPP_CAPTIONS,
-    learn: ['You can add AdRender to your phone\'s Home Screen.', 'It then opens full screen, like an app.', 'The steps are the same as on a computer.'],
-    steps: ['On a computer, open Home and press Get the phone app.', 'Scan the code with your phone camera.', 'iPhone: open it in Safari, tap Share, then Add to Home Screen, then Add. Android: open it in Chrome and tap Install.', 'Open AdRender from your Home Screen.'],
+    phoneCaptions: PHONEAPP_PHONE_CAPTIONS,
+    learn: ['You can add AdRender to your phone\'s Home Screen.', 'It then opens full screen, like an app, with no address bar.', 'On a computer, scan the code to open it on your phone.'],
+    steps: ['On a computer, open Home and press Get the phone app, then scan the code. Or open app.adrender.app in Chrome on your phone.', 'Android: tap the ⋮ menu at the top right, scroll down and tap Install and create shortcut, then Install.', 'iPhone: open it in Safari, tap Share, then Add to Home Screen, then Add.', 'Open AdRender from your Home Screen.'],
   },
   {
     id: "playground",

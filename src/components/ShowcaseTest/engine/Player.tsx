@@ -13,6 +13,13 @@ function boxOf(target: Target, app: HTMLElement): Box | null {
   if (typeof target !== 'string') return { x: target.x, y: target.y, w: 0, h: 0 }
   const el = app.querySelector<HTMLElement>(`[data-sc="${target}"]`)
   if (!el) return null
+  // Inside a drawn phone that is scaled and slid around (desktop view): read the real box instead.
+  if (el.closest('[data-sc-xform]')) {
+    const a = app.getBoundingClientRect()
+    const e = el.getBoundingClientRect()
+    const k = app.offsetWidth ? a.width / app.offsetWidth : 1
+    return { x: (e.left - a.left) / k, y: (e.top - a.top) / k, w: e.width / k, h: e.height / k }
+  }
   const at = offsetWithin(el, app)
   let y = at.y
   const scroller = el.closest<HTMLElement>('[data-sc-scroll]')
@@ -124,7 +131,7 @@ function Spotlight({ state, instant }: { state: SceneState; instant: boolean }) 
     el.style.width = `${use.w + pad * 2}px`
     el.style.height = `${use.h + pad * 2}px`
     el.style.opacity = box ? '1' : '0'
-  }, [state.focus, instant, state.screen, state.menu, state.modal, state.ptab, state.ws, state.team, state.cockpitOpen, state.bk])
+  }, [state.focus, instant, state.screen, state.menu, state.modal, state.ptab, state.ws, state.team, state.cockpitOpen, state.bk, state.os])
   return <div ref={ref} className="sc-spotlight" aria-hidden />
 }
 
@@ -180,7 +187,7 @@ function TagLabel({ state, instant }: { state: SceneState; instant: boolean }) {
     // Keep the arrow on the anchor even when the label was pushed back inside the window.
     if (side === 'top' || side === 'bottom') el.style.setProperty('--sc-tag-arrow', `${Math.max(18, Math.min(w - 18, box.x + box.w / 2 - x))}px`)
     else el.style.setProperty('--sc-tag-arrow', `${Math.max(18, Math.min(h - 18, box.y + box.h / 2 - y))}px`)
-  }, [tag, instant, state.screen, state.sv, state.bk, state.cockpitOpen, state.templates])
+  }, [tag, instant, state.screen, state.sv, state.bk, state.cockpitOpen, state.templates, state.os])
   if (!tag) return null
   return (
     <div ref={ref} key={tag.key} className={`sc-tag is-${tag.side}`} data-sc="sc-tag">
@@ -210,7 +217,7 @@ function Cursor({ state, instant, scale, touch }: { state: SceneState; instant: 
     const ms = instant ? 0 : state.cursor.ms
     cursor.style.transition = ms ? `transform ${ms}ms ${EASE}, opacity 200ms ease` : 'opacity 200ms ease'
     cursor.style.transform = `translate(${next.x}px, ${next.y}px)`
-  }, [instant, state.cursor.target, state.cursor.ms, state.screen, state.cockpitOpen, state.pop, state.mode, state.sheet, state.createOpen])
+  }, [instant, state.cursor.target, state.cursor.ms, state.screen, state.cockpitOpen, state.pop, state.mode, state.sheet, state.createOpen, state.os])
 
   useEffect(() => {
     if (state.click === lastClick.current || instant) return
@@ -585,7 +592,7 @@ export function Player({
                 {renderApp(state)}
                 <Spotlight state={state} instant={instant} />
                 <TagLabel state={state} instant={instant} />
-                <Cursor state={state} instant={instant} scale={cursorScale} touch={touch} />
+                <Cursor state={state} instant={instant} scale={cursorScale} touch={touch || state.touchMode} />
               </div>
             </div>
           </PlayingCtx.Provider>
