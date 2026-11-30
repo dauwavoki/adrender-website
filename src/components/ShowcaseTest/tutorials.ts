@@ -212,7 +212,6 @@ const LIST: Tutorial[] = [
     title: "The phone app: add it to your Home Screen",
     summary: "Open AdRender in Chrome on your phone, add it to your Home Screen, then open it as an app with no address bar.",
     tags: ["phone", "app", "install", "home screen", "iphone", "android", "mobile", "chrome"],
-    test: true,
     stories: { desktop: PHONEAPP_DESKTOP, phone: PHONEAPP_PHONE },
     captions: PHONEAPP_CAPTIONS,
     phoneCaptions: PHONEAPP_PHONE_CAPTIONS,
