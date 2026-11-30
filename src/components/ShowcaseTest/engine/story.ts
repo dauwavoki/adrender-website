@@ -183,6 +183,18 @@ export type ExtraState = {
   tpl: string | null
   /** Enlarge: the 2K copy has been made and waits in Ready. */
   done: boolean
+  /** Brands being tracked (each has its own tracking collection in Saved Templates). */
+  track: string[]
+  /** The "Track in collection" popup is open for this brand. */
+  trackDlg: string | null
+  /** Saved Templates: the Tracking quick filter is on. */
+  svTrack: boolean
+  /** Saved Templates collections dropdown: 0 All · 1 Collections · 2 Tracking. */
+  svTab: 0 | 1 | 2
+  /** Saved Templates: one tracking collection is open (brand name). */
+  svBrand: string | null
+  /** New ad templates from tracked brands not looked at yet (green number and dots). */
+  trackNew: number
 }
 
 export const INITIAL_EXTRA: ExtraState = {
@@ -199,6 +211,12 @@ export const INITIAL_EXTRA: ExtraState = {
   tip: false,
   tpl: null,
   done: false,
+  track: [],
+  trackDlg: null,
+  svTrack: false,
+  svTab: 0,
+  svBrand: null,
+  trackNew: 0,
 }
 
 export function xs(patch: Partial<ExtraState> | ((x: ExtraState) => Partial<ExtraState>)) {

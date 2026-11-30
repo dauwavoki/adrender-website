@@ -131,7 +131,15 @@ export function BrowseCard({ item, state, list = false }: { item: Media; state: 
             <Play size={16} weight="fill" />
           </span>
         ) : null}
-        <CardUse sc={`sc-use-${item.id}`} plus={plus} show={hover} save saved={saved} saveSc={`sc-save-${item.id}`} />
+        <CardUse
+          sc={`sc-use-${item.id}`}
+          plus={plus}
+          show={hover}
+          save
+          saved={saved}
+          saveSc={`sc-save-${item.id}`}
+          track={{ sc: `sc-track-${item.id}`, on: state.x.track.includes(item.brand), tip: state.hover === `track-${item.id}` }}
+        />
       </div>
       <div className="scv2-tpl-foot">
         <span className={cx('scv2-tpl-brand scv2-rel', tipBrand && 'is-link')} data-sc={`sc-brand-${item.id}`}>
@@ -290,7 +298,7 @@ export function BrowseScreen({ state }: { state: SceneState }) {
             <span className={cx(bt.tab === 'community' && 'is-on')} data-sc="sc-bt-community">
               Community
             </span>
-            <span className={cx(bt.tab === 'brands' && 'is-on')} data-sc="sc-bt-brands-tab">
+            <span className={cx((bt.tab === 'brands' || bt.feed) && 'is-on')} data-sc="sc-bt-brands-tab">
               Brands
             </span>
           </span>
@@ -328,17 +336,7 @@ export function BrowseScreen({ state }: { state: SceneState }) {
           ) : null}
         </div>
       </header>
-      {bt.feed ? (
-        <div className="scv2-feed-head" data-sc="sc-bt-feed">
-          <span className="scv2-back" data-sc="sc-bt-back">
-            <ArrowLeft size={14} />
-            Back to brands
-          </span>
-          <b>
-            {bt.feed} — {video ? 'video' : 'image'} ads
-          </b>
-        </div>
-      ) : null}
+      {bt.feed ? <FeedHead brand={bt.feed} /> : null}
       {brandsTab ? (
         <BrandsDirectory state={state} />
       ) : bt.list ? (
@@ -355,6 +353,24 @@ export function BrowseScreen({ state }: { state: SceneState }) {
           ))}
         </div>
       )}
+    </div>
+  )
+}
+
+/** A brand's page inside Browse (opened from a brand name on a card): Back, the brand's mark and name. */
+export function FeedHead({ brand, phone = false }: { brand: string; phone?: boolean }) {
+  const all = [...IMAGE_TEMPLATES, ...EXTRA_IMAGE_TEMPLATES, ...VIDEO_TEMPLATES]
+  const tint = all.find((item) => item.brand === brand)?.tint ?? '#a39e98'
+  return (
+    <div className={cx('scv2-feed-head', phone && 'is-phone')} data-sc="sc-bt-feed">
+      <span className="scv2-back" data-sc="sc-bt-back">
+        <ArrowLeft size={14} />
+        Back
+      </span>
+      <span className="scv2-avatar is-xl" style={{ background: tint }}>
+        {brand.charAt(0)}
+      </span>
+      <b>{brand}</b>
     </div>
   )
 }

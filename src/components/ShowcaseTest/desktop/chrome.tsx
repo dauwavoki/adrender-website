@@ -72,7 +72,7 @@ export function PageNav({ state, current, extra }: { state: SceneState; current:
       <i className="scv2-nav-sep" />
       {item('browse', (on) => <SquaresFour size={18} weight={w(on)} />, tipEl('browse'))}
       {item('brands', (on) => <Megaphone size={18} weight={w(on)} />, tipEl('brands'))}
-      {item('saved', (on) => <BookmarkSimple size={18} weight={w(on)} />, tipEl('saved'))}
+      {item('saved', (on) => <BookmarkSimple size={18} weight={w(on)} />, <>{state.x.trackNew > 0 ? <i className="scv2-nav-dot is-ready" /> : null}{tipEl('saved')}</>)}
       {item('library', (on) => <Books size={18} weight={w(on)} />, <>{libDot ? <i className={cx('scv2-nav-dot', libDot)} /> : null}{tipEl('library')}</>)}
       {item('home', (on) => <HomeGlyph selected={on} />)}
       <span className={cx('scv2-nav-btn is-avatar', current === 'profile' && 'is-on')} data-sc="sc-nav-profile">
@@ -156,6 +156,7 @@ export function CardUse({
   save = false,
   saveSc,
   saved = false,
+  track,
 }: {
   sc: string
   plus: boolean
@@ -164,9 +165,11 @@ export function CardUse({
   save?: boolean
   saveSc?: string
   saved?: boolean
+  /** The Track icon: green while the brand is being tracked; `tip` shows its tooltip. */
+  track?: { sc: string; on: boolean; tip: boolean }
 }) {
   return (
-    <div className={cx('scv2-card-use', show && 'is-on')}>
+    <div className={cx('scv2-card-use', (show || track?.tip) && 'is-on')}>
       {share ? (
         <span className="scv2-card-mini">
           <ShareNetwork size={14} />
@@ -177,11 +180,28 @@ export function CardUse({
           <BookmarkSimple size={16} weight={saved ? 'fill' : 'regular'} />
         </span>
       ) : null}
+      {track ? (
+        <span className={cx('scv2-card-mini scv2-track-btn scv2-rel', track.on && 'is-tracking')} data-sc={track.sc}>
+          <TrackIcon size={16} />
+          {track.tip ? <span className="scv2-tip is-above">{track.on ? 'Stop tracking' : 'Track Brand'}</span> : null}
+        </span>
+      ) : null}
       <span className="scv2-use" data-sc={sc}>
         <Lightning size={14} weight="fill" className="sc-text-accent" />
         {plus ? '+ Use' : 'Use'}
       </span>
     </div>
+  )
+}
+
+/** The tracking icon (a target with a centre dot), drawn to match the app's icon. */
+export function TrackIcon({ size = 16 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" aria-hidden>
+      <circle cx="12" cy="12" r="7" />
+      <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" />
+      <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3" />
+    </svg>
   )
 }
 

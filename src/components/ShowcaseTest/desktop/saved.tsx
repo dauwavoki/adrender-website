@@ -13,20 +13,21 @@ import {
   PencilSimple,
   ShareNetwork,
   SquaresFour,
+  Stack,
   Star,
   Tag,
   Trash,
   X,
 } from '@phosphor-icons/react'
-import { IMAGE_TEMPLATES, type Media } from '../showcaseData'
+import { EXTRA_IMAGE_TEMPLATES, IMAGE_TEMPLATES, type Media } from '../showcaseData'
 import type { SceneState } from '../engine/story'
 import { cx } from '../../site/cx'
 import { LIB_ADS } from './adslib'
 import { useRef } from 'react'
-import { CardTools, CardUse, Density, glowFor, HeaderSelBar, PageNav, ResetView, useFlip } from './chrome'
+import { CardTools, CardUse, Density, glowFor, HeaderSelBar, PageNav, ResetView, TrackIcon, useFlip } from './chrome'
 
 /** Saved templates shown in the tutorial. `kw` feeds the search box. */
-export type SavedItem = { id: string; media: Media; coll: number; ratio: '4:5' | '1:1' | '9:16'; kw: string; savedOn: string }
+export type SavedItem = { id: string; media: Media; coll: number; ratio: '4:5' | '1:1' | '9:16'; kw: string; savedOn: string; tracked?: string }
 
 const ratioOf = ['4:5', '1:1', '4:5', '9:16', '4:5', '1:1', '4:5', '1:1'] as const
 const collOf = [1, 2, 1, 2, 1, 2, 1, 2]
@@ -49,13 +50,30 @@ export function usedSrc(id: string): string | undefined {
 
 export const SAVED_COLLECTIONS = ['Winning hooks', 'Summer promos']
 
+/** New ad templates that arrived from brands being tracked (one tracking collection per brand). */
+const fromExtra = (id: string, nid: string, days: number): SavedItem => {
+  const base = EXTRA_IMAGE_TEMPLATES.find((item) => item.id === id) ?? EXTRA_IMAGE_TEMPLATES[0]
+  return { id: nid, media: { ...base, id: nid, days }, coll: -1, ratio: '4:5', kw: `${base.brand} ${base.niche} ${base.kw ?? ''}`.toLowerCase(), savedOn: '12/1/2026', tracked: base.brand }
+}
+export const TRACKED_SAVED: SavedItem[] = [fromExtra('i10', 't1', 1), fromExtra('i9', 't2', 2), fromExtra('i12', 't3', 0)]
+
+/** Brand names in alphabetical order, as the collections list shows them. */
+export const trackedBrands = (state: SceneState) => [...state.x.track].sort((a, b) => a.localeCompare(b))
+const trackedItems = (state: SceneState) => TRACKED_SAVED.filter((item) => item.tracked && state.x.track.includes(item.tracked))
+export const slug = (name: string) => name.replace(/[^a-z0-9]+/gi, '').toLowerCase()
+
 /** The template starred in the tutorial: far enough back that the jump to the front is easy to see. */
 export const STARRED = 'i4'
 
 /** The grid, after search, size, collection and star. Starred templates come first. */
 export function visibleSaved(state: SceneState): SavedItem[] {
-  const { sv } = state
-  let list = SAVED_ITEMS.filter((item) => (sv.coll === 0 ? true : item.coll === sv.coll))
+  const { sv, x } = state
+  const all = [...SAVED_ITEMS, ...trackedItems(state)]
+  let list = x.svBrand
+    ? trackedItems(state).filter((item) => item.tracked === x.svBrand)
+    : x.svTrack
+      ? trackedItems(state)
+      : all.filter((item) => (sv.coll === 0 ? true : item.coll === sv.coll))
   const q = sv.q.trim().toLowerCase()
   if (q) list = list.filter((item) => item.kw.includes(q) || (sv.labels[item.id] ?? '').toLowerCase().includes(q))
   if (sv.size === 1) list = list.filter((item) => item.ratio === '4:5')
@@ -85,7 +103,12 @@ function Card({ item, state, phone }: { item: SavedItem; state: SceneState; phon
       <div className="sc-sv-media" data-sc={`sc-sv-media-${item.id}`}>
         <img src={item.media.src} alt="" className="sc-cover" />
         <CardTools prefix="sc-sv" id={item.id} on={on} show={showTools} />
-        <CardUse sc={`sc-sv-use-${item.id}`} plus={plus} show={hover || phone} />
+        <CardUse
+          sc={`sc-sv-use-${item.id}`}
+          plus={plus}
+          show={hover || phone}
+          track={{ sc: `sc-sv-track-${item.id}`, on: state.x.track.includes(item.media.brand), tip: state.hover === `track-${item.id}` }}
+        />
       </div>
       <div className="scv2-card-foot">
         <span className="scv2-card-row">
@@ -125,34 +148,112 @@ function Card({ item, state, phone }: { item: SavedItem; state: SceneState; phon
 
 function CollectionsMenu({ state }: { state: SceneState }) {
   if (!state.sv.menu) return null
-  const count = SAVED_ITEMS.length
+  const tab = state.x.svTab
+  const tracked = trackedItems(state)
+  const count = SAVED_ITEMS.length + tracked.length
+  const none = !state.x.svBrand && !state.x.svTrack
+  const folders = SAVED_COLLECTIONS.map((name, index) => ({ name, index: index + 1, tracked: false }))
+  const tracks = trackedBrands(state).map((name) => ({ name, index: -1, tracked: true }))
+  const rows = tab === 1 ? folders : tab === 2 ? tracks : [...folders, ...tracks].sort((a, b) => a.name.localeCompare(b.name))
+  const fresh = state.x.trackNew > 0
   return (
-    <div className="sc-sv-menu" data-sc="sc-sv-menu">
+    <div className="sc-sv-menu scv2-coll-menu" data-sc="sc-sv-menu">
+      <span className="scv2-coll-tabs" data-sc="sc-sv-tabs">
+        {[<Stack key="a" size={17} />, <FolderSimple key="c" size={17} />, <TrackIcon key="t" size={17} />].map((icon, index) => (
+          <span key={index} className={cx(tab === index && 'is-on')} data-sc={`sc-sv-tab-${index}`}>
+            {icon}
+          </span>
+        ))}
+      </span>
       <span className="sc-sv-menu-search">
         <MagnifyingGlass size={14} />
         Search collections
       </span>
-      <span className="sc-sv-menu-row is-new" data-sc="sc-sv-new">
-        <FolderSimplePlus size={16} />
-        New collection
-      </span>
-      <span className={cx('sc-sv-menu-row', state.sv.coll === 0 && 'is-on')} data-sc="sc-sv-coll-0">
-        <SquaresFour size={16} />
-        All templates
-        <b>{count}</b>
-        {state.sv.coll === 0 ? <Check size={14} /> : null}
-      </span>
-      {SAVED_COLLECTIONS.map((name, index) => (
-        <span key={name} className={cx('sc-sv-menu-row', state.sv.coll === index + 1 && 'is-on')} data-sc={`sc-sv-coll-${index + 1}`}>
-          <FolderSimple size={16} />
-          {name}
-          <b>{SAVED_ITEMS.filter((item) => item.coll === index + 1).length}</b>
-          <span className="sc-sv-menu-edit">
-            <PencilSimple size={13} />
-            <Trash size={13} />
-          </span>
+      {tab === 2 ? null : (
+        <span className="sc-sv-menu-row is-new" data-sc="sc-sv-new">
+          <FolderSimplePlus size={16} />
+          New collection
         </span>
-      ))}
+      )}
+      {tab === 0 ? (
+        <span className={cx('sc-sv-menu-row', state.sv.coll === 0 && none && 'is-on')} data-sc="sc-sv-coll-0">
+          <SquaresFour size={16} />
+          All templates
+          <b>{count}</b>
+          {state.sv.coll === 0 && none ? <Check size={14} /> : null}
+        </span>
+      ) : null}
+      {rows.map((row) =>
+        row.tracked ? (
+          <span key={row.name} className={cx('sc-sv-menu-row', state.x.svBrand === row.name && 'is-on')} data-sc={`sc-sv-trk-${slug(row.name)}`}>
+            <TrackIcon size={16} />
+            {row.name}
+            {fresh && tracked.some((item) => item.tracked === row.name) ? <i className="scv2-new-dot" /> : null}
+            <b>{tracked.filter((item) => item.tracked === row.name).length}</b>
+            {state.x.svBrand === row.name ? <Check size={14} /> : null}
+          </span>
+        ) : (
+          <span key={row.name} className={cx('sc-sv-menu-row', state.sv.coll === row.index && none && 'is-on')} data-sc={`sc-sv-coll-${row.index}`}>
+            <FolderSimple size={16} />
+            {row.name}
+            <b>{SAVED_ITEMS.filter((item) => item.coll === row.index).length}</b>
+            <span className="sc-sv-menu-edit">
+              <PencilSimple size={13} />
+              <Trash size={13} />
+            </span>
+          </span>
+        ),
+      )}
+    </div>
+  )
+}
+
+/** The "Track in collection" popup, opened from the Track icon on a template card. */
+function TrackDialog({ state }: { state: SceneState }) {
+  const brand = state.x.trackDlg
+  if (!brand) return null
+  const others = trackedBrands(state).filter((name) => name !== brand)
+  const rows = [...SAVED_COLLECTIONS.map((name) => ({ name, tracked: false })), ...others.map((name) => ({ name, tracked: true }))]
+  return (
+    <div className="sc-modal-scrim">
+      <div className="sc-modal is-small scv2-modal scv2-track-modal" data-sc="sc-track-dialog">
+        <div className="sc-modal-head">
+          <span>Track in collection</span>
+          <X size={16} />
+        </div>
+        <div className="sc-modal-body">
+          <p className="scv2-modal-sub">New ad templates from {brand} are added to this collection.</p>
+          <span className="sc-sv-menu-search scv2-track-search">
+            <MagnifyingGlass size={14} />
+            Search collections
+          </span>
+          <p className="scv2-modal-label">Collections</p>
+          <span className="scv2-track-list" data-sc="sc-track-list">
+            {rows.map((row) => (
+              <span key={row.name} className="scv2-track-row">
+                {row.tracked ? <TrackIcon size={16} /> : <FolderSimple size={16} />}
+                {row.name}
+              </span>
+            ))}
+          </span>
+          <p className="scv2-modal-label">New collection</p>
+          <span className="sc-input scv2-track-name" data-sc="sc-track-new">
+            <span className="sc-input-text">{brand}</span>
+          </span>
+          <p className="scv2-track-cap" data-sc="sc-track-cap">
+            Tracking {others.length} of 60 brands
+            <small>Deleting the collection stops tracking. Newest 100 ad templates kept per brand.</small>
+          </p>
+          <div className="sc-modal-foot">
+            <span className="sc-btn is-secondary" data-sc="sc-track-cancel">
+              Cancel
+            </span>
+            <span className="sc-btn is-primary" data-sc="sc-track-go">
+              Track
+            </span>
+          </div>
+        </div>
+      </div>
     </div>
   )
 }
@@ -255,6 +356,7 @@ export function SavedOverlays({ state }: { state: SceneState }) {
   return (
     <>
       <SavedDetail state={state} />
+      <TrackDialog state={state} />
       <MoveDialog state={state} />
       <NewCollection state={state} />
     </>
@@ -372,7 +474,7 @@ export function SavedScreen({ state, phone = false }: { state: SceneState; phone
   const items = visibleSaved(state)
   const gridRef = useRef<HTMLDivElement>(null)
   useFlip(gridRef, items.map((item) => item.id).join(','))
-  const folder = sv.coll === 0 ? 'All templates' : SAVED_COLLECTIONS[sv.coll - 1]
+  const folder = state.x.svBrand ?? (sv.coll === 0 ? 'All templates' : SAVED_COLLECTIONS[sv.coll - 1])
   return (
     <div className={cx('sc-browse sc-sv', phone && 'is-phone')}>
       <header className="sc-page-header">
@@ -386,7 +488,8 @@ export function SavedScreen({ state, phone = false }: { state: SceneState; phone
                   <span className="scv2-title-slash">/</span>
                 </>
               )}
-              <span className={cx(phone ? 'cockpit-page-title-name' : 'scv2-title-folder')}>{phone ? (sv.coll === 0 ? 'Saved Templates' : folder) : folder}</span>
+              {state.x.svBrand ? <TrackIcon size={14} /> : null}
+              <span className={cx(phone ? 'cockpit-page-title-name' : 'scv2-title-folder')}>{phone ? (sv.coll === 0 && !state.x.svBrand ? 'Saved Templates' : folder) : folder}</span>
               <CaretDown size={12} />
             </p>
             <CollectionsMenu state={state} />
@@ -397,7 +500,12 @@ export function SavedScreen({ state, phone = false }: { state: SceneState; phone
         <div className="sc-page-tools">
           <span className={cx('sc-search sc-sv-search', phone ? 'is-grow' : 'scv2-search-md')} data-sc="sc-sv-search">
             <MagnifyingGlass size={16} />
-            {sv.q ? <span className="sc-sv-q">{sv.q}</span> : 'Search saved templates'}
+            {sv.q ? <span className="sc-sv-q">{sv.q}</span> : phone ? 'Search' : 'Search saved templates'}
+          </span>
+          <span className={cx('scv2-drop scv2-track-pill', state.x.svTrack && 'is-on', state.x.trackNew > 0 && 'is-new')} data-sc="sc-sv-tracking">
+            <TrackIcon size={16} />
+            Tracking
+            {state.x.trackNew > 0 ? <b>{state.x.trackNew}</b> : null}
           </span>
           {phone ? null : (
             <span className="scv2-drop" data-sc="sc-sv-niche">

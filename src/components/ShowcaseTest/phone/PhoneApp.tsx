@@ -45,7 +45,8 @@ import { BrandScreen, BrandsScreen } from '../desktop/screens'
 import { ModalLayer, NewCollectionDialog, PhoneWorkspaceMenu, ProfileScreen, Toast, WsDropdown } from '../desktop/pages'
 import { COLLECTIONS, collectionCount } from '../desktop/pagesData'
 import { AdsLibScreen as LibraryTutScreen, LibOverlays } from '../desktop/adslib'
-import { NICHES, visibleBrowse } from '../desktop/browse'
+import { FeedHead, NICHES, visibleBrowse } from '../desktop/browse'
+import { TrackIcon } from '../desktop/chrome'
 import { swapKey } from '../desktop/swapKey'
 import { SiteOverlay } from '../SitePage'
 import { SavedOverlays, SavedScreen, usedSrc, ThumbPreview, ThumbStrip } from '../desktop/saved'
@@ -201,7 +202,7 @@ function TabBar({ state }: { state: SceneState }) {
   return (
     <nav className="sc-ph-tabbar" data-sc="sc-tabbar">
       {item('library', 'Library', <Books size={22} weight={tab === 'library' ? 'fill' : 'regular'} />, dot ? <i className={cx('sc-ph-dot', `is-${dot}`)} /> : null)}
-      {item('saved', 'Saved', <BookmarkSimple size={22} />)}
+      {item('saved', 'Saved', <BookmarkSimple size={22} />, state.x.trackNew > 0 ? <i className="sc-ph-dot is-ready" /> : null)}
       <span className={cx('sc-ph-tab', tab === 'browse' && 'is-on')} data-sc="sc-tab-browse">
         <span className={cx('sc-ph-browse-mark', tab === 'browse' && 'is-on')}>
           <SquaresFour size={22} weight={tab === 'browse' ? 'fill' : 'regular'} />
@@ -780,6 +781,7 @@ function PhoneBrowse({ state }: { state: SceneState }) {
         ))}
         {bt.niche ? <span className="sc-chip is-on">{bt.niche}</span> : null}
       </div>
+      {bt.feed ? <FeedHead brand={bt.feed} phone /> : null}
       <div className="sc-ph-grid" key={state.mode}>
         {items.map((item) => (
           <div key={item.id} className="sc-tpl sc-ph-tpl" data-sc={`sc-card-${item.id}`}>
@@ -788,6 +790,9 @@ function PhoneBrowse({ state }: { state: SceneState }) {
               <div className="sc-ph-tpl-actions">
                 <span className="sc-btn is-ghost is-icon">
                   <BookmarkSimple size={16} />
+                </span>
+                <span className={cx('sc-btn is-ghost is-icon scv2-track-btn', state.x.track.includes(item.brand) && 'is-tracking')} data-sc={`sc-track-${item.id}`}>
+                  <TrackIcon size={17} />
                 </span>
                 <span className="sc-btn is-secondary is-sm" data-sc={`sc-use-${item.id}`}>
                   <Lightning size={16} className="sc-text-accent" />
@@ -799,7 +804,7 @@ function PhoneBrowse({ state }: { state: SceneState }) {
               <span className="sc-letter" style={{ background: item.tint }}>
                 {item.brand.charAt(0)}
               </span>
-              <span className="sc-truncate">{item.brand}</span>
+              <span className="sc-truncate" data-sc={`sc-brand-${item.id}`}>{item.brand}</span>
               <span className="sc-badge">{item.days}d</span>
             </div>
           </div>

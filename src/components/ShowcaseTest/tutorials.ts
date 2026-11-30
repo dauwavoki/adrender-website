@@ -1,5 +1,6 @@
 import { withBookends, type Story } from './engine/story'
 import { SKILLS_CAPTIONS, SKILLS_DESKTOP, SKILLS_PHONE, SKILLS_PHONE_CAPTIONS } from './stories/skills'
+import { TRACKING_CAPTIONS, TRACKING_DESKTOP, TRACKING_PHONE, TRACKING_PHONE_CAPTIONS } from './stories/tracking'
 import { TOKENS_CAPTIONS, TOKENS_DESKTOP, TOKENS_PHONE } from './stories/tokens'
 import { GETHELP_CAPTIONS, GETHELP_DESKTOP, GETHELP_PHONE } from './stories/gethelp'
 import { HOMETOUR_CAPTIONS, HOMETOUR_DESKTOP, HOMETOUR_PHONE, HOMETOUR_PHONE_CAPTIONS } from './stories/hometour'
@@ -418,6 +419,17 @@ const LIST: Tutorial[] = [
     tags: ["tokens", "balance", "top up", "price", "refund", "workspace", "cap", "plan"],
     stories: { desktop: TOKENS_DESKTOP, phone: TOKENS_PHONE },
     captions: TOKENS_CAPTIONS,
+    test: true,
+  },
+  {
+    id: "track-brands",
+    category: "Templates and creating ads",
+    title: "Track brands: new ad templates come to you",
+    summary: "Open a brand from any template, press Track, and new ad templates from that brand land in their own collection in Saved Templates.",
+    tags: ["track", "tracking", "brands", "competitors", "saved templates", "collections", "new ads"],
+    stories: { desktop: TRACKING_DESKTOP, phone: TRACKING_PHONE },
+    captions: TRACKING_CAPTIONS,
+    phoneCaptions: TRACKING_PHONE_CAPTIONS,
     test: true,
   },
   {

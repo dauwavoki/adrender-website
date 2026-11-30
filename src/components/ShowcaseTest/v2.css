@@ -2440,3 +2440,135 @@
   box-sizing: border-box;
   width: 100%;
 }
+
+/* ── Brand tracking (Dec 2026) ───────────────────────────────── */
+/* Track icon on template cards: white on the dark chip; green while the brand is being tracked. */
+.sc-v2 .scv2-track-btn.is-tracking {
+  color: var(--success);
+}
+.sc-v2 .sc-ph-tpl-actions .scv2-track-btn {
+  color: #fff;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6));
+}
+.sc-v2 .sc-ph-tpl-actions .scv2-track-btn.is-tracking {
+  color: var(--success);
+}
+.sc-v2 .scv2-tip.is-above {
+  bottom: calc(100% + 8px);
+}
+/* A brand's page inside Browse: Back, then the brand's mark and name. */
+.sc-v2 .scv2-feed-head {
+  gap: 14px;
+  padding: 18px 32px 4px;
+}
+.sc-v2 .scv2-feed-head .scv2-back {
+  margin-right: 10px;
+}
+.sc-v2 .scv2-feed-head b {
+  font-size: 18px;
+  font-weight: 500;
+}
+.sc-v2 .scv2-feed-head.is-phone {
+  padding: 4px 14px 10px;
+}
+.sc-v2 .scv2-feed-head.is-phone b {
+  font-size: 16px;
+}
+/* Saved Templates: the Tracking quick filter. Its number turns green when new ad templates arrive. */
+.sc-v2 .scv2-track-pill {
+  gap: 8px;
+  white-space: nowrap;
+}
+.sc-v2 .scv2-track-pill b {
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--success) 18%, transparent);
+  padding: 1px 7px;
+  color: var(--success);
+  font-size: 12px;
+  font-weight: 600;
+}
+.sc-v2 .scv2-track-pill.is-new svg {
+  color: var(--success);
+}
+.sc-v2 .sc-sv.is-phone .scv2-track-pill {
+  flex: none;
+}
+/* Collections dropdown: icon-only tabs All · Collections · Tracking. */
+.sc-v2 .scv2-coll-menu {
+  width: 320px;
+}
+.sc-v2 .scv2-coll-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-bottom: 4px;
+  border-radius: 10px;
+  background: var(--bg-hover, rgba(127, 127, 127, 0.1));
+  padding: 3px;
+}
+.sc-v2 .scv2-coll-tabs span {
+  display: flex;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  color: var(--text-tertiary, var(--text-secondary));
+}
+.sc-v2 .scv2-coll-tabs span.is-on {
+  background: var(--bg-raised);
+  color: var(--text-primary);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+.sc-v2 .scv2-new-dot {
+  width: 7px;
+  height: 7px;
+  margin-left: auto;
+  border-radius: 999px;
+  background: var(--success);
+}
+.sc-v2 .scv2-new-dot + b {
+  margin-left: 8px;
+}
+/* Track in collection popup */
+.sc-v2 .scv2-track-modal {
+  width: 440px;
+}
+.sc-v2 .scv2-track-search {
+  margin: 6px 0 4px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 8px 10px;
+}
+.sc-v2 .scv2-track-list {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.sc-v2 .scv2-track-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  color: var(--text-primary);
+  font-size: 13px;
+}
+.sc-v2 .scv2-track-row + .scv2-track-row {
+  border-top: 1px solid var(--border);
+}
+.sc-v2 .scv2-track-name {
+  display: flex;
+}
+.sc-v2 .scv2-track-cap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 12px 0 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+.sc-v2 .scv2-track-cap small {
+  font-size: 12px;
+  line-height: 1.4;
+}
