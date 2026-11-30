@@ -9,6 +9,7 @@ import { KitListScreen, KitOverlay, KitScreen } from './kit'
 import { BrandScreen, HomeScreen, LibraryScreen } from './screens'
 import { BrowseDetail, BrowseScreen } from './browse'
 import { PhoneStage } from '../phone/PhoneOS'
+import { SupportPanel } from './Support'
 
 /** The desktop client: one page at a time, the cockpit docked at the bottom. */
 export function DesktopApp({ state }: { state: SceneState }) {
@@ -39,6 +40,7 @@ export function DesktopApp({ state }: { state: SceneState }) {
       <ThumbPreview state={state} />
       <KitOverlay state={state} />
       <SiteOverlay state={state} />
+      <SupportPanel state={state} />
       <PhoneStage state={state} />
     </>
   )

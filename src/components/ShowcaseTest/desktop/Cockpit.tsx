@@ -34,6 +34,7 @@ import { ACCOUNT, BRAND, PICKED_IMAGE, PICKED_VIDEO } from '../showcaseData'
 import type { LibState, Mode, SceneState } from '../engine/story'
 import { balanceFor, offsetWithin, VIDEO_PRICE } from '../engine/layout'
 import { WsDropdown } from './pages'
+import { skillInfo, skillPlaceholder, skillsFor } from './skillsData'
 import { HomeGlyph } from './chrome'
 import { ThumbStrip, usedSrc } from './saved'
 import { cx } from '../../site/cx'
@@ -335,6 +336,38 @@ function SettingsPanel({ state, ads, price }: { state: SceneState; ads: number; 
         ['4K', '4 tokens'],
       ]
   const on = video ? '720p' : '1K'
+  if (state.x.skill === 'upscale') {
+    return (
+      <div className="cockpit-panel sc-settings scv2-settings sc-pop-up" data-sc="sc-settings-panel">
+        <p className="cockpit-pop-title">Settings</p>
+        <div className="scv2-set-sub">
+          <span>Quality</span>
+        </div>
+        <div className="scv2-set-seg is-two" data-sc="sc-set-quality">
+          <span className="is-on">Standard</span>
+          <span>Pro</span>
+        </div>
+        <p className="scv2-set-label">Resolution</p>
+        <div className="scv2-set-seg" data-sc="sc-set-res">
+          {UPSCALE_RES.map((name, index) => (
+            <span key={name} data-sc={`sc-set-res-${name.toLowerCase()}`} className={cx(index === state.x.res && 'is-on')}>
+              {name}
+              <small>{UPSCALE_PRICE[index]} {UPSCALE_PRICE[index] === 1 ? 'token' : 'tokens'}</small>
+            </span>
+          ))}
+        </div>
+        <div className="scv2-set-foot">
+          <span>
+            {ads} {ads === 1 ? 'ad' : 'ads'} · {price} tokens
+          </span>
+          <span className="scv2-topup" data-sc="sc-set-topup">
+            <Coins size={15} />
+            Top up
+          </span>
+        </div>
+      </div>
+    )
+  }
   return (
     <div className={cx('cockpit-panel sc-settings scv2-settings sc-pop-up', video && 'is-video')} data-sc="sc-settings-panel">
       <p className="cockpit-pop-title">Settings</p>
@@ -458,15 +491,28 @@ function HistoryDrop() {
   )
 }
 
-function SkillsDrop() {
+function SkillsDrop({ state }: { state: SceneState }) {
+  const { render, upscale } = skillsFor(state.mode)
+  const row = (item: (typeof render)[number]) => (
+    <span key={item.id} className={cx('cockpit-row', state.x.skill === item.id && 'is-on', state.x.peek === item.id && 'is-peek')} data-sc={`sc-skill-${item.id}`}>
+      <item.Icon size={15} aria-hidden />
+      <span className="sc-grow">{item.name}</span>
+      {state.x.skill === item.id ? <Check size={14} aria-hidden /> : null}
+    </span>
+  )
+  const peek = state.x.peek ? skillInfo(state.mode, state.x.peek) : null
   return (
-    <div className="cockpit-pop scv2-pop sc-pop-up" data-sc="sc-skills-pop">
+    <div className="cockpit-pop scv2-pop sc-pop-up scv2-skills-pop" data-sc="sc-skills-pop">
       <p className="cockpit-pop-title">Skills</p>
-      <span className="cockpit-row is-on" data-sc="sc-skill-clone">
-        <Sparkle size={15} aria-hidden />
-        <span className="sc-grow">Clone</span>
-        <Check size={14} aria-hidden />
-      </span>
+      {render.map(row)}
+      <div className="cockpit-pop-divider" data-sc="sc-skills-line" role="separator" aria-hidden />
+      {upscale.map(row)}
+      {peek ? (
+        <div className="scv2-skill-peek sc-fade-in" data-sc="sc-skill-peek">
+          <img src={peek.preview} alt="" />
+          <p>{peek.desc}</p>
+        </div>
+      ) : null}
     </div>
   )
 }
@@ -542,8 +588,13 @@ function AddDrop() {
   )
 }
 
+const UPSCALE_RES = ['1K', '2K', '4K'] as const
+const UPSCALE_PRICE = [1, 2, 4] as const
+
 function tokensFor(state: SceneState) {
-  if (state.mode === 'video') return state.templates.video > 0 ? VIDEO_PRICE : 0
+  if (state.x.skill === 'upscale') return state.templates[state.mode] > 0 ? UPSCALE_PRICE[state.x.res] : 0
+  if (state.x.skill === 'playground' && state.mode === 'image') return state.sizes
+  if (state.mode === 'video') return state.templates.video > 0 || state.x.skill === 'playground' ? VIDEO_PRICE : 0
   return state.templates.image * state.sizes
 }
 
@@ -552,16 +603,20 @@ export function Cockpit({ state }: { state: SceneState }) {
   const other: Mode = mode === 'image' ? 'video' : 'image'
   const count = state.templates[mode]
   const usedItems = state.sv.used.flatMap((id) => { const src = usedSrc(id); return src ? [{ id, src }] : [] })
-  const picked = mode === 'image' && usedItems.length > 0 ? usedItems : (mode === 'video' ? PICKED_VIDEO : PICKED_IMAGE).slice(0, count)
-  const ads = mode === 'video' ? count : count * state.sizes
+  const skill = skillInfo(mode, state.x.skill)
+  const upscale = state.x.skill === 'upscale'
+  const playground = state.x.skill === 'playground'
+  const picked = state.x.tpl && count > 0 ? [{ id: 'tpl', src: state.x.tpl }] : mode === 'image' && usedItems.length > 0 ? usedItems : (mode === 'video' ? PICKED_VIDEO : PICKED_IMAGE).slice(0, count)
+  const ads = upscale ? count : playground ? (mode === 'video' ? 1 : state.sizes) : mode === 'video' ? count : count * state.sizes
   const sizeLabel = state.sizes === 0 ? 'Size' : state.sizes === 1 ? '4:5' : '2 sizes'
-  const summary =
-    mode === 'video'
+  const summary = upscale
+    ? `Standard · ${UPSCALE_RES[state.x.res]} · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
+    : mode === 'video'
       ? `Standard · 720p · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
       : `Standard · 1K · ${sizeLabel} · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
-  const lit = count > 0 && (mode === 'video' || state.sizes > 0)
+  const lit = upscale ? count > 0 : playground ? (mode === 'video' || state.sizes > 0) && state.note.length > 0 : count > 0 && (mode === 'video' || state.sizes > 0)
   const price = tokensFor(state)
-  const collapsedLabel = `${ACCOUNT.workspace} / ${mode === 'video' ? 'Video' : 'Image'} / Clone`
+  const collapsedLabel = `${ACCOUNT.workspace} / ${mode === 'video' ? 'Video' : 'Image'} / ${skill.name}`
   const balance = balanceFor(state)
   // Render news shows in the folded bar too, so it is seen from any page or mode.
   const news = (['image', 'video'] as Mode[]).map((m) => ({ m, lib: state.lib[m] }))
@@ -730,8 +785,8 @@ export function Cockpit({ state }: { state: SceneState }) {
                     </div>
                   ) : (
                     <div className="cockpit-prompt-input sc-placeholder" data-sc="sc-note">
-                      No prompt needed. Pick your options below and press Render. Add notes here if you want.
-                      {state.brand ? null : (
+                      {skillPlaceholder(state.x.skill, mode)}
+                      {state.brand || state.x.skill !== 'clone' ? null : (
                         <>
                           <br />
                           Brand is off. Your ad will show &lsquo;Your brand&rsquo; with the template&rsquo;s product changed.
@@ -743,8 +798,8 @@ export function Cockpit({ state }: { state: SceneState }) {
 
                 <div className="sc-bottom-row">
                   <span className="sc-rel">
-                    <Action sc="sc-skills" icon={<Sparkle size={16} aria-hidden />} label="Skills" suffix="· Clone" open={state.pop === 'skills'} />
-                    {state.pop === 'skills' ? <SkillsDrop /> : null}
+                    <Action sc="sc-skills" icon={<skill.Icon size={16} aria-hidden />} label="Skills" suffix={`· ${skill.name}`} open={state.pop === 'skills'} />
+                    {state.pop === 'skills' ? <SkillsDrop state={state} /> : null}
                   </span>
                   <span className="cockpit-skill-info sc-rel" data-sc="sc-skill-info">
                     <Info size={16} aria-hidden />
@@ -755,7 +810,7 @@ export function Cockpit({ state }: { state: SceneState }) {
                       sc="sc-settings"
                       icon={<SlidersHorizontal size={16} aria-hidden />}
                       label={summary}
-                      need={mode === 'image' && count > 0 && state.sizes === 0}
+                      need={mode === 'image' && !upscale && (playground || count > 0) && state.sizes === 0}
                       open={state.pop === 'settings'}
                     />
                     {state.pop === 'settings' ? <SettingsPanel state={state} ads={ads} price={price} /> : null}
@@ -776,7 +831,7 @@ export function Cockpit({ state }: { state: SceneState }) {
                   </span>
                   <span className="sc-grow" />
                   {mode === 'video' ? <span className="cockpit-ratio-note">Output keeps the template&apos;s original aspect ratio.</span> : null}
-                  <span className="cockpit-price">
+                  <span className="cockpit-price" data-sc="sc-price">
                     <Coins size={14} aria-hidden />
                     <span className="tabular-nums">
                       {price} {price === 1 ? 'token' : 'tokens'}
@@ -839,14 +894,14 @@ export function Cockpit({ state }: { state: SceneState }) {
             <span className="cockpit-orb" data-sc="sc-profile-orb">
               <span className="cockpit-avatar-fallback">{ACCOUNT.initial}</span>
             </span>
-            <span className="cockpit-orb">
+            <span className="cockpit-orb" data-sc="sc-help-orb">
               <HelpBubble />
             </span>
           </div>
         </div>
       ) : (
         <div className="sc-help-rail">
-          <span className="cockpit-orb sc-help-solo">
+          <span className="cockpit-orb sc-help-solo" data-sc="sc-help-orb">
             <HelpBubble />
           </span>
         </div>

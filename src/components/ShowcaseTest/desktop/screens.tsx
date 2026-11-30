@@ -162,7 +162,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
   const busy = state.scanBusy
   return (
     <div className="sc-home">
-      <div className="sc-quote-row">
+      <div className="sc-quote-row" data-sc="sc-home-quote">
         <img src="/brand/icons/icon-color.svg" alt="" className="sc-quote-logo" />
         <div>
           <p className="sc-quote-text">“{QUOTE.text}”</p>
@@ -181,7 +181,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
           </p>
           <WsDropdown state={state} where="home" />
         </span>
-        <div className="sc-home-actions">
+        <div className="sc-home-actions" data-sc="sc-home-actions">
           <Button variant="primary" icon={<SquaresFour size={14} />}>
             Browse templates
           </Button>
@@ -194,7 +194,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
         </div>
       </div>
 
-      <div className="sc-stats">
+      <div className="sc-stats" data-sc="sc-home-stats">
         {[
           { label: 'Ads generated', value: ACCOUNT.stats.ads, tone: 'blue' as Tone, icon: <ChartBar size={18} /> },
           { label: 'Templates saved', value: ACCOUNT.stats.saved, tone: 'violet' as Tone, icon: <BookmarkSimple size={18} /> },
@@ -210,7 +210,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
       </div>
 
       <div className="sc-grid-3">
-        <section className="sc-card sc-continue">
+        <section className="sc-card sc-continue" data-sc="sc-home-continue">
           <div className="sc-card-title-row">
             <IconTile tone="blue">
               <ClockCounterClockwise size={18} />
@@ -254,7 +254,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
           </div>
         </section>
 
-        <section className="sc-card sc-tokens">
+        <section className="sc-card sc-tokens" data-sc="sc-home-tokens">
           <div className="sc-card-title-row">
             <IconTile tone="violet">
               <Coins size={18} />
@@ -264,7 +264,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
           </div>
           <p className="sc-big">{balanceFor(state).toLocaleString('en-US')}</p>
           <p className="sc-muted-sm">Available to spend right now</p>
-          <div className="sc-token-split">
+          <div className="sc-token-split" data-sc="sc-token-split">
             <div>
               <p className="sc-muted-sm">Plan tokens</p>
               <p className="sc-strong-lg">{ACCOUNT.plan.tokens}</p>
@@ -321,7 +321,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
         </SubRow>
       </section>
 
-      <section className="sc-card sc-plan">
+      <section className="sc-card sc-plan" data-sc="sc-home-plan">
         <div className="sc-card-title-row">
           <IconTile tone="green">
             <CreditCard size={18} />

@@ -1,3 +1,6 @@
+import { skillInfo, skillPlaceholder, skillsFor } from '../desktop/skillsData'
+import type { SkillId } from '../engine/story'
+import { PhoneProfileMenu, PhoneSupport } from '../desktop/Support'
 import { useContext, useEffect, useRef, type ReactNode } from 'react'
 import {
   ArrowCounterClockwise,
@@ -14,7 +17,9 @@ import {
   Image as ImageIcon,
   Info,
   Lightbulb,
+  Joystick,
   Lightning,
+  Resize,
   MagnifyingGlass,
   Megaphone,
   Plus,
@@ -209,14 +214,20 @@ function TabBar({ state }: { state: SceneState }) {
   )
 }
 
+const UP_RES = ['1K', '2K', '4K'] as const
+const UP_PRICE = [1, 2, 4] as const
+
 function quote(state: SceneState) {
   const count = state.templates[state.mode]
+  if (state.x.skill === 'upscale') return { ads: count, price: count > 0 ? UP_PRICE[state.x.res] : 0 }
+  if (state.x.skill === 'playground') return state.mode === 'video' ? { ads: 1, price: VIDEO_PRICE } : { ads: state.sizes, price: state.sizes }
   if (state.mode === 'video') return { ads: count, price: count > 0 ? VIDEO_PRICE : 0 }
   return { ads: count * state.sizes, price: count * state.sizes }
 }
 
 function summary(state: SceneState) {
   const { ads } = quote(state)
+  if (state.x.skill === 'upscale') return `Standard · ${UP_RES[state.x.res]} · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
   if (state.mode === 'video') return `Standard · 720p · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
   const size = state.sizes === 0 ? 'Size' : state.sizes === 1 ? '4:5' : '2 sizes'
   return `Standard · 1K · ${size} · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
@@ -224,10 +235,13 @@ function summary(state: SceneState) {
 
 function lit(state: SceneState) {
   const count = state.templates[state.mode]
+  if (state.x.skill === 'upscale') return count > 0
+  if (state.x.skill === 'playground') return (state.mode === 'video' || state.sizes > 0) && state.note.length > 0
   return count > 0 && (state.mode === 'video' || state.sizes > 0)
 }
 
 function picked(state: SceneState) {
+  if (state.x.tpl && state.templates[state.mode] > 0) return [{ id: 'tpl', src: state.x.tpl }]
   if (state.mode === 'image' && state.sv.used.length > 0) {
     return state.sv.used.flatMap((id) => {
       const src = usedSrc(id)
@@ -239,11 +253,13 @@ function picked(state: SceneState) {
 
 function CockpitBar({ state }: { state: SceneState }) {
   const items = picked(state)
-  const empty = items.length === 0
+  const skillName = skillInfo(state.mode, state.x.skill).name
+  const noTemplate = state.x.skill === 'playground'
+  const empty = items.length === 0 && !noTemplate
   const lib = state.lib[state.mode]
   const added = state.added && state.added.text && !empty ? state.added.text : null
-  const title = added ?? (empty ? 'Clone' : `Clone · ${items.length} ${items.length === 1 ? 'template' : 'templates'}`)
-  const sub = empty ? 'Add a template to start' : !lit(state) ? 'Pick a size in Settings' : summary(state)
+  const title = added ?? (items.length === 0 ? skillName : `${skillName} · ${items.length} ${items.length === 1 ? 'template' : 'templates'}`)
+  const sub = empty ? 'Add a template to start' : !lit(state) ? (noTemplate && state.note.length === 0 ? 'Write a prompt to start' : 'Pick a size in Settings') : summary(state)
   return (
     <div className="cockpit sc-ph-bar" data-sc="sc-pbar">
       <ThumbStrip state={state} />
@@ -279,6 +295,49 @@ function CockpitBar({ state }: { state: SceneState }) {
   )
 }
 
+function SkillIcon({ id }: { id: SkillId }) {
+  const Icon = id === 'playground' ? Joystick : id === 'upscale' ? Resize : Lightning
+  return <Icon size={16} />
+}
+
+/** The Skills sheet: each row has the icon, its picture and its text. Press and hold the picture for a preview. */
+function SkillsSheet({ state }: { state: SceneState }) {
+  const { render, upscale } = skillsFor(state.mode)
+  const row = (item: (typeof render)[number]) => (
+    <span key={item.id} className={cx('scv2-ph-skill', state.x.skill === item.id && 'is-on')} data-sc={`sc-pskill-${item.id}`}>
+      <img src={item.preview} alt="" data-sc={`sc-pskill-img-${item.id}`} />
+      <span className="scv2-ph-skill-text">
+        <b>
+          <item.Icon size={15} />
+          {item.name}
+        </b>
+        <small>{item.desc}</small>
+      </span>
+      {state.x.skill === item.id ? <Check size={16} /> : null}
+    </span>
+  )
+  return (
+    <div className="cockpit sc-ph-sheet sc-ph-small scv2-ph-skills sc-rise-in" data-sc="sc-pskills-sheet">
+      <span className="sc-ph-grabber" />
+      <p className="sc-ph-sheet-title">Skills</p>
+      {render.map(row)}
+      <div className="cockpit-pop-divider" role="separator" aria-hidden />
+      {upscale.map(row)}
+    </div>
+  )
+}
+
+function SkillPeek({ state }: { state: SceneState }) {
+  if (!state.x.peek) return null
+  const peek = skillInfo(state.mode, state.x.peek)
+  return (
+    <div className="scv2-ph-peek sc-fade-in" data-sc="sc-pskill-peek">
+      <img src={peek.preview} alt="" />
+      <p>{peek.desc}</p>
+    </div>
+  )
+}
+
 function Pill({ children }: { children: ReactNode }) {
   return (
     <span className="cockpit-choice sc-pop-in">
@@ -299,9 +358,9 @@ function CockpitSheet({ state }: { state: SceneState }) {
     <div className="cockpit sc-ph-sheet sc-ph-cockpit" data-sc="sc-psheet">
       <span className="sc-ph-grabber" />
       <div className="sc-ph-sheet-head">
-        <span className="cockpit-action">
-          <Sparkle size={16} />
-          <span className="cockpit-action-label">Skills · Clone</span>
+        <span className="cockpit-action" data-sc="sc-pskills">
+          <SkillIcon id={state.x.skill} />
+          <span className="cockpit-action-label">Skills · {skillInfo(state.mode, state.x.skill).name}</span>
           <CaretDown size={12} />
         </span>
         <span className="cockpit-skill-info">
@@ -387,7 +446,7 @@ function CockpitSheet({ state }: { state: SceneState }) {
         </p>
       ) : (
         <p className="sc-ph-prompt" data-sc="sc-p-note">
-          No prompt needed. Pick your options below and press Render. Add notes here if you want.
+          {skillPlaceholder(state.x.skill, state.mode)}
         </p>
       )}
       <p className="sc-ph-info">
@@ -406,7 +465,7 @@ function CockpitSheet({ state }: { state: SceneState }) {
         </span>
         <span className="sc-grow sc-ph-foot-price">
           <span className="tabular-nums">{quote(state).price} tokens</span>
-          <small>{lit(state) ? 'Ready to render' : 'Pick a size'}</small>
+          <small>{lit(state) ? 'Ready to render' : state.x.skill === 'playground' && state.note.length === 0 ? 'Write a prompt' : 'Pick a size'}</small>
         </span>
         <span className={cx('cockpit-render', lit(state) || state.busy ? 'cockpit-render-lit' : 'cockpit-render-idle')} data-sc="sc-prender">
           {state.busy ? <CircleNotch size={16} className="sc-spin" /> : <Lightning size={16} />}
@@ -452,6 +511,31 @@ function BrandSheet() {
 }
 
 function SettingsSheet({ state }: { state: SceneState }) {
+  if (state.x.skill === 'upscale') {
+    return (
+      <div className="cockpit sc-ph-sheet sc-ph-small">
+        <span className="sc-ph-grabber" />
+        <p className="sc-ph-sheet-title">Settings</p>
+        <p className="cockpit-group-label">Quality</p>
+        <div className="sc-seg">
+          <span className="is-on">Standard</span>
+          <span>Pro</span>
+        </div>
+        <p className="cockpit-group-label sc-mt">Resolution</p>
+        <div className="scv2-set-seg" data-sc="sc-pset-res">
+          {UP_RES.map((name, index) => (
+            <span key={name} data-sc={`sc-pset-res-${name.toLowerCase()}`} className={cx(index === state.x.res && 'is-on')}>
+              {name}
+              <small>{UP_PRICE[index]} {UP_PRICE[index] === 1 ? 'token' : 'tokens'}</small>
+            </span>
+          ))}
+        </div>
+        <span className="sc-btn is-primary sc-ph-done" data-sc="sc-psettings-done">
+          Done
+        </span>
+      </div>
+    )
+  }
   const chosen = new Set(state.sizes >= 1 ? (state.sizes >= 2 ? ['45', 'sq'] : ['45']) : [])
   const tiles = [
     { id: 'sq', ratio: '1:1', w: 16, h: 16 },
@@ -516,7 +600,7 @@ function PhoneHome({ state }: { state: SceneState }) {
   const scrolled = state.scroll !== 0
   return (
     <div className="sc-ph-home">
-      <div className="sc-quote-row is-phone">
+      <div className="sc-quote-row is-phone" data-sc="sc-home-quote">
         <img src="/brand/icons/icon-color.svg" alt="" className="sc-quote-logo" />
         <div>
           <p className="sc-quote-text">“{QUOTE.text}”</p>
@@ -548,7 +632,7 @@ function PhoneHome({ state }: { state: SceneState }) {
           </span>
         </div>
       ) : null}
-      <div className="sc-ph-stats">
+      <div className="sc-ph-stats" data-sc="sc-home-stats">
         {[
           ['Ads generated', ACCOUNT.stats.ads],
           ['Templates saved', ACCOUNT.stats.saved],
@@ -561,7 +645,7 @@ function PhoneHome({ state }: { state: SceneState }) {
           </div>
         ))}
       </div>
-      <section className="sc-card sc-continue sc-ph-continue">
+      <section className="sc-card sc-continue sc-ph-continue" data-sc="sc-home-continue">
         <div className="sc-card-title-row">
           <Tile tone="blue">
             <ClockCounterClockwise size={18} />
@@ -630,7 +714,7 @@ function PhoneHome({ state }: { state: SceneState }) {
         <Row items={INSPIRED_IMAGE} kind="image" play={false} />
         <Row items={INSPIRED_VIDEO} kind="video" play={scrolled} />
       </section>
-      <section className="sc-card sc-tokens">
+      <section className="sc-card sc-tokens" data-sc="sc-home-tokens">
         <div className="sc-card-title-row">
           <Tile tone="violet">
             <Coins size={18} />
@@ -819,9 +903,13 @@ export function PhoneApp({ state }: { state: SceneState }) {
       <TabBar state={state} />
       <div className={cx('sc-ph-scrim', (state.sheet || state.install === 1) && 'is-on')} />
       {state.install === 1 ? <InstallSheet /> : null}
-      {state.sheet === 'cockpit' || state.sheet === 'brand' || state.sheet === 'settings' ? <CockpitSheet state={state} /> : null}
+      {!state.x.skills && (state.sheet === 'cockpit' || state.sheet === 'brand' || state.sheet === 'settings') ? <CockpitSheet state={state} /> : null}
+      {state.x.skills ? <SkillsSheet state={state} /> : null}
+      {state.x.skills ? <SkillPeek state={state} /> : null}
       {state.sheet === 'brand' ? <BrandSheet /> : null}
       {state.sheet === 'settings' ? <SettingsSheet state={state} /> : null}
+      {state.x.pmenu ? <PhoneProfileMenu /> : null}
+      <PhoneSupport state={state} />
       <NewCollectionDialog state={state} />
       <Toast state={state} />
       <ModalLayer state={state} />

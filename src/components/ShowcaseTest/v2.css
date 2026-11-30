@@ -2338,3 +2338,105 @@
 .sc-v2 .scv2-device-btn.is-c { top: 120px; left: -4px; right: auto; height: 44px; border-radius: 3px 0 0 3px; }
 .sc-v2 .scv2-blur { position: absolute; inset: 0; z-index: 80; pointer-events: none; background: rgba(8, 8, 12, 0); -webkit-backdrop-filter: blur(0); backdrop-filter: blur(0); transition: background 700ms ease, backdrop-filter 700ms ease, -webkit-backdrop-filter 700ms ease; }
 .sc-v2 .scv2-blur.is-on { background: rgba(8, 8, 12, 0.45); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+
+/* ── Skills menu: thin line, preview card ─────────────────── */
+.sc-v2 .cockpit-pop-divider { height: 1px; margin: 6px 4px; background: var(--ps-border, var(--border)); }
+.sc-v2 .scv2-skills-pop { width: 250px; overflow: visible; }
+.sc-v2 .scv2-skills-pop .cockpit-row { display: flex; align-items: center; gap: 8px; }
+.sc-v2 .scv2-skills-pop .cockpit-row.is-peek { background: color-mix(in srgb, var(--ps-text, var(--text-primary)) 9%, transparent); }
+.sc-v2 .scv2-skill-peek {
+  position: absolute;
+  bottom: 0;
+  left: calc(100% + 10px);
+  z-index: 5;
+  width: 280px;
+  box-sizing: border-box;
+  border: 1px solid var(--ps-border, var(--border));
+  border-radius: 12px;
+  background: var(--ps-panel, var(--bg-raised));
+  padding: 10px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+}
+.sc-v2 .scv2-skill-peek img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.sc-v2 .scv2-skill-peek p { margin: 10px 2px 2px; color: var(--ps-text, var(--text-primary)); font-size: 13px; line-height: 1.45; white-space: normal; }
+
+/* ── Support panel (Get help and Suggest a feature) ───────── */
+.sc-v2 .scv2-support {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  z-index: 120;
+  display: flex;
+  width: 380px;
+  height: 460px;
+  box-sizing: border-box;
+  flex-direction: column;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background:
+    linear-gradient(var(--ps-panel, var(--bg-raised)), var(--ps-panel, var(--bg-raised))) padding-box,
+    linear-gradient(135deg, var(--brand-from, #4f8df7), var(--brand-via, #9b6bf2), var(--brand-to, #ff8a3d)) border-box;
+  color: var(--ps-text, var(--text-primary));
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.4);
+  font-size: 13px;
+}
+.sc-v2 .scv2-support.is-phone { inset: 0; right: 0; bottom: 0; z-index: 140; width: auto; height: auto; border: 0; border-radius: 0; background: var(--bg-raised, #fff); isolation: isolate; padding-top: 34px; box-shadow: none; }
+.sc-v2 .scv2-sup-close { position: absolute; top: 10px; right: 12px; display: inline-flex; align-items: center; gap: 4px; color: var(--ps-text, var(--text-primary)); font-size: 12px; opacity: 0.8; }
+.sc-v2 .scv2-sup-head { display: flex; align-items: center; gap: 8px; padding: 14px 14px 12px; border-bottom: 1px solid var(--ps-border, var(--border)); }
+.sc-v2 .scv2-sup-title { font-weight: 600; font-size: 14px; }
+.sc-v2 .scv2-sup-title.is-big { font-size: 16px; }
+.sc-v2 .scv2-sup-back { display: inline-flex; padding: 4px; border-radius: 8px; }
+.sc-v2 .scv2-sup-btn { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--ps-border, var(--border)); border-radius: 9px; padding: 6px 10px; font-size: 12px; font-weight: 500; white-space: nowrap; }
+.sc-v2 .scv2-sup-dot { width: 8px; height: 8px; border-radius: 99px; background: var(--success, #3ddc84); }
+.sc-v2 .scv2-sup-ai { border: 1px solid var(--ps-border, var(--border)); border-radius: 6px; padding: 1px 6px; font-size: 10px; font-weight: 600; }
+.sc-v2 .scv2-sup-empty { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; gap: 6px; opacity: 0.75; }
+.sc-v2 .scv2-sup-empty p { margin: 6px 0 0; font-size: 14px; font-weight: 600; }
+.sc-v2 .scv2-sup-empty small { font-size: 12px; }
+.sc-v2 .scv2-sup-form { display: flex; flex: 1; flex-direction: column; gap: 8px; padding: 14px; }
+.sc-v2 .scv2-sup-form label { font-size: 12px; opacity: 0.75; }
+.sc-v2 .scv2-sup-field { display: block; min-height: 38px; box-sizing: border-box; border: 1px solid var(--ps-border, var(--border)); border-radius: 10px; padding: 10px 12px; line-height: 1.4; }
+.sc-v2 .scv2-sup-field i { font-style: normal; opacity: 0.5; }
+.sc-v2 .scv2-sup-field.is-area { min-height: 130px; }
+.sc-v2 .scv2-sup-field.is-focus { border-color: var(--brand-via, #9b6bf2); }
+.sc-v2 .scv2-sup-send { display: inline-flex; width: 38px; height: 38px; align-items: center; justify-content: center; border-radius: 10px; background: color-mix(in srgb, var(--ps-text, var(--text-primary)) 14%, transparent); opacity: 0.55; transition: opacity 200ms ease; }
+.sc-v2 .scv2-sup-send.is-ready { background: var(--ps-text, var(--text-primary)); color: var(--ps-panel, var(--bg-raised)); opacity: 1; }
+.sc-v2 .scv2-sup-thread { display: flex; flex: 1; flex-direction: column; gap: 12px; overflow: hidden; padding: 14px; }
+.sc-v2 .scv2-sup-me { align-self: flex-end; max-width: 84%; text-align: right; }
+.sc-v2 .scv2-sup-me small { opacity: 0.65; font-size: 11px; }
+.sc-v2 .scv2-sup-me p { margin: 3px 0 0; border-radius: 12px 12px 3px 12px; background: color-mix(in srgb, var(--ps-text, var(--text-primary)) 14%, transparent); padding: 9px 12px; text-align: left; line-height: 1.45; }
+.sc-v2 .scv2-sup-ai-msg { align-self: flex-start; max-width: 90%; border-radius: 12px 12px 12px 3px; border: 1px solid var(--ps-border, var(--border)); padding: 9px 12px; line-height: 1.45; }
+.sc-v2 .scv2-sup-ai-msg p { margin: 0 0 6px; }
+.sc-v2 .scv2-sup-ai-msg p:last-child { margin: 0; }
+.sc-v2 .scv2-sup-reply { display: flex; align-items: center; justify-content: space-between; margin: 0 14px 14px; border: 1px solid var(--ps-border, var(--border)); border-radius: 10px; padding: 10px 12px; opacity: 0.8; }
+.sc-v2 .scv2-typing { display: inline-flex; align-self: flex-start; gap: 4px; border: 1px solid var(--ps-border, var(--border)); border-radius: 12px; padding: 10px 12px; }
+.sc-v2 .scv2-typing i { width: 6px; height: 6px; border-radius: 99px; background: currentColor; opacity: 0.4; animation: scv2-typing 1s infinite ease-in-out; }
+.sc-v2 .scv2-typing i:nth-child(2) { animation-delay: 150ms; }
+.sc-v2 .scv2-typing i:nth-child(3) { animation-delay: 300ms; }
+@keyframes scv2-typing { 0%, 80%, 100% { opacity: 0.3; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
+
+/* Phone: the Profile list (Help chat lives here) */
+.sc-v2 .scv2-pmenu { position: absolute; right: 10px; bottom: 74px; left: 10px; z-index: 60; border: 1px solid var(--ps-border, var(--border)); border-radius: 14px; background: var(--ps-panel, var(--bg-raised)); padding: 6px; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4); color: var(--ps-text, var(--text-primary)); }
+.sc-v2 .scv2-pmenu-row { display: block; border-radius: 9px; padding: 10px 12px; font-size: 14px; }
+.sc-v2 .scv2-pmenu-row.is-help { background: color-mix(in srgb, var(--ps-text, var(--text-primary)) 9%, transparent); }
+
+/* Phone: Skills sheet */
+.sc-v2 .scv2-ph-skills { z-index: 75; max-height: 88%; overflow: hidden; padding-bottom: 96px; }
+.sc-v2 .scv2-ph-skill { display: flex; align-items: center; gap: 12px; border-radius: 12px; padding: 8px 6px; color: var(--ps-text, var(--text-primary)); }
+.sc-v2 .scv2-ph-skill.is-on { background: color-mix(in srgb, var(--ps-text, var(--text-primary)) 8%, transparent); }
+.sc-v2 .scv2-ph-skill img { width: 52px; height: 52px; flex: none; border-radius: 9px; object-fit: cover; }
+.sc-v2 .scv2-ph-skill-text { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: 2px; }
+.sc-v2 .scv2-ph-skill-text b { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; }
+.sc-v2 .scv2-ph-skill-text small { font-size: 12px; line-height: 1.35; opacity: 0.75; white-space: normal; }
+.sc-v2 .scv2-ph-skills .cockpit-pop-divider { margin: 6px 8px; }
+.sc-v2 .scv2-ph-peek { position: absolute; top: 42%; left: 50%; z-index: 90; width: 78%; box-sizing: border-box; transform: translate(-50%, -50%); border: 1px solid var(--ps-border, var(--border)); border-radius: 14px; background: var(--ps-panel, var(--bg-raised)); padding: 10px; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5); }
+.sc-v2 .scv2-ph-peek img { display: block; width: 100%; height: 300px; border-radius: 9px; object-fit: cover; }
+.sc-v2 .scv2-ph-peek p { margin: 10px 2px 2px; font-size: 13px; line-height: 1.45; color: var(--ps-text, var(--text-primary)); }
+
+/* Library ad details on the phone: the actions wrap and sit above the caption pill */
+.sc-v2 .sc-ph .scv2-detail-foot {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  padding: 0 16px 84px;
+  box-sizing: border-box;
+  width: 100%;
+}

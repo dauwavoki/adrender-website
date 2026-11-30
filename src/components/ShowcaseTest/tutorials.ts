@@ -1,4 +1,9 @@
 import { withBookends, type Story } from './engine/story'
+import { SKILLS_CAPTIONS, SKILLS_DESKTOP, SKILLS_PHONE, SKILLS_PHONE_CAPTIONS } from './stories/skills'
+import { TOKENS_CAPTIONS, TOKENS_DESKTOP, TOKENS_PHONE } from './stories/tokens'
+import { GETHELP_CAPTIONS, GETHELP_DESKTOP, GETHELP_PHONE } from './stories/gethelp'
+import { HOMETOUR_CAPTIONS, HOMETOUR_DESKTOP, HOMETOUR_PHONE, HOMETOUR_PHONE_CAPTIONS } from './stories/hometour'
+import { ENLARGE_CAPTIONS, ENLARGE_DESKTOP, ENLARGE_PHONE } from './stories/enlarge'
 import { PHONEAPP_CAPTIONS, PHONEAPP_DESKTOP, PHONEAPP_PHONE, PHONEAPP_PHONE_CAPTIONS } from './stories/phoneapp'
 import { AFFILIATES_CAPTIONS, AFFILIATES_DESKTOP, AFFILIATES_PHONE, WORKSPACES_CAPTIONS, WORKSPACES_DESKTOP, WORKSPACES_PHONE } from './stories/account'
 import { SAVED_CAPTIONS, SAVED_DESKTOP, SAVED_PHONE } from './stories/saved'
@@ -367,8 +372,53 @@ const LIST: Tutorial[] = [
     id: "skills",
     category: "Skills",
     title: "How to use skills",
-    summary: "What skills are and how to pick one.",
-    tags: ["skills", "overview"],
+    summary: "What skills are, how to see what each one does, and how to pick one. The prompt box changes to match.",
+    tags: ["skills", "overview", "clone", "playground", "upscale"],
+    stories: { desktop: SKILLS_DESKTOP, phone: SKILLS_PHONE },
+    captions: SKILLS_CAPTIONS,
+    phoneCaptions: SKILLS_PHONE_CAPTIONS,
+    test: true,
+  },
+  {
+    id: "enlarge",
+    category: "Skills",
+    title: "Enlarge your ads: sharper and bigger",
+    summary: "Make a finished ad bigger and sharper with the Upscale icon. Pick 2K or 4K, press Render, and keep your original.",
+    tags: ["enlarge", "upscale", "resolution", "2k", "4k", "sharper", "bigger"],
+    stories: { desktop: ENLARGE_DESKTOP, phone: ENLARGE_PHONE },
+    captions: ENLARGE_CAPTIONS,
+    test: true,
+  },
+  {
+    id: "home-tour",
+    category: "Getting started",
+    title: "Your home page: a quick tour",
+    summary: "Walk through your home page from the top: workspace, shortcuts, numbers, tokens, recent templates, inspiration and your plan.",
+    tags: ["home", "dashboard", "tour", "overview", "getting started"],
+    stories: { desktop: HOMETOUR_DESKTOP, phone: HOMETOUR_PHONE },
+    captions: HOMETOUR_CAPTIONS,
+    phoneCaptions: HOMETOUR_PHONE_CAPTIONS,
+    test: true,
+  },
+  {
+    id: "get-help",
+    category: "Getting started",
+    title: "Get help inside AdRender",
+    summary: "Ask the support chat a question, open a ticket with Get help, or suggest a feature. Works the same on your computer and your phone.",
+    tags: ["help", "support", "chat", "ticket", "suggest a feature", "contact"],
+    stories: { desktop: GETHELP_DESKTOP, phone: GETHELP_PHONE },
+    captions: GETHELP_CAPTIONS,
+    test: true,
+  },
+  {
+    id: "how-tokens-work",
+    category: "Account",
+    title: "How tokens work",
+    summary: "Where to see your tokens, what a render costs, how to top up, what happens when a render fails, and how workspaces share one pool.",
+    tags: ["tokens", "balance", "top up", "price", "refund", "workspace", "cap", "plan"],
+    stories: { desktop: TOKENS_DESKTOP, phone: TOKENS_PHONE },
+    captions: TOKENS_CAPTIONS,
+    test: true,
   },
   {
     id: "carousel-gallery",

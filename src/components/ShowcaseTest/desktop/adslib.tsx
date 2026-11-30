@@ -1,6 +1,7 @@
 /* eslint-disable react-refresh/only-export-components */
 import {
   ArrowsClockwise,
+  ArrowsOutSimple,
   Books,
   CaretDown,
   CaretLeft,
@@ -40,7 +41,7 @@ export type LibAd = {
   coll: number
   ready: boolean
   kw: string
-  res: '1K' | '4K'
+  res: '1K' | '2K' | '4K'
   tier: 'Standard' | 'Pro'
   date: string
 }
@@ -81,6 +82,10 @@ export const LIB_ADS: LibAd[] = SRC.map((file, index) => {
   }
 })
 
+/** The 2K copy the Enlarge tutorial makes: the first ad, one size up, waiting in Ready. */
+const ENLARGED: LibAd = { ...LIB_ADS[0], id: 'a9', res: '2K', ready: true, coll: 0, date: 'Nov 30, 2026' }
+const adsOf = (state: SceneState): LibAd[] => (state.x.done ? [ENLARGED, ...LIB_ADS] : LIB_ADS)
+
 export const LIB_COLLECTIONS = ['Spring launch', 'Retargeting']
 
 const RENDERING = [
@@ -95,8 +100,8 @@ const FAILED = [
 export function libCounts(state: SceneState) {
   const { lt } = state
   return {
-    library: LIB_ADS.filter((ad) => !ad.ready || lt.approved.includes(ad.id)).length,
-    ready: LIB_ADS.filter((ad) => ad.ready && !lt.approved.includes(ad.id)).length,
+    library: adsOf(state).filter((ad) => !ad.ready || lt.approved.includes(ad.id)).length,
+    ready: adsOf(state).filter((ad) => ad.ready && !lt.approved.includes(ad.id)).length,
     rendering: RENDERING.length,
     failed: lt.cleared ? 0 : FAILED.length,
   }
@@ -107,8 +112,8 @@ export function visibleLib(state: SceneState): LibAd[] {
   if (lt.tab === 'rendering' || lt.tab === 'failed') return []
   let list =
     lt.tab === 'ready'
-      ? LIB_ADS.filter((ad) => ad.ready && !lt.approved.includes(ad.id))
-      : LIB_ADS.filter((ad) => (!ad.ready || lt.approved.includes(ad.id)) && (lt.coll === 0 ? true : ad.coll === lt.coll))
+      ? adsOf(state).filter((ad) => ad.ready && !lt.approved.includes(ad.id))
+      : adsOf(state).filter((ad) => (!ad.ready || lt.approved.includes(ad.id)) && (lt.coll === 0 ? true : ad.coll === lt.coll))
   const q = lt.q.trim().toLowerCase()
   if (q) list = list.filter((ad) => ad.kw.includes(q))
   if (lt.size === 1) list = list.filter((ad) => ad.ratio === '4:5')
@@ -469,7 +474,7 @@ export function LibOverlays({ state }: { state: SceneState }) {
 }
 
 function LibDetail({ state }: { state: SceneState }) {
-  const ad = LIB_ADS.find((entry) => entry.id === state.lt.detail)
+  const ad = adsOf(state).find((entry) => entry.id === state.lt.detail)
   if (!ad) return null
   const picked = state.lt.sel.includes(ad.id)
   return (
@@ -573,6 +578,10 @@ function LibDetail({ state }: { state: SceneState }) {
           </span>
           <span className="sc-btn is-secondary is-sm" data-sc="sc-lb-d-save">
             Save as template
+          </span>
+          <span className="scv2-icon-btn is-boxed scv2-rel" data-sc="sc-lb-d-up">
+            <ArrowsOutSimple size={16} />
+            {state.hover === 'upscale' ? <span className="scv2-tip is-above">Upscale</span> : null}
           </span>
           <span className="sc-btn is-primary is-sm" data-sc="sc-lb-d-use">
             <Lightning size={15} />

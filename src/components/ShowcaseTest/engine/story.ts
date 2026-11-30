@@ -83,6 +83,8 @@ export type SceneState = {
   os: OsState | null
   /** Show the touch dot instead of the arrow, even in the desktop view. */
   touchMode: boolean
+  /** Skills, Enlarge, Get help and Tokens tutorials. */
+  x: ExtraState
   /** Affiliate: 0 empty form · 1–3 fields filled · 4 terms ticked · 5 sending · 6 received · 7 payouts · 8 dashboard. */
   aff: number
   /** Workspace: 0 Personal only · 1 Studio Team created and active. */
@@ -149,6 +151,59 @@ export const INITIAL_OS: OsState = {
 export function os(patch: Partial<OsState> | ((os: OsState) => Partial<OsState>)) {
   return (s: SceneState): Partial<SceneState> => ({
     os: { ...(s.os ?? INITIAL_OS), ...(typeof patch === 'function' ? patch(s.os ?? INITIAL_OS) : patch) },
+  })
+}
+
+/** Which skill is picked in the cockpit. */
+export type SkillId = 'clone' | 'playground' | 'upscale'
+
+/** The skills, Enlarge, Get help and Tokens tutorials. */
+export type ExtraState = {
+  /** The skill picked in the cockpit. */
+  skill: SkillId
+  /** Preview card shown beside a skill in the Skills menu. */
+  peek: SkillId | null
+  /** Upscale Settings: target resolution, 0 1K · 1 2K · 2 4K. */
+  res: 0 | 1 | 2
+  /** Phone: the Skills sheet is open. */
+  skills: boolean
+  /** Support panel: closed · the Profile menu pointing at it (phone) · list · forms · threads. */
+  help: 'off' | 'list' | 'help' | 'idea' | 'helpT' | 'ideaT'
+  subject: string
+  message: string
+  /** Reply stage: 0 none · 1 typing dots · 2 reply shown. */
+  reply: 0 | 1 | 2
+  /** Phone: the Profile menu is open. */
+  pmenu: boolean
+  /** Tokens tutorial: the render fails and the tokens come back. 0 none · 1 rendering · 2 failed, refunded. */
+  fail: 0 | 1 | 2
+  /** Tokens: the balance tooltip. */
+  tip: boolean
+  /** The template picture sent to the cockpit from the Library (Enlarge). */
+  tpl: string | null
+  /** Enlarge: the 2K copy has been made and waits in Ready. */
+  done: boolean
+}
+
+export const INITIAL_EXTRA: ExtraState = {
+  skill: 'clone',
+  peek: null,
+  res: 0,
+  skills: false,
+  help: 'off',
+  subject: '',
+  message: '',
+  reply: 0,
+  pmenu: false,
+  fail: 0,
+  tip: false,
+  tpl: null,
+  done: false,
+}
+
+export function xs(patch: Partial<ExtraState> | ((x: ExtraState) => Partial<ExtraState>)) {
+  return (s: SceneState): Partial<SceneState> => ({
+    x: { ...s.x, ...(typeof patch === 'function' ? patch(s.x) : patch) },
   })
 }
 
@@ -461,6 +516,7 @@ export const INITIAL: SceneState = {
   install: 0,
   os: null,
   touchMode: false,
+  x: INITIAL_EXTRA,
   aff: 0,
   ws: 0,
   team: 0,
