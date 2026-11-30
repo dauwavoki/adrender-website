@@ -31,6 +31,11 @@ const VIDEO_SUPPORT = item(
   'Yes. AdRender renders static and video ads from real winning templates, converted into your brand — included on every tier, right from Free. For video, Clone remakes a template video for your brand, and Playground makes a new video from your prompt, with a template optional.',
 )
 
+const TRACK_BRANDS = item(
+  'Can AdRender track a brand’s new ads?',
+  'Yes. On any template card, click the Track icon next to Use and pick a folder. When that brand starts running new ads, AdRender saves them into that folder for you, and Saved Templates shows how many are new. Ads the brand was already running when you started tracking are not added. Solo can track 20 brands, Growth 40, Pro 60, and Scale unlimited. Free does not include tracking.',
+)
+
 const VIDEO_LENGTH = item(
   'How long can my video ads be?',
   "Video renders up to 30 seconds today, matched exactly to your reference clip's length — longer videos are coming soon.",
@@ -157,7 +162,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
   },
   {
     label: 'What you can make',
-    items: [COMPETITORS, SIZES, WATERMARK, VIDEO_SUPPORT, VIDEO_LENGTH, VIDEO_ASPECT],
+    items: [COMPETITORS, SIZES, WATERMARK, VIDEO_SUPPORT, TRACK_BRANDS, VIDEO_LENGTH, VIDEO_ASPECT],
   },
   {
     label: 'Tokens and pricing',

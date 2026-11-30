@@ -25,6 +25,7 @@ export const tiers: Tier[] = [
     features: [
       '12 tokens/mo',
       '1 Brand & Campaign',
+      'Track 0 brands',
       'Team workspaces: No',
       'Concurrent renders: 10',
       'Shopify sync: Yes',
@@ -41,6 +42,7 @@ export const tiers: Tier[] = [
     features: [
       '150 tokens/mo',
       '20 Brands & Campaigns',
+      'Track 20 brands',
       'Team workspaces: Yes',
       'Concurrent renders: 30',
       'Shopify sync: Yes',
@@ -57,6 +59,7 @@ export const tiers: Tier[] = [
     features: [
       '400 tokens/mo',
       '40 Brands & Campaigns',
+      'Track 40 brands',
       'Team workspaces: Yes',
       'Concurrent renders: 40',
       'Shopify sync: Yes',
@@ -73,6 +76,7 @@ export const tiers: Tier[] = [
     features: [
       '1,000 tokens/mo',
       '60 Brands & Campaigns',
+      'Track 60 brands',
       'Team workspaces: Yes',
       'Concurrent renders: 50',
       'Shopify sync: Yes',
@@ -90,6 +94,7 @@ export const tiers: Tier[] = [
     features: [
       '3,500 tokens/mo',
       'Unlimited Brands & Campaigns',
+      'Track unlimited brands',
       'Team workspaces: Yes',
       'Concurrent renders: Unlimited',
       'Shopify sync: Yes',
