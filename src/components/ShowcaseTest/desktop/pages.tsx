@@ -158,6 +158,34 @@ export function PhoneWorkspaceMenu({ state }: { state: SceneState }) {
 
 export function ModalLayer({ state }: { state: SceneState }) {
   if (!state.modal) return null
+  if (state.modal === 'phoneapp') {
+    return (
+      <div className="sc-modal-scrim">
+        <div className="sc-modal scv2-qr" data-sc="sc-qr-dialog">
+          <div className="scv2-qr-head">
+            <h2>Get the phone app</h2>
+            <span className="sc-icon-btn" data-sc="sc-qr-close">
+              <X size={16} />
+            </span>
+          </div>
+          <div className="scv2-qr-code" data-sc="sc-qr">
+            <img src="/brand/qr/app-adrender-qr.svg" alt="" width={180} height={180} />
+          </div>
+          <p className="scv2-qr-cap">Scan with your phone camera</p>
+          <div className="scv2-qr-cols">
+            <div data-sc="sc-qr-iphone">
+              <p>iPhone</p>
+              <p>Safari → Share → Add to Home Screen → Add</p>
+            </div>
+            <div data-sc="sc-qr-android">
+              <p>Android</p>
+              <p>Chrome → Install, or ⋮ → Add to Home screen</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    )
+  }
   return (
     <div className="sc-modal-scrim">
       {state.modal === 'workspace' ? (

@@ -1,4 +1,5 @@
 import { withBookends, type Story } from './engine/story'
+import { PHONEAPP_CAPTIONS, PHONEAPP_DESKTOP, PHONEAPP_PHONE } from './stories/phoneapp'
 import { AFFILIATES_CAPTIONS, AFFILIATES_DESKTOP, AFFILIATES_PHONE, WORKSPACES_CAPTIONS, WORKSPACES_DESKTOP, WORKSPACES_PHONE } from './stories/account'
 import { SAVED_CAPTIONS, SAVED_DESKTOP, SAVED_PHONE } from './stories/saved'
 import { SEARCH_DESKTOP, SEARCH_PHONE } from './stories/search'
@@ -202,6 +203,18 @@ const LIST: Tutorial[] = [
     captions: MORE_CAPTIONS,
     learn: ['Four quick steps make every ad come out on brand.','Your website fills in the brand for you. You only check it.','Audience and negative words are set once and used every time.'],
     steps: ['Add your website to a new brand and press Scan.','Pick your audience.','Add words AdRender must never use.','Pick the brand in the cockpit before you render.'],
+  },
+  {
+    id: "phone-app",
+    category: "Getting started",
+    title: "The phone app: add it to your Home Screen",
+    summary: "Scan the code from your computer, add AdRender to your phone's Home Screen, then open it and make ads.",
+    tags: ["phone", "app", "install", "home screen", "iphone", "android", "mobile"],
+    test: true,
+    stories: { desktop: PHONEAPP_DESKTOP, phone: PHONEAPP_PHONE },
+    captions: PHONEAPP_CAPTIONS,
+    learn: ['You can add AdRender to your phone\'s Home Screen.', 'It then opens full screen, like an app.', 'The steps are the same as on a computer.'],
+    steps: ['On a computer, open Home and press Get the phone app.', 'Scan the code with your phone camera.', 'iPhone: open it in Safari, tap Share, then Add to Home Screen, then Add. Android: open it in Chrome and tap Install.', 'Open AdRender from your Home Screen.'],
   },
   {
     id: "playground",

@@ -2121,3 +2121,105 @@
   from { background-position: 0 0; }
   to { background-position: 200% 0; }
 }
+
+/* ── The phone app tutorial: desktop QR pop-up, phone install card and sheet ── */
+.sc-v2 .scv2-qr {
+  width: 448px;
+  padding: 20px;
+  text-align: center;
+  color: var(--text-primary);
+}
+.sc-v2 .scv2-qr-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.sc-v2 .scv2-qr-head h2 {
+  flex: 1;
+  margin: 0;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.sc-v2 .scv2-qr-code {
+  width: fit-content;
+  margin: 16px auto 0;
+  border-radius: 12px;
+  background: #fff;
+  padding: 12px;
+  line-height: 0;
+}
+.sc-v2 .scv2-qr-code img {
+  display: block;
+  width: 180px;
+  height: 180px;
+}
+.sc-v2 .scv2-qr-cap {
+  margin: 12px 0 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+.sc-v2 .scv2-qr-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+  text-align: left;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-secondary);
+}
+.sc-v2 .scv2-qr-cols p {
+  margin: 0;
+}
+.sc-v2 .scv2-qr-cols p:first-child {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.sc-v2 .scv2-install {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+}
+.sc-v2 .scv2-install-icon {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border-radius: 8px;
+}
+.sc-v2 .scv2-install-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--text-primary);
+}
+.sc-v2 .scv2-install-sub {
+  margin: 0;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--text-secondary);
+}
+/* The tutorial caption sits over the bottom of the screen, so keep the steps above it. */
+.sc-v2 .scv2-install-sheet {
+  padding-bottom: 78px;
+}
+.sc-v2 .scv2-install-sheet ol {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0 4px;
+  list-style: none;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-primary);
+}
+.sc-v2 .scv2-install-sheet li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

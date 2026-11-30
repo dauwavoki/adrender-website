@@ -76,7 +76,9 @@ export type SceneState = {
   ptab: ProfileTab
   /** Profile menu (desktop) or workspace menu (phone) is open. */
   menu: boolean
-  modal: 'tokens' | 'workspace' | null
+  modal: 'tokens' | 'workspace' | 'phoneapp' | null
+  /** Phone Home install card: 0 card shown · 1 How sheet open · 2 card gone (opened from the Home Screen). */
+  install: 0 | 1 | 2
   /** Affiliate: 0 empty form · 1–3 fields filled · 4 terms ticked · 5 sending · 6 received · 7 payouts · 8 dashboard. */
   aff: number
   /** Workspace: 0 Personal only · 1 Studio Team created and active. */
@@ -416,6 +418,7 @@ export const INITIAL: SceneState = {
   ptab: 'account',
   menu: false,
   modal: null,
+  install: 0,
   aff: 0,
   ws: 0,
   team: 0,

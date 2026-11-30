@@ -9,6 +9,7 @@ import {
   CircleNotch,
   ClockCounterClockwise,
   Coins,
+  Export,
   Funnel,
   Image as ImageIcon,
   Info,
@@ -161,6 +162,24 @@ function libraryDot(lib: LibState) {
   return null
 }
 
+/** Phone Home, How: the Add to Home Screen steps (iPhone). The real sheet shows no visible title. */
+function InstallSheet() {
+  return (
+    <div className="sc-ph-sheet scv2-install-sheet" data-sc="sc-install-sheet">
+      <span className="sc-ph-grabber" />
+      <ol>
+        <li>
+          <span>1. Tap Share (square with arrow)</span>
+          <Export size={16} />
+        </li>
+        <li>2. &quot;Add to Home Screen&quot;</li>
+        <li>3. Keep &quot;Open as Web App&quot; on</li>
+        <li>4. Add</li>
+      </ol>
+    </div>
+  )
+}
+
 function TabBar({ state }: { state: SceneState }) {
   const tab =
     state.screen === 'library' || state.screen === 'adslib' ? 'library' : state.screen === 'saved' ? 'saved' : state.screen === 'profile' ? 'profile' : state.screen === 'browse' ? 'browse' : state.screen === 'brands' || state.screen === 'brand' || state.screen === 'kit' || state.screen === 'kitlist' ? 'brands' : null
@@ -175,7 +194,7 @@ function TabBar({ state }: { state: SceneState }) {
     </span>
   )
   return (
-    <nav className="sc-ph-tabbar">
+    <nav className="sc-ph-tabbar" data-sc="sc-tabbar">
       {item('library', 'Library', <Books size={22} weight={tab === 'library' ? 'fill' : 'regular'} />, dot ? <i className={cx('sc-ph-dot', `is-${dot}`)} /> : null)}
       {item('saved', 'Saved', <BookmarkSimple size={22} />)}
       <span className={cx('sc-ph-tab', tab === 'browse' && 'is-on')} data-sc="sc-tab-browse">
@@ -514,6 +533,21 @@ function PhoneHome({ state }: { state: SceneState }) {
         </p>
         <WsDropdown state={state} where="home" />
       </span>
+      {state.install < 2 ? (
+        <div className="sc-card scv2-install" data-sc="sc-install-card">
+          <img src="/brand/app-icon/app-icon-192.png" alt="" width={40} height={40} className="scv2-install-icon" />
+          <div className="sc-grow">
+            <p className="scv2-install-title">Add AdRender to your Home Screen</p>
+            <p className="scv2-install-sub">Opens full screen, like an app.</p>
+          </div>
+          <span className="sc-btn is-secondary is-sm" data-sc="sc-install-how">
+            How
+          </span>
+          <span className="sc-icon-btn">
+            <X size={16} />
+          </span>
+        </div>
+      ) : null}
       <div className="sc-ph-stats">
         {[
           ['Ads generated', ACCOUNT.stats.ads],
@@ -783,7 +817,8 @@ export function PhoneApp({ state }: { state: SceneState }) {
       {state.menu ? <PhoneWorkspaceMenu state={state} /> : null}
       {cockpit ? <CockpitBar state={state} /> : null}
       <TabBar state={state} />
-      <div className={cx('sc-ph-scrim', state.sheet && 'is-on')} />
+      <div className={cx('sc-ph-scrim', (state.sheet || state.install === 1) && 'is-on')} />
+      {state.install === 1 ? <InstallSheet /> : null}
       {state.sheet === 'cockpit' || state.sheet === 'brand' || state.sheet === 'settings' ? <CockpitSheet state={state} /> : null}
       {state.sheet === 'brand' ? <BrandSheet /> : null}
       {state.sheet === 'settings' ? <SettingsSheet state={state} /> : null}

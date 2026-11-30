@@ -185,7 +185,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
           <Button variant="primary" icon={<SquaresFour size={14} />}>
             Browse templates
           </Button>
-          <Button icon={<DeviceMobile size={14} />}>Get the phone app</Button>
+          <Button icon={<DeviceMobile size={14} />} sc="sc-phoneapp-btn">Get the phone app</Button>
           <Button icon={<Books size={14} />}>My Ads Library</Button>
           <Button icon={<BookmarkSimple size={14} />}>Saved templates</Button>
           <Button icon={<Megaphone size={14} />}>Brands &amp; Campaigns</Button>
