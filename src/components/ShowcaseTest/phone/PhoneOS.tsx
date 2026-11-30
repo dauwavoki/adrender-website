@@ -159,7 +159,7 @@ const MENU_ROWS: ({ id?: string; icon: ReactNode; label: string; check?: boolean
 function ChromeMenu({ stage }: { stage: 1 | 2 }) {
   return (
     <div className="scv2-os-menu" key="menu">
-      <div className={cx('scv2-os-menu-in', stage === 2 && 'is-scrolled')}>
+      <div className={cx('scv2-os-menu-in', stage === 2 && 'is-scrolled')} data-sc-xform="">
         <div className="scv2-os-menu-top">
           <span className="is-off"><ArrowLeft size={20} /></span>
           <span className="is-off"><ArrowRight size={20} /></span>

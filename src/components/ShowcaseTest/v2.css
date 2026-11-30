@@ -2294,8 +2294,9 @@
 .sc-v2 .scv2-os-suggest-row span { flex: 1; }
 .sc-v2 .scv2-os-suggest-row svg:last-child { opacity: 0.7; }
 
-.sc-v2 .scv2-os-menu { position: absolute; top: 52px; right: 8px; width: 255px; height: 700px; border-radius: 22px; background: #f4eeef; overflow: hidden; z-index: 20; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(0,0,0,0.06); transform-origin: 100% 0; animation: scv2-os-menu 200ms ease-out both; color: #1f1b1c; }
-@keyframes scv2-os-menu { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
+.sc-v2 .scv2-os-menu { position: absolute; top: 52px; right: 8px; width: 255px; height: 700px; border-radius: 22px; background: #f4eeef; overflow: hidden; z-index: 20; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(0,0,0,0.06); animation: scv2-os-menu 200ms ease-out both; color: #1f1b1c; }
+@keyframes scv2-os-menu { from { opacity: 0; } to { opacity: 1; } }
+.sc-v2 .scv2-os-chrome { animation-name: scv2-os-menu; }
 .sc-v2 .scv2-os-menu-in { padding: 8px 0; transition: transform 650ms cubic-bezier(0.65, 0, 0.35, 1); }
 .sc-v2 .scv2-os-menu-in.is-scrolled { transform: translateY(-170px); }
 .sc-v2 .scv2-os-menu-top { display: flex; justify-content: space-between; padding: 8px 12px 14px; }
