@@ -36,6 +36,7 @@ import { balanceFor, offsetWithin, VIDEO_PRICE } from '../engine/layout'
 import { WsDropdown } from './pages'
 import { skillInfo, skillPlaceholder, skillsFor } from './skillsData'
 import { HomeGlyph } from './chrome'
+import { Clip } from './screens'
 import { ThumbStrip, usedSrc } from './saved'
 import { cx } from '../../site/cx'
 
@@ -279,7 +280,7 @@ function Stack({ items }: { items: { id: string; src: string }[] }) {
     <div className="cockpit-stack" style={{ width }}>
       {items.map((item, index) => (
         <div key={item.id} className="cockpit-stack-card sc-drop-in" style={{ left: index * 12, zIndex: index + 1 }}>
-          <img src={item.src} alt="" className="sc-cover" />
+          <Clip src={item.src} video={'video' in item ? (item.video as string | undefined) : undefined} play />
           {index === items.length - 1 ? (
             <span className="sc-stack-x" aria-hidden>
               <X size={10} weight="bold" />

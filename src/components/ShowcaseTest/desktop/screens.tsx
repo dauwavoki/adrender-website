@@ -167,7 +167,6 @@ const viewAll = (
 )
 
 export function HomeScreen({ state }: { state: SceneState }) {
-  const scrolled = state.scroll !== 0
   const busy = state.scanBusy
   return (
     <div className="sc-home">
@@ -305,8 +304,8 @@ export function HomeScreen({ state }: { state: SceneState }) {
           ))}
         </SubRow>
         <SubRow label="Video">
-          {USE_AGAIN_VIDEO.map((item, index) => (
-            <HomeCard key={item.id} item={item} kind="video" play={scrolled && index === 0} />
+          {USE_AGAIN_VIDEO.map((item) => (
+            <HomeCard key={item.id} item={item} kind="video" play />
           ))}
         </SubRow>
       </section>
@@ -324,8 +323,8 @@ export function HomeScreen({ state }: { state: SceneState }) {
           ))}
         </SubRow>
         <SubRow label="Video" action={viewAll}>
-          {INSPIRED_VIDEO.map((item, index) => (
-            <HomeCard key={item.id} item={item} kind="video" play={scrolled && index === 0} />
+          {INSPIRED_VIDEO.map((item) => (
+            <HomeCard key={item.id} item={item} kind="video" play />
           ))}
         </SubRow>
       </section>

@@ -1,7 +1,7 @@
 import { skillInfo, skillPlaceholder, skillsFor } from '../desktop/skillsData'
 import type { SkillId } from '../engine/story'
 import { PhoneProfileMenu, PhoneSupport } from '../desktop/Support'
-import { useContext, useEffect, useRef, type ReactNode } from 'react'
+import { type ReactNode } from 'react'
 import {
   ArrowCounterClockwise,
   BookmarkSimple,
@@ -40,8 +40,8 @@ import {
   Star,
 } from '@phosphor-icons/react'
 import type { LibState, SceneState } from '../engine/story'
-import { PlayingCtx, VIDEO_PRICE, balanceFor } from '../engine/layout'
-import { BrandScreen, BrandsScreen } from '../desktop/screens'
+import { VIDEO_PRICE, balanceFor } from '../engine/layout'
+import { BrandScreen, BrandsScreen, Clip } from '../desktop/screens'
 import { ModalLayer, NewCollectionDialog, PhoneWorkspaceMenu, ProfileScreen, Toast, WsDropdown } from '../desktop/pages'
 import { COLLECTIONS, collectionCount } from '../desktop/pagesData'
 import { AdsLibScreen as LibraryTutScreen, LibOverlays } from '../desktop/adslib'
@@ -69,29 +69,6 @@ import {
 } from '../showcaseData'
 import { cx } from '../../site/cx'
 
-function Clip({ src, video, play }: { src: string; video?: string; play: boolean }) {
-  const playing = useContext(PlayingCtx)
-  const ref = useRef<HTMLVideoElement>(null)
-  const loaded = useRef(false)
-  const active = Boolean(video) && play && playing
-  useEffect(() => {
-    const el = ref.current
-    if (!el || !video) return
-    el.muted = true
-    if (active) {
-      if (!loaded.current) {
-        loaded.current = true
-        el.src = video
-        el.load()
-      }
-      void el.play().catch(() => undefined)
-    } else {
-      el.pause()
-    }
-  }, [active, video])
-  if (!video) return <img src={src} alt="" className="sc-cover" draggable={false} />
-  return <video ref={ref} poster={src} muted loop playsInline preload="none" className="sc-cover" />
-}
 
 function Tile({ tone, children }: { tone: 'blue' | 'violet' | 'orange' | 'green' | 'amber'; children: ReactNode }) {
   return (
@@ -273,7 +250,7 @@ function CockpitBar({ state }: { state: SceneState }) {
         <span className="sc-ph-thumbs" data-sc="sc-stack">
           {items.map((item, index) => (
             <span key={item.id} className="sc-ph-thumb sc-drop-in" style={{ marginLeft: index === 0 ? 0 : -12, zIndex: 3 - index }}>
-              <img src={item.src} alt="" className="sc-cover" />
+              <Clip src={item.src} video={'video' in item ? (item.video as string | undefined) : undefined} play />
             </span>
           ))}
         </span>
@@ -591,15 +568,14 @@ function HomeCard({ item, kind, play = false }: { item: Media; kind: 'image' | '
 function Row({ items, kind, play }: { items: Media[]; kind: 'image' | 'video'; play: boolean }) {
   return (
     <div className="sc-ph-row-scroll">
-      {items.map((item, index) => (
-        <HomeCard key={item.id} item={item} kind={kind} play={play && index === 0} />
+      {items.map((item) => (
+        <HomeCard key={item.id} item={item} kind={kind} play={play} />
       ))}
     </div>
   )
 }
 
 function PhoneHome({ state }: { state: SceneState }) {
-  const scrolled = state.scroll !== 0
   return (
     <div className="sc-ph-home">
       <div className="sc-quote-row is-phone" data-sc="sc-home-quote">
@@ -701,7 +677,7 @@ function PhoneHome({ state }: { state: SceneState }) {
           </div>
         </div>
         <Row items={USE_AGAIN_IMAGE} kind="image" play={false} />
-        <Row items={USE_AGAIN_VIDEO} kind="video" play={scrolled} />
+        <Row items={USE_AGAIN_VIDEO} kind="video" play />
       </section>
       <section className="sc-ph-section" data-sc="sc-inspired">
         <div className="sc-section-heading">
@@ -714,7 +690,7 @@ function PhoneHome({ state }: { state: SceneState }) {
           </div>
         </div>
         <Row items={INSPIRED_IMAGE} kind="image" play={false} />
-        <Row items={INSPIRED_VIDEO} kind="video" play={scrolled} />
+        <Row items={INSPIRED_VIDEO} kind="video" play />
       </section>
       <section className="sc-card sc-tokens" data-sc="sc-home-tokens">
         <div className="sc-card-title-row">
@@ -787,7 +763,7 @@ function PhoneBrowse({ state }: { state: SceneState }) {
         {items.map((item) => (
           <div key={item.id} className="sc-tpl sc-ph-tpl" data-sc={`sc-card-${item.id}`}>
             <div className="sc-tpl-media">
-              <Clip src={item.src} video={video ? item.video : undefined} play={false} />
+              <Clip src={item.src} video={video ? item.video : undefined} play={video} warm={video} />
               <div className="sc-ph-tpl-actions">
                 <span className="sc-btn is-ghost is-icon">
                   <BookmarkSimple size={16} />

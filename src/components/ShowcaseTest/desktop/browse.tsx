@@ -14,7 +14,6 @@ import {
   Lightning,
   ListBullets,
   MagnifyingGlass,
-  Play,
   Plus,
   SquaresFour,
   X,
@@ -123,14 +122,9 @@ export function BrowseCard({ item, state, list = false }: { item: Media; state: 
   return (
     <div className={cx('sc-tpl scv2-tpl', hover && 'is-hover')} style={{ ['--glow' as string]: glowFor(item.id) }} data-sc={`sc-card-${item.id}`} data-flip={item.id}>
       <div className="sc-tpl-media" data-sc={`sc-media-${item.id}`}>
-        <Clip src={item.src} video={video ? item.video : undefined} play={hover} warm={video} />
+        <Clip src={item.src} video={video ? item.video : undefined} play={video} warm={video} />
         <Platforms count={2 + (item.days % 4)} />
         {video ? <span className="scv2-dur">{item.secs}s</span> : null}
-        {video && !hover ? (
-          <span className="scv2-play">
-            <Play size={16} weight="fill" />
-          </span>
-        ) : null}
         <CardUse
           sc={`sc-use-${item.id}`}
           plus={plus}
