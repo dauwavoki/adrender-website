@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { closingQuote } from "./closingQuotes";
 import { useSearchParams } from "react-router-dom";
 import {
   ArrowsOut,
@@ -153,6 +154,7 @@ function TutorialPlayer({
     line: tutorial.opener ?? tutorial.summary,
     link: tutorial.link ?? "adrender.app",
     closer: tutorial.closer,
+    quote: closingQuote(tutorial.id),
   };
   if (view === "phone") {
     return (

@@ -351,7 +351,7 @@ export type PlayerProps = {
 }
 
 /** Opening card (what this video shows) and closing card (thanks, logo, name, link). */
-type Bookend = { title: string; line: string; link: string; closer?: string }
+type Bookend = { title: string; line: string; link: string; closer?: string; quote?: { text: string; by: string } }
 
 /** Two lines at the title's natural break: after a colon, or before a bracket. */
 function titleLines(title: string): ReactNode {
@@ -376,7 +376,8 @@ function BookendCard({ state, bookend, touch }: { state: SceneState; bookend: Bo
         <div className="scv2-bookend-card" key="outro">
           <img src="/brand/icons/icon-color.svg" alt="" className="scv2-bookend-logo" />
           <p className="scv2-bookend-name">AdRender</p>
-          <p className="scv2-bookend-title">&ldquo;Proof first. Polish second.&rdquo;</p>
+          <p className="scv2-bookend-title is-quote">&ldquo;{bookend.quote?.text ?? 'Keep calm and Render on.'}&rdquo;</p>
+          <p className="scv2-bookend-by">— {bookend.quote?.by ?? 'Zen Marketer'}</p>
           <p className="scv2-bookend-line">{bookend.closer ?? 'Make your first ads free. No credit card needed.'}</p>
           <span className="scv2-bookend-link">{bookend.link}</span>
         </div>
