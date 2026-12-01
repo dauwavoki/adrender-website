@@ -6,6 +6,7 @@ import { AccountMenu, ModalLayer, ProfileScreen } from './pages'
 import { AdsLibScreen as LibraryTutScreen, LibOverlays } from './adslib'
 import { SavedOverlays, SavedScreen, ThumbPreview } from './saved'
 import { KitListScreen, KitOverlay, KitScreen } from './kit'
+import { BrandPage, BrandPageOverlay } from './brandPage'
 import { BrandScreen, HomeScreen, LibraryScreen } from './screens'
 import { BrowseDetail, BrowseScreen } from './browse'
 import { PhoneStage } from '../phone/PhoneOS'
@@ -25,7 +26,7 @@ export function DesktopApp({ state }: { state: SceneState }) {
           {state.screen === 'library' ? <LibraryScreen state={state} /> : null}
           {state.screen === 'adslib' ? <LibraryTutScreen state={state} /> : null}
           {state.screen === 'saved' ? <SavedScreen state={state} /> : null}
-          {state.screen === 'kit' ? <KitScreen state={state} /> : null}
+          {state.screen === 'kit' ? state.bp.on ? <BrandPage state={state} /> : <KitScreen state={state} /> : null}
           {state.screen === 'kitlist' ? <KitListScreen state={state} /> : null}
           {state.screen === 'profile' ? <ProfileScreen state={state} /> : null}
           </div>
@@ -39,6 +40,7 @@ export function DesktopApp({ state }: { state: SceneState }) {
       <LibOverlays state={state} />
       <ThumbPreview state={state} />
       <KitOverlay state={state} />
+      <BrandPageOverlay state={state} />
       <SiteOverlay state={state} />
       <SupportPanel state={state} />
       <PhoneStage state={state} />

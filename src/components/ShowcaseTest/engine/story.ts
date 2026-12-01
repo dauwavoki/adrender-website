@@ -114,6 +114,7 @@ export type SceneState = {
   lt: LibTutState
   /** Brand setup tutorials (website scan, Shopify, documents, ad copy, negative words). */
   bk: KitState
+  bp: BpState
   /** Browse Templates page. */
   bt: BrowseState
 }
@@ -285,6 +286,77 @@ export function bt(patch: Partial<BrowseState> | ((browse: BrowseState) => Parti
 }
 
 /** The brand page used by the ad copy, brands and campaigns, and one-product tutorials. */
+/** The current brand page (Dec 2026 layout), used by the Brands & Campaigns tour. */
+export type BpState = {
+  /** Screen 'kit' draws this page instead of the older one. */
+  on: boolean
+  tab: 'brand' | 'campaign'
+  /** Website scan: typed URL; 0 idle · 1 reading · 2 name + logo · 3 voice, colors, audience · 4 keywords, products · 5 waiting to confirm · 6 saved. */
+  web: string
+  scan: number
+  /** The extra URL row from "Add more of your content via URL". */
+  more: boolean
+  shop: string
+  /** Name typed over the scanned one (null = untouched). */
+  name: string | null
+  /** Field with the typing caret: name, a product id, kw, neg. */
+  edit: string | null
+  aud: string[]
+  kw: string[]
+  kwDraft: string
+  neg: string[]
+  negDraft: string
+  /** Documents: file over the drop box, files uploaded. */
+  drag: boolean
+  docs: number
+  /** Load ad copies: 0 idle · 1 reading · 2 preview + confirm · 3 loaded. */
+  load: number
+  /** Products / Assets toggle. */
+  view: 'products' | 'assets'
+  /** Product names changed by hand. */
+  names: Record<string, string>
+  /** Product added with Add product. */
+  added: boolean
+  /** Product whose ad copy list is open. */
+  open: string | null
+  /** Product rendering more ad copies right now, and products that already got a new batch. */
+  rendering: string | null
+  more20: string[]
+  assets: number
+  toast: { text: string; busy: boolean; key: number } | null
+}
+
+export const INITIAL_BP: BpState = {
+  on: false,
+  tab: 'brand',
+  web: '',
+  scan: 0,
+  more: false,
+  shop: '',
+  name: null,
+  edit: null,
+  aud: [],
+  kw: [],
+  kwDraft: '',
+  neg: [],
+  negDraft: '',
+  drag: false,
+  docs: 0,
+  load: 0,
+  view: 'products',
+  names: {},
+  added: false,
+  open: null,
+  rendering: null,
+  more20: [],
+  assets: 0,
+  toast: null,
+}
+
+export function bp(patch: Partial<BpState> | ((page: BpState) => Partial<BpState>)) {
+  return (s: SceneState): Partial<SceneState> => ({ bp: { ...s.bp, ...(typeof patch === 'function' ? patch(s.bp) : patch) } })
+}
+
 export type KitState = {
   kind: 'brand' | 'campaign'
   /** Brands list filter: 0 All · 1 Brands · 2 Campaigns. */
@@ -551,6 +623,7 @@ export const INITIAL: SceneState = {
   sv: INITIAL_SAVED,
   lt: INITIAL_LIB,
   bk: INITIAL_KIT,
+  bp: INITIAL_BP,
   bt: INITIAL_BROWSE,
   tag: null,
 }

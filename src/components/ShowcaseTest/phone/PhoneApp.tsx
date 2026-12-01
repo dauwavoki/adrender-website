@@ -51,6 +51,7 @@ import { swapKey } from '../desktop/swapKey'
 import { SiteOverlay } from '../SitePage'
 import { SavedOverlays, SavedScreen, usedSrc, ThumbPreview, ThumbStrip } from '../desktop/saved'
 import { KitListScreen, KitOverlay, KitScreen } from '../desktop/kit'
+import { BrandPage, BrandPageOverlay } from '../desktop/brandPage'
 import {
   ACCOUNT,
   BRAND,
@@ -896,7 +897,7 @@ export function PhoneApp({ state }: { state: SceneState }) {
           {state.screen === 'library' ? <PhoneLibrary state={state} /> : null}
           {state.screen === 'saved' ? <SavedScreen state={state} phone /> : null}
           {state.screen === 'adslib' ? <LibraryTutScreen state={state} phone /> : null}
-          {state.screen === 'kit' ? <KitScreen state={state} phone /> : null}
+          {state.screen === 'kit' ? state.bp.on ? <BrandPage state={state} phone /> : <KitScreen state={state} phone /> : null}
           {state.screen === 'kitlist' ? <KitListScreen state={state} phone /> : null}
           {state.screen === 'profile' ? <ProfileScreen state={state} phone /> : null}
           </div>
@@ -922,6 +923,7 @@ export function PhoneApp({ state }: { state: SceneState }) {
       <LibOverlays state={state} />
       <ThumbPreview state={state} />
       <KitOverlay state={state} />
+      <BrandPageOverlay state={state} />
       <SiteOverlay state={state} phone />
     </div>
   )

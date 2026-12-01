@@ -1,5 +1,6 @@
 import { withBookends, type Story } from './engine/story'
 import { SKILLS_CAPTIONS, SKILLS_DESKTOP, SKILLS_PHONE, SKILLS_PHONE_CAPTIONS } from './stories/skills'
+import { BRANDTOUR_CAPTIONS, BRANDTOUR_DESKTOP, BRANDTOUR_PHONE, BRANDTOUR_PHONE_CAPTIONS } from './stories/brandtour'
 import { TRACKING_CAPTIONS, TRACKING_DESKTOP, TRACKING_PHONE, TRACKING_PHONE_CAPTIONS } from './stories/tracking'
 import { TOKENS_CAPTIONS, TOKENS_DESKTOP, TOKENS_PHONE } from './stories/tokens'
 import { GETHELP_CAPTIONS, GETHELP_DESKTOP, GETHELP_PHONE } from './stories/gethelp'
@@ -230,6 +231,17 @@ const LIST: Tutorial[] = [
     title: "Exploring the Playground",
     summary: "Try ideas freely in the Playground.",
     tags: ["playground", "explore"],
+  },
+  {
+    id: "brands-tour",
+    category: "Brands and campaigns",
+    title: "Brands and campaigns: the full tour",
+    summary: "Every part of a brand or campaign page: scan your website or connect Shopify, edit the details, pick your audience, load ad copy from a document, manage products and add assets.",
+    tags: ["brands", "campaigns", "scan", "shopify", "documents", "ad copy", "products", "assets", "negative words", "keywords", "audience"],
+    stories: { desktop: BRANDTOUR_DESKTOP, phone: BRANDTOUR_PHONE },
+    captions: BRANDTOUR_CAPTIONS,
+    phoneCaptions: BRANDTOUR_PHONE_CAPTIONS,
+    test: true,
   },
   {
     id: "brand-from-website",
