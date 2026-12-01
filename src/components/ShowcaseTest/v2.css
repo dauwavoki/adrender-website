@@ -3077,3 +3077,12 @@
 .sc-v2 .sc-ph .scv2-bp-toast {
   bottom: 120px;
 }
+
+/* Older brand page toast: its pop animation replaced the centering transform, so it sat off to the right.
+   Centre it with margins instead (Dec 1 2026, Mark). */
+.sc-v2 .sc-kit-toast {
+  right: 0;
+  left: 0;
+  margin: 0 auto;
+  transform: none;
+}
