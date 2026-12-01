@@ -323,6 +323,8 @@ export type BpState = {
   rendering: string | null
   more20: string[]
   assets: number
+  /** Products that got a photo with the Add tile. */
+  pics: string[]
   toast: { text: string; busy: boolean; key: number } | null
 }
 
@@ -350,6 +352,7 @@ export const INITIAL_BP: BpState = {
   rendering: null,
   more20: [],
   assets: 0,
+  pics: [],
   toast: null,
 }
 

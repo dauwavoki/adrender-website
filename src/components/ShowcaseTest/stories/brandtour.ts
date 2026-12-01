@@ -30,7 +30,15 @@ const start = (phone: boolean) => ({
   cursor: { target: phone ? { x: 60, y: 120 } : { x: 70, y: 40 }, ms: 0, down: false },
 })
 
+/** Mark (Dec 1): slower and calmer. Every wait is 10% longer and cursor moves take 1.35 times as long. */
+function calm(s: Script) {
+  const after = s.after.bind(s)
+  s.after = (seconds, patch) => after(seconds * 1.1, patch)
+  s.pace = 1.35
+}
+
 function tour(s: Script, phone: boolean) {
+  calm(s)
   const { tap, point, press: rawPress, note, scrollTo } = helpers(s, phone)
   /** Every press also clears the label and spotlight of what was pressed. */
   const press = (patch: Parameters<typeof rawPress>[0] = {}) =>
@@ -180,6 +188,12 @@ function tour(s: Script, phone: boolean) {
   press(P((page) => ({ edit: 'n2', names: { ...page.names, n2: '' } })))
   typeProduct(s, 'n2', 'Hydration Vest 5L', 0.05)
   s.after(0.4, P({ edit: null }))
+  point('bp-tile-add-n2', sd('right', 'top'), 'Add a product photo. AdRender puts this product into your ads', 1.4, 700)
+  press(P((page) => ({ pics: [...page.pics, 'n2'] })))
+  s.after(0.6, tag('bp-pic-n2', sd('right', 'top'), 'Your photo is added. Add more angles for better results'))
+  s.after(2.0, noTag)
+  point('bp-tile-url-n2', sd('right', 'top'), 'URL pulls photos from a product page or image link', 1.8, 600)
+  s.after(0, { tag: null, focus: null })
   point('bp-addprod', sd('left', 'bottom'), 'Add product makes a new one. Import from URL pulls one in from its page link', 1.6, 800)
   press(P({ added: true }))
   s.after(0.5, {})
@@ -228,7 +242,7 @@ export const BRANDTOUR_DESKTOP = makeStory((s) => tour(s, false), { initial: sta
 export const BRANDTOUR_PHONE = makeStory((s) => tour(s, true), { initial: start(true), stillWhen: (st) => st.bp.assets > 0 })
 
 const SHARED_START = ['Find a brand or campaign', 'Add a new one', 'Scan your website', 'Or connect Shopify', 'Choose Brand info or Campaign info', 'Edit the name, voice and logo']
-const SHARED_END = ['Add a document and load your ad copy', 'Rename, add and delete products', 'Open ad copy and render more', 'Add assets']
+const SHARED_END = ['Add a document and load your ad copy', 'Products: rename, photos, add and delete', 'Open ad copy and render more', 'Add assets']
 
 export const BRANDTOUR_CAPTIONS = [...SHARED_START, 'Colors, keywords and negative words', 'Pick your audience', ...SHARED_END]
 export const BRANDTOUR_PHONE_CAPTIONS = [...SHARED_START, 'Pick your audience', 'Colors, keywords and negative words', ...SHARED_END]

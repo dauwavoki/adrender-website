@@ -70,6 +70,9 @@ const N1_MORE: Record<'Hooks' | 'Headlines' | 'CTAs', Line> = {
   CTAs: { id: 're', text: 'Shop Trail Socks', score: 84 },
 }
 
+/** The photo each product gets from the Add tile. */
+const PICS: Record<string, string> = { n2: '/showcase/compression-vest.webp', n1: '/showcase/speed-elite-shorts.webp' }
+
 const ASSETS = [
   { src: BRAND.logo, tag: 'logo' },
   { src: '/showcase/shoe-product.webp', tag: 'product' },
@@ -362,16 +365,21 @@ function ProductCard({ state, item }: { state: SceneState; item: Product }) {
             <img src={item.src} alt="" className="sc-cover" />
           </span>
         ) : null}
-        <span className="scv2-bp-tile">
+        {bp.pics.includes(item.id) && PICS[item.id] ? (
+          <span className="scv2-bp-ref sc-pop-in" data-sc={`bp-pic-${item.id}`}>
+            <img src={PICS[item.id]} alt="" className="sc-cover" />
+          </span>
+        ) : null}
+        <span className="scv2-bp-tile" data-sc={`bp-tile-add-${item.id}`}>
           <UploadSimple size={15} />
           Add
         </span>
-        <span className="scv2-bp-tile">
+        <span className="scv2-bp-tile" data-sc={`bp-tile-url-${item.id}`}>
           <Globe size={15} />
           URL
         </span>
       </div>
-      <p className="sc-muted-xs">{item.src ? 1 : 0} reference images</p>
+      <p className="sc-muted-xs">{(item.src ? 1 : 0) + (bp.pics.includes(item.id) ? 1 : 0)} reference images</p>
       <div className="scv2-bp-sep" />
       <p className="scv2-bp-label">
         Template keywords <span className="sc-badge">0/5</span>
