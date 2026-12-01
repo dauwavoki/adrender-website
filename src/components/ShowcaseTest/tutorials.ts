@@ -205,12 +205,12 @@ const LIST: Tutorial[] = [
   {
     id: "must-do-setup",
     category: "Getting started",
-    title: "Must-do setup when starting with AdRender",
-    summary: "The few things to set up first so every ad comes out right.",
-    tags: ["setup", "first", "steps"],
+    title: "Best practices: setting up AdRender for great ads",
+    summary: "Our recommended first steps for the best results. Not the only way to use AdRender, just a quick setup that makes every ad come out on brand.",
+    tags: ["setup", "first", "steps", "best practices", "recommended"],
     stories: { desktop: MUSTDO_DESKTOP, phone: MUSTDO_PHONE },
     captions: MORE_CAPTIONS,
-    learn: ['Four quick steps make every ad come out on brand.','Your website fills in the brand for you. You only check it.','Audience and negative words are set once and used every time.'],
+    learn: ['Four quick, recommended steps help every ad come out on brand.','Your website fills in the brand for you. You only check it.','Audience and negative words are set once and used every time.'],
     steps: ['Add your website to a new brand and press Scan.','Pick your audience.','Add words AdRender must never use.','Pick the brand in the cockpit before you render.'],
   },
   {

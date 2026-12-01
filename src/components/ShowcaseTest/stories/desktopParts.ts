@@ -12,6 +12,8 @@ export function desktopTemplatesAndAds(
   note?: (key: NoteKey) => void,
   /** Tall ad: zoom out only part way, so the finished ads stay big enough to see. */
   tall = false,
+  /** Extra seconds the mouse rests on each video card so the clip is seen moving (intro, Mark Dec 1 2026). */
+  linger = 0,
 ) {
   const say = (key: NoteKey) => note?.(key)
   // ── Find templates ──
@@ -30,11 +32,13 @@ export function desktopTemplatesAndAds(
   s.move(0.45, 'sc-card-v1', 550)
   say('use')
   s.after(0.45, { hover: 'v1' })
+  if (linger) s.after(linger, {})
   s.move(0.2, 'sc-use-v1', 300)
   s.click(0.45, addTemplate('video'))
   s.after(0.3, { hover: null })
   s.move(0.1, 'sc-card-v2', 550)
   s.after(0.45, { hover: 'v2' })
+  if (linger) s.after(linger, {})
   s.move(0.2, 'sc-use-v2', 300)
   s.click(0.45, addTemplate('video'))
   s.after(0.3, { hover: null })

@@ -123,7 +123,7 @@ export function BrowseCard({ item, state, list = false }: { item: Media; state: 
   return (
     <div className={cx('sc-tpl scv2-tpl', hover && 'is-hover')} style={{ ['--glow' as string]: glowFor(item.id) }} data-sc={`sc-card-${item.id}`} data-flip={item.id}>
       <div className="sc-tpl-media" data-sc={`sc-media-${item.id}`}>
-        <Clip src={item.src} video={video ? item.video : undefined} play={hover} />
+        <Clip src={item.src} video={video ? item.video : undefined} play={hover} warm={video} />
         <Platforms count={2 + (item.days % 4)} />
         {video ? <span className="scv2-dur">{item.secs}s</span> : null}
         {video && !hover ? (

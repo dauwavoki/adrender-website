@@ -59,7 +59,7 @@ function introDesktop(s: Script, ad: boolean, tall = false) {
   const note = ad ? (key: NoteKey) => s.after(0, { caption: noteIndex(key) }) : undefined
   scanBrand(s, false, note)
 
-  desktopTemplatesAndAds(s, { find: 2, get: 3 }, note, tall)
+  desktopTemplatesAndAds(s, { find: 2, get: 3 }, note, tall, 1.6)
 
   if (ad) {
     s.after(5.2, { ad: 'cta', caption: 0 })
@@ -85,12 +85,22 @@ export const INTRO_DESKTOP = makeStory((s) => {
   stillWhen: (state) => state.screen === 'library',
 })
 
-/** Same story as the desktop intro, as an ad: hook, big captions, end card. The camera follows the cursor. */
+/** Phone app size for the tall (9:16) ad: the real phone layout, filling the frame. */
+export const AD_PHONE_APP = { w: 432, h: 768 }
+
+/** The tall ad uses the phone app (Mark, Dec 1 2026): hook, big captions, end card. */
 export const AD_TALL = makeStory((s) => {
   s.pace = 1.45
-  introDesktop(s, true, true)
+  s.after(0, { ad: 'hook' })
+  s.after(2.6, { ad: null })
+  const note = (key: NoteKey) => s.after(0, { caption: noteIndex(key) })
+  scanBrand(s, true, note)
+  phoneTemplatesAndAds(s, { find: 2, get: 3 }, note)
+  s.after(4.6, { ad: 'cta', caption: 0 })
+  s.after(4.2, { dim: true })
+  s.after(0.6, {})
 }, {
-  initial: { ...desktopStart, ad: 'hook' },
+  initial: { screen: 'kitlist', ad: 'hook', cursor: { target: { x: 200, y: 420 }, ms: 0, down: false } },
   stillWhen: (state) => state.screen === 'library',
 })
 

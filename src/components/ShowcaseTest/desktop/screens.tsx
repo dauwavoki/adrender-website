@@ -62,11 +62,20 @@ function IconTile({ tone, children }: { tone: Tone; children: ReactNode }) {
   )
 }
 
-export function Clip({ src, video, play }: { src: string; video?: string; play: boolean }) {
+export function Clip({ src, video, play, warm = false }: { src: string; video?: string; play: boolean; warm?: boolean }) {
   const playing = useContext(PlayingCtx)
   const ref = useRef<HTMLVideoElement>(null)
   const loaded = useRef(false)
   const active = Boolean(video) && play && playing
+  /** `warm`: fetch the clip as soon as the card shows, so it moves the moment the mouse is over it. */
+  useEffect(() => {
+    const el = ref.current
+    if (!el || !video || !warm || loaded.current) return
+    loaded.current = true
+    el.preload = 'auto'
+    el.src = video
+    el.load()
+  }, [warm, video])
   useEffect(() => {
     const el = ref.current
     if (!el || !video) return

@@ -20,7 +20,7 @@ import { CAPTIONS } from "./showcaseData";
 import { SpotScene } from "./SpotScene";
 import { AD_NOTE_LIST } from "./stories/adNotes";
 import { AdOverlay } from "./AdOverlay";
-import { AD_TALL_VIEW, AD_WIDE_VIEW } from "./stories/intro";
+import { AD_PHONE_APP, AD_TALL_VIEW, AD_WIDE_VIEW } from "./stories/intro";
 import {
   DESKTOP_APP,
   PHONE_APP,
@@ -111,13 +111,30 @@ function TutorialPlayer({
       />
     );
   }
-  if (tutorial.ad) {
-    const tall = view === "phone";
+  if (tutorial.ad && view === "phone") {
     return (
       <Player
-        story={tall ? stories.phone : stories.desktop}
+        story={stories.phone}
+        app={AD_PHONE_APP}
+        renderApp={phoneApp}
+        overlay={adOverlay}
+        captions={AD_NOTE_LIST}
+        captionVariant="note"
+        touch
+        contain={contain}
+        upscale
+        controls
+        ariaLabel={label}
+        className="is-tiktok is-phone-ad"
+      />
+    );
+  }
+  if (tutorial.ad) {
+    return (
+      <Player
+        story={stories.desktop}
         app={DESKTOP_APP}
-        view={tall ? AD_TALL_VIEW : AD_WIDE_VIEW}
+        view={AD_WIDE_VIEW}
         renderApp={desktopApp}
         overlay={adOverlay}
         captions={AD_NOTE_LIST}
@@ -127,7 +144,7 @@ function TutorialPlayer({
         upscale
         controls
         ariaLabel={label}
-        className={tall ? "is-tiktok" : "is-ad-wide"}
+        className="is-ad-wide"
       />
     );
   }
