@@ -2349,16 +2349,16 @@
   bottom: 0;
   left: calc(100% + 10px);
   z-index: 5;
-  width: 280px;
+  width: 340px;
   box-sizing: border-box;
-  border: 1px solid var(--ps-border, var(--border));
-  border-radius: 12px;
-  background: var(--ps-panel, var(--bg-raised));
-  padding: 10px;
+  border: 1px solid var(--ps-pop-border, var(--border));
+  border-radius: 16px;
+  background: var(--ps-pop, var(--bg-raised));
+  padding: 12px;
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
 }
-.sc-v2 .scv2-skill-peek img { display: block; width: 100%; height: auto; border-radius: 8px; }
-.sc-v2 .scv2-skill-peek p { margin: 10px 2px 2px; color: var(--ps-text, var(--text-primary)); font-size: 13px; line-height: 1.45; white-space: normal; }
+.sc-v2 .scv2-skill-peek img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.sc-v2 .scv2-skill-peek p { margin: 12px 4px 2px; color: var(--ps-text, var(--text-primary)); font-size: 13.5px; line-height: 1.45; white-space: normal; }
 
 /* ── Support panel (Get help and Suggest a feature) ───────── */
 .sc-v2 .scv2-support {
@@ -3097,3 +3097,144 @@
   width: 20px;
   height: 20px;
 }
+
+
+/* ── Matrix text: skill name and prompt hint resolve from random characters on a skill or mode change ── */
+.sc-v2 .scv2-mx { position: relative; display: inline-block; }
+.sc-v2 .scv2-mx.is-block { display: block; white-space: pre-line; }
+.sc-v2 .scv2-mx-final.is-hidden { visibility: hidden; }
+.sc-v2 .scv2-mx-run { position: absolute; left: 0; top: 0; white-space: nowrap; pointer-events: none; }
+.sc-v2 .scv2-mx.is-block .scv2-mx-run { right: 0; white-space: pre-line; }
+.sc-v2 .scv2-mx-run .is-scr { color: var(--ps-text-2, var(--text-secondary)); }
+.sc-v2 .scv2-mx-run .is-hot { color: var(--ps-text, var(--text-primary)); text-shadow: 0 0 8px color-mix(in srgb, var(--ps-text, #fff) 55%, transparent); }
+
+/* ── References bundle next to the templates ── */
+.sc-v2 .cockpit-bundles { display: flex; align-items: center; }
+.sc-v2 .scv2-bundle-line { width: 1px; height: 64px; margin: 0 12px; background: var(--ps-pop-border, var(--border)); }
+
+/* ── The big picker (+ tile): Add template · Add reference · Assets ── */
+.sc-v2 .scv2-pk {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 152px;
+  z-index: 40;
+  height: 480px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--ps-pop-border, var(--border));
+  border-radius: 16px;
+  background: var(--ps-pop, var(--bg-raised));
+  box-shadow: var(--ps-pop-shadow, 0 14px 34px rgba(0, 0, 0, 0.4));
+  color: var(--ps-text, var(--text-primary));
+  font-size: 13.5px;
+  text-align: left;
+}
+.sc-v2 .scv2-pk-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: none;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--ps-text, #fff) 5%, transparent);
+  color: var(--ps-muted, var(--text-tertiary));
+}
+.sc-v2 .scv2-pk-search.is-big {
+  height: 40px;
+  border: 1px solid color-mix(in srgb, var(--brand-via, #9b6bf2) 45%, var(--ps-pop-border, #333));
+  background: var(--ps-card, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand-via, #9b6bf2) 12%, transparent);
+}
+.sc-v2 .scv2-pk-tabs { display: flex; align-items: center; gap: 4px; flex: none; }
+.sc-v2 .scv2-pk-tabs > span { padding: 6px 10px; border-radius: 8px; color: var(--ps-text-2, var(--text-secondary)); white-space: nowrap; }
+.sc-v2 .scv2-pk-tabs > span.is-on { background: color-mix(in srgb, var(--ps-text, #fff) 12%, transparent); color: var(--ps-text, var(--text-primary)); }
+.sc-v2 .scv2-pk-tabs > .scv2-pk-coll { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--ps-pop-border, var(--border)); color: var(--ps-text, var(--text-primary)); }
+.sc-v2 .scv2-pk-body { flex: 1; min-height: 0; overflow: hidden; }
+.sc-v2 .scv2-pk-drop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  height: 78px;
+  border: 1px dashed color-mix(in srgb, var(--ps-text, #fff) 22%, transparent);
+  border-radius: 10px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.sc-v2 .scv2-pk-drop.is-busy { background: color-mix(in srgb, var(--brand-via, #9b6bf2) 10%, transparent); color: var(--ps-text-2, var(--text-secondary)); }
+.sc-v2 .scv2-pk-note { margin: 9px 0 10px; color: var(--ps-text-2, var(--text-secondary)); font-size: 12px; line-height: 1.45; }
+.sc-v2 .scv2-pk-grid { display: grid; grid-template-columns: repeat(auto-fill, 104px); gap: 10px; }
+.sc-v2 .scv2-pk-item {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 9px;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  background: var(--ps-card, #111);
+  transition: outline-color 0.15s;
+}
+.sc-v2 .scv2-pk-item .sc-cover { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sc-v2 .scv2-pk-item.is-on { outline-color: var(--ps-text, #fff); }
+.sc-v2 .scv2-pk-tick {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 18px;
+  height: 18px;
+  box-sizing: border-box;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.35);
+}
+.sc-v2 .scv2-pk-item.is-on .scv2-pk-tick { background: #fff; }
+.sc-v2 .scv2-pk-item.is-on .scv2-pk-tick::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 2px;
+  width: 4px;
+  height: 8px;
+  border: solid #111;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.sc-v2 .scv2-pk-play { position: absolute; left: 7px; bottom: 7px; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(0, 0, 0, 0.55); color: #fff; }
+.sc-v2 .scv2-pk-tag { position: absolute; left: 6px; bottom: 6px; padding: 2px 7px; border-radius: 999px; background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 10.5px; }
+.sc-v2 .scv2-pk-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+  padding-top: 10px;
+  border-top: 1px solid var(--ps-pop-border, var(--border));
+  color: var(--ps-text-2, var(--text-secondary));
+}
+.sc-v2 .scv2-pk-add { padding: 8px 16px; border-radius: 9px; background: color-mix(in srgb, var(--ps-text, #fff) 7%, transparent); color: var(--ps-muted, var(--text-tertiary)); font-weight: 500; transition: background 0.2s, color 0.2s; }
+.sc-v2 .scv2-pk-add.is-lit { background: var(--ps-text, #fff); color: var(--ps-card, #111); }
+
+/* Phone: the picker is a tall sheet */
+.sc-v2 .scv2-pk.is-phone {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 70;
+  height: 88%;
+  padding: 8px 14px 18px;
+  border-radius: 16px 16px 0 0;
+  border-bottom: 0;
+  background: var(--ps-pop, var(--bg-raised));
+  font-size: 14px;
+}
+.sc-v2 .scv2-pk.is-phone .sc-ph-sheet-title { margin: 0 0 2px; }
+.sc-v2 .scv2-pk.is-phone .scv2-pk-tabs { overflow: hidden; }
+.sc-v2 .scv2-pk.is-phone .scv2-pk-tabs > span { padding: 6px 9px; font-size: 13px; }
+.sc-v2 .scv2-pk.is-phone .scv2-pk-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.sc-v2 .scv2-pk.is-phone .scv2-pk-note { font-size: 11.5px; }
+/* Phone picker: keep "N selected" and Add above the step caption */
+.sc-v2 .scv2-pk.is-phone { padding-bottom: 78px; }

@@ -57,7 +57,7 @@ export type SceneState = {
   hover: string | null
   brand: boolean
   pills: number
-  pop: 'brand' | 'settings' | 'skills' | 'info' | 'saveto' | 'history' | 'add' | 'product' | null
+  pop: 'brand' | 'settings' | 'skills' | 'saveto' | 'history' | 'add' | 'product' | null
   /** Notes typed in the cockpit, and Improve prompt: 0 idle · 1 rewriting · 2 rewritten. */
   note: string
   improve: number
@@ -196,6 +196,18 @@ export type ExtraState = {
   svBrand: string | null
   /** New ad templates from tracked brands not looked at yet (green number and dots). */
   trackNew: number
+  /** Phone: the big picker sheet (Add template, Add reference, Assets) is open. Desktop uses pop 'add'. */
+  pk: boolean
+  /** Picker main tab: 0 Add template · 1 Add reference · 2 Assets. */
+  pkTab: 0 | 1 | 2
+  /** Picker sub tab: 0 Upload · 1 Saved templates · 2 My Ads Library (Add reference: 0 Upload · 1 My Ads Library). */
+  pkSub: 0 | 1 | 2
+  /** Picker: ids ticked in the grid. */
+  pkSel: string[]
+  /** Picker: the Upload media box is dropping a new file (0 none · 1 uploading · 2 done). */
+  pkUp: 0 | 1 | 2
+  /** Reference pictures in the cockpit (the REFERENCES bundle next to the templates). */
+  refs: string[]
 }
 
 export const INITIAL_EXTRA: ExtraState = {
@@ -213,6 +225,12 @@ export const INITIAL_EXTRA: ExtraState = {
   tpl: null,
   done: false,
   track: [],
+  pk: false,
+  pkTab: 0,
+  pkSub: 0,
+  pkSel: [],
+  pkUp: 0,
+  refs: [],
   trackDlg: null,
   svTrack: false,
   svTab: 0,

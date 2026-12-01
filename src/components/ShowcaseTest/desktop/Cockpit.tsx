@@ -9,7 +9,6 @@ import {
   ClockCounterClockwise,
   Coins,
   Image as ImageIcon,
-  Info,
   Lightning,
   Megaphone,
   BookmarkSimple,
@@ -39,6 +38,8 @@ import { HomeGlyph } from './chrome'
 import { Clip } from './screens'
 import { ThumbStrip, usedSrc } from './saved'
 import { cx } from '../../site/cx'
+import { MatrixText } from './matrix'
+import { PickerPanel } from './picker'
 
 const EMPTY: FramePaths = { leftFill: '', rightFill: '', selected: [], outline: '', silhouette: '', details: [] }
 
@@ -246,7 +247,7 @@ function Action({
   sc?: string
   icon: ReactNode
   label: string
-  suffix?: string
+  suffix?: ReactNode
   need?: boolean
   open?: boolean
 }) {
@@ -518,14 +519,6 @@ function SkillsDrop({ state }: { state: SceneState }) {
   )
 }
 
-function SkillInfo() {
-  return (
-    <span className="scv2-skill-tip sc-pop-up" data-sc="sc-skill-tip">
-      Takes a template ad (from Browse Templates, Saved Templates or My Ads Library) and rebuilds it for your brand, with your logo, colours, product and ad copy. It keeps the template&apos;s layout and style, and for video, its motion, size and length.
-    </span>
-  )
-}
-
 function SaveToDrop() {
   return (
     <div className="cockpit-pop scv2-pop sc-pop-up" data-sc="sc-saveto-pop">
@@ -556,35 +549,6 @@ function ProductDrop() {
           <span>{item.name}</span>
         </span>
       ))}
-    </div>
-  )
-}
-
-function AddDrop() {
-  return (
-    <div className="cockpit-pop scv2-pop is-up sc-pop-up" data-sc="sc-add-pop">
-      <p className="cockpit-pop-title">Add template</p>
-      <span className="cockpit-row">
-        <VideoCamera size={15} aria-hidden />
-        Upload video
-      </span>
-      <span className="cockpit-row">
-        <Books size={15} aria-hidden />
-        My Ads Library
-      </span>
-      <span className="cockpit-row">
-        <BookmarkSimple size={15} aria-hidden />
-        Saved Templates
-      </span>
-      <p className="cockpit-pop-title scv2-pop-sub">Add reference · up to 5</p>
-      <span className="cockpit-row">
-        <ImageIcon size={15} aria-hidden />
-        Upload image
-      </span>
-      <span className="cockpit-row">
-        <Books size={15} aria-hidden />
-        My Ads Library
-      </span>
     </div>
   )
 }
@@ -642,6 +606,7 @@ export function Cockpit({ state }: { state: SceneState }) {
         <div className={cx('sc-dock-open', !state.cockpitOpen && 'is-hidden')}>
           <div className="cockpit-shell" data-sc="sc-cockpit">
             <CockpitFrame signature={signature} />
+            {state.pop === 'add' ? <PickerPanel state={state} /> : null}
             <div className="cockpit-strip-row">
               <div className="cockpit-strip is-left" data-strip="left">
                 <div className="cockpit-strip-tabs">
@@ -759,13 +724,20 @@ export function Cockpit({ state }: { state: SceneState }) {
                       <span className={cx('cockpit-add-tile', count === 0 && 'is-empty cockpit-need-ring')} data-sc="sc-add-tile">
                         <Plus size={22} aria-hidden />
                       </span>
-                      {state.pop === 'add' ? <AddDrop /> : null}
                     </span>
                     <div className="cockpit-bundles">
                       <span className="sc-rel" data-sc="sc-stack">
                         <Stack items={picked} />
                         <ThumbStrip state={state} />
                       </span>
+                      {state.x.refs.length > 0 ? (
+                        <>
+                          <span className="scv2-bundle-line" aria-hidden />
+                          <span className="sc-rel" data-sc="sc-refs">
+                            <Stack items={state.x.refs.map((src, index) => ({ id: `ref-${index}`, src }))} />
+                          </span>
+                        </>
+                      ) : null}
                     </div>
                   </div>
                   {state.improve === 1 ? (
@@ -786,25 +758,29 @@ export function Cockpit({ state }: { state: SceneState }) {
                     </div>
                   ) : (
                     <div className="cockpit-prompt-input sc-placeholder" data-sc="sc-note">
-                      {skillPlaceholder(state.x.skill, mode)}
-                      {state.brand || state.x.skill !== 'clone' ? null : (
-                        <>
-                          <br />
-                          Brand is off. Your ad will show &lsquo;Your brand&rsquo; with the template&rsquo;s product changed.
-                        </>
-                      )}
+                      <MatrixText
+                        block
+                        trigger={`${mode}|${state.x.skill}`}
+                        text={[skillPlaceholder(state.x.skill, mode), state.brand || state.x.skill !== 'clone' ? '' : "Brand is off. Your ad will show 'Your brand' with the template's product changed."].filter(Boolean).join('\n')}
+                      />
                     </div>
                   )}
                 </div>
 
                 <div className="sc-bottom-row">
                   <span className="sc-rel">
-                    <Action sc="sc-skills" icon={<skill.Icon size={16} aria-hidden />} label="Skills" suffix={`· ${skill.name}`} open={state.pop === 'skills'} />
+                    <Action
+                      sc="sc-skills"
+                      icon={<skill.Icon size={16} aria-hidden />}
+                      label="Skills"
+                      suffix={
+                        <>
+                          · <MatrixText trigger={`${mode}|${state.x.skill}`} text={skill.name} />
+                        </>
+                      }
+                      open={state.pop === 'skills'}
+                    />
                     {state.pop === 'skills' ? <SkillsDrop state={state} /> : null}
-                  </span>
-                  <span className="cockpit-skill-info sc-rel" data-sc="sc-skill-info">
-                    <Info size={16} aria-hidden />
-                    {state.pop === 'info' ? <SkillInfo /> : null}
                   </span>
                   <span className="sc-rel">
                     <Action
@@ -883,9 +859,6 @@ export function Cockpit({ state }: { state: SceneState }) {
             <span className="sc-mini-tokens tabular-nums" data-sc="sc-mini-tokens">
               <Coins size={16} aria-hidden />
               {balance}
-            </span>
-            <span className="sc-mini-model">
-              Model <Info size={12} aria-hidden />
             </span>
           </div>
           <div className="sc-mini-orbs">

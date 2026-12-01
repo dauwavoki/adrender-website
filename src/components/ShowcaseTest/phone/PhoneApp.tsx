@@ -67,6 +67,8 @@ import {
   VIDEO_RESULTS,
   type Media,
 } from '../showcaseData'
+import { MatrixText } from '../desktop/matrix'
+import { PickerPanel } from '../desktop/picker'
 import { cx } from '../../site/cx'
 
 
@@ -339,7 +341,9 @@ function CockpitSheet({ state }: { state: SceneState }) {
       <div className="sc-ph-sheet-head">
         <span className="cockpit-action" data-sc="sc-pskills">
           <SkillIcon id={state.x.skill} />
-          <span className="cockpit-action-label">Skills · {skillInfo(state.mode, state.x.skill).name}</span>
+          <span className="cockpit-action-label">
+            Skills · <MatrixText trigger={`${state.mode}|${state.x.skill}`} text={skillInfo(state.mode, state.x.skill).name} />
+          </span>
           <CaretDown size={12} />
         </span>
         <span className="cockpit-skill-info">
@@ -357,7 +361,7 @@ function CockpitSheet({ state }: { state: SceneState }) {
         </span>
       </div>
       <div className="sc-ph-pickers">
-        <span className="sc-ph-add">
+        <span className={cx('sc-ph-add', items.length === 0 && state.x.skill !== 'playground' && 'cockpit-need-ring')} data-sc="sc-padd">
           <Plus size={18} />
         </span>
         <span className={cx('cockpit-switch', !state.brand && 'is-placeholder')} data-sc="sc-pbrand">
@@ -406,6 +410,12 @@ function CockpitSheet({ state }: { state: SceneState }) {
             <span className="sc-ph-template-badge">{state.mode === 'video' ? 'Video' : 'Image'}</span>
           </span>
         ))}
+        {state.x.refs.map((src, index) => (
+          <span key={`ref-${index}`} className="sc-ph-template sc-pop-in" data-sc={index === 0 ? 'sc-p-refs' : undefined}>
+            <img src={src} alt="" className="sc-cover" />
+            <span className="sc-ph-template-badge">Reference</span>
+          </span>
+        ))}
       </div>
       {state.improve === 1 ? (
         <p className="sc-ph-prompt scv2-shimmer" data-sc="sc-p-note">
@@ -425,7 +435,7 @@ function CockpitSheet({ state }: { state: SceneState }) {
         </p>
       ) : (
         <p className="sc-ph-prompt" data-sc="sc-p-note">
-          {skillPlaceholder(state.x.skill, state.mode)}
+          <MatrixText block trigger={`${state.mode}|${state.x.skill}`} text={skillPlaceholder(state.x.skill, state.mode)} />
         </p>
       )}
       <p className="sc-ph-info">
@@ -888,6 +898,7 @@ export function PhoneApp({ state }: { state: SceneState }) {
       {!state.x.skills && (state.sheet === 'cockpit' || state.sheet === 'brand' || state.sheet === 'settings') ? <CockpitSheet state={state} /> : null}
       {state.x.skills ? <SkillsSheet state={state} /> : null}
       {state.x.skills ? <SkillPeek state={state} /> : null}
+      {state.x.pk ? <PickerPanel state={state} phone /> : null}
       {state.sheet === 'brand' ? <BrandSheet /> : null}
       {state.sheet === 'settings' ? <SettingsSheet state={state} /> : null}
       {state.x.pmenu ? <PhoneProfileMenu /> : null}

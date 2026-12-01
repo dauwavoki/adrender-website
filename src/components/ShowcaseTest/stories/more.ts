@@ -1,4 +1,4 @@
-import { INITIAL_KIT, addTemplate, makeStory, noTag, setLib, tag } from '../engine/story'
+import { INITIAL_KIT, addTemplate, makeStory, noTag, setLib, tag, xs } from '../engine/story'
 import { K, helpers, typeKit } from './kit'
 
 const kitStart = (phone: boolean) =>
@@ -79,10 +79,20 @@ function cockpitDesktop(s: import('../engine/story').Script) {
   s.after(1.4, {})
   press(addTemplate('image'))
   s.after(1.6, { hover: null, tag: null, added: null })
-  point('sc-add-tile', 'right', 'Or add from here: upload, Saved Templates, My Ads Library, plus up to 5 references', 1.0, 900)
-  press({ pop: 'add', focus: null })
-  s.after(0.3, { focus: 'sc-add-pop' })
-  s.after(3.6, { pop: null, focus: null, tag: null })
+  point('sc-add-tile', 'right', 'Or press + to open the picker', 1.0, 900)
+  press({ pop: 'add', focus: null, tag: null })
+  s.after(0.5, tag('sc-pk-tabs', 'bottom', 'Add a template, add a reference, or use your brand\'s assets'))
+  s.after(2.6, {})
+  s.after(0, tag('sc-pk-drop', 'bottom', 'Upload your own, or pick from Saved templates and My Ads Library'))
+  s.after(2.8, {})
+  s.move(0.1, 'sc-pk-tab-1', 650)
+  press(xs({ pkTab: 1 }))
+  s.after(0.3, tag('sc-pk-tab-1', 'bottom', 'References shape your ad: a product photo, a look you like'))
+  s.after(2.2, {})
+  s.move(0.1, 'sc-pk-tab-2', 600)
+  press(xs({ pkTab: 2 }))
+  s.after(0.3, tag('sc-pk-coll', 'right', 'Assets: the pictures saved on your brand'))
+  s.after(2.4, (st) => ({ ...xs({ pkTab: 0, pkSub: 0 })(st), pop: null, focus: null, tag: null }))
 
   // 3 · Brand, product, save to
   point('sc-brand-switch', 'top', 'Pick the brand or campaign', 1.2, 800)
@@ -100,11 +110,13 @@ function cockpitDesktop(s: import('../engine/story').Script) {
   s.after(0.8, {})
 
   // 4 · Skill
-  point('sc-skills', 'top', 'Skills decide what the cockpit makes. Clone rebuilds a template for your brand', 1.6, 800)
-  s.after(0, { hover: null })
-  s.move(0.1, 'sc-skill-info', 700)
-  press({ pop: 'info', focus: 'sc-skill-tip', tag: null })
-  s.after(4.4, { pop: null, focus: null })
+  point('sc-skills', 'top', 'Skills decide what the cockpit makes', 1.4, 800)
+  press({ pop: 'skills', focus: null, tag: null })
+  s.move(0.4, 'sc-skill-clone', 450)
+  s.after(0.15, xs({ peek: 'clone' }))
+  s.after(0.2, tag('sc-skill-peek', 'right', 'Hover a skill to see what it does. Clone rebuilds a template for your brand'))
+  s.after(3.6, (st) => ({ ...xs({ peek: null })(st), pop: null, tag: null }))
+  s.after(0.4, {})
 
   // 5 · Notes and Improve prompt
   point('sc-note', 'top', 'No prompt needed. The template, your brand and your product do the work', 1.0, 900)

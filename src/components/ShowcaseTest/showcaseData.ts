@@ -134,4 +134,5 @@ export const ALL_STILLS: string[] = [
   ...BRAND.products.map((item) => item.src),
   BRAND.logo,
   KEEP_WORKING.src,
+  ...['clone', 'playground', 'enlarge'].flatMap((name) => [`/showcase/skills/${name}-image.webp`, `/showcase/skills/${name}-video.webp`]),
 ]
