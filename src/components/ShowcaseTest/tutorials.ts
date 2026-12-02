@@ -408,7 +408,6 @@ const LIST: Tutorial[] = [
     stories: { desktop: HOMETOUR_DESKTOP, phone: HOMETOUR_PHONE },
     captions: HOMETOUR_CAPTIONS,
     phoneCaptions: HOMETOUR_PHONE_CAPTIONS,
-    test: true,
   },
   {
     id: "get-help",
@@ -418,7 +417,6 @@ const LIST: Tutorial[] = [
     tags: ["help", "support", "chat", "ticket", "suggest a feature", "contact"],
     stories: { desktop: GETHELP_DESKTOP, phone: GETHELP_PHONE },
     captions: GETHELP_CAPTIONS,
-    test: true,
   },
   {
     id: "how-tokens-work",
@@ -428,7 +426,6 @@ const LIST: Tutorial[] = [
     tags: ["tokens", "balance", "top up", "price", "refund", "workspace", "cap", "plan"],
     stories: { desktop: TOKENS_DESKTOP, phone: TOKENS_PHONE },
     captions: TOKENS_CAPTIONS,
-    test: true,
   },
   {
     id: "track-brands",
