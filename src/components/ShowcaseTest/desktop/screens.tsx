@@ -19,6 +19,9 @@ import {
   Globe,
   HandCoins,
   Lightbulb,
+  Play,
+  RocketLaunch,
+  ArrowUpRight,
   MagnifyingGlass,
   Megaphone,
   Package,
@@ -148,9 +151,9 @@ function SubRow({ label, action, children }: { label: string; action?: ReactNode
   )
 }
 
-function SectionHeading({ tone, icon, title, subtitle }: { tone: Tone; icon: ReactNode; title: string; subtitle: string }) {
+function SectionHeading({ tone, icon, title, subtitle, sc }: { tone: Tone; icon: ReactNode; title: string; subtitle: string; sc?: string }) {
   return (
-    <div className="sc-section-heading">
+    <div className="sc-section-heading" data-sc={sc}>
       <IconTile tone={tone}>{icon}</IconTile>
       <div>
         <h3>{title}</h3>
@@ -280,7 +283,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
             </div>
             <div>
               <p className="sc-muted-sm">Top-up tokens</p>
-              <p className="sc-strong-lg">{ACCOUNT.plan.topUp}</p>
+              <p className="sc-strong-lg">{(ACCOUNT.plan.topUp + state.bonus).toLocaleString('en-US')}</p>
               <p className="sc-muted-xs">Never expire</p>
             </div>
           </div>
@@ -296,6 +299,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
           tone="blue"
           icon={<ArrowCounterClockwise size={18} />}
           title="Use again"
+          sc="sc-use-again-title"
           subtitle="Templates you rendered recently — one click back into Clone."
         />
         <SubRow label="Image">
@@ -315,6 +319,7 @@ export function HomeScreen({ state }: { state: SceneState }) {
           tone="violet"
           icon={<Lightbulb size={18} />}
           title="Get inspired"
+          sc="sc-inspired-title"
           subtitle="Fresh ads from brands that are winning right now."
         />
         <SubRow label="Image" action={viewAll}>
@@ -344,7 +349,100 @@ export function HomeScreen({ state }: { state: SceneState }) {
         <Button>Plans and billing</Button>
         <Button icon={<Plus size={16} />}>Top up</Button>
       </section>
+
+      <HomeUpgrade />
+      <HomeTutorials />
     </div>
+  )
+}
+
+/* ── Home: Get more done (plans) and Tutorials (first three steps), as in the app on Dec 2 2026 ── */
+
+const HOME_PLANS = [
+  { name: 'Solo', price: 19, line: 'Up to 150 image ads, or up to 12 video ads every month' },
+  { name: 'Growth', price: 49, line: 'Up to 400 image ads, or up to 33 video ads every month' },
+  { name: 'Pro', price: 99, line: 'Up to 1,000 image ads, or up to 83 video ads every month', popular: true },
+  { name: 'Scale', price: 299, line: 'Up to 3,500 image ads, or up to 291 video ads every month' },
+]
+
+const HOME_STEPS = [
+  { title: 'Add a brand', line: 'Add the brand your ads are for.', open: true },
+  { title: 'Choose ads', line: 'Pick a template to start from.', open: true },
+  { title: 'Create ads', line: 'Press Render.', open: false },
+]
+
+export function HomeUpgrade({ phone = false }: { phone?: boolean }) {
+  return (
+    <section className={cx('sc-card scv2-home-block', phone && 'is-phone')} data-sc="sc-home-upgrade">
+      <div className="scv2-home-block-head" data-sc="sc-home-upgrade-head">
+        <IconTile tone="orange">
+          <RocketLaunch size={18} />
+        </IconTile>
+        <div className="sc-grow">
+          <p className="sc-card-title">Get more done</p>
+          <p className="sc-muted-sm">More renders every month, the moment you need them.</p>
+        </div>
+        {phone ? null : (
+          <span className="sc-link is-underline">
+            Open billing <ArrowRight size={15} />
+          </span>
+        )}
+      </div>
+      <div className="scv2-home-plans">
+        {HOME_PLANS.map((plan) => {
+          const mine = plan.name === ACCOUNT.plan.name
+          return (
+            <div key={plan.name} className="scv2-home-plan" data-sc={`sc-home-tier-${plan.name.toLowerCase()}`}>
+              <p className="scv2-home-plan-top">
+                <span>{plan.name}</span>
+                <span>
+                  ${plan.price}
+                  <small>/mo</small>
+                </span>
+              </p>
+              {mine || plan.popular ? (
+                <span className="scv2-home-plan-badges">
+                  {plan.popular ? <span className="scv2-home-badge">Most popular</span> : null}
+                  {mine ? <span className="scv2-home-badge is-mine">Your plan</span> : null}
+                </span>
+              ) : null}
+              <p className="scv2-home-plan-line">{plan.line}</p>
+            </div>
+          )
+        })}
+      </div>
+    </section>
+  )
+}
+
+export function HomeTutorials({ phone = false }: { phone?: boolean }) {
+  return (
+    <section className={cx('sc-card scv2-home-block', phone && 'is-phone')} data-sc="sc-home-tutorials">
+      <div className="scv2-home-block-head" data-sc="sc-home-tutorials-head">
+        <IconTile tone="blue">
+          <Play size={17} />
+        </IconTile>
+        <p className="sc-card-title sc-grow">Tutorials</p>
+        <span className="sc-btn scv2-home-yt" data-sc="sc-home-yt">
+          <ArrowUpRight size={15} />
+          {phone ? 'YouTube' : 'Open YouTube channel'}
+        </span>
+      </div>
+      <div className="scv2-home-steps">
+        {HOME_STEPS.map((step) => (
+          <div key={step.title} className="scv2-home-step">
+            <CheckCircle size={22} weight="fill" className="scv2-home-step-tick" />
+            <p className="scv2-home-step-title">{step.title}</p>
+            <p className="sc-muted-sm">{step.line}</p>
+            {step.open ? (
+              <span className="sc-link is-underline">
+                Open <ArrowRight size={14} />
+              </span>
+            ) : null}
+          </div>
+        ))}
+      </div>
+    </section>
   )
 }
 

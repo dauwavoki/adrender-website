@@ -241,7 +241,6 @@ const LIST: Tutorial[] = [
     stories: { desktop: BRANDTOUR_DESKTOP, phone: BRANDTOUR_PHONE },
     captions: BRANDTOUR_CAPTIONS,
     phoneCaptions: BRANDTOUR_PHONE_CAPTIONS,
-    test: true,
   },
   {
     id: "brand-from-website",
@@ -390,7 +389,6 @@ const LIST: Tutorial[] = [
     stories: { desktop: SKILLS_DESKTOP, phone: SKILLS_PHONE },
     captions: SKILLS_CAPTIONS,
     phoneCaptions: SKILLS_PHONE_CAPTIONS,
-    test: true,
   },
   {
     id: "enlarge",
@@ -400,7 +398,6 @@ const LIST: Tutorial[] = [
     tags: ["enlarge", "upscale", "resolution", "2k", "4k", "sharper", "bigger"],
     stories: { desktop: ENLARGE_DESKTOP, phone: ENLARGE_PHONE },
     captions: ENLARGE_CAPTIONS,
-    test: true,
   },
   {
     id: "home-tour",
@@ -442,7 +439,6 @@ const LIST: Tutorial[] = [
     stories: { desktop: TRACKING_DESKTOP, phone: TRACKING_PHONE },
     captions: TRACKING_CAPTIONS,
     phoneCaptions: TRACKING_PHONE_CAPTIONS,
-    test: true,
   },
   {
     id: "carousel-gallery",

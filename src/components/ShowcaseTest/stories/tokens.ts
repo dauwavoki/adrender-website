@@ -79,8 +79,14 @@ function tokensFlow(s: Script, phone: boolean) {
   point('sc-add-tokens', 'top', 'Add tokens. They land in your balance straight away and never expire', 2.4, 800)
   press({ modal: null, bonus: PACKS[3].tokens })
   s.after(1.4, {})
-  s.after(0.1, tag(phone ? 'sc-ph-tokens' : 'sc-profile-orb', phone ? 'bottom' : 'top', 'Your balance is higher now'))
-  s.after(2.8, noTag)
+  if (phone) {
+    s.after(0.1, tag('sc-ph-tokens', 'bottom', 'Your balance is higher now'))
+    s.after(2.8, noTag)
+  } else {
+    s.after(0.1, { cockpitOpen: false })
+    s.after(0.5, (st) => ({ ...tag('sc-home-tokens', 'left', 'Your balance is higher now')(st), focus: 'sc-home-tokens' }))
+    s.after(2.8, { tag: null, focus: null })
+  }
 
   // 5 · Failed renders come back
   s.after(0, { caption: 5 })

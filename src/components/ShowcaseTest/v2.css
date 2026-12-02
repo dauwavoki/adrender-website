@@ -3244,3 +3244,29 @@
 .scv2-bookend-by { margin: 8px 0 0; color: var(--text-secondary); font-size: 15px; font-style: italic; }
 .scv2-bookend.is-touch .scv2-bookend-title.is-quote { max-width: 92%; font-size: 25px; }
 .scv2-bookend.is-touch .scv2-bookend-by { font-size: 13px; }
+
+/* ── Home: Get more done (plans) and Tutorials (first three steps) ── */
+.sc-v2 .scv2-home-block { display: flex; flex-direction: column; gap: 18px; padding: 20px; }
+.sc-v2 .scv2-home-block-head { display: flex; align-items: center; gap: 12px; }
+.sc-v2 .scv2-home-block-head .sc-link { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.sc-v2 .scv2-home-plans { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.sc-v2 .scv2-home-plan { display: flex; flex-direction: column; gap: 8px; padding: 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-raised, var(--bg-surface)); }
+.sc-v2 .scv2-home-plan-top { display: flex; justify-content: space-between; margin: 0; font-weight: 600; font-size: 14px; }
+.sc-v2 .scv2-home-plan-top small { color: var(--text-secondary); font-weight: 400; font-size: 12px; }
+.sc-v2 .scv2-home-plan-badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.sc-v2 .scv2-home-badge { padding: 3px 8px; border-radius: 6px; background: color-mix(in srgb, var(--text-primary) 8%, transparent); color: var(--text-secondary); font-size: 12px; }
+.sc-v2 .scv2-home-badge.is-mine { background: color-mix(in srgb, #52ad50 16%, transparent); color: #52ad50; }
+.sc-v2 .scv2-home-plan-line { margin: auto 0 0; color: var(--text-secondary); font-size: 12.5px; line-height: 1.45; }
+.sc-v2 .scv2-home-yt { display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 12px; font-size: 13px; }
+.sc-v2 .scv2-home-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.sc-v2 .scv2-home-step { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-raised, var(--bg-surface)); }
+.sc-v2 .scv2-home-step p { margin: 0; }
+.sc-v2 .scv2-home-step-tick { color: #52ad50; margin-bottom: 6px; }
+.sc-v2 .scv2-home-step-title { font-size: 14.5px; font-weight: 500; color: var(--text-secondary); }
+.sc-v2 .scv2-home-step .sc-link { display: inline-flex; align-items: center; gap: 5px; margin-top: 8px; font-size: 13.5px; }
+.sc-v2 .scv2-home-block.is-phone { padding: 16px; gap: 14px; }
+.sc-v2 .scv2-home-block.is-phone .scv2-home-plans { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.sc-v2 .scv2-home-block.is-phone .scv2-home-plan { padding: 12px; }
+.sc-v2 .scv2-home-block.is-phone .scv2-home-steps { grid-template-columns: 1fr; gap: 8px; }
+.sc-v2 .scv2-home-block.is-phone .scv2-home-step { padding: 14px 16px; }
+.sc-v2 .sc-section-heading { width: fit-content; padding-right: 10px; }

@@ -41,7 +41,7 @@ import {
 } from '@phosphor-icons/react'
 import type { LibState, SceneState } from '../engine/story'
 import { VIDEO_PRICE, balanceFor } from '../engine/layout'
-import { BrandScreen, BrandsScreen, Clip } from '../desktop/screens'
+import { BrandScreen, BrandsScreen, Clip, HomeTutorials, HomeUpgrade } from '../desktop/screens'
 import { ModalLayer, NewCollectionDialog, PhoneWorkspaceMenu, ProfileScreen, Toast, WsDropdown } from '../desktop/pages'
 import { COLLECTIONS, collectionCount } from '../desktop/pagesData'
 import { AdsLibScreen as LibraryTutScreen, LibOverlays } from '../desktop/adslib'
@@ -677,7 +677,7 @@ function PhoneHome({ state }: { state: SceneState }) {
         ) : null}
       </section>
       <section className="sc-ph-section" data-sc="sc-use-again">
-        <div className="sc-section-heading">
+        <div className="sc-section-heading" data-sc="sc-use-again-title">
           <Tile tone="blue">
             <ArrowCounterClockwise size={18} />
           </Tile>
@@ -690,7 +690,7 @@ function PhoneHome({ state }: { state: SceneState }) {
         <Row items={USE_AGAIN_VIDEO} kind="video" play />
       </section>
       <section className="sc-ph-section" data-sc="sc-inspired">
-        <div className="sc-section-heading">
+        <div className="sc-section-heading" data-sc="sc-inspired-title">
           <Tile tone="violet">
             <Lightbulb size={18} />
           </Tile>
@@ -712,6 +712,8 @@ function PhoneHome({ state }: { state: SceneState }) {
         <p className="sc-big">{balanceFor(state).toLocaleString('en-US')}</p>
         <p className="sc-muted-sm">Available to spend right now</p>
       </section>
+      <HomeUpgrade phone />
+      <HomeTutorials phone />
     </div>
   )
 }

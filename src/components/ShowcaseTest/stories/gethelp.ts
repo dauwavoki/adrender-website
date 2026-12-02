@@ -54,10 +54,12 @@ function helpFlow(s: Script, phone: boolean) {
   press(xs({ help: 'helpT', reply: 1 }))
   s.after(0.4, tag('sc-help-typing', 'top', 'An AI support assistant answers in a few seconds'))
   s.after(2.2, xs({ reply: 2 }))
-  s.after(0.5, tag('sc-help-reply', 'top', 'It introduces itself and tells you it is an AI. Ask it anything about using AdRender'))
+  s.after(0.5, tag('sc-help-reply', 'top', 'It tells you it is an AI. It knows the whole app: how-tos, technical help, even affiliate questions'))
   s.after(4.4, noTag)
-  s.after(0.1, tag('sc-help-reply', 'top', 'Need a person? Email info@adrender.app and a human picks it up'))
-  s.after(3.6, noTag)
+  s.after(0.1, tag('sc-help-reply', 'top', 'Want a person? Just ask in the chat. If the AI can\'t help, it hands you to a human fast'))
+  s.after(4.2, noTag)
+  s.after(0.1, tag('sc-help-reply', 'top', 'You can also email info@adrender.app any time'))
+  s.after(3.0, noTag)
 
   // 4 · Suggest a feature
   s.after(0, { caption: 4 })
