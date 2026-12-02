@@ -1913,6 +1913,79 @@ html.dark .site-image-card:hover .site-image-card-media {
   text-decoration: none;
 }
 
+/* Phone menu dropdowns (Dec 2 2026): Product, Solutions, Compare, Company fold open one at a time. */
+.site-sheet-toggle {
+  width: 100%;
+  justify-content: space-between;
+  padding: 0;
+  border-top: none;
+  border-right: none;
+  border-left: none;
+  background: transparent;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.site-sheet-caret {
+  flex: none;
+  color: var(--text-muted);
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.site-sheet-group[data-open] .site-sheet-caret {
+  transform: rotate(180deg);
+}
+
+.site-sheet-drop {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 240ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.site-sheet-group[data-open] .site-sheet-drop {
+  grid-template-rows: 1fr;
+}
+
+.site-sheet-drop-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.site-sheet-group[data-open] .site-sheet-drop-inner {
+  padding: 4px 0 8px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.site-sheet-sublink {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  padding-left: 12px;
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-sheet-sublink:hover,
+.site-sheet-sublink.active {
+  color: var(--text-primary);
+}
+
+.site-sheet-signin {
+  margin-top: 16px;
+  border-bottom: none;
+  color: var(--text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-sheet-caret,
+  .site-sheet-drop {
+    transition: none;
+  }
+}
+
 .site-sheet-foot {
   display: grid;
   gap: 10px;

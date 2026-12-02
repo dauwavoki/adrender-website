@@ -1,13 +1,60 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { X } from '@phosphor-icons/react'
+import { CaretDown, X } from '@phosphor-icons/react'
 import { NavLink } from 'react-router-dom'
 import { blogIndexPath } from '../../data/blog'
 import { comparisonPath, comparisons } from '../../data/comparisons'
 import { solutionPath, solutions } from '../../data/solutions'
-import { MoreNav } from '../MoreNav'
-import { PRODUCT_BRAND, PRODUCT_MAKE } from './navData'
+import { COMPANY_LINKS, PRODUCT_BRAND, PRODUCT_MAKE } from './navData'
 import { ThemePill } from './ThemeToggle'
+
+type SheetLink = { to: string; label: string }
+type SheetGroup = { id: string; label: string; links: SheetLink[] }
+
+/** Always-visible rows at the top of the phone menu (Mark, Dec 2 2026). Everything else sits in a dropdown. */
+const TOP_LINKS: SheetLink[] = [
+  { to: '/#pricing', label: 'Pricing' },
+  { to: '/#features', label: 'Features' },
+  { to: blogIndexPath(), label: 'Blog' },
+  { to: '/faq', label: 'FAQ' },
+  { to: '/tutorials', label: 'Tutorials' },
+]
+
+const TOP_PATHS = new Set(TOP_LINKS.map((link) => link.to))
+
+const groups: SheetGroup[] = [
+  {
+    id: 'product',
+    label: 'Product',
+    links: [
+      ...PRODUCT_MAKE.concat(PRODUCT_BRAND)
+        .filter((item) => !TOP_PATHS.has(item.to))
+        .map((item) => ({ to: item.to, label: item.title })),
+      { to: '/about', label: 'Feature tour' },
+    ],
+  },
+  {
+    id: 'solutions',
+    label: 'Solutions',
+    links: [
+      { to: '/solutions', label: 'All solutions' },
+      ...solutions.map((item) => ({ to: solutionPath(item.slug), label: item.navLabel })),
+    ],
+  },
+  {
+    id: 'compare',
+    label: 'Compare',
+    links: [
+      { to: blogIndexPath('comparisons'), label: 'All comparisons' },
+      ...comparisons.map((item) => ({ to: comparisonPath(item.slug), label: item.competitor })),
+    ],
+  },
+  {
+    id: 'company',
+    label: 'Company',
+    links: COMPANY_LINKS.filter((link) => !TOP_PATHS.has(link.to)).map((link) => ({ to: link.to, label: link.label })),
+  },
+]
 
 type PhoneSheetProps = {
   onClose: () => void
@@ -18,6 +65,7 @@ type PhoneSheetProps = {
 
 export function PhoneSheet({ onClose, signInHref }: PhoneSheetProps) {
   const closeRef = useRef<HTMLButtonElement>(null)
+  const [open, setOpen] = useState<string | null>(null)
 
   useEffect(() => {
     closeRef.current?.focus()
@@ -48,60 +96,53 @@ export function PhoneSheet({ onClose, signInHref }: PhoneSheetProps) {
           </span>
         </div>
         <div className="site-sheet-body">
-          <p className="site-sheet-label">Product</p>
-          <a className="site-sheet-link" href="/#how-it-works" onClick={onClose}>
-            How it works
-          </a>
-          <a className="site-sheet-link" href="/#features" onClick={onClose}>
-            Features
-          </a>
-          <a className="site-sheet-link" href="/#pricing" onClick={onClose}>
-            Pricing
-          </a>
-          {PRODUCT_MAKE.slice(2).concat(PRODUCT_BRAND).map((item) =>
-            item.to.startsWith('/#') ? (
-              <a key={item.to} className="site-sheet-link" href={item.to} onClick={onClose}>
-                {item.title}
+          {TOP_LINKS.map((link) =>
+            link.to.startsWith('/#') ? (
+              <a key={link.to} className="site-sheet-link" href={link.to} onClick={onClose}>
+                {link.label}
               </a>
             ) : (
-              <NavLink key={item.to} className="site-sheet-link" to={item.to} onClick={onClose}>
-                {item.title}
+              <NavLink key={link.to} className="site-sheet-link" to={link.to} onClick={onClose}>
+                {link.label}
               </NavLink>
             ),
           )}
-          <NavLink className="site-sheet-link" to="/about" onClick={onClose}>
-            Feature tour
-          </NavLink>
-          <NavLink className="site-sheet-link" to="/faq" onClick={onClose}>
-            FAQ
-          </NavLink>
-          <NavLink className="site-sheet-link" to="/tutorials" onClick={onClose}>
-            Tutorials
-          </NavLink>
 
-          <p className="site-sheet-label">Solutions</p>
-          <NavLink className="site-sheet-link" to="/solutions" onClick={onClose}>
-            All solutions
-          </NavLink>
-          {solutions.map((item) => (
-            <NavLink key={item.slug} className="site-sheet-link" to={solutionPath(item.slug)} onClick={onClose}>
-              {item.navLabel}
-            </NavLink>
-          ))}
+          {groups.map((group) => {
+            const isOpen = open === group.id
+            const panelId = `site-sheet-group-${group.id}`
+            return (
+              <div key={group.id} className="site-sheet-group" data-open={isOpen || undefined}>
+                <button
+                  type="button"
+                  className="site-sheet-link site-sheet-toggle"
+                  aria-expanded={isOpen}
+                  aria-controls={panelId}
+                  onClick={() => setOpen(isOpen ? null : group.id)}
+                >
+                  {group.label}
+                  <CaretDown size={16} className="site-sheet-caret" aria-hidden="true" />
+                </button>
+                <div id={panelId} className="site-sheet-drop" inert={!isOpen || undefined}>
+                  <div className="site-sheet-drop-inner">
+                    {group.links.map((link) =>
+                      link.to.startsWith('/#') ? (
+                        <a key={link.to} className="site-sheet-sublink" href={link.to} onClick={onClose}>
+                          {link.label}
+                        </a>
+                      ) : (
+                        <NavLink key={link.to} className="site-sheet-sublink" to={link.to} onClick={onClose}>
+                          {link.label}
+                        </NavLink>
+                      ),
+                    )}
+                  </div>
+                </div>
+              </div>
+            )
+          })}
 
-          <p className="site-sheet-label">Compare</p>
-          <NavLink className="site-sheet-link" to={blogIndexPath('comparisons')} onClick={onClose}>
-            All comparisons
-          </NavLink>
-          {comparisons.map((item) => (
-            <NavLink key={item.slug} className="site-sheet-link" to={comparisonPath(item.slug)} onClick={onClose}>
-              {item.competitor}
-            </NavLink>
-          ))}
-
-          <p className="site-sheet-label">Company</p>
-          <MoreNav onNavigate={onClose} />
-          <a className="site-sheet-link" href={signInHref} onClick={onClose}>
+          <a className="site-sheet-link site-sheet-signin" href={signInHref} onClick={onClose}>
             Sign in
           </a>
         </div>
