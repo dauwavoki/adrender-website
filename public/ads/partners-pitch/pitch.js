@@ -5,20 +5,20 @@
   const BLUE = '#1f5fd6', VIOLET = '#7340d4', ORANGE = '#e8650f', INK = '#1b1a18', CREAM = '#fbfaf7', LIME = '#c8f04a', MUTED = '#6b665e';
   const SIG = bezier(0.2, 0, 0, 1), POP = bezier(0.34, 1.35, 0.64, 1);
   // voice line starts (seconds) — set from the voice take
-  const T = window.PP_TIMES || { s0: 0, ten: 2.6, s1: 6.4, rates: 8.6, s2: 12.4, s3: 17.0, team: 18.6, hundreds: 20.6, track: 23.2, s4: 26.2, deal: 27.6, aff: 29.4, s5: 31.2, end: 35.2 };
+  const T = window.PP_TIMES || { s0: 0, ten: 2.89, s1: 7.72, rates: 10.61, s2: 15.02, s3: 20.72, team: 22.55, hundreds: 24.95, track: 27.83, s4: 30.76, deal: 32.15, aff: 33.67, s5: 35.42, end: 38.5 };
   const TOTAL = T.end + 2.2;
   const SC = [T.s0, T.s1, T.s2, T.s3, T.s4, T.s5, TOTAL];
   const CAPTIONS = window.PP_CAPTIONS || [
-    [0.0, 2.4, 'Your clients need new ads every week.'],
-    [2.6, 6.1, 'Ten clients can mean 100 new ads, or more, every single week.'],
-    [6.4, 8.4, 'Designing each one by hand doesn’t scale.'],
-    [8.6, 12.1, 'At agency rates, that’s $100 or more, per ad.'],
-    [12.4, 16.7, 'AdRender starts from real ads that already work, and rebuilds them for each client’s brand.'],
-    [17.0, 20.4, 'One brand per client. Your whole team in one workspace.'],
-    [20.6, 23.0, 'Hundreds of image and video ads at a time.'],
-    [23.2, 26.0, 'And you can track the brands your clients compete with.'],
-    [26.2, 31.0, 'Use it in-house. Build a partner deal with us. Or earn as an affiliate.'],
-    [31.2, 35.0, 'Let’s talk at adrender.app/partners'],
+    [0.0, 2.44, 'Your clients need new ads every week.'],
+    [2.89, 7.11, 'Ten clients can mean 100 new ads, or more, every single week.'],
+    [7.72, 10.11, 'Designing each one by hand doesn’t scale.'],
+    [10.61, 14.43, 'At agency rates, that’s $100 or more, per ad.'],
+    [15.02, 20.31, 'AdRender starts from real ads that already work, and rebuilds them for each client’s brand.'],
+    [20.72, 24.59, 'One brand per client. Your whole team in one workspace.'],
+    [24.95, 27.42, 'Hundreds of image and video ads at a time.'],
+    [27.83, 30.19, 'And you can track the brands your clients compete with.'],
+    [30.76, 34.91, 'Use it in-house. Build a partner deal with us. Or earn as an affiliate.'],
+    [35.42, 38.6, 'Let’s talk at adrender.app/partners'],
   ];
   const scene = t => { let i = 0; while (i < SC.length - 2 && t >= SC[i + 1]) i++; return i; };
   const rr = (x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
@@ -119,7 +119,7 @@
     });
     // right side (desktop): ads grid filling when "hundreds"
     if (!PHONE) {
-      const cols = 6, rows = 5, w = 130, h = w * 1.24, gp = 12, gx = W - 140 - cols * (w + gp), gy = 250;
+      const cols = 6, rows = 4, w = 130, h = w * 1.24, gp = 12, gx = W - 140 - cols * (w + gp), gy = 280;
       for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
         const a = T.hundreds + 0.1 + (r * cols + c) * 0.035, k = POP(prog(t, a, a + 0.3)); if (k <= 0) continue;
         const x = gx + c * (w + gp), y = gy + r * (h + gp); g.save(); g.translate(x + w / 2, y + h / 2); g.scale(k, k); g.translate(-x - w / 2, -y - h / 2);

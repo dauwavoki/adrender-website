@@ -204,7 +204,7 @@ const LIST: Tutorial[] = [
     title: 'Ad: AdRender for agencies',
     summary: 'The partners pitch for agencies and marketing teams: every client needs new ads every week, hand-made ads don’t scale, AdRender rebuilds winning ads for each client, and three ways to work with us.',
     tags: ['ad', 'agencies', 'partners', 'social'],
-    motion: { src: '/ads/partners-pitch', seconds: 37.4 },
+    motion: { src: '/ads/partners-pitch', seconds: 40.7 },
     ad: true,
     test: true,
     learn: [
