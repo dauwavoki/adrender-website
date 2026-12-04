@@ -168,6 +168,21 @@ const LIST: Tutorial[] = [
     ],
   },
   {
+    id: 'ad-trailer-refs',
+    category: 'Getting started',
+    title: 'Ad: AdRender trailer, her photo in every ad',
+    summary: 'Second trailer style: her photo and a template go into the real cockpit, Render, then she appears in your brand\'s ads (Clone) and at a luau from one line (Playground).',
+    tags: ['ad', 'trailer', 'reference', 'clone', 'playground', 'promo', 'social'],
+    motion: { src: '/ads/trailer-refs', seconds: 23 },
+    ad: true,
+    test: true,
+    learn: [
+      'Every picture is a real AdRender render: two Clone results with a reference photo, and one Playground result from "She\'s at a luau." with no template.',
+      'The template is another brand\'s ad, so it only shows as pixel dither, also inside the cockpit screenshot.',
+      'Sound effects only, no music: press the speaker button on the player.',
+    ],
+  },
+  {
     id: 'ad-sell',
     category: 'Getting started',
     title: 'Ad: Got something to sell?',
