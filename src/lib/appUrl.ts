@@ -40,6 +40,33 @@ function defaultSrcFromPath(pathname: string): string | null {
   return null
 }
 
+/** Hosts that are our own or part of sign-in / pay flows, never a traffic source. */
+const IGNORED_REFERRER_HOSTS = ['adrender.app', 'stripe.com', 'accounts.google.com', 'shopify.com', 'myshopify.com', 'vercel.app']
+
+/**
+ * Fallback src when the link had none and the page sets none: ad click ids first
+ * (Meta fbclid, Google gclid/gbraid/wbraid, TikTok ttclid, Microsoft msclkid),
+ * then utm_source, then the referring site as `via-<host>`. Null = direct visit.
+ * Same rules as the app's fallbackSignupSource.
+ */
+export function fallbackSrc(search: URLSearchParams, referrer: string): string | null {
+  if (search.get('fbclid')) return 'meta-ad'
+  if (search.get('gclid') || search.get('gbraid') || search.get('wbraid')) return 'google-ad'
+  if (search.get('ttclid')) return 'tiktok-ad'
+  if (search.get('msclkid')) return 'bing-ad'
+  const utm = (search.get('utm_source') ?? '').trim()
+  if (utm && !/\s/.test(utm) && utm.length <= 256) return utm
+  try {
+    if (!referrer) return null
+    const host = new URL(referrer).hostname.toLowerCase().replace(/^www\./, '')
+    if (!host) return null
+    if (IGNORED_REFERRER_HOSTS.some((h) => host === h || host.endsWith(`.${h}`))) return null
+    return `via-${host}`
+  } catch {
+    return null
+  }
+}
+
 /**
  * Start Free / app deep links. Forwards `?ref=` from the current page when present
  * so affiliate codes stay in the URL only — never rendered as visible text.
@@ -63,6 +90,11 @@ export function getAppUrl(path = ''): string {
     if (!next.src) {
       const fromPath = defaultSrcFromPath(window.location.pathname)
       if (fromPath) next.src = fromPath
+    }
+
+    if (!next.src) {
+      const fallback = fallbackSrc(search, typeof document !== 'undefined' ? document.referrer : '')
+      if (fallback) next.src = fallback
     }
 
     writeStoredAttribution(next)
