@@ -184,6 +184,21 @@ const LIST: Tutorial[] = [
     ],
   },
   {
+    id: 'ad-partners-pitch',
+    category: 'Getting started',
+    title: 'Ad: AdRender for agencies',
+    summary: 'The partners pitch for agencies and marketing teams: every client needs new ads every week, hand-made ads don’t scale, AdRender rebuilds winning ads for each client, and three ways to work with us.',
+    tags: ['ad', 'agencies', 'partners', 'social'],
+    motion: { src: '/ads/partners-pitch', seconds: 37.4 },
+    ad: true,
+    test: true,
+    learn: [
+      'Hard colour slabs between scenes. Words slide up solid, cards pop. Nothing fades.',
+      'Voice-over with small captions. Press the speaker button on the player.',
+      'Ends on adrender.app/partners.',
+    ],
+  },
+  {
     id: 'ad-affiliate-pitch',
     category: 'Getting started',
     title: 'Ad: AdRender affiliate program',
