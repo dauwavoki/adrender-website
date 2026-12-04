@@ -82,6 +82,7 @@ export function getAllRoutes() {
     '/about',
     '/faq',
     '/affiliates',
+    '/partners',
     '/contact',
     '/terms',
     '/privacy',

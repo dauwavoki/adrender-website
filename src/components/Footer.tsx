@@ -73,6 +73,7 @@ export function Footer() {
                 <Link to="/blog">Blog</Link>
                 <Link to="/changelog">Changelog</Link>
                 <Link to="/affiliates">Affiliates</Link>
+                <Link to="/partners">Partners</Link>
                 <Link to="/contact">Contact</Link>
               </div>
             </div>

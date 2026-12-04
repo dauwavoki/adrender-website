@@ -184,6 +184,21 @@ const LIST: Tutorial[] = [
     ],
   },
   {
+    id: 'ad-affiliate-pitch',
+    category: 'Getting started',
+    title: 'Ad: AdRender affiliate program',
+    summary: 'The affiliate pitch: why brands need new ads every week, what designers and agencies charge, how AdRender rebuilds winning ads for about 10 cents each, and how split share lets affiliates set their own deal.',
+    tags: ['ad', 'affiliates', 'split share', 'commission', 'social'],
+    motion: { src: '/ads/affiliate-pitch', seconds: 49.5 },
+    ad: true,
+    test: true,
+    learn: [
+      'Hard colour slabs between scenes. Words slide up solid, cards pop. Nothing fades.',
+      'Voice-over with small captions. Press the speaker button on the player; the MP4 has the sound built in.',
+      'The split share slider follows the voice: bigger discount, then more commission.',
+    ],
+  },
+  {
     id: 'bf-pipeline',
     category: 'Black Friday',
     title: 'Ad: Black Friday, pipeline',

@@ -93,5 +93,6 @@ export const COMPANY_LINKS = [
   { to: '/about', label: 'About' },
   { to: '/blog', label: 'Blog' },
   { to: '/affiliates', label: 'Affiliates' },
+  { to: '/partners', label: 'Partners' },
   { to: '/contact', label: 'Contact' },
 ] as const

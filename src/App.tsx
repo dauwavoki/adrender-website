@@ -2,6 +2,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { HashScroll } from './components/HashScroll'
 import { Layout } from './components/Layout'
 import { AffiliatesPage } from './pages/AffiliatesPage'
+import { PartnersPage } from './pages/PartnersPage'
 import { BlogCoverShotPage } from './pages/BlogCoverShotPage'
 import { BlogIndexPage } from './pages/BlogIndexPage'
 import { BlogPostPage } from './pages/BlogPostPage'
@@ -42,6 +43,7 @@ export function AppRoutes() {
           <Route path="about" element={<AboutPage />} />
           <Route path="faq" element={<FaqPage />} />
           <Route path="affiliates" element={<AffiliatesPage />} />
+          <Route path="partners" element={<PartnersPage />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path="blog" element={<BlogIndexPage />} />
           <Route path="changelog" element={<ChangelogPage />} />

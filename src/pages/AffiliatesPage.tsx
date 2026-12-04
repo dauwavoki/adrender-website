@@ -1,4 +1,4 @@
-import { ChartBar, ChatCircle, Gift, Infinity, Link as LinkIcon, VideoCamera } from '@phosphor-icons/react'
+import { ChartBar, ChatCircle, Gift, Infinity as InfinityIcon, Link as LinkIcon, VideoCamera } from '@phosphor-icons/react'
 import { PageMeta } from '../components/PageMeta'
 import { APP_BASE, getSignupUrl } from '../lib/appUrl'
 import { useAppUrl } from '../hooks/useAppUrl'
@@ -10,6 +10,12 @@ import { FaqTwoColumn } from '../components/site/FaqTwoColumn'
 import { ClosingCta } from '../components/site/ClosingCta'
 import { PrimaryLink } from '../components/site/Buttons'
 import { IconTile, toneAt } from '../components/site/IconTile'
+import { SplitTitle } from '../components/site/SplitTitle'
+import { Stage } from '../components/site/Stage'
+import { SplitShareCalculator, EXAMPLE_POOL } from '../components/partners/SplitShareCalculator'
+import { CostChart } from '../components/partners/CostChart'
+import { InterestForm } from '../components/partners/InterestForm'
+import { PitchVideo } from '../components/partners/PitchVideo'
 import type { ComponentType } from 'react'
 import type { IconWeight } from '@phosphor-icons/react'
 
@@ -17,14 +23,14 @@ const SITE_URL = 'https://adrender.app'
 
 const TITLE = 'AdRender Affiliate Program — Earn 50% Commission'
 const DESCRIPTION =
-  'Join the AdRender affiliate program — 50% commission on referred subscribers before Dec 31, 2026. Real-time dashboard, biweekly payouts, no cap.'
+  'Join the AdRender affiliate program — 50% commission on referred subscribers before Dec 31, 2026. Run split share campaigns and set your own offers. Real-time dashboard, biweekly payouts, no cap.'
 
 const PERKS: {
   icon: ComponentType<{ className?: string; weight?: IconWeight; size?: number }>
   title: string
   body: string
 }[] = [
-  { icon: Infinity, title: 'No earnings cap', body: 'No limit on referrals or how much you can earn.' },
+  { icon: InfinityIcon, title: 'No earnings cap', body: 'No limit on referrals or how much you can earn.' },
   { icon: ChartBar, title: 'Real-time dashboard', body: 'Track clicks, signups, and earnings as they happen.' },
   { icon: ChatCircle, title: 'Private Discord', body: 'Access a private community built for AdRender affiliates.' },
   { icon: Gift, title: 'Leaderboard prizes', body: 'Top performers earn prizes on top of standard commission.' },
@@ -37,21 +43,56 @@ const PERKS: {
 ]
 
 const PAYOUTS = [
-  'Commission is calculated on the profit from each payment the referred subscriber makes.',
+  'Commission is calculated on what each referred subscriber pays, after a 5% service fee.',
   'Monthly subscribers: commission paid every billing cycle, for up to 12 months per referral.',
   'Yearly subscribers: commission paid once, on that single yearly payment (it already covers 12 months).',
   'Payouts run every 2 weeks.',
   'First payout begins after the subscriber’s first month is complete.',
 ]
 
+const SPLIT_RULES = [
+  { value: 'Up to 50%', label: 'off for your customer, on their first month of a monthly plan' },
+  { value: '20% or more', label: 'for you, every month for up to 12 months. It never goes below 20%' },
+  { value: 'Your offers', label: 'make as many as you like, each with its own name, dates and limit' },
+]
+
+const OFFERS = [
+  {
+    tone: 'blue' as const,
+    title: 'Lead with the discount',
+    discount: 50,
+    angle: 'For cold audiences who need a reason to try it today.',
+  },
+  {
+    tone: 'violet' as const,
+    title: 'Meet in the middle',
+    discount: 35,
+    angle: 'For a newsletter or community that likes a fair deal.',
+  },
+  {
+    tone: 'orange' as const,
+    title: 'Keep more',
+    discount: 20,
+    angle: 'For warm followers who already trust your picks.',
+  },
+]
+
 const FAQ = [
   {
+    q: 'What is a split share campaign?',
+    a: 'A campaign type in the AdRender affiliate program. For a set period, AdRender gives you a pool, for example 70%. You split it between your customer’s first-month discount (up to 50%) and your own commission (never below 20%). You can create several offers from the same pool and run your own limited-time deals, as long as they end within the campaign period.',
+  },
+  {
     q: 'How is commission calculated?',
-    a: 'Commission is calculated on the profit from each payment the referred subscriber makes — not on the full list price.',
+    a: 'Commission is a share of what each referred subscriber pays, after a 5% service fee — not of the full list price.',
   },
   {
     q: 'How long do I earn on a referral?',
     a: 'For monthly subscribers, commission is paid every billing cycle for up to 12 months per referral. For yearly subscribers, commission is paid once on that single yearly payment, since it already covers 12 months.',
+  },
+  {
+    q: 'How long does the customer’s discount last?',
+    a: 'The discount from your code applies to the customer’s first month on a monthly plan. Yearly plans are not discounted, but your link still earns commission on the yearly payment.',
   },
   {
     q: 'When do payouts start?',
@@ -59,7 +100,7 @@ const FAQ = [
   },
   {
     q: 'What happens after December 31, 2026?',
-    a: 'New campaigns will vary after that date, but no standard campaign will ever pay less than 20% commission. You can also negotiate a custom rate through our Split-Share program.',
+    a: 'New campaigns will vary after that date, but no standard campaign will ever pay less than 20% commission. AdRender sets the pool for each split share campaign period, and the pool can change from one campaign to the next.',
   },
 ]
 
@@ -74,24 +115,31 @@ export function AffiliatesPage() {
         lead="Earn with AdRender"
         aside={
           <p className="site-lead">
-            Refer subscribers and earn a share of the profit — up to 50% when you join before December 31, 2026.
-            You&apos;re not just earning commission — you&apos;re getting the tool. Use AdRender itself to render
-            on-brand UGC-style videos and ads promoting your link, in minutes, with the exact same renderer
+            Refer subscribers and earn a share of what they pay — up to 50% when you join before December 31,
+            2026. You&apos;re not just earning commission — you&apos;re getting the tool. Use AdRender itself to
+            render on-brand UGC-style videos and ads promoting your link, in minutes, with the exact same renderer
             you&apos;re recommending to everyone else.
           </p>
         }
         actions={<PrimaryLink href={signupUrl}>Sign up to become an affiliate</PrimaryLink>}
-        note={<p className="site-meta">Already have an account? Apply under Profile → Affiliates in the app.</p>}
+        note={<p className="site-meta">Already have an account? Apply under Profile → Affiliate in the app.</p>}
+        stage={<PitchVideo />}
       />
 
-      <section className="site-section">
+      <section className="site-section has-rule">
         <div className="site-column">
           <h2 className="site-h2">Clear rates. No fine print surprises.</h2>
           <div style={{ marginTop: 28 }}>
             <StatRow
               items={[
-                { value: '50%', label: 'of profit on every referred subscriber. Sign up before December 31, 2026 to lock in the 50% rate.' },
-                { value: '20%+', label: 'minimum on standard campaigns after that date. Negotiate a custom rate through Split-Share.' },
+                {
+                  value: '50%',
+                  label: 'commission on every referred subscriber. Sign up before December 31, 2026 to lock in the 50% rate.',
+                },
+                {
+                  value: '20%+',
+                  label: 'minimum on standard campaigns after that date. Or run a split share campaign and set your own split.',
+                },
               ]}
             />
           </div>
@@ -106,7 +154,80 @@ export function AffiliatesPage() {
         </div>
       </section>
 
+      <section className="pp-slab is-violet" id="split-share">
+        <div className="site-column">
+          <p className="pp-eyebrow">Only at AdRender</p>
+          <SplitTitle as="h2" className="pp-slab-title" lead="Split share." rest="You set the deal." />
+          <p className="pp-slab-lead">
+            Most affiliate programs hand you one code with one fixed offer. With split share, AdRender gives you a
+            pool for a campaign period. You decide how much goes to your customer as a discount and how much you keep
+            as commission. Then you test it, change it, and run more than one at a time.
+          </p>
+          <div className="pp-rules">
+            {SPLIT_RULES.map((rule) => (
+              <div key={rule.value} className="pp-rule">
+                <p className="pp-rule-value">{rule.value}</p>
+                <p className="pp-rule-label">{rule.label}</p>
+              </div>
+            ))}
+          </div>
+          <div className="pp-paper">
+            <p className="pp-paper-title">Try it with a {EXAMPLE_POOL}% pool</p>
+            <SplitShareCalculator />
+          </div>
+          <p className="pp-slab-note">
+            The current split share pool is {EXAMPLE_POOL}%, for campaigns that end on or before December 31, 2026.
+            AdRender sets the pool for each campaign period, and it can change.
+          </p>
+        </div>
+      </section>
+
+      <section className="pp-slab is-ink">
+        <div className="site-column">
+          <SplitTitle as="h2" className="pp-slab-title" lead="One pool." rest="Three ways to play it." />
+          <p className="pp-slab-lead">
+            Every offer has its own name, start and end dates, and an optional limit on how many people can use it.
+            Run all three at once and see which one your audience answers.
+          </p>
+          <div className="pp-offers">
+            {OFFERS.map((offer) => (
+              <article key={offer.title} className={`pp-offer is-${offer.tone}`}>
+                <p className="pp-offer-title">{offer.title}</p>
+                <div className="pp-offer-split">
+                  <div>
+                    <p className="pp-offer-num">{offer.discount}%</p>
+                    <p className="pp-offer-small">off month one</p>
+                  </div>
+                  <div>
+                    <p className="pp-offer-num">{EXAMPLE_POOL - offer.discount}%</p>
+                    <p className="pp-offer-small">for you, 12 months</p>
+                  </div>
+                </div>
+                <p className="pp-offer-angle">{offer.angle}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="site-section">
+        <div className="site-column pp-two">
+          <div>
+            <SplitTitle as="h2" lead="Easy to recommend." rest="The numbers do the talking." />
+            <p className="site-lead" style={{ marginTop: 16 }}>
+              Brands running Meta and TikTok ads need fresh ads every week. Paying a designer or an agency for each
+              one adds up fast. AdRender starts from 100M+ real ads, adds the customer&apos;s brand, and renders
+              hundreds of image and video ads at once. There&apos;s a free plan with no card needed, so your
+              audience can try it before they pay.
+            </p>
+          </div>
+          <Stage padding="md">
+            <CostChart />
+          </Stage>
+        </div>
+      </section>
+
+      <section className="site-section has-rule">
         <div className="site-column">
           <h2 className="site-h2">Built for serious affiliates</h2>
           <div className="site-card-grid cols-3" style={{ marginTop: 28 }}>
@@ -126,7 +247,7 @@ export function AffiliatesPage() {
         </div>
       </section>
 
-      <section className="site-section">
+      <section className="site-section has-rule">
         <div className="site-column">
           <h2 className="site-h2">Three steps to get started</h2>
           <div style={{ marginTop: 28 }}>
@@ -148,7 +269,7 @@ export function AffiliatesPage() {
                   id: 'affiliate-apply',
                   indexLabel: 'Apply in your profile',
                   title: 'Apply in your profile',
-                  body: 'Go to Profile → Affiliates and submit your application.',
+                  body: 'Go to Profile → Affiliate and submit your application.',
                 },
                 {
                   id: 'affiliate-share',
@@ -157,8 +278,8 @@ export function AffiliatesPage() {
                   body: (
                     <>
                       Approval usually takes less than a day. Once approved, your affiliate dashboard is available
-                      inside <a href={appUrl}>app.adrender.app</a>. Check your spam folder for the approval email, or
-                      just log back in to confirm.
+                      inside <a href={appUrl}>app.adrender.app</a>, where you can also launch split share campaigns.
+                      Check your spam folder for the approval email, or just log back in to confirm.
                     </>
                   ),
                 },
@@ -171,15 +292,34 @@ export function AffiliatesPage() {
         </div>
       </section>
 
-      <section className="site-section">
+      <section className="site-section has-rule">
         <div className="site-column">
           <FaqTwoColumn items={FAQ} title="Common questions" />
         </div>
       </section>
 
+      <section className="site-section has-rule" id="affiliate-questions">
+        <div className="site-column contact-split">
+          <div>
+            <SplitTitle as="h2" lead="Questions first?" rest="Ask us before you apply." />
+            <p className="site-lead" style={{ marginTop: 12 }}>
+              Want to talk through a campaign idea, your audience, or how split share would work for you? Send a
+              note and we&apos;ll reply within 24 hours.
+            </p>
+            <p className="site-body" style={{ marginTop: 20 }}>
+              You can also talk to us through the customer service chat or send us an email at{' '}
+              <a href="mailto:info@adrender.app">info@adrender.app</a>.
+            </p>
+          </div>
+          <Stage>
+            <InterestForm topic="Affiliates" />
+          </Stage>
+        </div>
+      </section>
+
       <ClosingCta
         lead="Ready to start earning?"
-        sentence="Create an account at app.adrender.app, then apply under Profile → Affiliates. Early enrollment for 50% commission closes December 31, 2026."
+        sentence="Create an account at app.adrender.app, then apply under Profile → Affiliate. Early enrollment for 50% commission closes December 31, 2026."
         href={signupUrl}
         label="Sign up at app.adrender.app"
         note="Prefer the marketing site first? Visit adrender.app."
