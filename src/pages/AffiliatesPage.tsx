@@ -15,6 +15,7 @@ import { Stage } from '../components/site/Stage'
 import { SplitShareCalculator, EXAMPLE_POOL } from '../components/partners/SplitShareCalculator'
 import { CostChart } from '../components/partners/CostChart'
 import { InterestForm } from '../components/partners/InterestForm'
+import { PitchVideo } from '../components/partners/PitchVideo'
 import type { ComponentType } from 'react'
 import type { IconWeight } from '@phosphor-icons/react'
 
@@ -122,6 +123,7 @@ export function AffiliatesPage() {
         }
         actions={<PrimaryLink href={signupUrl}>Sign up to become an affiliate</PrimaryLink>}
         note={<p className="site-meta">Already have an account? Apply under Profile → Affiliate in the app.</p>}
+        stage={<PitchVideo />}
       />
 
       <section className="site-section has-rule">
