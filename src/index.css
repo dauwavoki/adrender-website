@@ -262,6 +262,37 @@ html.dark {
     }
   }
 
+  .blog-prose .blog-figure {
+    position: relative;
+    left: 50%;
+    width: min(1040px, calc(100vw - 32px));
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+    transform: translateX(-50%);
+  }
+
+  .blog-prose .blog-figure a {
+    display: block;
+    text-decoration: none;
+  }
+
+  .blog-prose .blog-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border-strong);
+    border-radius: 14px;
+  }
+
+  .blog-prose .blog-figure figcaption {
+    max-width: 680px;
+    margin: 12px auto 0;
+    font-size: 15px;
+    line-height: 22px;
+    text-align: center;
+    color: var(--text-secondary);
+  }
+
   .blog-prose strong {
     color: var(--text-primary);
     font-weight: 600;

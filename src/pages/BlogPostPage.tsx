@@ -26,6 +26,21 @@ function linkLabel(children: ReactNode): string {
 }
 
 const markdownComponents: Components = {
+  // A paragraph that only holds an image becomes a wide figure (no <p> around it).
+  p: ({ node, children }) => {
+    const kids = node?.children ?? []
+    const onlyImage = kids.length === 1 && kids[0].type === 'element' && kids[0].tagName === 'img'
+    return onlyImage ? <>{children}</> : <p>{children}</p>
+  },
+  // ![alt](src "caption"): the title becomes a caption under a full-size link.
+  img: ({ src, alt, title }) => (
+    <figure className="blog-figure">
+      <a href={src} target="_blank" rel="noopener noreferrer">
+        <img src={src} alt={alt ?? ''} loading="lazy" decoding="async" />
+      </a>
+      {title ? <figcaption>{title}</figcaption> : null}
+    </figure>
+  ),
   table: ({ children }) => (
     <div className="blog-table-wrap">
       <table>{children}</table>
