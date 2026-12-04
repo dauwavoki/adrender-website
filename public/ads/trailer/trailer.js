@@ -2,14 +2,14 @@
 // Six scenes with hard colour slabs between them. Nothing fades: things slide, pop, scale or switch pixel by pixel.
 // 1 blue: find an ad that already works (other brands' ads stay pixel dither) -> 2 purple: add your brand ->
 // 3 orange: press Render, the template switches into YourBrand -> 4 lime: hundreds of ads -> 5 dark: image and video ->
-// 6 cream: logo, Start free, adrender.app.
+// 6 cream: logo, Start free, adrender.app. Scene 5 plays real YourBrand video clips (clean parts only, no baked-in claims).
 const A = AD, { PHONE, W, H, clamp01, lerp, prog, bezier, ctx, begin, IMG, drawCover, words, measure, dissolve } = A;
-const TOTAL = 20.2;
+const TOTAL = 22.2;
 const SIG = bezier(0.2, 0, 0, 1), POP = bezier(0.34, 1.45, 0.64, 1), INOUT = bezier(0.65, 0, 0.35, 1), EXIT = bezier(0.3, 0, 1, 1);
 const g = ctx;
 
 // scene starts and colours
-const S = [0, 3.2, 6.4, 10.0, 13.6, 16.6, TOTAL];
+const S = [0, 3.2, 6.4, 10.0, 13.6, 18.6, TOTAL];
 const BG = ['#2F5BFF', '#7C3AED', '#FF6A1A', '#C6F03A', '#0E0E14', '#FFF6EA'];
 const SHADE = ['#1C3BC4', '#5420B8', '#C9470A', '#8DB31A', '#000000', '#EADBC6'];
 const INK = '#0E0E14', WHITE = '#FFFFFF', GRAD = ['#4F8DF7', '#9B6BF2', '#FF8A3D'];
@@ -20,6 +20,15 @@ const ads = Array.from({ length: 13 }, (_, i) => `/showcase/ad-${String(i + 1).p
 const vads = ['/showcase/vad-01.webp', '/showcase/vad-03.webp', '/showcase/vad-04.webp', '/showcase/vad-02.webp', '/showcase/vad-05.webp'];
 const assets = { tpl: '/showcase/shoe-template.webp', out: '/showcase/shoe-output.webp', yb: '/showcase/yourbrand-logo.webp', product: '/showcase/shoe-product.webp', logo: '/brand/logo/adrender-logo-1024.png' };
 tpls.forEach((s, i) => assets['t' + i] = s); ads.forEach((s, i) => assets['a' + i] = s); vads.forEach((s, i) => assets['v' + i] = s);
+
+// real video clips for scene 5: [file, start second]. Only clips and parts without baked-in text.
+const CLIPS = [['/how-it-works/video-04.mp4', 0], ['/how-it-works/video-02.mp4', 2.0], ['/how-it-works/video-05.mp4', 0], ['/how-it-works/video-02.mp4', 0], ['/how-it-works/video-04.mp4', 1.0]];
+const VID = CLIPS.map(([src, at]) => {
+  const v = document.createElement('video'); v.src = src; v.muted = true; v.playsInline = true; v.preload = 'auto'; v.width = 540; v.height = 960;
+  v.addEventListener('loadeddata', () => { if (v.currentTime < at) v.currentTime = at; }, { once: true });
+  return v;
+});
+const VSTILL = [2, 0, 4, 3, 2];   // still shown until a clip has a frame (indexes into vads, never needed once loaded)
 
 // ---------- helpers ----------
 const rr = (x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
@@ -299,21 +308,23 @@ function s5(t) {
   small('Image', tgx + tgW / 4 + 3, tgy + tgH / 2 + 11, PHONE ? 32 : 30, sk < 0.5 ? INK : '#B5B5C2', 600);
   small('Video', tgx + tgW * 3 / 4 - 3, tgy + tgH / 2 + 11, PHONE ? 32 : 30, sk >= 0.5 ? INK : '#B5B5C2', 600);
   g.restore();
-  // video cards with a play bar
+  // video cards: the real clips play once each card has risen into place
   const n = PHONE ? 3 : 5, cw = PHONE ? 300 : 270, ch = cw * 16 / 9, gap = PHONE ? 30 : 36;
   const x0 = CX - (n * cw + (n - 1) * gap) / 2, y0 = PHONE ? 770 : 410;
   for (let i = 0; i < n; i++) {
-    const k = SIG(prog(lt, 1.0 + i * 0.1, 1.5 + i * 0.1));
+    const k = SIG(prog(lt, 0.6 + i * 0.1, 1.1 + i * 0.1));
     const x = x0 + i * (cw + gap), y = y0 + (1 - k) * (H - y0 + 60) + (i % 2 ? 40 : 0) * (PHONE ? 1 : 0.6);
+    const v = VID[i], [, at] = CLIPS[i], start = 1.1 + i * 0.1, dur = (v.duration || 5) - 0.08;
+    const vt = Math.min(dur, at + Math.max(0, lt - start));
+    if (A.RENDER) { if (Math.abs(v.currentTime - vt) > 0.02) v.currentTime = vt; }
+    else if (lt >= start) { if (v.paused) { v.currentTime = vt; v.play().catch(() => {}); } else if (Math.abs(v.currentTime - vt) > 0.3) v.currentTime = vt; }
     if (y > H) continue;
-    // slow push-in inside the card
-    const z = 1 + 0.08 * prog(lt, 1.0, 3.0), im = IMG['v' + i];
     rr(x + 14, y + 14, cw, ch, 24); g.fillStyle = GRAD[i % 3]; g.fill();
-    g.save(); rr(x, y, cw, ch, 24); g.clip(); drawCover(g, im, x - cw * (z - 1) / 2, y - ch * (z - 1) / 2, cw * z, ch * z, 0); g.restore();
-    // play bar
-    const pk = clamp01(prog(lt, 1.4 + i * 0.1, 3.4 + i * 0.1));
+    drawCover(g, v.readyState >= 2 ? v : IMG['v' + VSTILL[i]], x, y, cw, ch, 24);
+    // play bar and a small play/pause mark
+    const pk = clamp01((vt - at) / Math.max(0.1, 5.0 - (start - 1.1)));
     g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(x + 22, y + ch - 30, cw - 44, 6); g.fillStyle = WHITE; g.fillRect(x + 22, y + ch - 30, (cw - 44) * pk, 6);
-    rr(x + 18, y + 18, 92, 42, 21); g.fillStyle = 'rgba(14,14,20,0.8)'; g.fill(); small(`${[6, 8, 5, 10, 6][i]}s`, x + 64, y + 48, 24, WHITE, 600);
+    rr(x + 18, y + 18, 92, 42, 21); g.fillStyle = 'rgba(14,14,20,0.8)'; g.fill(); small(`${[5, 6, 5, 6, 5][i]}s`, x + 64, y + 48, 24, WHITE, 600);
   }
   // phone only: a second line under the cards
   if (PHONE) line([['On web, phone and Shopify.']], CX, 1480, 50, { t: lt, in: 1.6, color: '#B5B5C2' });
@@ -354,6 +365,7 @@ function render(t) {
   begin();
   let i = 0; while (i < SCENES.length - 1 && t >= S[i + 1]) i++;
   g.fillStyle = BG[i]; g.fillRect(0, 0, W, H);
+  if (i !== 4) VID.forEach((v, j) => { if (!v.paused) v.pause(); if (v.readyState >= 1 && Math.abs(v.currentTime - CLIPS[j][1]) > 0.05) v.currentTime = CLIPS[j][1]; });
   SCENES[i](t);
   // colour slab for the next scene slides in (hard edge) just before the cut
   if (i < SCENES.length - 1) {
