@@ -152,6 +152,21 @@ const LIST: Tutorial[] = [
     ],
   },
   {
+    id: 'ad-trailer',
+    category: 'Getting started',
+    title: 'Ad: AdRender trailer',
+    summary: 'A short, colourful trailer of the app: find an ad that already works, add your brand, press Render, hundreds of ads, image and video, then Start free.',
+    tags: ['ad', 'trailer', 'promo', 'app', 'colour', 'social'],
+    motion: { src: '/ads/trailer', seconds: 20.2 },
+    ad: true,
+    test: true,
+    learn: [
+      'Six scenes, each on its own bright colour. A solid colour slab slides in before every cut. Nothing fades.',
+      'Other brands\' ads in the first scene are pixel dither; the template turns into the YourBrand ad cell by cell after Render.',
+      'Sound effects only, no music: press the speaker button on the player. The MP4s have the sound built in.',
+    ],
+  },
+  {
     id: 'ad-sell',
     category: 'Getting started',
     title: 'Ad: Got something to sell?',
