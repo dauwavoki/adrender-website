@@ -1,7 +1,13 @@
-/** Customer reviews shown on the homepage. All are 5-star ratings supplied by Mark (Dec 5, 2026). */
+/**
+ * Customer reviews shown on the homepage. All are 5-star ratings supplied by Mark (Dec 5, 2026).
+ * Each company's logo is `public/reviews/<logo>.svg`, built from the logo on the company's own site.
+ */
 export type Review = {
   company: string
+  /** Company website, linked from the card. */
   domain: string
+  /** File name (no extension) in public/reviews/. */
+  logo: string
   name: string
   title: string
   rating: 1 | 2 | 3 | 4 | 5
@@ -12,6 +18,7 @@ export const REVIEWS: readonly Review[] = [
   {
     company: 'MailKite',
     domain: 'mailkite.dev',
+    logo: 'mailkite',
     name: 'Ryan Caldwell',
     title: 'CMO',
     rating: 5,
@@ -21,6 +28,7 @@ export const REVIEWS: readonly Review[] = [
   {
     company: 'AnyOAuth',
     domain: 'anyoauth.com',
+    logo: 'anyoauth',
     name: 'Priya Raman',
     title: 'Growth Lead',
     rating: 5,
@@ -30,6 +38,7 @@ export const REVIEWS: readonly Review[] = [
   {
     company: 'Chatic',
     domain: 'chatic.ai',
+    logo: 'chatic',
     name: 'Megan Foster',
     title: 'Director of Marketing',
     rating: 5,
@@ -39,6 +48,7 @@ export const REVIEWS: readonly Review[] = [
   {
     company: 'Pensec',
     domain: 'pensec.app',
+    logo: 'pensec',
     name: 'Daniel Ortiz',
     title: 'Senior Director of Marketing',
     rating: 5,
@@ -48,6 +58,7 @@ export const REVIEWS: readonly Review[] = [
   {
     company: 'InstaX',
     domain: 'instax.ai',
+    logo: 'instax',
     name: 'Sofia Marquez',
     title: 'Influencer Marketing Manager',
     rating: 5,
@@ -57,10 +68,21 @@ export const REVIEWS: readonly Review[] = [
   {
     company: 'SendHog',
     domain: 'sendhog.com',
+    logo: 'sendhog',
     name: 'Tom Hendricks',
     title: 'Head of Marketing',
     rating: 5,
     quote:
       "We're a team of engineers selling to engineers, and nobody here wanted to design ads. AdRender made it simple enough that we just do it now. The biggest change is consistency: ads go out every week, not whenever someone has spare time.",
+  },
+  {
+    company: 'Shipherd',
+    domain: 'shipherd.app',
+    logo: 'shipherd',
+    name: 'Ratu Manasa',
+    title: 'Marketing',
+    rating: 5,
+    quote:
+      'Running social and email acquisition for a multi-project developer workspace means we need fresh creative constantly. AdRender lets us spin up polished, on-brand ads in a fraction of the time it used to take, making it easy to test different hooks across channels without bottlenecking design.',
   },
 ]

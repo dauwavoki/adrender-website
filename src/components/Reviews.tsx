@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { CaretLeft, CaretRight, Star } from '@phosphor-icons/react'
+import { ArrowUpRight, CaretLeft, CaretRight, Star } from '@phosphor-icons/react'
 import { SplitTitle } from './site/SplitTitle'
 import { REVIEWS, type Review } from '../data/reviews'
 
@@ -8,16 +8,8 @@ const SPEED = 32
 /** How long the row waits after a visitor touches, scrolls or clicks before it moves again. */
 const RESUME_MS = 3000
 
-function initials(name: string) {
-  return name
-    .split(/\s+/)
-    .map((part) => part[0] ?? '')
-    .join('')
-    .slice(0, 2)
-    .toUpperCase()
-}
-
 function ReviewCard({ review, hidden = false }: { review: Review; hidden?: boolean }) {
+  const href = `https://${review.domain}`
   return (
     <figure className="rv-card" aria-hidden={hidden || undefined} inert={hidden || undefined}>
       <div className="rv-stars" role="img" aria-label={`${review.rating} out of 5 stars`}>
@@ -27,13 +19,18 @@ function ReviewCard({ review, hidden = false }: { review: Review; hidden?: boole
       </div>
       <blockquote className="rv-quote">“{review.quote}”</blockquote>
       <figcaption className="rv-by">
-        <span className="rv-avatar" aria-hidden="true">
-          {initials(review.name)}
-        </span>
+        <a className="rv-logo" href={href} target="_blank" rel="noopener" tabIndex={-1} aria-hidden="true">
+          <img src={`/reviews/${review.logo}.svg`} alt="" width={44} height={44} loading="lazy" decoding="async" />
+        </a>
         <span className="rv-who">
           <span className="rv-name">{review.name}</span>
           <span className="rv-role">
-            {review.title}, {review.company}
+            {review.title},{' '}
+            <a className="rv-site" href={href} target="_blank" rel="noopener">
+              {review.company}
+              <ArrowUpRight size={13} aria-hidden="true" />
+              <span className="sr-only"> ({review.domain}, opens in a new tab)</span>
+            </a>
           </span>
         </span>
       </figcaption>
