@@ -206,7 +206,6 @@ const LIST: Tutorial[] = [
     tags: ['ad', 'agencies', 'partners', 'social'],
     motion: { src: '/ads/partners-pitch', seconds: 40.7 },
     ad: true,
-    test: true,
     learn: [
       'Hard colour slabs between scenes. Words slide up solid, cards pop. Nothing fades.',
       'Voice-over with small captions. Press the speaker button on the player.',
@@ -221,7 +220,6 @@ const LIST: Tutorial[] = [
     tags: ['ad', 'affiliates', 'split share', 'commission', 'social'],
     motion: { src: '/ads/affiliate-pitch', seconds: 49.5 },
     ad: true,
-    test: true,
     learn: [
       'Hard colour slabs between scenes. Words slide up solid, cards pop. Nothing fades.',
       'Voice-over with small captions. Press the speaker button on the player; the MP4 has the sound built in.',

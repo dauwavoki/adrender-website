@@ -20,6 +20,7 @@ import { Stage } from '../components/site/Stage'
 import { ClosingCta } from '../components/site/ClosingCta'
 import { CostChart } from '../components/partners/CostChart'
 import { InterestForm } from '../components/partners/InterestForm'
+import { MotionVideo } from '../components/partners/MotionVideo'
 import { getSignupUrl } from '../lib/appUrl'
 
 const TITLE = 'AdRender for Agencies — Partner With Us'
@@ -111,6 +112,7 @@ export function PartnersPage() {
           </div>
         }
         note={<p className="site-meta">Free plan, no card needed. No watermarks on any plan.</p>}
+        stage={<MotionVideo src="/ads/partners-pitch" title="AdRender for agencies video" />}
       />
 
       <section className="pp-slab is-blue">

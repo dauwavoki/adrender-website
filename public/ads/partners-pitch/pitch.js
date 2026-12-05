@@ -54,7 +54,7 @@
       const n = Math.min(PHONE ? 12 : 14, Math.floor(prog(t, a + 0.3, T.s1 - 0.3) * (PHONE ? 12 : 14) * (0.7 + (r % 3) * 0.15)));
       for (let i = 0; i < n; i++) { const x = gx + nameW + i * (cw + 6); drawCover(g, IMG[ADS[(r * 5 + i) % ADS.length]], x, y + 8, cw, ch, 6); count++; }
     }
-    if (t > T.ten) { const cnt = Math.round(count * (100 / ((PHONE ? 12 : 14) * 10 * 0.85))); const bx = L.x, by = PHONE ? 1640 : 900;
+    if (t > T.ten) { const cnt = Math.round(count * (100 / ((PHONE ? 12 : 14) * 10 * 0.85))); const bx = L.x, by = PHONE ? 1540 : 900;
       text(`${Math.min(cnt, 120)}${cnt >= 100 ? '+' : ''}`, bx, by, { s: PHONE ? 180 : 170, f: 'Newsreader', w: 400, c: '#fff', tr: -0.03 });
       mono('new ads this week', bx, by + (PHONE ? 60 : 56), PHONE ? 32 : 28, '#dbe6ff'); }
   }

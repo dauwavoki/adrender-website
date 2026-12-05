@@ -4360,3 +4360,4 @@ html.dark .pp-chart-row.is-us .pp-chart-value { color: #9b6bf2; }
   .pp-video-wide { display: none !important; }
   .pp-video-tall { display: block !important; }
 }
+.pp-video iframe.pp-motion { display: block; width: 100%; border: 0; border-radius: 20px; background: #1b1a18; }
