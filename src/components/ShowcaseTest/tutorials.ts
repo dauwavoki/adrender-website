@@ -52,7 +52,8 @@ export type Tutorial = {
    * Coded motion ad drawn on its own canvas page in /public/ads (not the app engine).
    * The page takes ?view=desktop|phone and plays in a frame; it also renders to MP4 frame by frame.
    */
-  motion?: { src: string; seconds: number }
+  /** phoneOnly: the ad exists only in the tall phone size, so the player always shows it tall. */
+  motion?: { src: string; seconds: number; phoneOnly?: boolean }
 }
 
 const LIST: Tutorial[] = [
@@ -180,6 +181,21 @@ const LIST: Tutorial[] = [
       'Every picture is a real AdRender render: two Clone results with a reference photo, and one Playground result from "She\'s at a luau." with no template.',
       'The template shows clearly with a Template tag over its logo; each result is uncovered over the template so the link is easy to see.',
       'Sound effects only, no music: press the speaker button on the player.',
+    ],
+  },
+  {
+    id: 'ad-ugc-reaction',
+    category: 'Getting started',
+    title: 'Ad: UGC reaction (phone)',
+    summary: 'UGC style, phone only: a creator reacts to AdRender and shows the best parts. A drawn anime girl stands in for the creator until the real footage is added.',
+    tags: ['ad', 'ugc', 'reaction', 'creator', 'phone', 'social', 'voice'],
+    motion: { src: '/ads/ugc-reaction', seconds: 38.5, phoneOnly: true },
+    ad: true,
+    test: true,
+    learn: [
+      'Voice: ElevenLabs "Elodie – Bubbly & Upbeat Social Media". Captions pop a few words at a time.',
+      'The anime girl is a stand-in for the real creator footage.',
+      'Press the speaker button on the player for sound.',
     ],
   },
   {

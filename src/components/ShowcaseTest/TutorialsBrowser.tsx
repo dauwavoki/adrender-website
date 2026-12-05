@@ -65,11 +65,12 @@ const seconds = (value: number) => {
 function MotionPlayer({ tutorial, view, contain }: { tutorial: Tutorial; view: View; contain: boolean }) {
   const motion = tutorial.motion;
   if (!motion) return null;
-  const tall = view === "phone";
+  const shown = motion.phoneOnly ? "phone" : view;
+  const tall = shown === "phone";
   return (
     <iframe
       title={`${tutorial.title}. ${tutorial.summary}`}
-      src={`${motion.src}?view=${view}&controls=1`}
+      src={`${motion.src}?view=${shown}&controls=1`}
       className={cx("sc-motion-frame", tall && "is-tall", contain && "is-contain")}
       allow="fullscreen"
       loading="lazy"
