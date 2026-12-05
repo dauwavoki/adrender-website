@@ -288,30 +288,40 @@ function s3phone(lt) {
   ring(r.rx, r.ry, prog(lt, 3.95, 4.5), 30, 200, '#FFE14D');
 }
 
-// ---------- scene 4: Clone results next to the template and her photo ----------
+// ---------- scene 4: her photo + template = the new ads ----------
+function sign(ch, x, y, k) {   // round yellow + or = that pops in
+  if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.beginPath(); g.arc(0, 0, 46, 0, Math.PI * 2); g.fillStyle = '#FFE14D'; g.fill();
+  g.fillStyle = INK; if (ch === '+') { g.fillRect(-20, -5, 40, 10); g.fillRect(-5, -20, 10, 40); } else { g.fillRect(-20, -13, 40, 9); g.fillRect(-20, 4, 40, 9); } g.restore();
+}
 function s4(t) {
   const lt = t - S[3];
   if (PHONE) { line([['Same girl.']], CX, HY[0], HEAD, { t: lt, in: 0.1, color: WHITE }); line([['Your brand.', 1]], CX, HY[1], HEAD, { t: lt, in: 0.25, color: WHITE, accent: '#FFE14D' }); }
   else line([['Same girl.'], ['Your brand.', 1]], CX, HY[0], HEAD, { t: lt, in: 0.1, color: WHITE, accent: '#FFE14D' });
-  // inputs on the left, results on the right
-  const cw = PHONE ? 440 : 370, ch = cw * 1.25, gap = PHONE ? 60 : 34;
-  let slots;
-  if (PHONE) slots = { tpl: [70, 560], ref: [70, 1180], r1: [W - 70 - cw, 560], r2: [W - 70 - cw, 1180] };
-  else { const x0 = CX - (4 * cw + 3 * gap + 60) / 2, y0 = 360; slots = { tpl: [x0, y0], ref: [x0 + cw + gap, y0], r1: [x0 + 2 * (cw + gap) + 60, y0], r2: [x0 + 3 * (cw + gap) + 60, y0] }; }
-  const k1 = SIG(prog(lt, 0, 0.4)), k2 = SIG(prog(lt, 0.1, 0.5));
-  templateCard(slots.tpl[0] - (1 - k1) * 900, slots.tpl[1], cw, ch);
-  pic(IMG.g2, slots.ref[0] - (1 - k2) * 900, slots.ref[1], cw, ch, 26, INK, 16);
-  tag('Her photo', slots.ref[0] + cw / 2, slots.ref[1] + ch - 44, POP(prog(lt, 0.5, 0.8)));
-  // arrow between inputs and results
-  if (PHONE) { arrow(CX, slots.tpl[1] + ch / 2, POP(prog(lt, 0.5, 0.8))); arrow(CX, slots.ref[1] + ch / 2, POP(prog(lt, 0.6, 0.9))); }
-  else arrow(slots.ref[0] + cw + (gap + 60) / 2, slots.ref[1] + ch / 2, POP(prog(lt, 0.5, 0.8)));
-  // each result starts as the template and is uncovered by a hard edge
-  [[slots.r1, IMG.o7, 0.8], [slots.r2, IMG.o5, 2.0]].forEach(([[x, y], im, at], i) => {
-    const kin = SIG(prog(lt, at - 0.3, at)); if (kin <= 0) return;
-    const yy = y + (1 - kin) * (PHONE ? 1400 : 900);
+  // her photo + template (top) = two new ads (bottom). Desktop: one row, photo + template = ad, ad.
+  const cw = PHONE ? 430 : 340, ch = cw * 1.25, sg = PHONE ? 90 : 110;
+  let P;
+  if (PHONE) {
+    const xl = CX - sg / 2 - cw, xr = CX + sg / 2;
+    P = { girl: [xl, 540], tpl: [xr, 540], r1: [xl, 1210], r2: [xr, 1210], plus: [CX, 540 + ch / 2], eq: [CX, 540 + ch + (1210 - 540 - ch) / 2] };
+  } else {
+    const gap = 28, total = 4 * cw + 2 * sg + gap, x0 = CX - total / 2, y0 = 380;
+    P = { girl: [x0, y0], tpl: [x0 + cw + sg, y0], r1: [x0 + 2 * cw + 2 * sg, y0], r2: [x0 + 3 * cw + 2 * sg + gap, y0],
+      plus: [x0 + cw + sg / 2, y0 + ch / 2], eq: [x0 + 2 * cw + sg * 1.5, y0 + ch / 2] };
+  }
+  const kg = SIG(prog(lt, 0, 0.4)), kt = SIG(prog(lt, 0.2, 0.6));
+  pic(IMG.g2, P.girl[0] - (1 - kg) * 1200, P.girl[1], cw, ch, 26, INK, 16);
+  tag('Her photo', P.girl[0] + cw / 2 - (1 - kg) * 1200, P.girl[1] + ch - 44, POP(prog(lt, 0.45, 0.75)));
+  templateCard(P.tpl[0] + (1 - kt) * 1200, P.tpl[1], cw, ch);
+  sign('+', P.plus[0], P.plus[1], POP(prog(lt, 0.6, 0.9)));
+  sign('=', P.eq[0], P.eq[1], POP(prog(lt, 0.9, 1.2)));
+  // the two bottom cards arrive as the template, then a hard edge uncovers the new ads
+  [[P.r1, IMG.o7, 1.0], [P.r2, IMG.o5, 1.15]].forEach(([[x, y], im, at], i) => {
+    const kin = SIG(prog(lt, at, at + 0.35)); if (kin <= 0) return;
+    const yy = y + (1 - kin) * (PHONE ? 900 : 800);
     rr(x + 16, yy + 16, cw, ch, 26); g.fillStyle = INK; g.fill();
-    reveal(IMG.tpl, im, SIG(prog(lt, at + 0.15, at + 1.05)), x, yy, cw, ch, 26);
-    tag('Clone', x + cw / 2, yy + ch - 44, POP(prog(lt, at + 1.1, at + 1.4)));
+    const rs = at + 0.5 + i * 0.55;
+    reveal(IMG.tpl, im, SIG(prog(lt, rs, rs + 0.9)), x, yy, cw, ch, 26);
+    tag('Clone', x + cw / 2, yy + ch - 44, POP(prog(lt, rs + 0.95, rs + 1.25)));
   });
 }
 
