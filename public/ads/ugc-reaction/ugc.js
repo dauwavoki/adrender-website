@@ -461,8 +461,8 @@ function scene(t) {
     g.restore();
     // arrow + sticker pointing at the right card's Use button
     const sk = POP(prog(lt, tapAt - 0.2, tapAt + 0.1)); sticker('TAP USE', 560, 520, sk, YEL, INK, 72, -0.05);
-    if (sk > 0) { g.save(); g.strokeStyle = YEL; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(700, 540); g.quadraticCurveTo(860, 600, 870, 760 * 1 + 0); g.stroke();
-      g.beginPath(); g.moveTo(840, 730); g.lineTo(870, 780); g.lineTo(900, 730); g.stroke(); g.restore(); }
+    if (sk > 0) { g.save(); g.strokeStyle = YEL; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(720, 570); g.quadraticCurveTo(1010, 700, 960, 1110); g.stroke();
+      g.beginPath(); g.moveTo(925, 1080); g.lineTo(960, 1130); g.lineTo(995, 1085); g.stroke(); g.restore(); }
     bubble(t, 1, 180, 1430, 135);
   } else if (li === 4) {   // cockpit sheet: brand + product, then the camera pushes in on Render
     const renderAt = 17.4 - T[4], press = prog(lt, renderAt, renderAt + 0.07) * (1 - prog(lt, renderAt + 0.1, renderAt + 0.25));
