@@ -7,6 +7,7 @@ import { ShopifyBand } from '../components/ShopifyBand'
 import { CostTable } from '../components/CostTable'
 import { ProofRow } from '../components/ProofRow'
 import { Pricing } from '../components/Pricing'
+import { Reviews } from '../components/Reviews'
 import { PageMeta } from '../components/PageMeta'
 import { SectionErrorBoundary } from '../components/SectionErrorBoundary'
 import { HOME_FAQ_ITEMS } from '../data/faq'
@@ -46,6 +47,9 @@ export function HomePage() {
       </SectionErrorBoundary>
       <SectionErrorBoundary>
         <CostTable variant="compact" />
+      </SectionErrorBoundary>
+      <SectionErrorBoundary>
+        <Reviews />
       </SectionErrorBoundary>
       <SectionErrorBoundary>
         <Pricing />
