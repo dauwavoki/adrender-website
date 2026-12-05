@@ -189,7 +189,7 @@ const LIST: Tutorial[] = [
     title: 'Ad: UGC reaction (phone)',
     summary: 'UGC style, phone only: a creator reacts to AdRender and shows the best parts. A drawn anime girl stands in for the creator until the real footage is added.',
     tags: ['ad', 'ugc', 'reaction', 'creator', 'phone', 'social', 'voice'],
-    motion: { src: '/ads/ugc-reaction', seconds: 38.5, phoneOnly: true },
+    motion: { src: '/ads/ugc-reaction', seconds: 40.4, phoneOnly: true },
     ad: true,
     test: true,
     learn: [

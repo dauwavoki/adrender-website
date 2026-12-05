@@ -1,6 +1,6 @@
 // AdRender UGC "reaction" ad (phone only, 1080x1920). A drawn anime girl stands in for the creator (Mark films the real person later):
 // she holds the phone up to her face and reacts, then the video jumps into the app's best moments with her face in a bubble.
-// Voice: ElevenLabs "Elodie – Bubbly & Upbeat Social Media" (one take). Big pop-up captions, punch-in zooms, shakes, hard flashes. No fades.
+// Voice: ElevenLabs "Elodie – Bubbly & Upbeat Social Media" (one take, eleven_v4, flow riwGAyizSEoDvU9T4V4R), mixed with sound effects in /ads/audio/ugc-reaction.mp3. Big pop-up captions, punch-in zooms, shakes, hard flashes. No fades.
 const A = AD, { W, H, clamp01, lerp, prog, bezier, ctx, begin, IMG, drawCover, words, measure, dissolve } = A;
 const PHONE = true;
 const SIG = bezier(0.2, 0, 0, 1), POP = bezier(0.34, 1.6, 0.64, 1), INOUT = bezier(0.65, 0, 0.35, 1);
@@ -8,9 +8,12 @@ const g = ctx;
 const INK = '#0E0E14', WHITE = '#FFFFFF', YEL = '#FFE14D', GRAD = ['#4F8DF7', '#9B6BF2', '#FF8A3D'];
 
 // ---- voice timing: start of each spoken line (seconds) ----
-const T = [0, 4.2, 6.0, 10.5, 12.8, 16.2, 17.4, 21.5, 25.3, 27.6, 31.8];
-const VOICE_END = 36.5, TOTAL = 38.5;
-const WHAT_AT = 2.6;   // "Like… what?" inside line 9
+const T = [0, 5.2, 7.52, 12.72, 15.12, 18.42, 19.08, 24.08, 27.47, 29.96, 33.16];
+const VOICE_END = 38.24, TOTAL = 40.4;
+const WHAT_AT = 2.24;   // "Like… what?" inside line 9 (seconds after T[9])
+const LOGO_AT = 6.48, BOOM_AT = 18.48;   // the words "AdRender" and "BOOM"
+// every spoken word and when it starts (from the ElevenLabs transcript of the take)
+const WORDS = [["Okay,",0.08],["I",0.72],["HAVE",1.04],["to",1.36],["show",1.52],["you",1.68],["the",1.84],["most",2.2],["insane",2.48],["ad",3.28],["tool",3.52],["I've",3.84],["ever",4.24],["used.",4.72],["It's",5.787],["called",6.12],["AdRender.",6.48],["So",7.52],["you",7.84],["scroll",8.0],["through",8.44],["over",8.64],["100",9.04],["million",9.32],["real",10.24],["ads",10.64],["that",10.92],["are",11.04],["already",11.36],["working…",12.0],["find",12.72],["one",12.96],["you",13.12],["love…",13.28],["tap",14.04],["Use.",14.32],["Add",15.12],["your",15.28],["brand,",15.68],["your",16.08],["product…",16.52],["hit",17.16],["Render…",17.36],["and",18.16],["BOOM.",18.48],["That's",19.76],["YOUR",20.08],["ad.",20.48],["Your",21.2],["logo,",21.44],["your",22.08],["product,",22.32],["your",22.96],["colors.",23.2],["Want",24.08],["a",24.2],["real",24.36],["person",24.64],["in",24.88],["it?",25.0],["Just",25.44],["drop",25.64],["in",25.8],["a",25.88],["photo.",26.0],["Done.",26.88],["It",27.646],["even",27.76],["makes",28.16],["VIDEO",28.48],["ads.",29.04],["Hundreds",29.96],["of",30.24],["ads",30.4],["in",30.72],["under",31.0],["10",31.36],["minutes.",31.72],["Like…",32.2],["what?",32.84],["And",34.0],["it's",34.24],["free",34.48],["to",34.72],["start.",34.88],["Go",35.56],["to",35.68],["adrender.app.",35.96],["You're",37.4],["welcome.",37.76]];
 const LINES = [
   'Okay, I have to show you the most insane ad tool I\'ve ever used.',
   'It\'s called AdRender.',
@@ -24,8 +27,8 @@ const LINES = [
   'Hundreds of ads in under 10 minutes. Like… what?',
   'And it\'s free to start. Go to adrender.app. You\'re welcome.',
 ];
-// mouth openness, 30 values per second (filled from the voice file; a stand-in until then)
-let ENV = null;
+// mouth openness, 30 values per second, from the loudness of the voice take
+const ENV = [0.25,0.75,1,0.91,0.62,0.4,0.57,0.88,1,0.88,0.56,0.22,0.05,0,0,0.01,0.08,0.17,0.16,0.06,0.15,0.51,0.82,0.81,0.63,0.48,0.44,0.44,0.38,0.34,0.51,0.83,1,0.99,0.72,0.24,0,0,0.16,0.57,0.89,0.72,0.24,0.06,0.35,0.8,1,1,0.85,0.54,0.4,0.43,0.36,0.17,0.27,0.55,0.47,0.3,0.26,0.23,0.31,0.57,0.79,0.81,0.63,0.3,0.05,0,0,0,0,0.05,0.16,0.25,0.24,0.21,0.22,0.18,0.06,0,0,0,0,0,0.01,0.28,0.74,0.9,0.81,0.78,0.84,0.94,0.85,0.51,0.3,0.29,0.36,0.66,0.93,0.95,0.77,0.52,0.25,0.06,0,0.13,0.51,0.87,0.97,0.98,0.92,0.62,0.32,0.39,0.57,0.57,0.35,0.09,0,0,0,0,0,0.08,0.41,0.83,0.99,1,0.84,0.47,0.26,0.46,0.83,0.89,0.57,0.25,0.08,0.07,0.13,0.15,0.11,0.07,0.03,0.01,0.02,0.03,0.02,0,0,0.06,0.19,0.19,0.06,0,0,0.1,0.32,0.33,0.12,0,0,0,0.02,0.05,0.06,0.06,0.16,0.27,0.17,0.03,0.25,0.72,0.7,0.24,0.01,0,0.01,0.01,0.05,0.22,0.51,0.79,0.95,0.94,0.64,0.24,0.07,0.03,0,0,0.02,0.15,0.4,0.59,0.74,0.85,0.75,0.41,0.11,0.04,0.13,0.27,0.28,0.15,0.05,0.01,0.01,0.02,0.04,0.03,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.22,0.69,0.92,0.83,0.68,0.44,0.15,0.01,0.04,0.18,0.37,0.36,0.14,0.01,0,0,0,0.02,0.19,0.54,0.84,0.9,0.77,0.48,0.15,0,0.06,0.3,0.55,0.6,0.56,0.47,0.42,0.49,0.4,0.15,0.11,0.29,0.41,0.37,0.26,0.15,0.05,0.01,0.04,0.17,0.38,0.54,0.58,0.5,0.33,0.16,0.09,0.07,0.19,0.41,0.4,0.21,0.19,0.44,0.54,0.37,0.3,0.37,0.35,0.3,0.3,0.3,0.26,0.22,0.17,0.16,0.2,0.19,0.12,0.07,0.06,0.04,0.01,0,0.03,0.2,0.48,0.64,0.68,0.75,0.83,0.84,0.69,0.39,0.24,0.34,0.39,0.34,0.33,0.33,0.26,0.1,0.01,0,0,0.07,0.24,0.27,0.22,0.35,0.49,0.41,0.18,0.03,0,0,0.06,0.2,0.34,0.48,0.59,0.49,0.29,0.37,0.68,0.78,0.59,0.48,0.48,0.45,0.31,0.23,0.44,0.72,0.74,0.45,0.12,0,0.01,0.07,0.15,0.12,0.03,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.03,0.12,0.23,0.26,0.21,0.13,0.09,0.17,0.34,0.42,0.36,0.32,0.36,0.4,0.36,0.33,0.5,0.71,0.72,0.62,0.56,0.54,0.5,0.4,0.23,0.07,0.01,0,0,0,0,0,0,0,0,0,0,0,0.03,0.16,0.3,0.32,0.21,0.06,0,0,0.05,0.2,0.41,0.54,0.5,0.42,0.35,0.18,0.05,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.11,0.34,0.42,0.28,0.09,0.01,0.06,0.13,0.12,0.04,0,0.02,0.28,0.71,0.91,0.93,0.93,0.94,0.95,0.91,0.81,0.7,0.57,0.42,0.3,0.17,0.05,0,0,0.02,0.08,0.09,0.03,0,0,0,0,0.08,0.35,0.69,0.88,0.8,0.56,0.47,0.67,0.83,0.77,0.52,0.21,0.04,0,0,0,0,0,0,0,0,0,0,0.11,0.34,0.36,0.14,0.01,0,0.02,0.29,0.77,1,0.93,0.71,0.52,0.48,0.59,0.85,0.97,0.91,0.83,0.66,0.37,0.11,0.01,0,0,0,0,0.21,0.62,0.66,0.56,0.81,0.86,0.59,0.42,0.29,0.15,0.08,0.02,0,0,0.04,0.32,0.79,1,1,0.99,0.96,0.92,0.74,0.38,0.11,0.02,0,0,0,0,0,0,0,0.06,0.17,0.23,0.23,0.19,0.11,0.04,0.01,0,0,0,0,0,0,0,0,0.14,0.41,0.52,0.41,0.23,0.06,0,0,0.03,0.15,0.3,0.29,0.19,0.31,0.68,0.94,0.99,0.99,0.99,1,0.98,0.85,0.54,0.27,0.31,0.45,0.48,0.48,0.55,0.59,0.61,0.55,0.35,0.14,0.04,0.01,0,0,0,0,0,0,0,0.02,0.06,0.1,0.34,0.76,0.98,1,0.94,0.73,0.46,0.44,0.65,0.84,0.88,0.79,0.56,0.24,0.18,0.48,0.71,0.75,0.75,0.68,0.55,0.38,0.18,0.04,0.01,0.01,0.08,0.32,0.58,0.75,0.83,0.62,0.2,0.01,0,0.08,0.31,0.57,0.68,0.54,0.36,0.45,0.55,0.43,0.2,0.04,0,0,0,0,0.03,0.07,0.06,0.15,0.37,0.51,0.63,0.65,0.47,0.21,0.04,0,0.03,0.14,0.31,0.34,0.22,0.1,0.03,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.02,0.23,0.64,0.86,0.68,0.47,0.4,0.29,0.21,0.34,0.51,0.61,0.64,0.42,0.11,0.06,0.36,0.76,0.74,0.35,0.07,0.03,0.18,0.32,0.31,0.36,0.45,0.39,0.32,0.4,0.45,0.31,0.12,0.02,0,0,0,0,0,0,0,0.09,0.26,0.26,0.1,0,0,0.25,0.75,0.96,0.76,0.37,0.08,0.17,0.42,0.45,0.43,0.34,0.11,0,0.25,0.73,0.85,0.62,0.53,0.62,0.59,0.38,0.17,0.05,0.01,0,0,0,0,0,0,0,0,0,0,0,0.17,0.55,0.73,0.61,0.47,0.45,0.47,0.35,0.19,0.08,0.02,0,0,0,0,0,0,0,0,0,0,0.14,0.53,0.89,0.78,0.31,0.03,0,0,0.16,0.53,0.82,0.78,0.44,0.35,0.58,0.59,0.38,0.28,0.38,0.61,0.68,0.49,0.19,0.03,0,0.07,0.22,0.26,0.19,0.12,0.06,0.17,0.45,0.74,0.88,0.89,0.95,1,1,1,1,1,0.96,0.77,0.47,0.36,0.46,0.44,0.36,0.31,0.22,0.13,0.07,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.03,0.14,0.28,0.5,0.79,0.92,0.75,0.45,0.33,0.51,0.84,0.83,0.43,0.2,0.48,0.72,0.47,0.24,0.36,0.46,0.48,0.48,0.51,0.58,0.52,0.28,0.06,0.05,0.2,0.31,0.25,0.09,0.05,0.18,0.33,0.3,0.16,0.23,0.56,0.66,0.39,0.1,0,0,0,0,0.01,0.04,0.25,0.61,0.73,0.53,0.29,0.16,0.1,0.1,0.16,0.18,0.1,0.06,0.05,0.02,0,0,0,0,0,0,0,0,0.04,0.1,0.08,0.23,0.68,0.88,0.6,0.2,0.02,0,0,0,0,0,0,0,0.02,0.04,0.03,0.02,0.27,0.76,0.92,0.75,0.68,0.64,0.43,0.13,0,0,0.01,0.02,0.01,0,0,0.03,0.19,0.28,0.13,0,0,0,0,0,0.01,0.02,0.01,0.03,0.07,0.06,0.02,0,0.03,0.29,0.74,0.95,0.91,0.83,0.74,0.66,0.51,0.3,0.17,0.17,0.23,0.4,0.4,0.14,0,0,0,0,0,0,0.13,0.4,0.54,0.47,0.36,0.39,0.38,0.14,0,0,0,0.2,0.62,0.77,0.61,0.5,0.47,0.35,0.16,0.04,0,0,0,0,0,0,0,0,0,0,0,0.06,0.32,0.62,0.62,0.47,0.49,0.49,0.27,0.06,0.11,0.42,0.75,0.93,0.93,0.68,0.31,0.15,0.33,0.58,0.58,0.4,0.23,0.21,0.37,0.48,0.42,0.24,0.07,0,0.14,0.39,0.46,0.4,0.32,0.17,0.04,0.01,0.11,0.27,0.27,0.12,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,0.27,0.49,0.48,0.38,0.39,0.55,0.65,0.47,0.19,0.03,0.02,0.13,0.26,0.26,0.19,0.13,0.08,0.04,0.01,0,0,0,0];
 
 const tpls = Array.from({ length: 13 }, (_, i) => `/showcase/tpl-${String(i + 1).padStart(2, '0')}.webp`);
 const ads = Array.from({ length: 13 }, (_, i) => `/showcase/ad-${String(i + 1).padStart(2, '0')}.webp`);
@@ -227,7 +230,7 @@ function mouth(t) {   // 0..1 how open the mouth is
   return clamp01(sp);
 }
 // screen shake after hits
-const HITS = () => [T[1], T[5], T[5] + 0.12, T[6], T[8], T[9] + WHAT_AT, T[10]];
+const HITS = () => [LOGO_AT, BOOM_AT, BOOM_AT + 0.12, T[8], T[9] + WHAT_AT];
 function shake(t) { let a = 0; HITS().forEach(h => { const d = t - h; if (d >= 0 && d < 0.35) a = Math.max(a, (1 - d / 0.35)); }); return a; }
 function punch(t, at, amt = 0.08, dur = 0.25) { const d = t - at; return d >= 0 && d < dur ? 1 + amt * (1 - SIG(d / dur)) : 1; }
 
@@ -355,12 +358,15 @@ function bubble(t, k = 1, x = 860, y = 1560, r = 170) {
 // ---------- captions (TikTok style, a few words at a time, current word yellow) ----------
 const CAP = [];
 (function buildCaptions() {
-  LINES.forEach((ln, i) => {
-    const ws = ln.split(' '), t0 = T[i], t1 = (i + 1 < T.length ? T[i + 1] : VOICE_END) - 0.15;
-    const tot = ws.reduce((a, w) => a + w.length + 2, 0); let acc = 0;
-    const timed = ws.map(w => { const s = t0 + (t1 - t0) * acc / tot; acc += w.length + 2; return { w, s }; });
-    for (let j = 0; j < timed.length; j += 3) CAP.push({ words: timed.slice(j, j + 3), s: timed[j].s, e: j + 3 < timed.length ? timed[j + 3].s : t1 + 0.15 });
+  const lineOf = s => { let i = 0; while (i < T.length - 1 && s >= T[i + 1] - 0.01) i++; return i; };
+  let chunk = [];
+  const push = () => { if (chunk.length) CAP.push({ words: chunk, s: chunk[0].s }); chunk = []; };
+  WORDS.forEach(([w, s], i) => {
+    if (chunk.length && (chunk.length === 3 || lineOf(s) !== lineOf(chunk[0].s) || /[.?]$/.test(chunk[chunk.length - 1].w))) push();
+    chunk.push({ w, s });
   });
+  push();
+  CAP.forEach((c, i) => { c.e = i + 1 < CAP.length ? Math.min(CAP[i + 1].s, c.words[c.words.length - 1].s + 1.2) : VOICE_END + 0.1; });
 })();
 function captions(t, y = 1240) {
   const c = CAP.find(c => t >= c.s && t < c.e); if (!c) return;
@@ -414,22 +420,22 @@ function scene(t) {
   g.save(); g.translate(sx, sy);
   if (li === 0) {   // hook: her face, full screen
     selfie(t, punch(t, 0, 0.12, 0.4) * lerp(1.0, 1.08, prog(t, 0, T[1])));
-    sticker('MOST INSANE', 540, 420, POP(prog(lt, 1.9, 2.2)), YEL, INK, 84, -0.08);
+    sticker('MOST INSANE', 540, 420, POP(prog(lt, 2.4, 2.7)), YEL, INK, 84, -0.08);
   } else if (li === 1) {   // "It's called AdRender." logo slams in
-    selfie(t, punch(t, T[1], 0.1) * 1.12);
-    const k = POP(prog(lt, 0.25, 0.55));
+    selfie(t, punch(t, LOGO_AT, 0.1) * 1.12);
+    const k = POP(prog(t, LOGO_AT - 0.05, LOGO_AT + 0.25));
     if (k > 0) { burst(540, 360, 230, k, WHITE, lt * 0.3, 14); g.save(); g.translate(540, 330); g.scale(k, k); A.logo(g, 0, 0, 180); g.restore();
-      words(g, { solid: true, text: 'AdRender', x: 540, y: 600, size: 96, weight: 800, track: -0.04, grad: ['#3D6BFF', '#9B4BFF'], t: lt, in: 0.4 }); }
+      words(g, { solid: true, text: 'AdRender', x: 540, y: 600, size: 96, weight: 800, track: -0.04, grad: ['#3D6BFF', '#9B4BFF'], t: t, in: LOGO_AT + 0.1 }); }
   } else if (li === 2) {   // scroll the feed
     const sc = 2600 * SIG(prog(lt, 0, (T[3] - T[2]) + 0.6)) ;
     g.save(); g.translate(W / 2, H / 2); const z = punch(t, T[2], 0.06); g.scale(z, z); g.translate(-W / 2, -H / 2); browse(t, sc); g.restore();
-    burst(310, 640, 220, POP(prog(lt, 0.9, 1.2)), YEL, -0.2 + lt * 0.15, 16);
-    if (lt > 0.9) { g.save(); g.translate(310, 640); g.rotate(-0.12); g.scale(POP(prog(lt, 0.9, 1.2)), POP(prog(lt, 0.9, 1.2))); g.font = '900 92px Inter'; g.textAlign = 'center'; g.fillStyle = INK; g.fillText('100M+', 0, 10); g.font = '900 40px Inter'; g.fillText('REAL ADS', 0, 62); g.restore(); }
-    sticker('ALREADY WORKING', 700, 1020, POP(prog(lt, 2.4, 2.7)), '#7CF0B4', INK, 58, 0.05);
+    burst(310, 640, 220, POP(prog(lt, 1.4, 1.7)), YEL, -0.2 + lt * 0.15, 16);
+    if (lt > 1.4) { g.save(); g.translate(310, 640); g.rotate(-0.12); g.scale(POP(prog(lt, 1.4, 1.7)), POP(prog(lt, 1.4, 1.7))); g.font = '900 92px Inter'; g.textAlign = 'center'; g.fillStyle = INK; g.fillText('100M+', 0, 10); g.font = '900 40px Inter'; g.fillText('REAL ADS', 0, 62); g.restore(); }
+    sticker('ALREADY WORKING', 700, 1020, POP(prog(lt, 3.8, 4.1)), '#7CF0B4', INK, 58, 0.05);
     bubble(t, POP(prog(lt, 0, 0.3)));
   } else if (li === 3) {   // stop on the shoe ad, tap Use
     const settle = SIG(prog(lt, 0, 0.7)), sc = lerp(2600 * SIG(prog(T[3] - T[2], 0, (T[3] - T[2]) + 0.6)), 2470, settle);
-    const tapAt = 1.3, press = prog(lt, tapAt, tapAt + 0.07) * (1 - prog(lt, tapAt + 0.1, tapAt + 0.25));
+    const tapAt = 1.6, press = prog(lt, tapAt, tapAt + 0.07) * (1 - prog(lt, tapAt + 0.1, tapAt + 0.25));
     const z = lerp(1, 1.25, SIG(prog(lt, 0.6, 1.2)));
     g.save(); g.translate(W * 0.72, 900); g.scale(z, z); g.translate(-W * 0.72, -900); browse(t, sc, lt > tapAt ? 1 : 0, prog(lt, tapAt, tapAt + 0.4));
     const cw = (W - 110) / 2, ux = 40 + cw + 30 + cw - 85, uy = 350 + 6 * (cw * 1.25 + 120) - sc + cw * 1.25 - 50;
@@ -441,7 +447,7 @@ function scene(t) {
   } else if (li === 4) {   // cockpit sheet: brand + product, Render
     browse(t, 2470);
     const up = SIG(prog(lt, 0, 0.4)), sy0 = 520 + (1 - up) * 1500;
-    const renderAt = (T[5] - T[4]) - 0.45, press = prog(lt, renderAt, renderAt + 0.07) * (1 - prog(lt, renderAt + 0.1, renderAt + 0.25));
+    const renderAt = 17.4 - T[4], press = prog(lt, renderAt, renderAt + 0.07) * (1 - prog(lt, renderAt + 0.1, renderAt + 0.25));
     const r = phoneSheet({ x: 0, y: sy0, w: W, h: H - sy0 + 40, skill: 'Clone', brand: lt > 0.9,
       thumbs: [{ im: IMG.tpl, k: prog(lt, 0.3, 0.6) }], chips: lt > 1.5 ? ['Colours', 'Logo'] : null,
       prompt: null, hint: 'No prompt needed. Press Render.', pbH: 220, setting: 'Standard · 1K · 4:5 · 4 ads', save: 'Saving to Your Brand', tokens: '4 tokens', press, lit: lt > renderAt });
@@ -494,7 +500,7 @@ function scene(t) {
       drawCover(g, v.readyState >= 2 ? v : IMG['v' + i], x, y, cw, ch, 26);
       const pk = clamp01((vt - at) / 3); g.fillStyle = 'rgba(255,255,255,0.4)'; g.fillRect(x + 22, y + ch - 30, cw - 44, 7); g.fillStyle = WHITE; g.fillRect(x + 22, y + ch - 30, (cw - 44) * pk, 7);
     }
-    sticker('VIDEO ADS TOO', 540, 420, POP(prog(lt, 0.3, 0.55)), YEL, INK, 84, -0.06);
+    sticker('VIDEO ADS TOO', 540, 420, POP(prog(lt, 1.0, 1.25)), YEL, INK, 84, -0.06);
   } else if (li === 9) {   // hundreds of ads … "Like… what?"
     if (lt < WHAT_AT) {
       g.fillStyle = '#2F5BFF'; g.fillRect(-60, -60, W + 120, H + 120);
@@ -513,8 +519,8 @@ function scene(t) {
     const endAt = VOICE_END - T[10] - 0.6;
     if (lt < endAt) {
       selfie(t, 1.05);
-      sticker('FREE TO START', 540, 380, POP(prog(lt, 0.3, 0.55)), '#7CF0B4', INK, 84, -0.06);
-      const k = POP(prog(lt, 1.2, 1.5)); if (k > 0) { g.save(); g.translate(540, 1790); g.scale(k, k); rr(-330 + 10, -80 + 12, 660, 160, 80); g.fillStyle = INK; g.fill();
+      sticker('FREE TO START', 540, 380, POP(prog(lt, 1.3, 1.55)), '#7CF0B4', INK, 84, -0.06);
+      const k = POP(prog(lt, 2.7, 3.0)); if (k > 0) { g.save(); g.translate(540, 1790); g.scale(k, k); rr(-330 + 10, -80 + 12, 660, 160, 80); g.fillStyle = INK; g.fill();
         const gr = g.createLinearGradient(-330, 0, 330, 0); GRAD.forEach((c, i) => gr.addColorStop(i / 2, c)); rr(-330, -80, 660, 160, 80); g.fillStyle = gr; g.fill();
         small('adrender.app', 0, 26, 78, WHITE, 800); g.restore(); }
     } else {
@@ -530,7 +536,7 @@ function scene(t) {
   }
   g.restore();
   // hard flashes on the big hits
-  flash(t, T[1]); flash(t, T[5]); flash(t, T[9] + WHAT_AT, YEL);
+  flash(t, LOGO_AT); flash(t, BOOM_AT); flash(t, T[9] + WHAT_AT, YEL);
   const endCard = lineAt(t) === 10 && t - T[10] >= VOICE_END - T[10] - 0.6;
     const li2 = lineAt(t), selfieNow = li2 <= 1 || li2 === 10 || (li2 === 9 && t - T[9] >= WHAT_AT);
   if (!endCard) captions(t, selfieNow ? 1580 : li2 === 4 ? 470 : li2 >= 5 && li2 <= 8 ? 1830 : 1240);
