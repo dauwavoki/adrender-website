@@ -229,6 +229,21 @@ const LIST: Tutorial[] = [
     ],
   },
   {
+    id: 'ad-ugc-drive',
+    category: 'Getting started',
+    title: 'Ad: UGC reaction, driving intro (phone)',
+    summary: 'UGC style, phone only: a sunset driving intro with game-trailer lettering ("THE AD JOB"), then the heist reaction.',
+    tags: ['ad', 'ugc', 'reaction', 'creator', 'phone', 'social', 'voice', 'heist', 'driving'],
+    motion: { src: '/ads/ugc-drive', seconds: 43.2, phoneOnly: true },
+    ad: true,
+    test: true,
+    learn: [
+      'Same voice as the Vice heist ad, after a 6 second driving intro.',
+      'Lettering uses free fonts (Titan One, Mr Dafoe). No game logos, fonts or characters.',
+      'Press the speaker button on the player for sound.',
+    ],
+  },
+  {
     id: 'ad-sell',
     category: 'Getting started',
     title: 'Ad: Got something to sell?',
