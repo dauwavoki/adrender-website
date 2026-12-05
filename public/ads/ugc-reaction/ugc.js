@@ -32,7 +32,7 @@ const ENV = [0.25,0.75,1,0.91,0.62,0.4,0.57,0.88,1,0.88,0.56,0.22,0.05,0,0,0.01,
 
 const tpls = Array.from({ length: 13 }, (_, i) => `/showcase/tpl-${String(i + 1).padStart(2, '0')}.webp`);
 const ads = Array.from({ length: 13 }, (_, i) => `/showcase/ad-${String(i + 1).padStart(2, '0')}.webp`);
-const assets = { tpl: '/showcase/shoe-template.webp', out: '/showcase/shoe-output.webp', yb: '/showcase/yourbrand-logo.webp', vest: '/showcase/compression-vest.webp',
+const assets = { tpl: '/showcase/shoe-template.webp', out: '/showcase/shoe-output.webp', yb: '/showcase/yourbrand-logo.webp', vest: '/ads/assets/ref-product-vest.webp',
   product: '/showcase/shoe-product.webp', logo: '/brand/logo/adrender-logo-1024.png',
   g2: '/ads/assets/ref-girl-2.webp', rtpl: '/ads/assets/ref-template.webp', o7: '/ads/assets/ref-out-price.webp', v0: '/showcase/vad-04.webp', v1: '/showcase/vad-01.webp', v2: '/showcase/vad-05.webp' };
 tpls.forEach((s, i) => assets['t' + i] = s); ads.forEach((s, i) => assets['a' + i] = s);
@@ -382,7 +382,7 @@ function captions(t, y = 1240) {
 }
 
 // ---------- the phone app, full screen (like a screen recording) ----------
-function browse(t, scroll, highlight = -1, tapK = 0) {
+function browse(t, scroll, highlight = -1, tapK = 0, picked = false) {
   g.fillStyle = '#111113'; g.fillRect(0, 0, W, H);
   // top bar
   small('◎ Personal ⌄', 50, 150, 40, '#D8D8DE', 500, 'left');
@@ -390,7 +390,7 @@ function browse(t, scroll, highlight = -1, tapK = 0) {
   rr(W - 160, 100, 120, 76, 20); g.fillStyle = '#222226'; g.fill(); small('190', W - 100, 150, 34, '#E8E8EE', 500);
   rr(40, 210, W - 80, 90, 22); g.fillStyle = '#1C1C20'; g.fill(); small('Search ads', 100, 268, 34, '#7A7A84', 500, 'left');
   // grid
-  g.save(); g.beginPath(); g.rect(0, 330, W, H - 330 - 170); g.clip();
+  g.save(); g.beginPath(); g.rect(0, 330, W, H - 330 - 300); g.clip();
   const cw = (W - 110) / 2, ch = cw * 1.25 + 90;
   for (let i = 0; i < 40; i++) {
     const col = i % 2, row = Math.floor(i / 2), x = 40 + col * (cw + 30), y = 350 + row * (ch + 30) - scroll;
@@ -406,11 +406,25 @@ function browse(t, scroll, highlight = -1, tapK = 0) {
     g.restore();
   }
   g.restore();
-  // bottom nav
-  g.fillStyle = '#151517'; g.fillRect(0, H - 170, W, 170);
-  ['Library', 'Saved', 'Browse', 'Brands', 'Profile'].forEach((n, i) => { const x = 108 + i * 216;
-    if (i === 2) { rr(x - 50, H - 150, 100, 80, 20); g.fillStyle = WHITE; g.fill(); }
-    small(n, x, H - 40, 28, i === 2 ? WHITE : '#8A8A94', 500); });
+  // closed cockpit bar (as in the app): before Use it asks for a template, after Use it holds it
+  g.fillStyle = '#151517'; g.fillRect(0, H - 300, W, 300); g.fillStyle = '#26262B'; g.fillRect(0, H - 300, W, 2);
+  const by = H - 280, bh = 108;
+  if (picked) { drawCover(g, IMG.tpl, 40, by + 4, 100, 100, 14); small('Clone · 1 template', 170, by + 46, 36, '#EDEDF0', 500, 'left'); small('Standard · 1K · 4:5 · 4 ads', 170, by + 92, 32, '#A0A0AA', 500, 'left');
+    small('4 tokens', W - 190, by + 66, 36, '#E8E8EE', 500, 'right'); rr(W - 160, by, 120, bh, 22); g.fillStyle = '#F2EFE8'; g.fill(); bolt(W - 122, by + bh / 2, 46, INK); }
+  else { rr(40, by + 4, 100, 100, 18); g.lineWidth = 2; g.strokeStyle = '#3A3A42'; g.stroke(); g.fillStyle = '#E8E8EE'; g.fillRect(76, by + 52, 28, 4); g.fillRect(88, by + 40, 4, 28);
+    small('Clone', 170, by + 46, 36, '#EDEDF0', 500, 'left'); small('Add a template', 170, by + 92, 32, '#A0A0AA', 500, 'left');
+    rr(W - 160, by, 120, bh, 22); g.fillStyle = '#2A2A2F'; g.fill(); bolt(W - 122, by + bh / 2, 46, '#6E6E78'); }
+  // bottom nav with the app's icons (Browse active)
+  g.fillStyle = '#151517'; g.fillRect(0, H - 160, W, 160); g.fillStyle = '#26262B'; g.fillRect(0, H - 160, W, 2);
+  ['Library', 'Saved', 'Browse', 'Brands', 'Profile'].forEach((n, i) => { const x = 108 + i * 216, on = i === 2, c = on ? WHITE : '#8A8A94', iy = H - 108;
+    g.save(); g.strokeStyle = c; g.lineWidth = 4; g.lineJoin = 'round'; g.lineCap = 'round'; g.beginPath();
+    if (i === 0) { g.rect(x - 24, iy - 18, 14, 38); g.rect(x - 8, iy - 18, 14, 38); g.moveTo(x + 10, iy - 14); g.lineTo(x + 24, iy + 18); }
+    else if (i === 1) { g.moveTo(x - 16, iy - 20); g.lineTo(x + 16, iy - 20); g.lineTo(x + 16, iy + 22); g.lineTo(x, iy + 10); g.lineTo(x - 16, iy + 22); g.closePath(); }
+    else if (i === 2) { [[-20, -20], [4, -20], [-20, 4], [4, 4]].forEach(([dx, dy]) => g.roundRect(x + dx, iy + dy, 16, 16, 3)); }
+    else if (i === 3) { g.moveTo(x - 18, iy + 22); g.lineTo(x - 18, iy - 20); g.lineTo(x + 18, iy - 12); g.lineTo(x - 18, iy + 2); }
+    else { g.arc(x, iy, 22, 0, Math.PI * 2); g.moveTo(x + 8, iy - 5); g.arc(x, iy - 5, 8, 0, Math.PI * 2); g.moveTo(x - 15, iy + 16); g.quadraticCurveTo(x, iy + 4, x + 15, iy + 16); }
+    g.stroke(); g.restore();
+    small(n, x, H - 40, 28, c, on ? 600 : 500); });
 }
 
 // ---------- scenes (by spoken line) ----------
@@ -433,28 +447,41 @@ function scene(t) {
     if (lt > 1.4) { g.save(); g.translate(310, 640); g.rotate(-0.12); g.scale(POP(prog(lt, 1.4, 1.7)), POP(prog(lt, 1.4, 1.7))); g.font = '900 92px Inter'; g.textAlign = 'center'; g.fillStyle = INK; g.fillText('100M+', 0, 10); g.font = '900 40px Inter'; g.fillText('REAL ADS', 0, 62); g.restore(); }
     sticker('ALREADY WORKING', 700, 1020, POP(prog(lt, 3.8, 4.1)), '#7CF0B4', INK, 58, 0.05);
     bubble(t, POP(prog(lt, 0, 0.3)));
-  } else if (li === 3) {   // stop on the shoe ad, tap Use
-    const settle = SIG(prog(lt, 0, 0.7)), sc = lerp(2600 * SIG(prog(T[3] - T[2], 0, (T[3] - T[2]) + 0.6)), 2470, settle);
+  } else if (li === 3) {   // stop on the shoe ad (right column), tap its Use button
+    const cw = (W - 110) / 2, rowH = cw * 1.25 + 120, cardY = 350 + 6 * rowH;   // the shoe card's top in feed coordinates
+    const target = cardY - 640;   // scroll so the card sits lower on screen, fully visible
+    const sc0 = 2600 * SIG(prog(T[3] - T[2], 0, (T[3] - T[2]) + 0.6)), settle = SIG(prog(lt, 0, 0.7)), sc = lerp(sc0, target, settle);
     const tapAt = 1.6, press = prog(lt, tapAt, tapAt + 0.07) * (1 - prog(lt, tapAt + 0.1, tapAt + 0.25));
-    const z = lerp(1, 1.25, SIG(prog(lt, 0.6, 1.2)));
-    g.save(); g.translate(W * 0.72, 900); g.scale(z, z); g.translate(-W * 0.72, -900); browse(t, sc, lt > tapAt ? 1 : 0, prog(lt, tapAt, tapAt + 0.4));
-    const cw = (W - 110) / 2, ux = 40 + cw + 30 + cw - 85, uy = 350 + 6 * (cw * 1.25 + 120) - sc + cw * 1.25 - 50;
-    if (lt > 0.8 && lt < 2.0) cursor(lerp(ux + 120, ux, SIG(prog(lt, 0.8, tapAt))), lerp(uy + 260, uy, SIG(prog(lt, 0.8, tapAt))), press);
+    const cx = 40 + cw + 30, ux = cx + cw - 85, uy = cardY - sc + cw * 1.25 - 50;
+    const z = 1;
+    g.save(); g.translate(cx + cw / 2, 640 + cw * 0.62); g.scale(z, z); g.translate(-(cx + cw / 2), -(640 + cw * 0.62));
+    browse(t, sc, lt > tapAt ? 1 : 0, prog(lt, tapAt, tapAt + 0.4), lt > tapAt + 0.15);
+    if (lt > 0.8 && lt < 2.0) cursor(lerp(ux - 60, ux, SIG(prog(lt, 0.8, tapAt))), lerp(uy + 300, uy, SIG(prog(lt, 0.8, tapAt))), press);
     ring(ux, uy, prog(lt, tapAt, tapAt + 0.5), 20, 150, YEL);
     g.restore();
-    sticker('TAP USE', 300, 520, POP(prog(lt, tapAt, tapAt + 0.3)), YEL, INK, 72, -0.07);
-    bubble(t);
-  } else if (li === 4) {   // cockpit sheet: brand + product, Render
-    browse(t, 2470);
-    const up = SIG(prog(lt, 0, 0.4)), sy0 = 520 + (1 - up) * 1500;
+    // arrow + sticker pointing at the right card's Use button
+    const sk = POP(prog(lt, tapAt - 0.2, tapAt + 0.1)); sticker('TAP USE', 560, 520, sk, YEL, INK, 72, -0.05);
+    if (sk > 0) { g.save(); g.strokeStyle = YEL; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(700, 540); g.quadraticCurveTo(860, 600, 870, 760 * 1 + 0); g.stroke();
+      g.beginPath(); g.moveTo(840, 730); g.lineTo(870, 780); g.lineTo(900, 730); g.stroke(); g.restore(); }
+    bubble(t, 1, 180, 1430, 135);
+  } else if (li === 4) {   // cockpit sheet: brand + product, then the camera pushes in on Render
     const renderAt = 17.4 - T[4], press = prog(lt, renderAt, renderAt + 0.07) * (1 - prog(lt, renderAt + 0.1, renderAt + 0.25));
-    const r = phoneSheet({ x: 0, y: sy0, w: W, h: H - sy0 + 40, skill: 'Clone', brand: lt > 0.9,
+    const kz = SIG(prog(lt, renderAt - 0.42, renderAt - 0.05)), z = 1 + 0.55 * kz;
+    const sy0 = 900, up = SIG(prog(lt, 0, 0.4)), syy = sy0 + (1 - up) * 1100;
+    const RX = W - 30 - 110, RY = H - 72;   // the Render button in the sheet
+    g.fillStyle = '#1B1B1E'; g.fillRect(-60, -60, W + 120, H + 120);   // under the zoom (the camera leaves the bottom uncovered)
+    g.save(); g.translate(lerp(RX, 700, kz), lerp(RY, 1480, kz)); g.scale(z, z); g.translate(-RX, -RY);
+    browse(t, 350 + 6 * ((W - 110) / 2 * 1.25 + 120) - 640, 1, 1, true);
+    const r = phoneSheet({ x: 0, y: syy, w: W, h: H - sy0, skill: 'Clone', brand: lt > 0.9,
       thumbs: [{ im: IMG.tpl, k: prog(lt, 0.3, 0.6) }], chips: lt > 1.5 ? ['Colours', 'Logo'] : null,
-      prompt: null, hint: 'No prompt needed. Press Render.', pbH: 220, setting: 'Standard · 1K · 4:5 · 4 ads', save: 'Saving to Your Brand', tokens: '4 tokens', press, lit: lt > renderAt });
-    sticker('YOUR BRAND', 300, 840, POP(prog(lt, 0.9, 1.2)), '#7CF0B4', INK, 60, -0.06);
-    sticker('YOUR PRODUCT', 760, 880, POP(prog(lt, 1.4, 1.7)), YEL, INK, 60, 0.06);
+      prompt: null, hint: 'No prompt needed. Press Render.', pbH: 150, setting: 'Standard · 1K · 4:5 · 4 ads', save: 'Saving to Your Brand', tokens: '4 tokens', press, lit: lt > renderAt - 0.6 });
     const ck = SIG(prog(lt, renderAt - 0.6, renderAt));
-    if (lt > renderAt - 0.6 && lt < renderAt + 0.4) cursor(lerp(r.rx - 200, r.rx, ck), lerp(r.ry - 300, r.ry, ck), press);
+    if (lt > renderAt - 0.6 && lt < renderAt + 0.5) cursor(lerp(r.rx - 160, r.rx, ck), lerp(r.ry - 220, r.ry, ck), press);
+    ring(r.rx, r.ry, prog(lt, renderAt, renderAt + 0.5), 30, 200, YEL);
+    g.restore();
+    if (kz <= 0) { sticker('YOUR BRAND', 300, 800, POP(prog(lt, 0.9, 1.2)), '#7CF0B4', INK, 60, -0.06);
+    sticker('YOUR PRODUCT', 760, 840, POP(prog(lt, 1.4, 1.7)), YEL, INK, 60, 0.06); }
+    sticker('HIT RENDER', 520, 1120, POP(prog(lt, renderAt - 0.4, renderAt - 0.1)), YEL, INK, 92, -0.06);
     bubble(t, 1, 900, 260, 130);
   } else if (li === 5) {   // BOOM: the template becomes your ad
     g.fillStyle = YEL; g.fillRect(-60, -60, W + 120, H + 120);
@@ -480,13 +507,15 @@ function scene(t) {
     g.fillStyle = '#12A39A'; g.fillRect(-60, -60, W + 120, H + 120);
     const cw = 430, ch = cw * 1.25, d = T[8] - T[7];
     const k1 = SIG(prog(lt, 0, 0.3)), k2 = SIG(prog(lt, 0.15, 0.45));
-    pic(IMG.g2, 70 - (1 - k1) * 800, 330, cw, ch, 26, INK, 14); tag('Her photo', 70 + cw / 2 - (1 - k1) * 800, 330 + ch - 44, POP(prog(lt, 0.4, 0.6)));
-    templateCard(W - 70 - cw + (1 - k2) * 800, 330, cw, ch);
+    pic(IMG.g2, 70 - (1 - k1) * 800, 330, cw, ch, 26, INK, 14); tag('Character', 70 + cw / 2 - (1 - k1) * 800, 330 + ch - 44, POP(prog(lt, 0.4, 0.6)));
+    const vx = W - 70 - cw + (1 - k2) * 800; rr(vx + 14, 344, cw, ch, 26); g.fillStyle = INK; g.fill(); rr(vx, 330, cw, ch, 26); g.fillStyle = '#F3EEE6'; g.fill();
+    drawCover(g, IMG.vest, vx + cw * 0.08, 330 + ch * 0.04, cw * 0.84, ch * 0.92, 18); tag('Product', vx + cw / 2, 330 + ch - 44, POP(prog(lt, 0.55, 0.75)));
     const sg = (ch2, x, y, k) => { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.beginPath(); g.arc(0, 0, 48, 0, Math.PI * 2); g.fillStyle = YEL; g.fill(); g.fillStyle = INK; if (ch2 === '+') { g.fillRect(-20, -5, 40, 10); g.fillRect(-5, -20, 10, 40); } else { g.fillRect(-20, -13, 40, 9); g.fillRect(-20, 4, 40, 9); } g.restore(); };
     sg('+', 540, 330 + ch / 2, POP(prog(lt, 0.35, 0.6))); sg('=', 540, 330 + ch + 70, POP(prog(lt, 0.6, 0.85)));
     const bw = 560, bh = bw * 1.25, bx = 540 - bw / 2, by = 330 + ch + 140;
     const kin = SIG(prog(lt, 0.7, 1.0));
     if (kin > 0) { const yy = by + (1 - kin) * 900; rr(bx + 16, yy + 16, bw, bh, 28); g.fillStyle = INK; g.fill(); reveal(IMG.rtpl, IMG.o7, SIG(prog(lt, 1.1, d * 0.85)), bx, yy, bw, bh, 28); }
+    if (kin > 0) tag('Template', bx + bw / 2, by + (1 - kin) * 900 + bh - 44, POP(prog(lt, 0.8, 1.0)) * (1 - SIG(prog(lt, 1.1, 1.4))));
     sticker('DONE', 860, by + 120, POP(prog(lt, d * 0.85, d * 0.85 + 0.25)), YEL, INK, 84, 0.1);
   } else if (li === 8) {   // video ads, playing
     g.fillStyle = '#FF5A4E'; g.fillRect(-60, -60, W + 120, H + 120);
@@ -539,7 +568,7 @@ function scene(t) {
   flash(t, LOGO_AT); flash(t, BOOM_AT); flash(t, T[9] + WHAT_AT, YEL);
   const endCard = lineAt(t) === 10 && t - T[10] >= VOICE_END - T[10] - 0.6;
     const li2 = lineAt(t), selfieNow = li2 <= 1 || li2 === 10 || (li2 === 9 && t - T[9] >= WHAT_AT);
-  if (!endCard) captions(t, selfieNow ? 1580 : li2 === 4 ? 470 : li2 >= 5 && li2 <= 8 ? 1830 : 1240);
+  if (!endCard) captions(t, selfieNow ? 1580 : li2 === 4 ? 470 : li2 === 3 ? 400 : li2 >= 5 && li2 <= 8 ? 1830 : 1240);
 }
 
 // real YourBrand clips for the video moment (clean parts, no baked-in text)
