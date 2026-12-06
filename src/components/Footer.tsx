@@ -87,6 +87,9 @@ export function Footer() {
             </div>
           </div>
           <div className="site-footer-badges">
+            <a href="https://affylist.com/products/adrender" title="Listed on AffyList" target="_blank" rel="noopener noreferrer">
+              <img src="https://affylist.com/badge/affylist-v1-light.svg" alt="Listed on AffyList" width={200} height={54} />
+            </a>
             <a
               href="https://startupbase.io/products/adrender?utm_source=startupbase&utm_medium=badge&utm_campaign=launch-badge-dark"
               target="_blank"
