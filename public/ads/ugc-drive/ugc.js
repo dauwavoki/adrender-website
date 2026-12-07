@@ -1,6 +1,6 @@
 // AdRender UGC "reaction" ad: UGC reaction, driving intro (phone only, 1080x1920). A sunset driving intro (drawn, game-trailer feel; no game artwork,
 // logos or fonts), then the Vice heist reaction. Lettering: Titan One + Mr Dafoe (both SIL Open Font License, files in /ads/fonts).
-// Voice: ElevenLabs "Joe – Cool Presenter" (one take, eleven_v4, flow EqHfAWWCyOTtTwvuAqNS), starts at 6.2s. Built by /home/claude/ugc2/make_drive.py from shared parts.
+// Voice: ElevenLabs "Joe – Cool Presenter" (one take, eleven_v4, flow EqHfAWWCyOTtTwvuAqNS), starts at 6.2s. Built by scripts/cmg/ugc/make_drive.py from shared parts.
 const A = AD, { W, H, clamp01, lerp, prog, bezier, ctx, begin, IMG, drawCover, words, measure, dissolve } = A;
 const PHONE = true;
 const SIG = bezier(0.2, 0, 0, 1), POP = bezier(0.34, 1.6, 0.64, 1), INOUT = bezier(0.65, 0, 0.35, 1);

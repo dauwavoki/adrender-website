@@ -1,0 +1,24 @@
+# CMG build scripts (coded motion ads)
+
+Source for the generated motion ads in `public/ads/`. Not shipped with the site. The full map (pages, rules, Mac folders) is the Project doc "AdRender - CMG START HERE (Ads and Tutorials Map)".
+
+Hand-written ads (`trailer`, `trailer-refs`, `sell`, `bf-*`, `affiliate-pitch`, `partners-pitch`) have no build step: edit `public/ads/<name>/*.js` directly.
+
+## Generated ads
+Run from the repo root. Each script rewrites the ad's page (`index.html` + script) in `public/ads/<slug>/`.
+
+| Ads | Build | Parts |
+|---|---|---|
+| `ugc-asian`, `ugc-vice` | `python3 scripts/cmg/ugc/make.py` | `ugc/`: `ugc_head.js` (shared top + asset list), `ugc_helpers.js`, `girl.js`, `chars.js` (guy, rooms, palm), `engine_main.js` (all scenes), `*-env.txt` (mouth values from the voice take) |
+| `ugc-drive` | `python3 scripts/cmg/ugc/make_drive.py` | same + `intro.js` (driving intro); reuses the Vice config shifted by 6.2 s |
+| `story-mia`, `story-leo`, `story-kai` | `python3 scripts/cmg/story/make_cover.py` | `story/engine.js` (collage, panels, story scenes), `story/parts.js` (feed, stickers from the UGC engine), plus the `ugc/` characters and `intro.js` |
+
+`ugc-reaction` (the first UGC ad) was built before the shared engine; its `public/ads/ugc-reaction/ugc.js` is the source.
+
+## Sound (sound effects synthesized in Python, no music)
+- UGC ads: `python3 scripts/cmg/tools/sfx4.py out.wav public/ads/<slug>/ugc.js` (reads the timings from the built script), then mix with the voice MP3 (ffmpeg line in the Project doc). `ugc-drive` adds `tools/intro_sfx.py`.
+- Story ads: `python3 scripts/cmg/story/cover_sfx.py <mia|leo|kai> public/ads/audio/story-<name>.mp3` (timings from `story/tl.json`, written by `make_cover.py`).
+
+## Checking and MP4s
+- Frames: serve `public/` (`python3 -m http.server 8765` inside `public/`), then `LOOK=/tmp node scripts/cmg/tools/frames4.mjs <slug> phone <t1> <t2> …` (Playwright + Chrome at `/usr/bin/google-chrome`).
+- MP4: `npx vite build && npx vite preview --port 4173`, then `node scripts/cmg/tools/render4.mjs <slug> out-silent.mp4` (renders frame by frame at 1080×1920, 30 fps), then add the MP3: `ffmpeg -i out-silent.mp4 -i public/ads/audio/<slug>.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest out.mp4`.

@@ -1,6 +1,6 @@
 // AdRender UGC "reaction" ad: UGC reaction, Vice heist (phone only, 1080x1920). A drawn cool guy in aviator shades and a summer shirt on a sunset balcony stands in for the creator. Heist theme, sunset synthwave colours (an influence only: no game characters, logos or fonts).
 // Mark films the real creator later; this stand-in makes it play as a reaction. Voice: ElevenLabs "Joe – Cool Presenter" (one take, eleven_v4, flow EqHfAWWCyOTtTwvuAqNS).
-// Built by /home/claude/ugc2/make.py from shared parts (helpers, girl, chars, engine). Timings come from the ElevenLabs transcript of the take.
+// Built by scripts/cmg/ugc/make.py from shared parts (helpers, girl, chars, engine). Timings come from the ElevenLabs transcript of the take.
 const A = AD, { W, H, clamp01, lerp, prog, bezier, ctx, begin, IMG, drawCover, words, measure, dissolve } = A;
 const PHONE = true;
 const SIG = bezier(0.2, 0, 0, 1), POP = bezier(0.34, 1.6, 0.64, 1), INOUT = bezier(0.65, 0, 0.35, 1);

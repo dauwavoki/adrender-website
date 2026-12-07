@@ -1,6 +1,6 @@
 // AdRender story ad: Story ad: Leo (guy) (phone only, 1080x1920). Opens on a cover-art style collage of drawn panels (our own art, no game artwork),
 // zooms into one panel and tells a short story that ends with AdRender. Sound effects only. Lettering: Titan One + Mr Dafoe (SIL OFL, /ads/fonts).
-// Built by /home/claude/cover/make_cover.py from shared parts.
+// Built by scripts/cmg/story/make_cover.py from shared parts.
 const A = AD, { W, H, clamp01, lerp, prog, bezier, ctx, begin, IMG, drawCover, words, measure, dissolve } = A;
 const PHONE = true;
 const SIG = bezier(0.2, 0, 0, 1), POP = bezier(0.34, 1.6, 0.64, 1), INOUT = bezier(0.65, 0, 0.35, 1);
