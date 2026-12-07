@@ -244,6 +244,21 @@ const LIST: Tutorial[] = [
     ],
   },
   {
+    id: 'ad-ugc-redhair',
+    category: 'Getting started',
+    title: 'Ad: UGC reaction, red-hair creator (phone)',
+    summary: 'UGC style, phone only: a drawn red-hair girl screams at her laptop, then a quick tour of AdRender as her reaction.',
+    tags: ['ad', 'ugc', 'reaction', 'creator', 'phone', 'social', 'voice'],
+    motion: { src: '/ads/ugc-redhair', seconds: 27.41, phoneOnly: true },
+    ad: true,
+    test: true,
+    learn: [
+      'Opens on a drawn girl copying a real 6 second reaction clip beat by beat, then pick a template, add your product and logo, Render, boom.',
+      'Voice: ElevenLabs "Liz". Her reaction comes back on "I\'m actually shook".',
+      'Press the speaker button on the player for sound.',
+    ],
+  },
+  {
     id: 'ad-story-mia',
     category: 'Getting started',
     title: 'Ad: Story, Mia (phone)',

@@ -11,6 +11,7 @@ Run from the repo root. Each script rewrites the ad's page (`index.html` + scrip
 |---|---|---|
 | `ugc-asian`, `ugc-vice` | `python3 scripts/cmg/ugc/make.py` | `ugc/`: `ugc_head.js` (shared top + asset list), `ugc_helpers.js`, `girl.js`, `chars.js` (guy, rooms, palm), `engine_main.js` (all scenes), `*-env.txt` (mouth values from the voice take) |
 | `ugc-drive` | `python3 scripts/cmg/ugc/make_drive.py` | same + `intro.js` (driving intro); reuses the Vice config shifted by 6.2 s |
+| `ugc-redhair` | `python3 scripts/cmg/ugc/make_redhair.py` | shared `ugc/` engine + `redhair_draw.js` (drawn red-hair girl acting out Mark's reference clip, two rooms, timed poses). Sound: `python3 scripts/cmg/ugc/redhair_sfx.py sfx.wav public/ads/ugc-redhair/ugc.js`, then `bash scripts/cmg/ugc/make_redhair_audio.sh take.mp3 sfx.wav public/ads/audio/ugc-redhair.mp3` |
 | `story-mia`, `story-leo`, `story-kai` | `python3 scripts/cmg/story/make_cover.py` | `story/engine.js` (collage, panels, story scenes), `story/parts.js` (feed, stickers from the UGC engine), plus the `ugc/` characters and `intro.js` |
 
 `ugc-reaction` (the first UGC ad) was built before the shared engine; its `public/ads/ugc-reaction/ugc.js` is the source.
