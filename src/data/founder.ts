@@ -7,7 +7,8 @@ import { tiers } from './pricing'
 export const founder = {
   show: true, // PREVIEW ONLY. Must be false before this branch merges to main (app checkout not built yet).
   seatsPerPlan: 100,
-  claimed: { solo: null as number | null, growth: null as number | null }, // null = hide the counter (no real numbers yet)
+  // Shows "0 of 100 claimed" until the app checkout exists (Mark, Dec 8 2026). Later these come from the app. null = hide the counter.
+  claimed: { solo: 0 as number | null, growth: 0 as number | null },
   plans: [
     { id: 'solo', name: 'Solo', price: 99, monthly: 19, perMonth: '8.25' },
     { id: 'growth', name: 'Growth', price: 299, monthly: 49, perMonth: '24.92' },
