@@ -110,7 +110,7 @@ Rules:
 - Web app only (desktop and phone). Shopify is on hold: Shopify discounts start from the next billing cycle, so it would need private plans (store added by hand in the Partner Dashboard) and a way to move the store to normal pricing after a year. Not decided.
 - Rendered by `src/components/FounderSeats.tsx` inside the pricing section when `founder.show` is true.
 - The "X of 100 claimed" counter shows "0 of 100 claimed · 100 left" for each plan until the app checkout exists (set in `src/data/founder.ts`, `claimed`). After that it must read real numbers from the app.
-- Charged through its own Stripe setup in the app (not an affiliate code). **Not built yet.** The website card must stay off (`founder.show = false`) on `main` until the app checkout is live.
+- Charged through its own Stripe setup in the app (not an affiliate code). **Not built yet.** The website card is off (`founder.show = false`) on `main` until the app checkout is live. The Add Discount! button, banner scroll-up, Annual badge and Scale tagline went live without it (Dec 9 2026).
 - Runs alongside AppSumo, as long as AppSumo's partner rules allow it (to check before AppSumo goes live).
 
 Money check (every founder uses every token, $0.06 per token, Stripe 2.9% + $0.30):
