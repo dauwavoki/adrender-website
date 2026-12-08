@@ -87,7 +87,7 @@ export const tiers: Tier[] = [
   {
     id: 'scale',
     name: 'Scale',
-    tagline: 'For teams running at full volume',
+    tagline: 'For high-volume teams',
     monthly: 299,
     annual: 2870,
     outputLine: 'Up to 3,500 image ads, or up to 291 video ads every month',

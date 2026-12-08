@@ -3,12 +3,16 @@ import { useLocation } from 'react-router-dom'
 import { Check } from '@phosphor-icons/react'
 import type { Billing, Tier } from '../data/pricing'
 import { tiers } from '../data/pricing'
+import { banner } from '../data/banner'
 import { getSignupUrl } from '../lib/appUrl'
 import { TokenBuys } from './TokenBuys'
 import { FAQ_TOKEN_ROLLOVER_ID } from '../data/faq'
 import { SplitTitle } from './site/SplitTitle'
 import { PrimaryLink, SecondaryLink, TextLink } from './site/Buttons'
 import { cx } from './site/cx'
+import { AddDiscountButton } from './AddDiscountButton'
+import { FounderSeats } from './FounderSeats'
+import { BannerDither } from './BannerDither'
 
 /** Landing pages still include the rollover FAQ. The homepage links to /faq. */
 function tokenRolloverHref(pathname: string): string {
@@ -17,8 +21,57 @@ function tokenRolloverHref(pathname: string): string {
   return `/faq#${FAQ_TOKEN_ROLLOVER_ID}`
 }
 
-function PriceBlock({ billing, monthly, annual }: { billing: Billing; monthly: number; annual: number | null }) {
+function formatFirstMonth(monthly: number, percent: number): string {
+  const amount = (monthly * (100 - percent)) / 100
+  const cents = Math.round(amount * 100)
+  const whole = Math.trunc(cents / 100)
+  const rem = Math.abs(cents % 100)
+  if (rem === 0) return `$${whole.toLocaleString('en-US')}`
+  return `$${whole.toLocaleString('en-US')}.${String(rem).padStart(2, '0')}`
+}
+
+function withRef(href: string, ref: string): string {
+  const url = new URL(href)
+  url.searchParams.set('ref', ref)
+  return url.toString()
+}
+
+function PriceBlock({
+  billing,
+  monthly,
+  annual,
+  discounted,
+}: {
+  billing: Billing
+  monthly: number
+  annual: number | null
+  discounted: boolean
+}) {
   const isMonthly = billing === 'monthly' || annual === null
+  const showDeal = discounted && isMonthly && monthly > 0
+
+  if (showDeal) {
+    const suffix = banner.firstMonthOnly ? '/1st mo' : '/mo'
+    return (
+      <div className="site-plan-deal">
+        <p className="site-plan-price is-deal">
+          <span className="num">{formatFirstMonth(monthly, banner.discountPercent)}</span>
+          <span className="site-plan-suffix">{suffix}</span>
+        </p>
+        <p className="site-plan-price is-was">
+          <span className="num">${monthly}</span>
+          <span className="site-plan-suffix">/mo</span>
+        </p>
+        <p className="site-plan-deal-note">
+          discounted price
+          <span className="site-plan-deal-line" aria-hidden="true">
+            <BannerDither />
+          </span>
+        </p>
+      </div>
+    )
+  }
+
   const display = isMonthly ? (monthly === 0 ? '$0' : `$${monthly}`) : `$${annual!.toLocaleString('en-US')}`
   const suffix = isMonthly ? '/mo' : '/yr'
 
@@ -30,7 +83,17 @@ function PriceBlock({ billing, monthly, annual }: { billing: Billing; monthly: n
   )
 }
 
-function TierCard({ tier, billing, signupUrl }: { tier: Tier; billing: Billing; signupUrl: string }) {
+function TierCard({
+  tier,
+  billing,
+  signupUrl,
+  discounted,
+}: {
+  tier: Tier
+  billing: Billing
+  signupUrl: string
+  discounted: boolean
+}) {
   return (
     <article className={tier.popular ? 'site-plan is-popular' : 'site-plan'}>
       <div className="site-plan-head">
@@ -45,7 +108,7 @@ function TierCard({ tier, billing, signupUrl }: { tier: Tier; billing: Billing; 
         {tier.annual === null && billing === 'annual' ? (
           <p className="site-plan-price">—</p>
         ) : (
-          <PriceBlock billing={billing} monthly={tier.monthly} annual={tier.annual} />
+          <PriceBlock billing={billing} monthly={tier.monthly} annual={tier.annual} discounted={discounted} />
         )}
       </div>
       <ul>
@@ -79,7 +142,10 @@ function TierCard({ tier, billing, signupUrl }: { tier: Tier; billing: Billing; 
 
 export function Pricing() {
   const [billing, setBilling] = useState<Billing>('monthly')
-  const signupUrl = getSignupUrl()
+  const [discountOn, setDiscountOn] = useState(false)
+  const baseSignup = getSignupUrl()
+  const dealVisible = discountOn && billing === 'monthly'
+  const signupUrl = dealVisible ? withRef(baseSignup, banner.refCode) : baseSignup
   const { pathname } = useLocation()
   const rolloverHref = tokenRolloverHref(pathname)
 
@@ -90,7 +156,13 @@ export function Pricing() {
         <p className="site-lead" style={{ marginTop: 12 }}>
           Choose monthly or annual.
         </p>
+        <FounderSeats />
         <div className="site-billing">
+          <AddDiscountButton
+            pressed={discountOn}
+            disabled={billing === 'annual'}
+            onToggle={() => setDiscountOn((on) => !on)}
+          />
           <div className="site-segment is-inline" role="radiogroup" aria-label="Billing period">
             <span className={cx('site-segment-thumb', billing === 'annual' && 'is-annual')} aria-hidden="true" />
             <button
@@ -107,17 +179,26 @@ export function Pricing() {
               role="radio"
               aria-checked={billing === 'annual'}
               aria-pressed={billing === 'annual'}
+              className="site-annual-btn"
               onClick={() => setBilling('annual')}
             >
               Annual
+              <span className="site-badge site-annual-badge">20% off</span>
             </button>
           </div>
-          <span className="site-badge">20% off</span>
-          <TextLink href={rolloverHref}>+ 2 months token carry-over</TextLink>
+          <TextLink href={rolloverHref} className={cx('site-carry', billing === 'annual' && 'is-on')}>
+            + 2 months token carry-over
+          </TextLink>
         </div>
         <div className="site-plan-grid">
           {tiers.map((tier) => (
-            <TierCard key={tier.id} tier={tier} billing={billing} signupUrl={signupUrl} />
+            <TierCard
+              key={tier.id}
+              tier={tier}
+              billing={billing}
+              signupUrl={signupUrl}
+              discounted={dealVisible}
+            />
           ))}
         </div>
         <TokenBuys />
