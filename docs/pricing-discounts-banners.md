@@ -1,0 +1,124 @@
+# Pricing, tokens, discounts, banners and founder seats
+
+The one place to look up how prices, tokens, discounts, the promo banner and the founder seats work on adrender.app.
+Started Dec 8, 2026. Update this file with every change to any of them.
+
+Where the live values are kept in code (website repo `dauwavoki/adrender-website`):
+
+| What | File |
+|---|---|
+| Plan prices, tokens, plan features | `src/data/pricing.ts` |
+| Token rates, top-up packs, model names | `src/components/TokenBuys.tsx` (`TOKEN_BUYS`) |
+| Promo banner: text, discount, affiliate code, end date | `src/data/banner.ts` |
+| Founder seats: prices, seat limits, on/off | `src/data/founder.ts` (added on branch `feat/founder-seats-discount-button`) |
+| Pricing section (cards, Monthly/Annual switch, Add Discount! button) | `src/components/Pricing.tsx` |
+| Banner on screen | `src/components/BetaBanner.tsx`, `src/components/BannerDither.tsx` |
+
+The app (repo `dauwavoki/AdRender`) holds what is actually charged: Stripe prices, the `subscription_tiers` table, and affiliate codes and campaigns (Admin → Affiliates). The website only shows prices. If the two ever differ, the app is right and the website must be fixed.
+
+---
+
+## 1. Plans (web app, Stripe)
+
+| Plan | Monthly | Annual (20% off) | Tokens / month | Monthly × 12 |
+|---|---|---|---|---|
+| Free | $0 | – | 12 | – |
+| Solo | $19 | $182 | 150 | $228 |
+| Growth | $49 | $470 | 400 | $588 |
+| Pro | $99 | $950 | 1,000 | $1,188 |
+| Scale | $299 | $2,870 | 3,500 | $3,588 |
+
+- Annual price = monthly × 12 × 0.8, rounded down to the dollar (Solo 182.40 → 182, Growth 470.40 → 470, Pro 950.40 → 950, Scale 2,870.40 → 2,870).
+- Annual plans get **2 months of token carry-over**: unused plan tokens can roll forward, up to two months' worth.
+- Monthly plans have no carry-over on the web app (plan tokens reset each month). Shopify plans have their own rollover rule (see the app FAQ).
+- Free gets 12 tokens every month, topped up to 12 and never stacked.
+- Plan cards say "Up to N image ads, or up to N video ads" (never "at least").
+
+## 2. Tokens
+
+- 1 token = one 1K Standard image ad. Everything else is set in `TOKEN_BUYS`.
+- Image ads (tokens per ad): Standard 1K 1 / 2K 2 / 4K 4; Pro 1K 2 / 2K 4 / 4K 8. Image size never changes the price, only tier and resolution do.
+- Video ads (tokens per second): Standard 480p Flash 3, 480p 5, 720p Flash 6, 720p 8, 1080p 13, 4K 22. Pro 480p Flash 6, 480p 7, 720p Flash 9, 720p 11, 1080p 16, 4K 27.
+- Top-ups: $12 / 100, $30 / 300, $75 / 900, $180 / 2,400, $400 / 6,000, $750 / 12,000. Top-up tokens never expire, are non-refundable once bought, and are never removed on plan changes. No top-ups in the Shopify app.
+
+**Cost rule for money maths:** every token is counted as costing us **$0.06** (worst case, the most expensive render cost per token). Stripe takes 2.9% + $0.30 per card charge (standard US card rate; other cards can cost more).
+
+What a token sells for, per plan:
+
+| Where the token comes from | $ per token |
+|---|---|
+| Solo monthly ($19 / 150) | $0.1267 |
+| Growth monthly ($49 / 400) | $0.1225 |
+| Pro monthly ($99 / 1,000) | $0.0990 |
+| Scale monthly ($299 / 3,500) | $0.0854 |
+| Solo founder ($99 / 1,800 a year) | **$0.0550** (lowest we sell) |
+| Growth founder ($299 / 4,800 a year) | $0.0623 |
+
+## 3. Discounts (affiliate codes)
+
+- Every site discount is an affiliate code from Mark's in-house affiliate account (adrender.admin@gmail.com), set up in Admin → Affiliates. The website never invents a discount; it only shows and passes on a code.
+- Codes give **X% off the first month of a monthly plan**. Annual plans get no code discount (they are already 20% off).
+- The code travels to the app as `?ref=CODE` on the sign-up link (`getAppUrl` / `getSignupUrl` in `src/lib/appUrl.ts`). It is never shown as visible text on the site.
+- No discount ever applies to the founder seats.
+
+## 4. Promo banner
+
+- Text, discount and code live in `src/data/banner.ts`. Change them there only; the banner and the Add Discount! button both read from that file.
+- Current banner (Dec 2026): "Black Friday + Cyber Monday", **50% off your first month**, code `BLACKFRIDDZF`, shows through **Dec 31, 2026** (end of day, New York time).
+- 50% off the first month on each plan: Solo $9.50, Growth $24.50, Pro $49.50, Scale $149.50 (then the normal monthly price).
+- Look: brand-colour pixel dither (`BannerDither`) with a black pill holding the text.
+- Behaviour: shows at the top on page load; goes away when you scroll down; comes back when you scroll up; also comes back when you hover the Add Discount! button.
+- When `endsAt` has passed, the banner and the Add Discount! button are both hidden.
+
+## 5. Add Discount! button (pricing section)
+
+- Sits before the Monthly/Annual switch. Box styled like the switch; inside, a black pill saying **"Add Discount!"** with the banner's dither animation around it.
+- Hover: the banner drops back into view at the top (that is where the offer details are).
+- Click: on Monthly, every paid card's price is struck through, made smaller and moved under; the discounted first-month price pops in with a "discounted price" label, underlined by a thin line running the banner animation. All Start free buttons then carry the banner's code (`?ref=`). Click again to remove it.
+- Annual selected: the button is darkened and can't be clicked (codes are monthly only).
+- Free card never changes.
+
+## 6. Monthly / Annual switch
+
+- The "20% off" badge sits on or over the Annual button.
+- "+ 2 months token carry-over" is grey until hovered, and shows in full colour while Annual is selected.
+
+## 7. Founder seats (web app only, Dec 2026)
+
+A MailKite-style offer: a full plan for one year at a founder price. Nothing is removed: same features, same tokens as the normal plan.
+
+| | Solo founder | Growth founder |
+|---|---|---|
+| Price for the first year | **$99** | **$299** |
+| Shown against (monthly × 12) | ~~$228~~ | ~~$588~~ |
+| You save | $129 (56.6%) | $289 (49.1%) |
+| Works out to | $8.25 a month | $24.92 a month |
+| Tokens | 150 a month (1,800 in the year) | 400 a month (4,800 in the year) |
+| Seats | 100 | 100 (counted separately) |
+| After the first year | Solo monthly, $19/mo | Growth monthly, $49/mo |
+
+Rules:
+- Framed only against the monthly rate ("$228 a year at Solo's monthly rate"), never against the annual price, because the plan continues as a monthly plan.
+- Founders get the annual 2-month token carry-over during their founder year. It **stops** when the plan turns monthly: carried-over plan tokens do not move into the monthly plan.
+- First year only. It then renews automatically at the regular monthly price. Checkout line: "$99 charged today · then $19/mo after your first year · cancel anytime" (Growth: "$299 charged today · then $49/mo after your first year · cancel anytime").
+- Any plan change during the founder year ends the founder deal: what they paid is kept (no credit) and they pay the new plan's normal price.
+- Not open to affiliate codes, the banner discount or affiliate commission.
+- Web app only (desktop and phone). Shopify is on hold: Shopify discounts start from the next billing cycle, so it would need private plans (store added by hand in the Partner Dashboard) and a way to move the store to normal pricing after a year. Not decided.
+- The "X of 100 claimed" counter must use real numbers from the app. Until the app side exists the counter is hidden.
+- Charged through its own Stripe setup in the app (not an affiliate code). **Not built yet.** The website card must stay off (`founder.show = false`) on `main` until the app checkout is live.
+- Runs alongside AppSumo, as long as AppSumo's partner rules allow it (to check before AppSumo goes live).
+
+Money check (every founder uses every token, $0.06 per token, Stripe 2.9% + $0.30):
+
+| | Solo founder | Growth founder |
+|---|---|---|
+| Paid | $99.00 | $299.00 |
+| Stripe fee | $3.17 | $8.97 |
+| We keep | $95.83 | $290.03 |
+| Worst-case token cost | $108.00 | $288.00 |
+| Result per seat, all tokens used | **−$12.17** | **+$2.03** |
+| Result per seat, half the tokens used | +$41.83 | +$146.03 |
+| All 100 seats, all tokens used | −$1,217.10 | +$202.90 |
+
+Mark accepted the small worst-case loss on Solo (Dec 8, 2026): profit is counted on overall usage.
+Note: the Solo founder token ($0.055) is below the $0.06 worst-case cost, so a founder who only renders the lowest-margin items (1080p/4K video) can cost slightly more than they paid. Accepted.
