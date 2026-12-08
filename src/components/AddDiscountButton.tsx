@@ -28,6 +28,8 @@ type Props = {
 export function AddDiscountButton({ pressed, disabled, onToggle }: Props) {
   const shown = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot)
   if (!shown) return null
+  /** On Monthly with the discount on. On Annual (button greyed) it reads Add Discount! again. */
+  const added = pressed && !disabled
 
   return (
     <span
@@ -46,7 +48,15 @@ export function AddDiscountButton({ pressed, disabled, onToggle }: Props) {
         onBlur={() => dispatchBannerPeek(false)}
       >
         <BannerDither />
-        <span className="site-add-discount-pill">Add Discount!</span>
+        <span className="site-add-discount-pill">
+          {/* Both labels share one grid cell so the pill keeps the same width when it switches. */}
+          <span className={cx('site-add-discount-label', added && 'is-hidden')} aria-hidden={added}>
+            Add Discount!
+          </span>
+          <span className={cx('site-add-discount-label', !added && 'is-hidden')} aria-hidden={!added}>
+            Discount added
+          </span>
+        </span>
       </button>
     </span>
   )

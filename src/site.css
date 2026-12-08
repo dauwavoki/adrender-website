@@ -5049,3 +5049,17 @@ html.dark .rv-card:hover {
     transition: none;
   }
 }
+
+/* Add Discount! / Discount added: both labels in one cell, so the pill never changes width. */
+.site-add-discount-pill {
+  display: inline-grid;
+}
+
+.site-add-discount-label {
+  grid-area: 1 / 1;
+  text-align: center;
+}
+
+.site-add-discount-label.is-hidden {
+  visibility: hidden;
+}

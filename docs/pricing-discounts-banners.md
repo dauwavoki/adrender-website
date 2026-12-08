@@ -76,7 +76,7 @@ What a token sells for, per plan:
 
 - Sits before the Monthly/Annual switch. Box styled like the switch; inside, a black pill saying **"Add Discount!"** with the banner's dither animation around it.
 - Hover or focus: dispatches `adrender:banner-peek` so the banner slides back into view at the top (that is where the offer details are). It slides away about 1.5s after the pointer leaves, unless you are scrolling up.
-- Click: on Monthly, every paid card's price is struck through, made smaller and moved under; the discounted first-month price pops in with a "discounted price" label, underlined by a thin line running the banner animation. All Start free buttons then carry the banner's code (`?ref=`). Click again to remove it.
+- Click: on Monthly, every paid card's price is struck through, made smaller and moved under; the discounted first-month price pops in with a "discounted price" label, underlined by a thin line running the banner animation. All Start free buttons then carry the banner's code (`?ref=`). The pill then reads **"Discount added"** (same width, so nothing jumps). Click again to remove it and it reads "Add Discount!" again.
 - Annual selected: the button is darkened and can't be clicked (codes are monthly only).
 - Free card never changes.
 
