@@ -3534,6 +3534,29 @@ html.dark .site-segment.is-inline button[aria-checked='true'] {
   color: var(--success);
 }
 
+.site-founder-copy p.site-founder-lines {
+  display: grid;
+  gap: 2px;
+  color: var(--text-primary);
+}
+
+/* Highlighted check line (carry-over). */
+.site-founder-copy li.is-highlight {
+  align-self: start;
+  width: fit-content;
+  max-width: 100%;
+  padding: 6px 12px 6px 10px;
+  border: 1px solid var(--accent);
+  border-radius: 14px;
+  background: var(--accent-soft);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.site-founder-copy li.is-highlight svg {
+  color: var(--accent);
+}
+
 .site-founder-options {
   display: grid;
   gap: 12px;
@@ -3580,15 +3603,25 @@ html.dark .site-segment.is-inline button[aria-checked='true'] {
 }
 
 .site-founder-was {
-  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin-top: 10px;
   color: var(--text-secondary);
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 15px;
+  line-height: 22px;
 }
 
+/* Struck monthly-rate figure: big enough to read as the real comparison. */
 .site-founder-was s {
   color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1;
+  letter-spacing: -0.02em;
   text-decoration: line-through;
+  text-decoration-thickness: 2px;
 }
 
 .site-founder-equiv {
@@ -3647,24 +3680,34 @@ html.dark .site-segment.is-inline button[aria-checked='true'] {
   line-height: 18px;
 }
 
+.site-founder-copy ul {
+  display: grid;
+  gap: 4px 24px;
+}
+
 @media (min-width: 768px) {
   .site-founder {
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
-    gap: 28px 32px;
-    align-items: start;
+    gap: 24px;
     padding: 28px;
-  }
-
-  .site-founder-foot {
-    grid-column: 1 / -1;
   }
 
   .site-founder-copy h3 {
     font-size: 34px;
   }
 
+  /* Check lines in two columns. */
+  .site-founder-copy ul {
+    grid-template-columns: repeat(2, minmax(0, max-content));
+  }
+
+  /* The two seat options side by side, under the text. */
+  .site-founder-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
   .site-founder-option {
-    padding: 16px 18px;
+    padding: 18px 20px;
   }
 }
 

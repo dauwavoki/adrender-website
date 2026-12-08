@@ -7,7 +7,7 @@ Where the live values are kept in code (website repo `dauwavoki/adrender-website
 
 | What | File |
 |---|---|
-| Plan prices, tokens, plan features | `src/data/pricing.ts` |
+| Plan prices, tokens, plan features, taglines | `src/data/pricing.ts` |
 | Token rates, top-up packs, model names | `src/components/TokenBuys.tsx` (`TOKEN_BUYS`) |
 | Promo banner: text, discount, affiliate code, end date | `src/data/banner.ts` |
 | Founder seats: prices, seat limits, on/off | `src/data/founder.ts` (added on branch `feat/founder-seats-discount-button`) |
@@ -101,6 +101,8 @@ A MailKite-style offer: a full plan for one year at a founder price. Nothing is 
 
 Rules:
 - Framed only against the monthly rate ("$228 a year at Solo's monthly rate"), never against the annual price, because the plan continues as a monthly plan.
+- The card promises founders **"Early access to new AI models and skills"** (replaced "No watermarks", Dec 8 2026). This is a promise: new models/skills must reach founder accounts first. The app needs a way to do that (part of the founder app build).
+- The carry-over line is the highlighted line on the card.
 - Founders get the annual 2-month token carry-over during their founder year. It **stops** when the plan turns monthly: carried-over plan tokens do not move into the monthly plan.
 - First year only. It then renews automatically at the regular monthly price. Checkout line: "$99 charged today · then $19/mo after your first year · cancel anytime" (Growth: "$299 charged today · then $49/mo after your first year · cancel anytime").
 - Any plan change during the founder year ends the founder deal: what they paid is kept (no credit) and they pay the new plan's normal price.

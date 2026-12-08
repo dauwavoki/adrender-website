@@ -20,16 +20,19 @@ const TOKENS_EXPECTED = { solo: '150', growth: '400' } as const
 
 export type FounderPlanId = (typeof founder.plans)[number]['id']
 
+const EXPECTED_PRICE_LINES = ['Solo is $19/month, $228 a year.', 'Growth is $49/month, $588 a year.'] as const
+
 const EXPECTED_PARAGRAPH =
-  "Solo is $19/month, $228 a year. Growth is $49/month, $588 a year. The first 100 founding members on each plan pay $99 or $299 for their whole first year, then carry on at the regular monthly price. Same plan, same tokens, same limits, from day one."
+  'The first 100 founding members on each plan pay $99 or $299 for their whole first year, then carry on at the regular monthly price. Same plan, same tokens, same limits, from day one.'
 
 const EXPECTED_EYEBROW = 'FOUNDING MEMBERS · 100 SEATS EACH'
 
+/** `highlight: true` = shown as the highlighted line. */
 const EXPECTED_CHECKS = [
-  'Every feature of the plan, nothing held back',
-  'All your monthly tokens, every month',
-  '2 months token carry-over during your founder year',
-  'No watermarks',
+  { text: 'Every feature of the plan, nothing held back', highlight: false },
+  { text: 'All your monthly tokens, every month', highlight: false },
+  { text: '2 months token carry-over during your founder year', highlight: true },
+  { text: 'Early access to new AI models and skills', highlight: false },
 ] as const
 
 const EXPECTED_FOOT =
@@ -141,11 +144,18 @@ export function founderPlanViews(): FounderPlanView[] {
   })
 }
 
+/** The two "Plan is $X/month, $Y a year." lines, each shown on its own line. */
+export function founderPriceLines(views: FounderPlanView[]): string[] {
+  const lines = views.map((plan) => `${plan.name} is $${plan.monthly}/month, $${plan.yearly} a year.`)
+  if (lines.join('|') !== EXPECTED_PRICE_LINES.join('|')) throw new Error('Founder price lines drifted')
+  return lines
+}
+
 export function founderParagraph(views: FounderPlanView[]): string {
   const solo = views.find((plan) => plan.id === 'solo')
   const growth = views.find((plan) => plan.id === 'growth')
   if (!solo || !growth) throw new Error('Founder plans must include Solo and Growth')
-  const paragraph = `${solo.name} is $${solo.monthly}/month, $${solo.yearly} a year. ${growth.name} is $${growth.monthly}/month, $${growth.yearly} a year. The first ${founder.seatsPerPlan} founding members on each plan pay $${solo.price} or $${growth.price} for their whole first year, then carry on at the regular monthly price. Same plan, same tokens, same limits, from day one.`
+  const paragraph = `The first ${founder.seatsPerPlan} founding members on each plan pay $${solo.price} or $${growth.price} for their whole first year, then carry on at the regular monthly price. Same plan, same tokens, same limits, from day one.`
   if (paragraph !== EXPECTED_PARAGRAPH) throw new Error('Founder paragraph drifted')
   return paragraph
 }
@@ -156,7 +166,7 @@ export function founderEyebrow(): string {
   return eyebrow
 }
 
-export function founderChecks(): readonly string[] {
+export function founderChecks(): readonly { text: string; highlight: boolean }[] {
   return EXPECTED_CHECKS
 }
 

@@ -6,6 +6,7 @@ import {
   founderFoot,
   founderParagraph,
   founderPlanViews,
+  founderPriceLines,
 } from '../data/founder'
 import { getSignupUrl } from '../lib/appUrl'
 import { PrimaryLink } from './site/Buttons'
@@ -36,12 +37,17 @@ export function FounderSeats() {
           A full year of {solo.name} for <span className="site-founder-accent">${solo.price}</span>. Or {growth.name} for{' '}
           <span className="site-founder-accent">${growth.price}</span>.
         </h3>
+        <p className="site-founder-lines">
+          {founderPriceLines(plans).map((line) => (
+            <span key={line}>{line}</span>
+          ))}
+        </p>
         <p>{founderParagraph(plans)}</p>
         <ul>
           {founderChecks().map((line) => (
-            <li key={line}>
+            <li key={line.text} className={line.highlight ? 'is-highlight' : undefined}>
               <Check size={16} aria-hidden />
-              <span>{line}</span>
+              <span>{line.text}</span>
             </li>
           ))}
         </ul>
