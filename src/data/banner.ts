@@ -1,10 +1,36 @@
 /**
- * Top promo banner. Change the link or the last day it shows by editing this object.
+ * Top promo banner. Change the offer, the link, or the last day it shows by editing this object.
  * `endsAt` is the last calendar day the banner is visible, through end of day in America/New_York.
+ * The banner and the Add Discount! button both read from here.
  */
+const refCode = 'BLACKFRIDDZF'
+
+export const BANNER_PEEK_EVENT = 'adrender:banner-peek'
+
+export function dispatchBannerPeek(active: boolean) {
+  if (typeof window === 'undefined') return
+  window.dispatchEvent(new CustomEvent(BANNER_PEEK_EVENT, { detail: { active } }))
+}
+
 export const banner = {
-  href: 'https://app.adrender.app/?ref=BLACKFRIDDZF',
+  name: 'Black Friday + Cyber Monday',
+  shortName: 'Black Friday',
+  discountPercent: 50,
+  refCode,
+  firstMonthOnly: true,
+  href: 'https://app.adrender.app/?ref=' + refCode,
   endsAt: '2026-12-31',
+  wide: {
+    before: '🖤 Black Friday + Cyber Monday 🔥 ',
+    strong: '50% Super Discount',
+    after: ' on your first month — until Dec 31! ',
+    cta: 'Claim it →',
+  },
+  narrow: {
+    before: '🔥 Black Friday + Cyber Monday: ',
+    strong: '50% off',
+    after: ' until Dec 31 →',
+  },
 } as const
 
 const BANNER_TIME_ZONE = 'America/New_York'

@@ -11,7 +11,9 @@ Where the live values are kept in code (website repo `dauwavoki/adrender-website
 | Token rates, top-up packs, model names | `src/components/TokenBuys.tsx` (`TOKEN_BUYS`) |
 | Promo banner: text, discount, affiliate code, end date | `src/data/banner.ts` |
 | Founder seats: prices, seat limits, on/off | `src/data/founder.ts` (added on branch `feat/founder-seats-discount-button`) |
-| Pricing section (cards, Monthly/Annual switch, Add Discount! button) | `src/components/Pricing.tsx` |
+| Founder seats card | `src/components/FounderSeats.tsx` |
+| Pricing section (cards, Monthly/Annual switch) | `src/components/Pricing.tsx` |
+| Add Discount! button | `src/components/AddDiscountButton.tsx` |
 | Banner on screen | `src/components/BetaBanner.tsx`, `src/components/BannerDither.tsx` |
 
 The app (repo `dauwavoki/AdRender`) holds what is actually charged: Stripe prices, the `subscription_tiers` table, and affiliate codes and campaigns (Admin → Affiliates). The website only shows prices. If the two ever differ, the app is right and the website must be fixed.
@@ -67,13 +69,13 @@ What a token sells for, per plan:
 - Current banner (Dec 2026): "Black Friday + Cyber Monday", **50% off your first month**, code `BLACKFRIDDZF`, shows through **Dec 31, 2026** (end of day, New York time).
 - 50% off the first month on each plan: Solo $9.50, Growth $24.50, Pro $49.50, Scale $149.50 (then the normal monthly price).
 - Look: brand-colour pixel dither (`BannerDither`) with a black pill holding the text.
-- Behaviour: shows at the top on page load; goes away when you scroll down; comes back when you scroll up; also comes back when you hover the Add Discount! button.
-- When `endsAt` has passed, the banner and the Add Discount! button are both hidden.
+- Behaviour: shows at the top on page load and scrolls away with the page. Scroll up and it slides back down to sit directly above the sticky header (both stay stuck at the top). Scroll down and it slides away. At the very top of the page it is in its normal place. Hover or focus on the Add Discount! button fires the window event `adrender:banner-peek` and slides the banner in the same way. It stays while the pointer is on the button and slides away about 1.5s after the pointer leaves, unless you are scrolling up. The motion is a slide (no fade). The page content does not jump. `prefers-reduced-motion` shows and hides it instantly.
+- When `endsAt` has passed, the banner and the Add Discount! button are both hidden, and none of the scroll behaviour runs.
 
 ## 5. Add Discount! button (pricing section)
 
 - Sits before the Monthly/Annual switch. Box styled like the switch; inside, a black pill saying **"Add Discount!"** with the banner's dither animation around it.
-- Hover: the banner drops back into view at the top (that is where the offer details are).
+- Hover or focus: dispatches `adrender:banner-peek` so the banner slides back into view at the top (that is where the offer details are). It slides away about 1.5s after the pointer leaves, unless you are scrolling up.
 - Click: on Monthly, every paid card's price is struck through, made smaller and moved under; the discounted first-month price pops in with a "discounted price" label, underlined by a thin line running the banner animation. All Start free buttons then carry the banner's code (`?ref=`). Click again to remove it.
 - Annual selected: the button is darkened and can't be clicked (codes are monthly only).
 - Free card never changes.
@@ -104,6 +106,7 @@ Rules:
 - Any plan change during the founder year ends the founder deal: what they paid is kept (no credit) and they pay the new plan's normal price.
 - Not open to affiliate codes, the banner discount or affiliate commission.
 - Web app only (desktop and phone). Shopify is on hold: Shopify discounts start from the next billing cycle, so it would need private plans (store added by hand in the Partner Dashboard) and a way to move the store to normal pricing after a year. Not decided.
+- Rendered by `src/components/FounderSeats.tsx` inside the pricing section when `founder.show` is true.
 - The "X of 100 claimed" counter must use real numbers from the app. Until the app side exists the counter is hidden.
 - Charged through its own Stripe setup in the app (not an affiliate code). **Not built yet.** The website card must stay off (`founder.show = false`) on `main` until the app checkout is live.
 - Runs alongside AppSumo, as long as AppSumo's partner rules allow it (to check before AppSumo goes live).
