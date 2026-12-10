@@ -53,10 +53,20 @@ function build() {
   return { raw, next }
 }
 
+/** Same content, whatever the whitespace or key order (Vercel may reformat vercel.json before the build runs). */
+function canonical(value) {
+  if (Array.isArray(value)) return value.map(canonical)
+  if (value && typeof value === 'object') {
+    return Object.fromEntries(Object.keys(value).sort().map((key) => [key, canonical(value[key])]))
+  }
+  return value
+}
+const sameContent = (a, b) => JSON.stringify(canonical(JSON.parse(a))) === JSON.stringify(canonical(JSON.parse(b)))
+
 const write = process.argv.includes('--write')
 const { raw, next } = build()
 
-if (raw === next) {
+if (sameContent(raw, next)) {
   console.log('[noindex] vercel.json noindex header rules are up to date')
 } else if (write) {
   fs.writeFileSync(FILE, next)
