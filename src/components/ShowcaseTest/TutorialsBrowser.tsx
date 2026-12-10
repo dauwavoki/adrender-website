@@ -81,7 +81,7 @@ function MotionPlayer({ tutorial, view, contain }: { tutorial: Tutorial; view: V
 /** Length shown in the list and under the player. */
 const lengthOf = (t: Tutorial, view: View) => t.motion?.seconds ?? t.stories?.[view]?.duration;
 
-function TutorialPlayer({
+export function TutorialPlayer({
   tutorial,
   view,
   contain,

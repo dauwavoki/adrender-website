@@ -96,3 +96,9 @@ export const COMPANY_LINKS = [
   { to: '/partners', label: 'Partners' },
   { to: '/contact', label: 'Contact' },
 ] as const
+
+/**
+ * Master switch for the "Guides" entry in the header and the phone menu.
+ * Off until Mark says to turn it on (set to true). Nothing else depends on it.
+ */
+export const SHOW_GUIDES_IN_MENUS = false

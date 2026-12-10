@@ -8,6 +8,7 @@ import { SolutionsNav } from './SolutionsNav'
 import { PrimaryLink } from './site/Buttons'
 import { cx } from './site/cx'
 import { PhoneSheet } from './site/PhoneSheet'
+import { SHOW_GUIDES_IN_MENUS } from './site/navData'
 import { ProductMenu } from './site/ProductMenu'
 import { ThemeToggle } from './site/ThemeToggle'
 
@@ -49,6 +50,11 @@ export function Header() {
           <NavLink className="site-nav-link" to="/tutorials">
             Tutorials
           </NavLink>
+          {SHOW_GUIDES_IN_MENUS ? (
+            <NavLink className="site-nav-link" to="/guides">
+              Guides
+            </NavLink>
+          ) : null}
         </nav>
         <div className="site-header-actions">
           <ThemeToggle />

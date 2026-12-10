@@ -34,6 +34,8 @@ function writeStoredAttribution(bag: AttrBag) {
 /** Implicit src from comparison / landing / solutions paths when none is set. */
 function defaultSrcFromPath(pathname: string): string | null {
   const path = pathname.replace(/\/+$/, '') || '/'
+  const guide = /^\/guides\/([^/]+)$/.exec(path)
+  if (guide) return `guide-${guide[1]}`
   if (/^\/vs-/.test(path) || /^\/lp\//.test(path) || /^\/solutions\//.test(path)) {
     return path.slice(1)
   }

@@ -4,7 +4,7 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
-import { ROOT, SITE_ORIGIN } from './site-urls.mjs'
+import { ROOT, SITE_ORIGIN, getPublishedGuides, getPublishedTools } from './site-urls.mjs'
 import { isNewFeature, readBlogPosts } from './blog-source.mjs'
 
 const MARKER = '## Feature releases'
@@ -28,11 +28,21 @@ export function generateLlms(outDir = path.join(ROOT, 'dist')) {
   })
 
   const section = features.length > 0 ? `\n\n${MARKER}\n\n${lines.join('\n')}\n` : '\n'
-  const next = `${base}${section}`
+
+  // Published guides and tools only. review: true never lands here.
+  const guides = getPublishedGuides().map(
+    (g) => `- [${oneLine(g.title)}](${SITE_ORIGIN}/guides/${g.slug}): ${oneLine(g.description)}`,
+  )
+  const tools = getPublishedTools().map(
+    (t) => `- [${oneLine(t.title)}](${SITE_ORIGIN}/tools/${t.slug}): ${oneLine(t.description)}`,
+  )
+  const guideSection = guides.length > 0 ? `\n## Guides\n\n${guides.join('\n')}\n` : ''
+  const toolSection = tools.length > 0 ? `\n## Free tools\n\n${tools.join('\n')}\n` : ''
+  const next = `${base}${section}${guideSection}${toolSection}`
   const outPath = path.join(outDir, 'llms.txt')
   fs.mkdirSync(path.dirname(outPath), { recursive: true })
   fs.writeFileSync(outPath, next)
-  console.log(`[llms] Wrote ${features.length} feature posts → ${outPath}`)
+  console.log(`[llms] Wrote ${features.length} feature posts, ${guides.length} guides, ${tools.length} tools → ${outPath}`)
   return outPath
 }
 

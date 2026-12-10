@@ -1,6 +1,12 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { HashScroll } from './components/HashScroll'
 import { Layout } from './components/Layout'
+import { ArticlesReviewPage } from './pages/ArticlesReviewPage'
+import { GuidePage } from './pages/GuidePage'
+import { GuidesIndexPage } from './pages/GuidesIndexPage'
+import { ToolPage } from './pages/ToolPage'
+import { ToolsIndexPage } from './pages/ToolsIndexPage'
+import { TutorialPage } from './pages/TutorialPage'
 import { AffiliatesPage } from './pages/AffiliatesPage'
 import { PartnersPage } from './pages/PartnersPage'
 import { BlogCoverShotPage } from './pages/BlogCoverShotPage'
@@ -37,6 +43,8 @@ export function AppRoutes() {
         <Route path="privacy" element={<PrivacyPage />} />
         {/* Admin test page for tutorials: logo-only header, noindex. Permanent. */}
         <Route path="tutorials-test" element={<TutorialsTestPage />} />
+        {/* Admin review list for guides and tools with review: true. Logo-only header, noindex, not linked. */}
+        <Route path="articles-review" element={<ArticlesReviewPage />} />
 
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
@@ -48,6 +56,11 @@ export function AppRoutes() {
           <Route path="blog" element={<BlogIndexPage />} />
           <Route path="changelog" element={<ChangelogPage />} />
           <Route path="tutorials" element={<TutorialsPage />} />
+          <Route path="tutorials/:id" element={<TutorialPage />} />
+          <Route path="guides" element={<GuidesIndexPage />} />
+          <Route path="guides/:slug" element={<GuidePage />} />
+          <Route path="tools" element={<ToolsIndexPage />} />
+          <Route path="tools/:slug" element={<ToolPage />} />
           <Route path="blog/:slug" element={<BlogPostPage />} />
           {/* Explicit paths preserve /vs-adcreative URLs under StaticRouter + BrowserRouter. */}
           {comparisons.map((c) => (
