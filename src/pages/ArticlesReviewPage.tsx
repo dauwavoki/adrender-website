@@ -7,7 +7,17 @@ import { reviewTools, toolPath } from '../data/tools'
 const TITLE = 'Articles review — AdRender'
 const DESCRIPTION = 'Admin review list for guides and tools that are live but not published.'
 
-type Row = { kind: 'Guide' | 'Tool'; title: string; category: string; date: string; to: string }
+type Row = {
+  kind: 'Guide' | 'Tool'
+  title: string
+  category: string
+  date: string
+  to: string
+  /** "Batch 1 · #1", or empty when the article has no batch yet. */
+  label: string
+  batch: number
+  order: number
+}
 
 /**
  * Admin review page (permanent, same idea as /tutorials-test). Lists every guide and tool with review: true.
@@ -22,6 +32,9 @@ export function ArticlesReviewPage() {
       category: guide.category,
       date: guide.date,
       to: guidePath(guide.slug),
+      label: guide.batch > 0 && guide.order > 0 ? `Batch ${guide.batch} · #${guide.order}` : '',
+      batch: guide.batch,
+      order: guide.order,
     })),
     ...reviewTools.map((tool) => ({
       kind: 'Tool' as const,
@@ -29,8 +42,18 @@ export function ArticlesReviewPage() {
       category: tool.category,
       date: tool.date,
       to: toolPath(tool.slug),
+      label: '',
+      batch: 0,
+      order: 0,
     })),
-  ].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title))
+  ].sort((a, b) => {
+    // Numbered articles first, by batch then order, so Mark can reply by number. Everything else after, newest first.
+    const aNumbered = a.batch > 0 && a.order > 0
+    const bNumbered = b.batch > 0 && b.order > 0
+    if (aNumbered !== bNumbered) return aNumbered ? -1 : 1
+    if (aNumbered && bNumbered) return a.batch - b.batch || a.order - b.order
+    return b.date.localeCompare(a.date) || a.title.localeCompare(b.title)
+  })
 
   return (
     <div className="site-root">
@@ -60,6 +83,7 @@ export function ArticlesReviewPage() {
                 <table>
                   <thead>
                     <tr>
+                      <th scope="col">Number</th>
                       <th scope="col">Title</th>
                       <th scope="col">Type</th>
                       <th scope="col">Category</th>
@@ -70,6 +94,7 @@ export function ArticlesReviewPage() {
                   <tbody>
                     {rows.map((row) => (
                       <tr key={row.to}>
+                        <td>{row.label}</td>
                         <td>{row.title}</td>
                         <td>{row.kind}</td>
                         <td>{row.category}</td>

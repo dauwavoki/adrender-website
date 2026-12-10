@@ -31,6 +31,10 @@ export type Guide = {
   checked: string
   /** true = live at its final URL but unlisted and noindex. false = published. */
   review: boolean
+  /** Writing batch (1, 2, ...). Only used to number the list on /articles-review. 0 = none. */
+  batch: number
+  /** Position inside the batch (1, 2, ...). Only used to number the list on /articles-review. 0 = none. */
+  order: number
   faq: GuideFaq[]
   steps: GuideStep[]
   /** Site paths: /vs-canva, /guides/other-guide, /blog/some-post, /solutions/x, /lp/x, /tools/x. */
@@ -64,6 +68,14 @@ function pairs(data: GuideFrontmatter, key: string, fields: [string, string], so
   return value as Array<Record<string, string>>
 }
 
+function optionalNumber(data: GuideFrontmatter, key: string, source: string): number {
+  const value = data[key]
+  if (value === undefined) return 0
+  const n = typeof value === 'string' ? Number(value) : NaN
+  if (!Number.isInteger(n) || n < 1) throw new Error(`Guide ${source}: "${key}" must be a whole number, 1 or more`)
+  return n
+}
+
 function parseGuide(raw: string, source: string): Guide {
   const { data, content } = parseGuideFile(raw)
   const category = text(data, 'category', source)
@@ -87,6 +99,8 @@ function parseGuide(raw: string, source: string): Guide {
     date,
     checked: text(data, 'checked', source),
     review: data.review,
+    batch: optionalNumber(data, 'batch', source),
+    order: optionalNumber(data, 'order', source),
     faq: pairs(data, 'faq', ['q', 'a'], source).map((item) => ({ q: item.q, a: item.a })),
     steps: pairs(data, 'steps', ['name', 'text'], source).map((item) => ({ name: item.name, text: item.text })),
     related: related as string[],
