@@ -21,7 +21,8 @@ Files next to this one:
 4. **Don't change what things do**: links, sign-up/app URLs (`useAppUrl`, `lib/appUrl`), the contact form submit (Supabase), analytics tags, `vercel.json` (including its Content-Security-Policy). Restyle and re-layout only.
 5. **Keep the content/data files as the source of copy**: `src/data/*.ts(x)`, `src/content/blog/*`. You may split a heading into a two-part headline (section 3.3) and change Title Case to sentence case. Do not invent new claims, numbers, testimonials, customer names or logos.
 6. **Public copy rules** (any text you add or edit):
-   - Never name AI models, AI providers or the template data vendor. Say "100M+ real ads" or "proven ad structures".
+   - AI models MAY be named in public copy, but only from live data (the model-name feed, Phase 0b), never hand-typed. Never name AI providers, API providers or the template data vendor (Foreplay and every provider name stay private). Say "100M+ real ads" or "proven ad structures".
+   - Never state which model makes which size, or how models, settings or prompts are chosen or tuned. The allowed wording is: "a system that chooses and calibrates the right models and hookups for each size".
    - No hype words ("revolutionary", "game-changing", "unlock", "supercharge"), no exclamation marks, no guaranteed results.
    - AdRender makes both images and video — never imply images only.
    - The founder's public name is "Marc Lawrence".

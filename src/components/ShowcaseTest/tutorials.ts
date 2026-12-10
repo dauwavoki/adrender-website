@@ -48,6 +48,8 @@ export type Tutorial = {
   closer?: string
   /** Only on the admin test page (/tutorials-test) until it moves to /tutorials. */
   test?: boolean
+  /** Also gets its own page at /tutorials/<id> (needs `stories` and text: learn, steps or captions). Read by scripts/site-urls.mjs too. */
+  page?: boolean
   /**
    * Coded motion ad drawn on its own canvas page in /public/ads (not the app engine).
    * The page takes ?view=desktop|phone and plays in a frame; it also renders to MP4 frame by frame.
@@ -59,6 +61,7 @@ export type Tutorial = {
 const LIST: Tutorial[] = [
   {
     id: 'intro',
+    page: true,
     category: 'Getting started',
     title: 'Intro: from your website to finished ads',
     summary: 'Add your brand from its website, pick winning templates, render, and open your ads.',
@@ -384,6 +387,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "must-do-setup",
+    page: true,
     category: "Getting started",
     title: "Best practices: setting up AdRender for great ads",
     summary: "Our recommended first steps for the best results. Not the only way to use AdRender, just a quick setup that makes every ad come out on brand.",
@@ -395,6 +399,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "phone-app",
+    page: true,
     category: "Getting started",
     title: "The phone app: add it to your Home Screen",
     summary: "Open AdRender in Chrome on your phone, add it to your Home Screen, then open it as an app with no address bar.",
@@ -414,6 +419,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "brands-tour",
+    page: true,
     category: "Brands and campaigns",
     title: "Brands and campaigns: the full tour",
     summary: "Every part of a brand or campaign page: scan your website or connect Shopify, edit the details, pick your audience, load ad copy from a document, manage products and add assets.",
@@ -424,6 +430,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "brand-from-website",
+    page: true,
     category: "Brands and campaigns",
     title: "Create a brand from your website, fast",
     summary: "Scan a website and get a full brand profile in seconds.",
@@ -435,6 +442,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "brands-and-campaigns",
+    page: true,
     category: "Brands and campaigns",
     title: "Brands and campaigns: how it works",
     summary: "Filter and search your list, then set voice, audience, colors, keywords and negative words on one page.",
@@ -457,6 +465,7 @@ const LIST: Tutorial[] = [
 
   {
     id: "campaign-per-product",
+    page: true,
     category: "Brands and campaigns",
     title: "One product per campaign",
     summary: "Give each product its own campaign, with its own ad copy, so you can see which product wins.",
@@ -479,6 +488,7 @@ const LIST: Tutorial[] = [
 
   {
     id: "ad-copies",
+    page: true,
     category: "Brands and campaigns",
     title: "Automated ad copies",
     summary: "Scan your website or connect Shopify and AdRender writes ad copy for every product. Upload a document for even more.",
@@ -510,6 +520,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "cockpit",
+    page: true,
     category: "Templates and creating ads",
     title: "The cockpit: templates, brand, skill, render",
     summary: "Add templates, pick a brand and product, use a skill, improve your prompt, set sizes and variations, render, and see when ads are ready.",
@@ -562,6 +573,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "skills",
+    page: true,
     category: "Skills",
     title: "How to use skills",
     summary: "What each skill does, how to switch between them, and how to add your own templates, references and brand assets with the + picker.",
@@ -572,6 +584,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "enlarge",
+    page: true,
     category: "Skills",
     title: "Enlarge your ads: sharper and bigger",
     summary: "Make a finished ad bigger and sharper with the Upscale icon. Pick 2K or 4K, press Render, and keep your original.",
@@ -581,6 +594,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "home-tour",
+    page: true,
     category: "Getting started",
     title: "Your home page: a quick tour",
     summary: "Walk through your home page from the top: workspace, shortcuts, numbers, tokens, recent templates, inspiration and your plan.",
@@ -591,6 +605,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "get-help",
+    page: true,
     category: "Getting started",
     title: "Get help inside AdRender",
     summary: "Ask the support chat a question, open a ticket with Get help, or suggest a feature. Works the same on your computer and your phone.",
@@ -600,6 +615,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "how-tokens-work",
+    page: true,
     category: "Account",
     title: "How tokens work",
     summary: "Where to see your tokens, what a render costs, how to top up, what happens when a render fails, and how workspaces share one pool.",
@@ -609,6 +625,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "track-brands",
+    page: true,
     category: "Templates and creating ads",
     title: "Track brands: new ad templates come to you",
     summary: "Open a brand from any template, press Track, and new ad templates from that brand land in their own collection in Saved Templates.",
@@ -626,6 +643,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "workspaces-tokens-teams",
+    page: true,
     category: "Account",
     title: "Workspaces, tokens and Teams",
     summary: "Create a workspace, top up tokens, invite your team and set a token cap.",
@@ -635,6 +653,7 @@ const LIST: Tutorial[] = [
   },
   {
     id: "affiliates",
+    page: true,
     category: "Make money with AdRender",
     title: "Affiliates: make money with AdRender",
     summary: "Apply to the affiliate program, connect payouts, then share your code and track what you earn.",
@@ -744,6 +763,17 @@ export const TUTORIALS: Tutorial[] = LIST.map((t) =>
 
 /** On /tutorials. */
 export const LIVE_TUTORIALS = TUTORIALS.filter((t) => !t.test)
+/**
+ * Tutorials that get their own page at /tutorials/<id>: the ones marked `page: true` that are live and built from
+ * `stories`. Opt-in on purpose: a page needs real text (learn, steps or captions), not just a summary.
+ * scripts/site-urls.mjs (getTutorialPageIds) reads the same `page: true` marks for the sitemap and SSG.
+ */
+export const TUTORIAL_PAGES = LIVE_TUTORIALS.filter((t) => t.page && t.stories && !t.ad && !t.spot && !t.motion)
+
+export function tutorialPagePath(id: string): string {
+  return `/tutorials/${id}`
+}
+
 /** On the admin test page only: new or reworked tutorials not moved to /tutorials yet. */
 export const TEST_TUTORIALS = TUTORIALS.filter((t) => t.test)
 

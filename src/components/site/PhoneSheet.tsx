@@ -5,7 +5,7 @@ import { NavLink } from 'react-router-dom'
 import { blogIndexPath } from '../../data/blog'
 import { comparisonPath, comparisons } from '../../data/comparisons'
 import { solutionPath, solutions } from '../../data/solutions'
-import { COMPANY_LINKS, PRODUCT_BRAND, PRODUCT_MAKE } from './navData'
+import { COMPANY_LINKS, PRODUCT_BRAND, PRODUCT_MAKE, SHOW_GUIDES_IN_MENUS } from './navData'
 import { ThemePill } from './ThemeToggle'
 
 type SheetLink = { to: string; label: string }
@@ -18,6 +18,7 @@ const TOP_LINKS: SheetLink[] = [
   { to: blogIndexPath(), label: 'Blog' },
   { to: '/faq', label: 'FAQ' },
   { to: '/tutorials', label: 'Tutorials' },
+  ...(SHOW_GUIDES_IN_MENUS ? [{ to: '/guides', label: 'Guides' }] : []),
 ]
 
 const TOP_PATHS = new Set(TOP_LINKS.map((link) => link.to))

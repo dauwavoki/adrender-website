@@ -66,17 +66,100 @@ export function getBlogPostsMeta() {
 }
 
 /**
- * Every path prerendered / listed in the sitemap (leading slash, no trailing slash except home).
+ * Guides: src/content/guides/<slug>.md. review: true = live at its URL but unlisted and noindex.
+ * @returns {{ slug: string, title: string, description: string, category: string, date: string, review: boolean }[]}
+ */
+export function readGuides() {
+  const dir = path.join(ROOT, 'src/content/guides')
+  if (!fs.existsSync(dir)) return []
+  const guides = fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith('.md'))
+    .map((file) => {
+      const { data } = matter(fs.readFileSync(path.join(dir, file), 'utf8'))
+      const slug = typeof data.slug === 'string' ? data.slug.trim() : ''
+      const title = typeof data.title === 'string' ? data.title.trim() : ''
+      const description = typeof data.description === 'string' ? data.description.trim() : ''
+      const category = typeof data.category === 'string' ? data.category.trim() : ''
+      const date = asDateString(data.date)
+      if (!slug || !title || !description || !category || !date || typeof data.review !== 'boolean') {
+        throw new Error(`Guide ${file} needs title, description, category, slug, date and review (true or false)`)
+      }
+      if (file !== `${slug}.md`) throw new Error(`Guide ${file}: the file name must be <slug>.md (slug is "${slug}")`)
+      return { slug, title, description, category, date, review: data.review }
+    })
+  guides.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title))
+  return guides
+}
+
+export const getPublishedGuides = () => readGuides().filter((g) => !g.review)
+export const getReviewGuides = () => readGuides().filter((g) => g.review)
+
+/**
+ * Tools: src/data/tools.json (the React component for each lives in src/tools).
+ * @returns {{ slug: string, title: string, description: string, category: string, date: string, review: boolean }[]}
+ */
+export function readTools() {
+  const file = path.join(ROOT, 'src/data/tools.json')
+  if (!fs.existsSync(file)) return []
+  const tools = JSON.parse(fs.readFileSync(file, 'utf8'))
+  for (const tool of tools) {
+    if (!tool.slug || !tool.title || !tool.description || !tool.category || !tool.date || typeof tool.review !== 'boolean') {
+      throw new Error(`tools.json entry needs slug, title, description, category, date and review: ${JSON.stringify(tool)}`)
+    }
+  }
+  return tools
+}
+
+export const getPublishedTools = () => readTools().filter((t) => !t.review)
+export const getReviewTools = () => readTools().filter((t) => t.review)
+
+/**
+ * Tutorials that get their own page (/tutorials/<id>): entries marked `page: true` that are live (no `test: true`)
+ * and built from `stories`. Same rule as TUTORIAL_PAGES in src/components/ShowcaseTest/tutorials.ts.
+ * Reads that file as text, so the check below stops the build if its layout changes.
  * @returns {string[]}
  */
-/** Prerendered but kept out of the sitemap, RSS and llms.txt (review pages). */
-export const HIDDEN_ROUTES = ['/tutorials-test']
+export function getTutorialPageIds() {
+  const src = fs.readFileSync(path.join(ROOT, 'src/components/ShowcaseTest/tutorials.ts'), 'utf8')
+  const start = src.indexOf('const LIST: Tutorial[] = [')
+  const end = src.indexOf('\n]\n', start)
+  if (start === -1 || end === -1) throw new Error('tutorials.ts: could not find the LIST array')
+  const list = src.slice(start, end)
+  const blocks = [...list.matchAll(/\n  \{\n([\s\S]*?)\n  \},?(?=\n|$)/g)].map((m) => m[1])
+  const idCount = [...list.matchAll(/^    id: /gm)].length
+  if (blocks.length !== idCount) {
+    throw new Error(`tutorials.ts: found ${blocks.length} entries but ${idCount} ids; update getTutorialPageIds`)
+  }
+  const ids = []
+  for (const block of blocks) {
+    const id = /^    id: ['"]([^'"]+)['"]/m.exec(block)?.[1]
+    if (!id) continue
+    if (!/^    stories:/m.test(block)) continue
+    if (/^    (test|ad|spot): true/m.test(block)) continue
+    if (/^    motion:/m.test(block)) continue
+    if (!/^    page: true/m.test(block)) continue
+    ids.push(id)
+  }
+  return ids
+}
 
+/**
+ * Every path prerendered / listed in the sitemap (leading slash, no trailing slash except home).
+ * Review guides and review tools are not here: see getHiddenRoutes.
+ * @returns {string[]}
+ */
 export function getAllRoutes() {
   const comparisonPaths = getComparisonSlugs().map((s) => `/vs-${s}`)
   const solutionPaths = getSolutionSlugs().map((s) => `/solutions/${s}`)
   const landingPaths = getLandingPageSlugs().map((s) => `/lp/${s}`)
   const blogPaths = getBlogPostsMeta().map((p) => `/blog/${p.slug}`)
+  const tutorialPaths = getTutorialPageIds().map((id) => `/tutorials/${id}`)
+  const guides = getPublishedGuides()
+  const publishedTools = getPublishedTools()
+  // /guides and /tools join the sitemap only once something is published on them.
+  const guidePaths = guides.length > 0 ? ['/guides', ...guides.map((g) => `/guides/${g.slug}`)] : []
+  const toolPaths = publishedTools.length > 0 ? ['/tools', ...publishedTools.map((t) => `/tools/${t.slug}`)] : []
   return [
     '/',
     '/about',
@@ -93,6 +176,28 @@ export function getAllRoutes() {
     '/blog',
     '/changelog',
     '/tutorials',
+    ...tutorialPaths,
     ...blogPaths,
+    ...guidePaths,
+    ...toolPaths,
   ]
 }
+
+/**
+ * Prerendered but kept out of the sitemap, RSS and llms.txt: the admin pages, review guides and review tools,
+ * and the /guides and /tools indexes while nothing is published on them (they carry noindex).
+ * @returns {string[]}
+ */
+export function getHiddenRoutes() {
+  return [
+    '/tutorials-test',
+    '/articles-review',
+    ...(getPublishedGuides().length === 0 ? ['/guides'] : []),
+    ...(getPublishedTools().length === 0 ? ['/tools'] : []),
+    ...getReviewGuides().map((g) => `/guides/${g.slug}`),
+    ...getReviewTools().map((t) => `/tools/${t.slug}`),
+  ]
+}
+
+/** Kept for older imports. Same as getHiddenRoutes() at load time. */
+export const HIDDEN_ROUTES = getHiddenRoutes()

@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/postbuild.mjs",
+    "build": "node scripts/noindex-headers.mjs && tsc -b && vite build && node scripts/postbuild.mjs",
+    "noindex:sync": "node scripts/noindex-headers.mjs --write",
     "sitemap": "node scripts/generate-sitemap.mjs",
     "ssg": "node scripts/ssg.mjs",
     "lint": "eslint .",

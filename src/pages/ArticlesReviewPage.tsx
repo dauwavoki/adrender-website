@@ -1,0 +1,92 @@
+import { BrandLogoLink } from '../components/BrandLogoLink'
+import { Footer } from '../components/Footer'
+import { PageMeta } from '../components/PageMeta'
+import { formatGuideDate, guidePath, reviewGuides } from '../data/guides'
+import { reviewTools, toolPath } from '../data/tools'
+
+const TITLE = 'Articles review — AdRender'
+const DESCRIPTION = 'Admin review list for guides and tools that are live but not published.'
+
+type Row = { kind: 'Guide' | 'Tool'; title: string; category: string; date: string; to: string }
+
+/**
+ * Admin review page (permanent, same idea as /tutorials-test). Lists every guide and tool with review: true.
+ * Logo-only header, not linked from anywhere, not in the sitemap, noindex.
+ * Publishing = set review to false in the file.
+ */
+export function ArticlesReviewPage() {
+  const rows: Row[] = [
+    ...reviewGuides.map((guide) => ({
+      kind: 'Guide' as const,
+      title: guide.title,
+      category: guide.category,
+      date: guide.date,
+      to: guidePath(guide.slug),
+    })),
+    ...reviewTools.map((tool) => ({
+      kind: 'Tool' as const,
+      title: tool.title,
+      category: tool.category,
+      date: tool.date,
+      to: toolPath(tool.slug),
+    })),
+  ].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title))
+
+  return (
+    <div className="site-root">
+      <div className="site-rail site-rail-left" aria-hidden />
+      <div className="site-rail site-rail-right" aria-hidden />
+      <PageMeta title={TITLE} description={DESCRIPTION} path="/articles-review" />
+      <meta name="robots" content="noindex, nofollow" />
+      <header className="site-header">
+        <div className="site-column site-header-inner">
+          <BrandLogoLink variant="nav" />
+        </div>
+      </header>
+      <main className="site-main">
+        <section className="site-section">
+          <div className="site-column">
+            <h1 className="scv2-admin-title">Articles review</h1>
+            <p className="site-lead">
+              Guides and tools with review: true. They are live at their final address but left out of the Guides and
+              Tools indexes, menus, related links, sitemap and llms.txt, and carry noindex.
+            </p>
+            {rows.length === 0 ? (
+              <p className="site-meta" style={{ marginTop: 24 }}>
+                Nothing waiting for review.
+              </p>
+            ) : (
+              <div className="blog-table-wrap" style={{ marginTop: 24 }}>
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Title</th>
+                      <th scope="col">Type</th>
+                      <th scope="col">Category</th>
+                      <th scope="col">Date</th>
+                      <th scope="col">Link</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {rows.map((row) => (
+                      <tr key={row.to}>
+                        <td>{row.title}</td>
+                        <td>{row.kind}</td>
+                        <td>{row.category}</td>
+                        <td>{formatGuideDate(row.date)}</td>
+                        <td>
+                          <a href={row.to}>{row.to}</a>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </div>
+  )
+}

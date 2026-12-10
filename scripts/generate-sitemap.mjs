@@ -1,6 +1,14 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { SITE_ORIGIN, ROOT, getAllRoutes, getBlogPostsMeta, getComparisonSlugs, getSolutionSlugs } from './site-urls.mjs'
+import {
+  SITE_ORIGIN,
+  ROOT,
+  getAllRoutes,
+  getBlogPostsMeta,
+  getComparisonSlugs,
+  getPublishedGuides,
+  getSolutionSlugs,
+} from './site-urls.mjs'
 
 /**
  * @param {string} route
@@ -19,6 +27,13 @@ function metaForRoute(route) {
     const lastmod = post?.updatedDate ?? post?.publishedDate
     return { changefreq: 'monthly', priority: '0.6', lastmod }
   }
+  if (route === '/guides') return { changefreq: 'weekly', priority: '0.7' }
+  if (route.startsWith('/guides/')) {
+    const guide = getPublishedGuides().find((g) => route === `/guides/${g.slug}`)
+    return { changefreq: 'monthly', priority: '0.7', lastmod: guide?.date }
+  }
+  if (route === '/tools') return { changefreq: 'weekly', priority: '0.6' }
+  if (route.startsWith('/tools/')) return { changefreq: 'monthly', priority: '0.6' }
   if (getComparisonSlugs().some((s) => route === `/vs-${s}`)) {
     return { changefreq: 'monthly', priority: '0.9' }
   }
