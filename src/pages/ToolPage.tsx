@@ -1,12 +1,9 @@
 import { Navigate, useParams } from 'react-router-dom'
-import { ClosingCta } from '../components/site/ClosingCta'
-import { SplitHero } from '../components/site/SplitHero'
 import { PageMeta } from '../components/PageMeta'
+import { ToolArticle } from '../components/site/ToolArticle'
 import { getToolBySlug, toolPath } from '../data/tools'
-import { getSignupUrl } from '../lib/appUrl'
-import { withSrc } from '../data/guides'
-import { TOOL_COMPONENTS } from '../tools'
 import { absoluteSiteUrl } from '../lib/site'
+import { TOOL_COMPONENTS } from '../tools'
 
 /** Template for every tool page: heading, the tool's own component, closing CTA. */
 export function ToolPage() {
@@ -43,26 +40,7 @@ export function ToolPage() {
       <PageMeta title={`${tool.title} — AdRender`} description={tool.description} path={toolPath(tool.slug)} />
       {tool.review ? <meta name="robots" content="noindex, nofollow" /> : null}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
-      <SplitHero
-        lead={tool.title}
-        aside={<p className="site-lead">{tool.description}</p>}
-        breadcrumb={[
-          { label: 'AdRender', to: '/' },
-          { label: 'Free tools', to: '/tools' },
-          { label: tool.title },
-        ]}
-      />
-      <section className="site-section">
-        <div className="site-column">
-          <Tool />
-        </div>
-      </section>
-      <ClosingCta
-        lead="Stop stitching tools together."
-        sentence="Your brand goes in. Hundreds of ads come out. Free to start, no card required."
-        href={withSrc(getSignupUrl(), `tool-${tool.slug}`)}
-        label="Start free"
-      />
+      <ToolArticle tool={tool} />
     </>
   )
 }
