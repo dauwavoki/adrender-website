@@ -62,6 +62,10 @@ if (raw === next) {
   fs.writeFileSync(FILE, next)
   console.log('[noindex] vercel.json updated. Commit it with the content change.')
 } else {
+  const have = JSON.parse(raw).headers.filter(isManaged).map((r) => r.source)
+  const want = noindexPaths()
+  console.error(`[noindex] in vercel.json: ${JSON.stringify(have)}`)
+  console.error(`[noindex] expected:       ${JSON.stringify(want)}`)
   console.error(
     '[noindex] vercel.json noindex header rules are out of date. Run: npm run noindex:sync, then commit vercel.json.\n' +
       'A review guide or tool needs its noindex header rule, and a published one must not keep it.',
