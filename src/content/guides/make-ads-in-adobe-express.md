@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-ads-in-adobe-express
 date: 2026-12-10
 checked: December 2026
-review: true
+review: false
 batch: 1
 order: 2
 steps:

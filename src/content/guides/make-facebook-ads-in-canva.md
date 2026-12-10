@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-facebook-ads-in-canva
 date: 2026-12-10
 checked: December 2026
-review: true
+review: false
 batch: 1
 order: 1
 steps:
