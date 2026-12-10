@@ -27,7 +27,7 @@ Files next to this one:
    - AdRender makes both images and video — never imply images only.
    - The founder's public name is "Marc Lawrence".
    - Support wording: "Talk to us through the customer service chat or send us an email at info@adrender.app".
-   - Do not name competitors outside the existing `/vs-*` comparison pages.
+   - Competitor names are allowed on the existing `/vs-*` comparison pages and in `/guides` articles (Mark, Dec 10 2026). Do not name competitors anywhere else. Guide copy about a competitor's tool must come from its official help or docs, in our own words, with no disparaging or unverified claims.
 7. **CSP**: fonts only from Google Fonts or self-hosted; images and media only from the site itself or `data:` URIs. No new third-party scripts, CDNs or image hosts.
 8. **Both themes**: every page and component must look right in light and dark.
 
