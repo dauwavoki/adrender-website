@@ -222,4 +222,75 @@ export const reviewComparisons: ComparisonConfig[] = [
     batch: 3,
     order: 13,
   },
+  {
+    // Pyksel alternative, Batch 3 #31. Previews at /vs-pyksel-alternative while in review.
+    // On approval it replaces the 'pyksel' entry in comparisons.tsx and goes live at /vs-pyksel
+    // (keep slug 'pyksel' there, drop review, batch and order, then run the noindex sync).
+    slug: 'pyksel-alternative',
+    competitor: 'Pyksel',
+    competitorUrl: 'https://www.pyksel.ai',
+    subheadline: 'Pyksel shut down on 30 September 2026. Start your next ad from 100M+ real ads that are already running.',
+    documentTitle: 'Pyksel Alternative: AdRender After the Pyksel Shutdown',
+    metaDescription:
+      'Pyksel shut down on 30 September 2026. AdRender is a Pyksel alternative for ads: start from 100M+ real running ads, free plan included. Checked December 2026.',
+    rows: [
+      {
+        label: 'Templates to start from',
+        adrender: '100M+ real ads that are already running, searchable by niche and platform',
+        competitor: 'None. Pyksel shut down on 30 September 2026',
+      },
+      {
+        label: 'Status',
+        adrender: 'Open, with a free plan',
+        competitor: 'Closed. Signing in, generating and downloading are no longer available (checked December 2026)',
+      },
+      {
+        label: 'Free plan',
+        adrender: '12 tokens a month, no card needed',
+        competitor: 'None, the app is closed',
+      },
+      {
+        label: 'Paid plans',
+        adrender: 'Solo is $19 a month with 150 tokens',
+        competitor: 'None, the app is closed',
+      },
+      {
+        label: 'Brand setup',
+        adrender: 'Scanned from your website: logo, colors, voice, audience and products',
+        competitor: 'Was built around character training and creator content tools',
+      },
+      {
+        label: 'Shopify',
+        adrender: 'Shopify sync on every plan, including Free',
+        competitor: 'No Shopify sync',
+      },
+      {
+        label: 'Ad sizes',
+        adrender: '11 ad sizes, picked before you Render',
+        competitor: 'No longer available',
+      },
+      {
+        label: 'Video ads',
+        adrender: 'Remade from a running video ad, up to 30 seconds, on every plan',
+        competitor: 'No longer available',
+      },
+    ],
+    cards: [
+      {
+        title: 'Pyksel is closed.',
+        body: 'Pyksel\'s website says it shut down on 30 September 2026, and that signing in, generating and downloading are no longer available. The closing page says nothing about exporting earlier work, so if you made ads there, you need a new place to make them.',
+      },
+      {
+        title: 'Start from 100M+ real ads.',
+        body: 'AdRender starts from 100M+ real ads that are already running, searchable by niche and platform. Pick one, and AdRender remakes it with your logo, colors, products and copy, in each of the 11 ad sizes you choose.',
+      },
+      {
+        title: 'Set up in one step.',
+        body: 'Scan your website once and AdRender fills in your brand. Shopify stores sync their products on every plan, including Free, and the free plan gives you 12 tokens a month with no card needed. Pyksel facts on this page come from Pyksel\'s website, checked December 2026.',
+      },
+    ],
+    review: true,
+    batch: 3,
+    order: 31,
+  },
 ]

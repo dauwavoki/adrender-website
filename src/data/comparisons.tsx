@@ -1211,41 +1211,6 @@ export const comparisons: ComparisonConfig[] = [
     ],
   },
   {
-    slug: 'hooktok',
-    competitor: 'HookTok',
-    competitorUrl: 'https://hooktok.ai',
-    subheadline: 'Static and video ads. Not just UGC-style clips.',
-    documentTitle: 'AdRender vs HookTok — AI Ad Generator Comparison',
-    metaDescription:
-      'AdRender vs HookTok: static and video ads from real running templates, native Shopify sync, and a renewing free tier. HookTok is UGC video only.',
-    rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$39–129/mo, no free tier' },
-      { label: 'Output format', adrender: 'Static and video', competitor: 'UGC-style TikTok/Meta video only, AI avatars' },
-      {
-        label: 'Real ad templates (source)',
-        adrender: '✅ 100M+ real ads currently running',
-        competitor: 'Proven ad hooks/formats for avatar-style videos specifically',
-      },
-      { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: '❌ None' },
-      {
-        label: 'Brand auto-setup from URL',
-        adrender: '✅ Scans site, pulls colors/logo/voice/products',
-        competitor: 'Manual setup per project',
-      },
-      { label: 'Free tier', adrender: '✅ 12 tokens every month, no card required', competitor: '❌ None' },
-    ],
-    cards: [
-      {
-        title: 'One video format vs full ad creative',
-        body: 'HookTok specializes in AI avatar UGC-style video for TikTok and Meta specifically — a real, focused tool for that format. AdRender covers both static and video ads from the same brand setup, sourced from a much broader template library.',
-      },
-      {
-        title: 'A renewing free tier',
-        body: 'HookTok has no free tier at any price point. AdRender\u2019s free tier renews every month, no card required.',
-      },
-    ],
-  },
-  {
     slug: 'adforge',
     competitor: 'AdForge',
     competitorUrl: 'https://www.adforged.ai',
@@ -1598,45 +1563,6 @@ export const comparisons: ComparisonConfig[] = [
       {
         title: 'Volume vs validation',
         body: 'AdRender is built for rendering large batches quickly. POPJAM is built for validating fewer creatives more carefully before launch. Depending on your workflow, these can be complementary rather than competing approaches.',
-      },
-    ],
-  },
-  {
-    slug: 'buzziai',
-    competitor: 'Buzzi AI',
-    competitorUrl: 'https://www.buzzi.ai',
-    subheadline: 'Built for ads. Not general social media design.',
-    documentTitle: 'AdRender vs Buzzi AI — AI Ad Generator Comparison',
-    metaDescription:
-      'AdRender vs Buzzi AI: focused ad creative from real running templates, not a broad social media post design and scheduling tool.',
-    rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Pricing not consistently published' },
-      {
-        label: 'Scope',
-        adrender: 'Focused: ad creative, static and video',
-        competitor: 'Social media post design plus built-in scheduler',
-      },
-      {
-        label: 'Real ad templates (source)',
-        adrender: '✅ 100M+ real ads currently running',
-        competitor: 'Generic brand-aligned social post designs, not sourced from running ads',
-      },
-      { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: '❌ None specifically' },
-      { label: 'Language support', adrender: 'English-first', competitor: '106 languages supported' },
-      {
-        label: 'Brand auto-setup from URL',
-        adrender: '✅ Scans site, pulls colors/logo/voice/products',
-        competitor: 'Business analysis for brand-aligned designs',
-      },
-    ],
-    cards: [
-      {
-        title: 'Ad-specific vs general social content',
-        body: 'Buzzi AI is built for ongoing social media content — posts, designs, scheduling — with broad language support. AdRender is built specifically for paid ad creative, sourced from real running ad templates rather than general social post designs.',
-      },
-      {
-        title: 'If you need both',
-        body: 'Buzzi AI\u2019s scheduling and broad language support may suit ongoing organic social content. AdRender is the better fit specifically for the ads you\u2019re running paid spend behind.',
       },
     ],
   },
