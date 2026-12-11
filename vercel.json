@@ -1,6 +1,18 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/vs-hooktok",
+      "destination": "/blog#comparisons",
+      "statusCode": 301
+    },
+    {
+      "source": "/vs-buzziai",
+      "destination": "/blog#comparisons",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
@@ -369,6 +381,15 @@
     },
     {
       "source": "/vs-vistacreate",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/vs-pyksel-alternative",
       "headers": [
         {
           "key": "X-Robots-Tag",
