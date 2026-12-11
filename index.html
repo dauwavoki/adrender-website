@@ -22,9 +22,11 @@
 
     <!-- Cookie consent and tracking loader.
          Google Analytics, Microsoft Clarity and the Meta Pixel load only on the live site (adrender.app), and only
-         when the visitor's choice allows it. Visitors whose device time zone is in the UK, EEA,
-         Switzerland or another opt-in region (or unknown, e.g. UTC) must opt in first. Everyone
-         else gets tracking by default and can turn it off from "Cookie settings".
+         when the visitor's choice allows it. Visitors must opt in first when either their country
+         (from Vercel's IP geolocation, which middleware.ts puts in the adr_geo cookie) or their
+         device time zone is in the UK, EEA, Switzerland or another opt-in region. An unknown
+         country or time zone (e.g. UTC) also means opt in. Everyone else gets tracking by default
+         and can turn it off from "Cookie settings".
          Calls to gtag/fbq/clarity made before consent wait in a queue and are only sent if
          consent is given. The choice is one first-party cookie, adr_consent, shared by
          adrender.app and app.adrender.app. The banner UI is src/components/CookieConsent.tsx. -->
@@ -38,13 +40,28 @@
         var MAX_AGE = 60 * 60 * 24 * 180; // ask again after about 6 months
         var OPT_IN_TZ = /^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe|Faeroe)|Africa\/Ceuta|Asia\/(Nicosia|Famagusta)|Arctic\/|America\/(Guadeloupe|Martinique|Cayenne|Marigot|St_Barthelemy)|Indian\/(Reunion|Mayotte)|GB|Eire|Iceland|Poland|Portugal|UTC|UCT|GMT|Etc\/|Universal|Zulu|WET|CET|MET|EET)/;
 
-        function optInRequired() {
+        // EU, EEA (Iceland, Liechtenstein, Norway), UK and Switzerland, plus Gibraltar, the Crown
+        // Dependencies, Aaland and the French overseas regions, which have their own country codes.
+        var OPT_IN_COUNTRIES = ' AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE' +
+          ' IS LI NO GB CH GI JE GG IM AX GF GP MQ RE YT MF ';
+
+        function countryOptIn() {
+          var m = d.cookie.match(/(?:^|;\s*)adr_geo=([^;]+)/);
+          var c = m ? decodeURIComponent(m[1]).toUpperCase() : '';
+          // No cookie or no country (XX) means we could not tell, so ask first.
+          if (!/^[A-Z]{2}$/.test(c) || c === 'XX') return true;
+          return OPT_IN_COUNTRIES.indexOf(' ' + c + ' ') !== -1;
+        }
+        function timeZoneOptIn() {
           try {
             var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
             return !tz || OPT_IN_TZ.test(tz);
           } catch (e) {
             return true;
           }
+        }
+        function optInRequired() {
+          return countryOptIn() || timeZoneOptIn();
         }
         function read() {
           var m = d.cookie.match(/(?:^|;\s*)adr_consent=([^;]+)/);
