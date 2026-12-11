@@ -1364,6 +1364,10 @@ html.dark .site-image-card:hover .site-image-card-media {
   line-height: 26px;
 }
 
+.site-faq-a.is-lines {
+  white-space: pre-line;
+}
+
 .site-tabs {
   display: flex;
   gap: 8px 22px;
@@ -3731,6 +3735,11 @@ html.dark .site-segment.is-inline button[aria-checked='true'] {
 .site-plan li svg {
   flex: none;
   margin-top: 2px;
+}
+
+/* Annual carry-over line: same feature row, in the carry-note highlight colour. */
+.site-plan li.site-plan-carry {
+  color: var(--text-primary);
 }
 
 .site-plan-cta {

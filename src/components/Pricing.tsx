@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { Fragment, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { Check } from '@phosphor-icons/react'
 import type { Billing, Tier } from '../data/pricing'
@@ -34,6 +34,11 @@ function withRef(href: string, ref: string): string {
   const url = new URL(href)
   url.searchParams.set('ref', ref)
   return url.toString()
+}
+
+/** Paid plans only, and only while Annual is selected. Free has no annual price. */
+function annualCarryLine(tier: Tier, billing: Billing, feature: string): boolean {
+  return billing === 'annual' && tier.annual !== null && tier.monthly > 0 && feature.endsWith(' tokens/mo')
 }
 
 function PriceBlock({
@@ -119,10 +124,18 @@ function TierCard({
           </li>
         ) : null}
         {tier.features.map((feature) => (
-          <li key={feature}>
-            <Check size={16} aria-hidden />
-            <span>{feature}</span>
-          </li>
+          <Fragment key={feature}>
+            <li>
+              <Check size={16} aria-hidden />
+              <span>{feature}</span>
+            </li>
+            {annualCarryLine(tier, billing, feature) ? (
+              <li className="site-plan-carry">
+                <Check size={16} aria-hidden />
+                <span>+ 2 months token carry-over</span>
+              </li>
+            ) : null}
+          </Fragment>
         ))}
       </ul>
       <div className="site-plan-cta">

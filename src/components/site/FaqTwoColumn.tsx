@@ -46,7 +46,7 @@ export function FaqTwoColumn({ items, lead, rest, title, more }: FaqTwoColumnPro
                 </button>
               </h3>
               <div id={panelId} role="region" hidden={!open}>
-                <p className="site-faq-a">{item.a}</p>
+                <p className={item.a.includes('\n') ? 'site-faq-a is-lines' : 'site-faq-a'}>{item.a}</p>
               </div>
             </div>
           )
