@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { Check } from '@phosphor-icons/react'
 import {
   founder,
@@ -9,6 +10,12 @@ import {
   founderPriceLines,
 } from '../data/founder'
 import { getSignupUrl } from '../lib/appUrl'
+import {
+  fetchFounderSeatCounts,
+  founderSeatSoldOut,
+  seatsLeft,
+  type FounderSeatCounts,
+} from '../lib/founderSeatCounts'
 import { PrimaryLink } from './site/Buttons'
 
 /** Sign-up for a founder seat. Never carries an affiliate ref code. */
@@ -20,6 +27,19 @@ function founderHref(planId: 'solo' | 'growth'): string {
 }
 
 export function FounderSeats() {
+  const [counts, setCounts] = useState<FounderSeatCounts | null>(null)
+
+  useEffect(() => {
+    if (!founder.show) return
+    let cancelled = false
+    fetchFounderSeatCounts().then((next) => {
+      if (!cancelled) setCounts(next)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [])
+
   if (!founder.show) return null
 
   const plans = founderPlanViews()
@@ -54,8 +74,9 @@ export function FounderSeats() {
       </div>
       <div className="site-founder-options">
         {plans.map((plan) => {
-          const claimed = plan.claimed
-          const seats = founder.seatsPerPlan
+          const count = counts?.[plan.id]
+          const soldOut = count ? founderSeatSoldOut(count) : false
+          const left = count ? seatsLeft(count) : 0
           return (
             <div key={plan.id} className="site-founder-option">
               <p className="site-founder-price">
@@ -66,26 +87,42 @@ export function FounderSeats() {
                 <s>${plan.yearly}</s> {plan.wasRest}
               </p>
               <p className="site-founder-equiv">{plan.equiv}</p>
-              {typeof claimed === 'number' ? (
+              {count ? (
                 <div className="site-founder-claim">
-                  <p>
-                    {claimed} of {seats} claimed · {seats - claimed} left
-                  </p>
-                  <div
-                    className="site-founder-meter"
-                    role="progressbar"
-                    aria-valuemin={0}
-                    aria-valuemax={seats}
-                    aria-valuenow={claimed}
-                    aria-label={`${claimed} of ${seats} claimed`}
-                  >
-                    <span style={{ width: `${Math.min(100, (claimed / seats) * 100)}%` }} />
-                  </div>
+                  {soldOut ? (
+                    <p>Sold out</p>
+                  ) : (
+                    <p>
+                      {count.claimed} of {count.seatLimit} claimed · {left} left
+                    </p>
+                  )}
+                  {!soldOut && count.seatLimit > 0 ? (
+                    <div
+                      className="site-founder-meter"
+                      role="progressbar"
+                      aria-valuemin={0}
+                      aria-valuemax={count.seatLimit}
+                      aria-valuenow={Math.min(count.claimed, count.seatLimit)}
+                      aria-label={`${count.claimed} of ${count.seatLimit} claimed`}
+                    >
+                      <span
+                        style={{
+                          width: `${Math.min(100, (count.claimed / count.seatLimit) * 100)}%`,
+                        }}
+                      />
+                    </div>
+                  ) : null}
                 </div>
               ) : null}
-              <PrimaryLink href={founderHref(plan.id)} arrow={false} className="site-btn-block">
-                {plan.cta}
-              </PrimaryLink>
+              {soldOut ? (
+                <button type="button" className="site-btn site-btn-primary site-btn-block" disabled>
+                  {plan.cta}
+                </button>
+              ) : (
+                <PrimaryLink href={founderHref(plan.id)} arrow={false} className="site-btn-block">
+                  {plan.cta}
+                </PrimaryLink>
+              )}
               <p className="site-founder-fine">{plan.fine}</p>
             </div>
           )

@@ -1,14 +1,11 @@
 import { tiers } from './pricing'
 
 /**
- * Founder seats. PREVIEW ONLY while `show` is true.
- * Must be false before this branch merges to main (app checkout not built yet).
+ * Founder seat offer copy. Claimed counts are not stored here.
+ * The card reads them from the app's founder_seat_counts RPC.
  */
 export const founder = {
-  show: false, // Off on the live site until the app founder checkout exists. Set true (on a branch) to preview.
-  seatsPerPlan: 100,
-  // Shows "0 of 100 claimed" until the app checkout exists (Mark, Dec 8 2026). Later these come from the app. null = hide the counter.
-  claimed: { solo: 0 as number | null, growth: 0 as number | null },
+  show: true,
   plans: [
     { id: 'solo', name: 'Solo', price: 99, monthly: 19, perMonth: '8.25' },
     { id: 'growth', name: 'Growth', price: 299, monthly: 49, perMonth: '24.92' },
@@ -88,7 +85,6 @@ export type FounderPlanView = {
   yearly: number
   perMonth: string
   tokensLabel: string
-  claimed: number | null
   wasRest: string
   equiv: string
   cta: string
@@ -125,7 +121,6 @@ export function founderPlanViews(): FounderPlanView[] {
       yearly: yearlyAtMonthly(plan.id, plan.monthly),
       perMonth: plan.perMonth,
       tokensLabel,
-      claimed: founder.claimed[plan.id],
       wasRest: `a year at ${plan.name}'s monthly rate`,
       equiv: `That's $${plan.perMonth} a month · ${tokensLabel}`,
       cta: `Claim a ${plan.name} founding seat →`,
@@ -155,13 +150,13 @@ export function founderParagraph(views: FounderPlanView[]): string {
   const solo = views.find((plan) => plan.id === 'solo')
   const growth = views.find((plan) => plan.id === 'growth')
   if (!solo || !growth) throw new Error('Founder plans must include Solo and Growth')
-  const paragraph = `The first ${founder.seatsPerPlan} founding members on each plan pay $${solo.price} or $${growth.price} for their whole first year, then carry on at the regular monthly price. Same plan, same tokens, same limits, from day one.`
+  const paragraph = `The first 100 founding members on each plan pay $${solo.price} or $${growth.price} for their whole first year, then carry on at the regular monthly price. Same plan, same tokens, same limits, from day one.`
   if (paragraph !== EXPECTED_PARAGRAPH) throw new Error('Founder paragraph drifted')
   return paragraph
 }
 
 export function founderEyebrow(): string {
-  const eyebrow = `FOUNDING MEMBERS · ${founder.seatsPerPlan} SEATS EACH`
+  const eyebrow = 'FOUNDING MEMBERS · 100 SEATS EACH'
   if (eyebrow !== EXPECTED_EYEBROW) throw new Error('Founder eyebrow drifted')
   return eyebrow
 }
