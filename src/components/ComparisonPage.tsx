@@ -30,7 +30,11 @@ export type ComparisonPageProps = {
   metaDescription: string
   /** Canonical path, e.g. `/vs-adcreative` */
   path: string
+  /** Waiting for review: adds a robots noindex tag. */
+  noindex?: boolean
 }
+
+export type ComparisonArticleProps = Omit<ComparisonPageProps, 'documentTitle' | 'metaDescription' | 'noindex'>
 
 /** Render a ✅ / ❌ / plain-text cell value. The words after the mark stay exactly as written. */
 function CellValue({ value }: { value: string }) {
@@ -55,16 +59,18 @@ function CellValue({ value }: { value: string }) {
   return <span>{value}</span>
 }
 
-export function ComparisonPage({
-  competitor,
-  competitorUrl,
-  subheadline,
-  rows,
-  cards,
-  documentTitle,
-  metaDescription,
-  path,
-}: ComparisonPageProps) {
+export function ComparisonPage({ documentTitle, metaDescription, noindex, ...article }: ComparisonPageProps) {
+  return (
+    <>
+      <PageMeta title={documentTitle} description={metaDescription} path={article.path} />
+      {noindex ? <meta name="robots" content="noindex, nofollow" /> : null}
+      <ComparisonArticle {...article} />
+    </>
+  )
+}
+
+/** The page body without head tags, so /articles-review can show it in its reading pane. */
+export function ComparisonArticle({ competitor, competitorUrl, subheadline, rows, cards, path }: ComparisonArticleProps) {
   const signupUrl = getSignupUrl()
   const others = comparisons
     .filter((item) => comparisonPath(item.slug) !== path)
@@ -76,7 +82,6 @@ export function ComparisonPage({
 
   return (
     <>
-      <PageMeta title={documentTitle} description={metaDescription} path={path} />
       <SplitHero
         breadcrumb={[{ label: 'Compare', to: '/blog#comparisons' }, { label: `AdRender vs ${competitor}` }]}
         lead="AdRender"

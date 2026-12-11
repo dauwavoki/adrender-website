@@ -1,7 +1,7 @@
 /**
  * Keeps the X-Robots-Tag: noindex header rules in vercel.json in step with the content.
  *
- * Pages that must not be indexed (review guides, review tools, /articles-review, and the /guides and /tools
+ * Pages that must not be indexed (review guides, review tools, review comparisons, /articles-review, and the /guides and /tools
  * indexes while nothing is published on them) get a header rule each. Vercel reads vercel.json before the
  * build runs, so the rules are committed in the file, not generated during the build.
  *
@@ -17,6 +17,7 @@ import {
   ROOT,
   getPublishedGuides,
   getPublishedTools,
+  getReviewComparisonSlugs,
   getReviewGuides,
   getReviewTools,
 } from './site-urls.mjs'
@@ -41,6 +42,7 @@ export function noindexPaths() {
     ...(getPublishedTools().length === 0 ? ['/tools'] : []),
     ...getReviewGuides().map((g) => `/guides/${g.slug}`),
     ...getReviewTools().map((t) => `/tools/${t.slug}`),
+    ...getReviewComparisonSlugs().map((s) => `/vs-${s}`),
   ]
 }
 
@@ -78,7 +80,7 @@ if (sameContent(raw, next)) {
   console.error(`[noindex] expected:       ${JSON.stringify(want)}`)
   console.error(
     '[noindex] vercel.json noindex header rules are out of date. Run: npm run noindex:sync, then commit vercel.json.\n' +
-      'A review guide or tool needs its noindex header rule, and a published one must not keep it.',
+      'A review guide, tool or comparison needs its noindex header rule, and a published one must not keep it.',
   )
   process.exit(1)
 }

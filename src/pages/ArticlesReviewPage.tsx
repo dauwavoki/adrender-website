@@ -1,16 +1,18 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import type { MouseEvent } from 'react'
 import { BrandLogoLink } from '../components/BrandLogoLink'
+import { ComparisonArticle } from '../components/ComparisonPage'
 import { PageMeta } from '../components/PageMeta'
 import { GuideArticle } from '../components/site/GuideArticle'
 import { ToolArticle } from '../components/site/ToolArticle'
+import { comparisonPath, getComparisonBySlug, reviewComparisons } from '../data/comparisons'
 import { getGuideBySlug, guidePath, reviewGuides } from '../data/guides'
 import { getToolBySlug, reviewTools, toolPath } from '../data/tools'
 
 const TITLE = 'Articles review — AdRender'
-const DESCRIPTION = 'Admin review list for guides and tools that are live but not published.'
+const DESCRIPTION = 'Admin review list for guides, tools and comparisons that are live but not published.'
 
-type Kind = 'Guide' | 'Tool'
+type Kind = 'Guide' | 'Tool' | 'Comparison'
 
 type Row = {
   kind: Kind
@@ -97,6 +99,20 @@ function buildRows(): Row[] {
       batch: 0,
       order: 0,
     })),
+    ...reviewComparisons.map((comparison) => {
+      const batch = comparison.batch ?? 0
+      const order = comparison.order ?? 0
+      return {
+        kind: 'Comparison' as const,
+        slug: comparison.slug,
+        title: `AdRender vs ${comparison.competitor}`,
+        category: 'Comparison',
+        to: comparisonPath(comparison.slug),
+        label: batch > 0 && order > 0 ? `Batch ${batch} · #${order}` : '',
+        batch,
+        order,
+      }
+    }),
   ]
   rows.sort(compareRows)
   return rows
@@ -208,6 +224,7 @@ export function ArticlesReviewPage() {
                     <option value="all">All</option>
                     <option value="Guide">Guide</option>
                     <option value="Tool">Tool</option>
+                    <option value="Comparison">Comparison</option>
                   </select>
                 </label>
                 <label className="review-field">
@@ -286,6 +303,22 @@ function ArticlePane({ row }: { row: Row }) {
     return (
       <div className="review-article" key={row.to}>
         <GuideArticle guide={guide} />
+      </div>
+    )
+  }
+  if (row.kind === 'Comparison') {
+    const comparison = getComparisonBySlug(row.slug)
+    if (!comparison) return <p className="review-empty">No articles match</p>
+    return (
+      <div className="review-article" key={row.to}>
+        <ComparisonArticle
+          competitor={comparison.competitor}
+          competitorUrl={comparison.competitorUrl}
+          subheadline={comparison.subheadline}
+          path={comparisonPath(comparison.slug)}
+          rows={comparison.rows}
+          cards={comparison.cards}
+        />
       </div>
     )
   }

@@ -25,6 +25,7 @@ export function VsPage({ slug }: VsPageProps) {
       path={comparisonPath(config.slug)}
       rows={config.rows}
       cards={config.cards}
+      noindex={config.review === true}
     />
   )
 }

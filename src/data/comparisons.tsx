@@ -1,4 +1,5 @@
 import type { ComparisonRow } from '../components/ComparisonPage'
+import { reviewComparisons } from './comparisonDrafts'
 
 export type ComparisonCardData = {
   title: string
@@ -16,6 +17,11 @@ export type ComparisonConfig = {
   metaDescription: string
   rows: ComparisonRow[]
   cards: ComparisonCardData[]
+  /** true = waiting for review (entries in comparisonDrafts.ts): live but noindex and unlisted. */
+  review?: boolean
+  /** Review numbering on /articles-review, e.g. batch 2, order 23 = "Batch 2 · #23". */
+  batch?: number
+  order?: number
 }
 
 export const comparisons: ComparisonConfig[] = [
@@ -1723,8 +1729,13 @@ export const comparisons: ComparisonConfig[] = [
   },
 ]
 
+/** Published comparisons first, then the ones waiting for review. Used for routes and page lookup only. */
+export const allComparisons: ComparisonConfig[] = [...comparisons, ...reviewComparisons]
+
+export { reviewComparisons }
+
 export function getComparisonBySlug(slug: string): ComparisonConfig | undefined {
-  return comparisons.find((c) => c.slug === slug)
+  return allComparisons.find((c) => c.slug === slug)
 }
 
 export function comparisonPath(slug: string): string {

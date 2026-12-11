@@ -1,7 +1,7 @@
 import { parseGuideFile, type GuideFrontmatter } from '../lib/parseGuide'
 import { absoluteSiteUrl, DEFAULT_SHARE_IMAGE } from '../lib/site'
 import { blogPostPath, blogPosts } from './blog'
-import { comparisonPath, comparisons } from './comparisons'
+import { comparisonPath, comparisons, reviewComparisons } from './comparisons'
 import { landingPages } from './landingPages'
 import { solutionPath, solutions } from './solutions'
 import { tools, toolPath } from './tools'
@@ -141,7 +141,7 @@ export type RelatedLink = { title: string; description: string; to: string }
 
 /**
  * Turns the `related` paths into link rows. Anything that is not published is left out
- * (review guides and review tools never show up in related links).
+ * (review guides, review tools and review comparisons never show up in related links).
  * A path that matches nothing at all is a typo: the build stops so it is fixed before it ships.
  */
 export function resolveRelated(paths: string[], from: string): RelatedLink[] {
@@ -162,6 +162,7 @@ export function resolveRelated(paths: string[], from: string): RelatedLink[] {
       rows.push({ title: `AdRender vs ${comparison.competitor}`, description: comparison.subheadline, to: path })
       continue
     }
+    if (reviewComparisons.some((c) => comparisonPath(c.slug) === path)) continue
     const solution = solutions.find((s) => solutionPath(s.slug) === path)
     if (solution) {
       rows.push({ title: solution.navLabel, description: solution.metaDescription, to: path })
