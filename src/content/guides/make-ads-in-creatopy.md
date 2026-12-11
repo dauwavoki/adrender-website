@@ -1,6 +1,6 @@
 ---
-title: "How to make display and social ads in Creatopy, now The Brief (and the same result in AdRender)"
-description: "Creatopy is now The Brief. Build a design set in Ad Studio, add display and social sizes, resize and export HTML5 or images, then compare it with AdRender."
+title: "How to make display and social ads in The Brief (formerly known as Creatopy), and the same in AdRender"
+description: "The Brief (formerly known as Creatopy): build a design set in Ad Studio, add display and social sizes, export HTML5 or images, then compare it with AdRender."
 category: Make ads in other tools
 slug: make-ads-in-creatopy
 date: 2026-12-11
@@ -21,7 +21,7 @@ steps:
     text: "Press Use on a real running ad, pick your product, select the display and social sizes in Settings and press Render."
 faq:
   - q: "Is Creatopy still available?"
-    a: "Creatopy is now called The Brief. The Brief's announcement says the change happened on October 1, 2025, that your login, projects and data carried over, and that you sign in at thebrief.ai. The design editor is still there as Ad Studio."
+    a: "Creatopy is now called The Brief (formerly known as Creatopy). The Brief's announcement says the change happened on October 1, 2025, that your login, projects and data carried over, and that you sign in at thebrief.ai. The design editor is still there as Ad Studio."
   - q: "Which formats can The Brief's Ad Studio export?"
     a: "Its help center lists JPG, PNG, WEBP, HTML5, AMP, GIF and PDF for static designs, and HTML5, AMP, MP4 and animated GIF for animated ones. MP4 exports are capped at 180 seconds."
   - q: "What custom sizes can I set?"
@@ -35,7 +35,7 @@ related:
   - /lp/every-ad-size
 ---
 
-**To make ads in Creatopy today, sign in at The Brief (Creatopy's new name since October 2025), open a project, press + New Design, choose Design Set, add the display and social sizes you need from the Sizes menu, then press Export & Publish and download HTML5 or image files.** Creatopy's design editor lives on as Ad Studio. AdRender starts from a different place: you pick an ad that is already running from 100M+ real ads, searchable by niche and platform, and AdRender remakes it with your brand and product in each size you select.
+**To make ads in Creatopy today, sign in at The Brief (formerly known as Creatopy, renamed in October 2025), open a project, press + New Design, choose Design Set, add the display and social sizes you need from the Sizes menu, then press Export & Publish and download HTML5 or image files.** Creatopy's design editor lives on as Ad Studio. AdRender starts from a different place: you pick an ad that is already running from 100M+ real ads, searchable by niche and platform, and AdRender remakes it with your brand and product in each size you select.
 
 ## Before you start
 
@@ -70,7 +70,7 @@ The trade-off is that you still design the master layout yourself. The structure
 
 AdRender also makes video. Press Use on a video template and the output matches the reference clip's length, up to 30 seconds, and its aspect ratio.
 
-| | Creatopy (The Brief Ad Studio) | AdRender |
+| | The Brief (formerly known as Creatopy) Ad Studio | AdRender |
 | --- | --- | --- |
 | Starting point | Blank canvas or a design template | One of 100M+ real running ads you pick |
 | Sizes | Design set, then Resize or AI Resize | Pick sizes in Settings, one render for all |

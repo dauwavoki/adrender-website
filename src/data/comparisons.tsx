@@ -34,16 +34,16 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'Compare AdRender vs AdCreative.ai: half the price, no billing traps, Shopify-native sync, and ads from 100M+ real templates. Free to start, no watermarks.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$39/mo (10 credits only)' },
-      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: 'Trial only — card required' },
-      { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: '❌ Yes, on Free' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$39/mo (Starter, 20 credits, billed monthly, checked December 2026)' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '7-day free trial, no free plan (checked December 2026)' },
+      { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: 'N/A — no free plan, trial only' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: '❌ None' },
       { label: 'Real ad templates (source)', adrender: '✅ 100M+ real ads currently running', competitor: 'Library only — no live ad data' },
       { label: 'Brand auto-setup from URL', adrender: '✅ Scans site, pulls colors/logo/voice/products', competitor: 'Basic brand kit (manual)' },
       { label: 'Ad copy auto-generation', adrender: '✅ Hooks, headlines, CTAs per product', competitor: 'Basic' },
       { label: 'Brand documents upload', adrender: '✅ Upload docs, AI builds richer ad copy', competitor: '❌' },
       { label: 'Product image auto-import', adrender: '✅ Pulled from URL or Shopify catalog', competitor: '❌' },
-      { label: 'Video rendering', adrender: '✅ Included from the entry tier — real video from winning templates', competitor: 'Locked behind $249/mo' },
+      { label: 'Video rendering', adrender: '✅ Included from the entry tier — real video from winning templates', competitor: 'Video tools listed; see their pricing page for plan access' },
       { label: 'Concurrent rendering', adrender: '✅ Unlimited — all tiers', competitor: 'Limited' },
       { label: 'Variation limits', adrender: 'Up to 999 on Scale (token-limited only)', competitor: 'Credits consumed per download' },
       { label: 'No prompt needed', adrender: '✅ Brand info applies automatically', competitor: '❌ Yes, prompt required' },
@@ -55,8 +55,8 @@ export const comparisons: ComparisonConfig[] = [
         body: 'AdCreative.ai is notorious for surprise auto-renewals and confusing credit systems. AdRender shows you the exact token cost before every render. No surprises.',
       },
       {
-        title: 'Video included. No $249 gate.',
-        body: 'AdCreative.ai locks video behind a $249/month paywall — 6x their base price. AdRender includes real video rendering from the entry tier: winning ad templates, converted into your brand. No upsell wall between you and video.',
+        title: 'Video included from the entry tier',
+        body: 'AdRender includes real video rendering from the entry tier: winning ad templates, converted into your brand. No upsell wall between you and video.',
       },
       {
         title: 'Shopify-native. Nothing else comes close.',
@@ -73,11 +73,11 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Canva: AI generates on-brand ads from real winning templates—not a design editor. Shopify sync, auto copy, ready in minutes. Free to start.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$15/mo (Canva Pro)' },
-      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '✅ Limited' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'US$18/mo (Canva Pro, billed monthly, checked December 2026)' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '✅ Free plan, 1.6M+ templates (checked December 2026)' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: '❌ Yes, on Free' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: '❌ None' },
-      { label: 'Real ad templates (source)', adrender: '✅ 100M+ real ads currently running', competitor: 'Generic design templates — no ad performance data' },
+      { label: 'Real ad templates (source)', adrender: '✅ 100M+ real ads currently running', competitor: '3.6M+ design templates on Pro — not sourced from running ads' },
       { label: 'Brand auto-setup from URL', adrender: '✅ Scans site, pulls colors/logo/voice/products', competitor: '❌ Manual only' },
       { label: 'Ad copy auto-generation', adrender: '✅ Hooks, headlines, CTAs per product', competitor: '❌ Manual copywriting' },
       { label: 'Brand documents upload', adrender: '✅ Upload docs, AI builds richer ad copy', competitor: '❌' },
@@ -115,7 +115,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Templates to start from',
         adrender: '100M+ real ads that are already running, searchable by niche and platform',
-        competitor: '100,000+ static and video design templates on the Free plan, plus premium templates on Premium',
+        competitor: '345,000+ static and video templates on Free, 730,000+ on Premium (checked December 2026)',
       },
       {
         label: 'Starting point',
@@ -125,7 +125,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Free plan',
         adrender: '12 tokens a month, no card needed',
-        competitor: 'Free plan with 5GB of storage, no subscription needed',
+        competitor: 'Free plan with 5GB of storage, no credit card required (checked December 2026)',
       },
       {
         label: 'Paid plan',
@@ -140,7 +140,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Ad sizes',
         adrender: '11 ad sizes, picked before you Render',
-        competitor: 'Resize after you design, with Duplicate & Resize',
+        competitor: 'Resize after you design; one-click Resize is a Premium feature',
       },
       {
         label: 'Video ads',
@@ -168,7 +168,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         title: 'When Adobe Express fits better.',
-        body: 'If you want to place every element by hand, or your team already works in Adobe tools, Adobe Express is a good fit. Adobe facts on this page come from Adobe help pages, checked December 2026.',
+        body: 'If you want to place every element by hand, or your team already works in Adobe tools, Adobe Express is a good fit. Adobe facts on this page come from Adobe help and pricing pages, checked December 2026.',
       },
     ],
   },
@@ -181,9 +181,9 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Predis: built for paid ads, not social posts. Real ad templates, Shopify sync, brand auto-setup, no prompt required. Free to start, no watermarks.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$32/mo' },
-      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '✅ Limited' },
-      { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: '❌ Yes, on Free' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$19/mo (Core, billed yearly, holiday sale; list $32, checked December 2026)' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '3-day free trial only, card required (checked December 2026)' },
+      { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: 'N/A — no free plan, trial only' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: 'Manual import only' },
       { label: 'Real ad templates (source)', adrender: '✅ 100M+ real ads currently running', competitor: '❌ Social post templates only' },
       { label: 'Brand auto-setup from URL', adrender: '✅ Scans site, pulls colors/logo/voice/products', competitor: 'Basic' },
@@ -220,8 +220,8 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs AdScale: creative-first, not ad-spend-gated. Real ad templates, Shopify sync, no ad spend commitment required. Free to start, no watermarks.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$149/mo (Basic, up to $1,000 ad spend)' },
-      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '14-day trial only' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$149/mo (Basic, up to $1,000 ad spend, checked December 2026)' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '7-day free trial only (checked December 2026)' },
       { label: 'Pricing model', adrender: 'Flat token pricing', competitor: 'Scales with your monthly ad spend tier' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: 'N/A' },
       {
@@ -268,8 +268,8 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Madgicx: creative built for every platform, not just Meta. Real ad templates, Shopify sync, flat pricing not tied to ad spend. Free to start.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '~$45–99/mo, scales with your Meta ad spend' },
-      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '7-day trial only' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$45–329/mo by Meta ad spend tier (billed monthly, checked December 2026)' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: '7-day free trial only (checked December 2026)' },
       { label: 'Platform coverage', adrender: 'Every platform — static and video for any ad channel', competitor: 'Meta (Facebook/Instagram) only' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: 'N/A' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: 'Reporting/attribution only, not creative generation' },
@@ -311,12 +311,12 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Quickads: real winning ad templates, native Shopify sync, transparent flat pricing. Free to start, no watermarks, no surprise billing.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Varies by tier, up to $99/mo for full access' },
-      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: 'Trial only' },
-      { label: 'Pricing clarity', adrender: 'One flat price per tier, always visible', competitor: 'Pricing varies significantly across sources/tiers' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$199/mo (Prime) to $349/mo (Autopilot), billed monthly, checked December 2026' },
+      { label: 'Free tier', adrender: '✅ 12 tokens, no card required', competitor: 'Free ad library only; paid plans start with 5 days for $1' },
+      { label: 'Pricing clarity', adrender: 'One flat price per tier, always visible', competitor: 'Self-serve tiers plus custom managed pricing (from $5,000/mo)' },
       { label: 'No watermarks, ever', adrender: '✅ No watermarks on any plan', competitor: 'Varies by plan' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: 'Manual product entry / URL-based' },
-      { label: 'Real ad templates (source)', adrender: '✅ 100M+ real ads currently running', competitor: '5–20M ad swipe library (varies by source)' },
+      { label: 'Real ad templates (source)', adrender: '✅ 100M+ real ads currently running', competitor: '37M+ ad research library (checked December 2026)' },
       { label: 'Brand auto-setup from URL', adrender: '✅ Scans site, pulls colors/logo/voice/products', competitor: 'Basic, per-product' },
       { label: 'Ad copy auto-generation', adrender: '✅ Hooks, headlines, CTAs per product', competitor: 'AI copywriter, 35+ languages' },
       {
@@ -330,7 +330,7 @@ export const comparisons: ComparisonConfig[] = [
     cards: [
       {
         title: 'One price, always visible',
-        body: 'Quickads pricing is genuinely hard to pin down — published figures range from $9/mo to $99/mo depending on the source and plan, and user reviews report billing surprises around trial-end dates. AdRender has one flat price per tier, shown upfront, with no ad-spend or usage surprises.',
+        body: 'Quickads self-serve plans run from $199/mo to $349/mo, and managed services start at $5,000/mo or 5% of ad spend. AdRender has one flat price per tier, shown upfront, with no ad-spend or usage surprises.',
       },
       {
         title: 'Real ad benchmarks, always current',
@@ -351,11 +351,11 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Flair: full ad creative, not just product photos. Real ad templates, Shopify sync, ad copy included. Free to start, no watermarks.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$0 free / $8–10/mo paid' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$0 free (5 images) / from $8/mo (Pro, checked December 2026)' },
       {
         label: 'What it actually does',
         adrender: 'Complete ad creative — layout, copy, and product imagery',
-        competitor: 'Product photo scene composition only',
+        competitor: 'Product photos, plus AI ads and short videos with monthly limits',
       },
       { label: 'Ad copy auto-generation', adrender: '✅ Hooks, headlines, CTAs per product', competitor: '❌ None — visual tool only' },
       {
@@ -368,7 +368,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Video rendering',
         adrender: '✅ Included from the entry tier — real video from winning templates',
-        competitor: '❌ No video generation',
+        competitor: '1–5 AI video generations/mo by plan (checked December 2026)',
       },
       { label: 'No prompt needed', adrender: '✅ Brand info applies automatically', competitor: '❌ Manual drag-and-drop scene composition required' },
       { label: 'Complexity', adrender: 'Simple — hundreds of ads in under 10 minutes', competitor: 'Moderate — hands-on scene design per image' },
@@ -376,7 +376,7 @@ export const comparisons: ComparisonConfig[] = [
     cards: [
       {
         title: 'Ad creative vs. product photography',
-        body: 'Flair is a product photography and scene-composition tool — it helps you place your product into a nicely lit background. That\u2019s a piece of what goes into an ad, not the ad itself. AdRender renders the complete ad: layout, copy, hooks, and CTAs, sourced from real templates that are actually running as ads.',
+        body: 'Flair is built around product photography — placing your product into a lit scene — with AI ads and short videos added on monthly limits. AdRender renders the complete ad: layout, copy, hooks, and CTAs, sourced from real templates that are actually running as ads.',
       },
       {
         title: 'No manual scene-building required',
@@ -400,9 +400,9 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Starting price',
         adrender: '$0 free / $19 paid',
-        competitor: '$0 free (40 images total, one-time, not recurring) / $15–32/mo paid',
+        competitor: '$9/mo Lite (30 images) to $39/mo Pro (500), billed monthly, checked December 2026',
       },
-      { label: 'Free tier', adrender: '✅ 12 tokens every month, no card required', competitor: '40 images total — once used, you\u2019re on a paid plan' },
+      { label: 'Free tier', adrender: '✅ 12 tokens every month, no card required', competitor: 'No free plan listed — see their pricing page (checked December 2026)' },
       {
         label: 'What it actually does',
         adrender: 'Complete ad creative — layout, copy, and product imagery',
@@ -425,8 +425,8 @@ export const comparisons: ComparisonConfig[] = [
         body: 'Pebblely replaces the background behind your product photo using a shared library of themes — the same themes are available to every other Pebblely user, so results can look generic across sellers. AdRender renders the complete ad — layout, copy, and imagery — from real templates sourced from actual running ads.',
       },
       {
-        title: 'A free tier that\u2019s actually free, every month',
-        body: 'Pebblely\u2019s \u201cfree\u201d tier is 40 images total, one time — not a monthly allowance. Once they\u2019re used, you\u2019re on a paid plan. AdRender\u2019s free tier renews every month: 12 tokens, no card required, ongoing.',
+        title: 'A free tier that renews every month',
+        body: 'Pebblely lists paid plans only, from $9/mo for 30 images. AdRender\u2019s free tier renews every month: 12 tokens, no card required, ongoing.',
       },
       {
         title: 'Real ad templates vs. generic themes',
@@ -443,7 +443,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Holo: real ad templates from ads running now, native Shopify sync, and a free tier that renews monthly. Holo has no free tier at all.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$12–20/mo (sale pricing), no free tier' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$20.33/mo Starter, 6-month billing ($8.13 on current sale, checked December 2026)' },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, no card required, renews monthly',
@@ -452,7 +452,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Monthly output limit',
         adrender: 'Scales with tier, unlimited concurrent on top tiers',
-        competitor: '120–350 creatives/month depending on plan',
+        competitor: '125–325 creations/month by plan (checked December 2026)',
       },
       { label: 'Concurrent rendering', adrender: 'Higher limits across tiers', competitor: 'Capped at 2–6 depending on plan' },
       {
@@ -510,7 +510,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Simplified: real ad templates from ads running now, not a generalist design/copy/scheduling bundle. Shopify sync included. Free to start.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free tier (limited) / ~$18/mo paid' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Pay-as-you-go to start free / $19/mo Pro, billed annually, checked December 2026' },
       {
         label: 'Scope',
         adrender: 'Focused: ad creative, static and video',
@@ -558,16 +558,16 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs InVideo: real ad templates, native Shopify sync, credits that don\u2019t expire mid-cycle. Built for ads specifically, not general video editing.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free (watermarked) / $17-20/mo paid' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Starter $20/seat/mo monthly, $10/seat/mo billed annually (checked December 2026)' },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens/month, no watermarks on any plan, renews monthly',
-        competitor: 'Limited AI minutes, watermarked exports',
+        competitor: 'No free plan listed on their pricing page (checked December 2026)',
       },
       {
         label: 'Credits/tokens',
         adrender: 'Simple monthly allotment',
-        competitor: 'Credit system varies by model, doesn\u2019t roll over',
+        competitor: 'Credit-based; unused credits don\u2019t roll over (checked December 2026)',
       },
       {
         label: 'Scope',
@@ -602,23 +602,23 @@ export const comparisons: ComparisonConfig[] = [
     slug: 'creatify',
     competitor: 'Creatify',
     competitorUrl: 'https://creatify.ai',
-    subheadline: 'Static and video. With an actual free tier.',
+    subheadline: 'Static and video ads from real running-ad templates.',
     documentTitle: 'AdRender vs Creatify — AI Ad Generator Comparison',
     metaDescription:
-      'AdRender vs Creatify: static and video ads from real running templates, with a free tier that renews monthly — Creatify is video-only.',
+      'AdRender vs Creatify: static and video ads from templates sourced from 100M+ real running ads, native Shopify sync, and a free tier that renews every month.',
     rows: [
       {
         label: 'Starting price',
         adrender: '$0 free / $19 paid',
-        competitor: '$39/mo, no permanent free plan (trial credits only)',
+        competitor: 'Free plan (watermarked); Standard $15/mo yearly, $10 on sale (checked December 2026)',
       },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, renews monthly',
-        competitor: '❌ None — trial credits only',
+        competitor: 'Free plan: 10 credits/mo, watermarked exports (checked December 2026)',
       },
-      { label: 'Output format', adrender: 'Static and video', competitor: 'Video only (AI avatar/UGC-style)' },
-      { label: 'Credit expiration', adrender: 'N/A — monthly allotment', competitor: 'Credits expire every 2 months' },
+      { label: 'Output format', adrender: 'Static and video', competitor: 'Video plus static and carousel image ads (checked December 2026)' },
+      { label: 'Credit expiration', adrender: 'N/A — monthly allotment', competitor: 'Unused credits roll over one extra month, then expire (checked December 2026)' },
       {
         label: 'Real ad templates (source)',
         adrender: '✅ 100M+ real ads currently running',
@@ -637,12 +637,12 @@ export const comparisons: ComparisonConfig[] = [
     ],
     cards: [
       {
-        title: 'Static and video vs video-only',
-        body: 'Creatify specializes in AI avatar/UGC-style video ads generated from a product URL. If you only need that specific format, it\u2019s a focused tool. AdRender renders both static and video ads from the same brand setup and template library — you\u2019re not locked into one format.',
+        title: 'Real running-ad templates vs product-URL generation',
+        body: 'Creatify specializes in AI avatar/UGC-style video ads generated from a product URL, and now also offers static and carousel image ads. AdRender renders both static and video ads from the same brand setup, using a template library sourced from over 100 million real running ads.',
       },
       {
-        title: 'A free tier that renews vs credits that expire',
-        body: 'Creatify has no permanent free plan, and paid-tier credits expire every two months whether you use them or not. AdRender\u2019s free tier renews every month with no expiration pressure.',
+        title: 'Free tiers compared',
+        body: 'Creatify\u2019s free plan gives 10 credits a month with watermarked exports, and unused paid credits roll over for one extra month before they expire. AdRender\u2019s free tier gives 12 tokens every month, with no watermarks on any plan.',
       },
     ],
   },
@@ -658,12 +658,12 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Starting price',
         adrender: '$0 free / $19 paid',
-        competitor: '$49/mo (tied to a $1,000 ad spend limit)',
+        competitor: 'Starter $49/mo, $1,000/mo ad spend limit (checked December 2026)',
       },
       {
         label: 'Pricing model',
         adrender: 'Flat, unrelated to ad spend',
-        competitor: 'Scales with your monthly ad spend limit',
+        competitor: 'Starter capped at $1,000/mo spend; Plus ($99/mo) unlimited (checked December 2026)',
       },
       {
         label: 'What it actually does',
@@ -681,7 +681,7 @@ export const comparisons: ComparisonConfig[] = [
         adrender: '✅ 100M+ real ads currently running',
         competitor: '❌ No template library',
       },
-      { label: 'Free tier', adrender: '✅ 12 tokens/month, no card required', competitor: 'Trial only' },
+      { label: 'Free tier', adrender: '✅ 12 tokens/month, no card required', competitor: '14-day free trial, no free plan (checked December 2026)' },
     ],
     cards: [
       {
@@ -690,24 +690,24 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         title: 'Flat pricing vs spend-tiered pricing',
-        body: 'AdEspresso\u2019s plans are gated by how much you spend on ads monthly, starting at a $1,000 limit on the entry plan. AdRender\u2019s pricing has nothing to do with your ad spend.',
+        body: 'AdEspresso\u2019s entry Starter plan ($49/month) caps managed ad spend at $1,000 a month, and unlimited spend starts on the $99/month Plus plan. AdRender\u2019s pricing has nothing to do with your ad spend.',
       },
     ],
   },
   {
     slug: 'creatopy',
-    competitor: 'Creatopy',
-    competitorUrl: 'https://www.creatopy.com',
-    subheadline: 'AI renders the ad. You don\u2019t design it by hand.',
-    documentTitle: 'AdRender vs Creatopy — AI Ad Generator Comparison',
+    competitor: 'The Brief (formerly known as Creatopy)',
+    competitorUrl: 'https://www.thebrief.ai',
+    subheadline: 'Rendered from real running ads, not built from a blank canvas.',
+    documentTitle: 'AdRender vs The Brief (formerly known as Creatopy) — AI Ad Generator Comparison',
     metaDescription:
-      'AdRender vs Creatopy: AI-generated ads from real running templates, not a manual banner design tool. Shopify sync, video included, free to start.',
+      'AdRender vs The Brief (formerly known as Creatopy): ads rendered from 100M+ real running-ad templates, native Shopify sync, video included, and a free tier.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '~$36/mo per user, no free tier for real use' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Pro $29/mo billed annually; no free plan, 7-day trial (checked December 2026)' },
       {
         label: 'What it actually does',
         adrender: 'AI renders complete ads from real templates',
-        competitor: 'Design automation tool — you build/animate banners manually',
+        competitor: 'AI ad platform for teams: image, video, copy and resizing',
       },
       {
         label: 'Real ad templates (source)',
@@ -724,21 +724,21 @@ export const comparisons: ComparisonConfig[] = [
         adrender: '✅ Scans site, pulls colors/logo/voice/products',
         competitor: 'Manual brand kit setup',
       },
-      { label: 'Ad copy auto-generation', adrender: '✅ Hooks, headlines, CTAs per product', competitor: '❌ Manual copywriting' },
+      { label: 'Ad copy auto-generation', adrender: '✅ Hooks, headlines, CTAs per product', competitor: 'Copy variation generation included (checked December 2026)' },
       {
         label: 'Video rendering',
         adrender: '✅ Included from the entry tier',
-        competitor: 'Animation tools, not AI video generation',
+        competitor: 'AI video and UGC generation listed on plans (checked December 2026)',
       },
     ],
     cards: [
       {
-        title: 'Design automation vs AI rendering',
-        body: 'Creatopy is a genuinely strong tool for teams that want to manually design banner ads and then automate resizing/animation across formats. It\u2019s still a design tool — a person builds each creative. AdRender renders the ad directly from a real running-ad template and your brand data, with no manual design step.',
+        title: 'An AI ad platform vs a real-ad renderer',
+        body: 'The Brief (formerly known as Creatopy) is an AI ad platform for teams, covering image, video and copy generation plus resizing across formats, with plans from $29/month billed annually. AdRender renders the ad directly from a real running-ad template and your brand data, with no manual design step.',
       },
       {
         title: 'Real running ads vs a static template library',
-        body: 'Creatopy\u2019s templates aren\u2019t sourced from live ad performance data. AdRender\u2019s library reflects over 100 million ads that are actually running and converting right now.',
+        body: 'The Brief\u2019s templates aren\u2019t sourced from live ad performance data. AdRender\u2019s library reflects over 100 million ads that are actually running and converting right now.',
       },
     ],
   },
@@ -751,7 +751,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Abyssale: AI generates the ad creative itself, not just resizes and bulk-produces designs you already made. Real templates, Shopify sync.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$15/seat/mo (Start), $45/seat/mo (Pro)' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Start $15/seat/mo, Pro $45/seat/mo, billed monthly (checked December 2026)' },
       {
         label: 'What it actually does',
         adrender: 'AI renders complete ads from real templates',
@@ -773,7 +773,7 @@ export const comparisons: ComparisonConfig[] = [
         competitor: 'Manual setup',
       },
       { label: 'Ad copy auto-generation', adrender: '✅ Hooks, headlines, CTAs per product', competitor: '❌ Not a copy generator' },
-      { label: 'Pricing structure', adrender: 'Flat per tier', competitor: 'Per-seat, scales with team size' },
+      { label: 'Pricing structure', adrender: 'Flat per tier', competitor: 'Per-seat, scales with team size (checked December 2026)' },
     ],
     cards: [
       {
@@ -795,11 +795,11 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Blaze: focused AI ad creative from real running templates, not a broad all-in-one marketing platform. Shopify sync, free to start.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$79/mo+, credit-based' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free plan; Social or Search $79/mo monthly, $52/mo billed annually (checked December 2026)' },
       {
         label: 'Scope',
         adrender: 'Focused: ad creative, static and video',
-        competitor: 'Broad: social, ads, landing pages, reviews, AI phone answering',
+        competitor: 'Broad: social posts, search/SEO pages, ads (Growth plan), review replies',
       },
       {
         label: 'Real ad templates (source)',
@@ -821,16 +821,16 @@ export const comparisons: ComparisonConfig[] = [
         adrender: 'Available per tier',
         competitor: 'One brand per workspace — separate workspace needed per brand',
       },
-      { label: 'Free tier', adrender: '✅ 12 tokens/month, no card required', competitor: '❌ None at this price point' },
+      { label: 'Free tier', adrender: '✅ 12 tokens/month, no card required', competitor: 'Free plan: 25 credits/mo, no card (checked December 2026)' },
     ],
     cards: [
       {
         title: 'Full marketing platform vs focused ad renderer',
-        body: 'Blaze covers a lot of ground — social posts, ads, landing pages, review management, even AI phone answering — starting at $79/month. That breadth is genuinely useful if you want one platform for everything. AdRender is narrower by design: it renders ad creative specifically, from a much larger and more current library of real running ads.',
+        body: 'Blaze covers a lot of ground — social posts, search and SEO pages, review replies, and ad management on its $149/month Growth plan — with a free plan and paid plans from $79/month. That breadth is genuinely useful if you want one platform for everything. AdRender is narrower by design: it renders ad creative specifically, from a much larger and more current library of real running ads.',
       },
       {
         title: 'One brand per workspace vs built-in multi-brand support',
-        body: 'Blaze requires a separate workspace (and separate cost, for 5+ brands) per brand you manage. AdRender supports multiple brands within a single account depending on tier.',
+        body: 'Blaze uses one workspace per brand, and managing five or more brands means contacting their support. AdRender supports multiple brands within a single account depending on tier.',
       },
     ],
   },
@@ -843,7 +843,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Riffkit: static and video ads from real running templates, Shopify sync included. Riffkit is short-form UGC video only.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'From $8 per 720p video, no monthly free tier' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Lite $15/mo monthly, $12/mo billed yearly; no free plan (checked December 2026)' },
       { label: 'Output format', adrender: 'Static and video', competitor: 'Short-form UGC-style video only' },
       {
         label: 'Real ad templates (source)',
@@ -856,17 +856,17 @@ export const comparisons: ComparisonConfig[] = [
         adrender: '✅ Scans site, pulls colors/logo/voice/products',
         competitor: 'Not applicable — per-video workflow',
       },
-      { label: 'Pricing model', adrender: 'Flat monthly tiers', competitor: 'Pay-per-video' },
+      { label: 'Pricing model', adrender: 'Flat monthly tiers', competitor: 'Monthly credit plans, billed per rendered second (checked December 2026)' },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, renews monthly',
-        competitor: '❌ None',
+        competitor: '❌ No free plan; free signup, no card (checked December 2026)',
       },
     ],
     cards: [
       {
-        title: 'Per-video pricing vs a monthly allotment',
-        body: 'Riffkit charges per video, which is straightforward for occasional short-form content but adds up fast if you need volume — 50 videos means 50x the per-video cost. AdRender\u2019s monthly tiers give you a set allotment of tokens to spend across static and video ads however you want.',
+        title: 'Per-second credits vs a monthly allotment',
+        body: 'Riffkit sells monthly credit plans from $15/month, and renders are billed per second at each engine\u2019s rate, so how many videos a plan covers depends on length and quality. AdRender\u2019s monthly tiers give you a set allotment of tokens to spend across static and video ads however you want.',
       },
       {
         title: 'One format vs full ad creative',
@@ -883,11 +883,11 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs AdFuse AI: real ad templates from ads running now, native Shopify sync, and a free tier that renews monthly.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$9–169/mo depending on tier' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '£8–135/mo billed monthly (GBP), Enterprise custom (checked December 2026)' },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, no card required',
-        competitor: '❌ Not offered',
+        competitor: '7-day free trial, no card up front; no free plan (checked December 2026)',
       },
       {
         label: 'Real ad templates (source)',
@@ -903,7 +903,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Video rendering',
         adrender: '✅ Included from the entry tier',
-        competitor: 'Not the focus — primarily static ad copy and visuals',
+        competitor: 'Video from Starter plan (6 videos/mo); Basic is image-only (checked December 2026)',
       },
     ],
     cards: [
@@ -913,7 +913,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         title: 'A renewing free tier',
-        body: 'AdFuse AI has no free tier at any price point in its range. AdRender\u2019s free tier renews every month, no card required.',
+        body: 'AdFuse AI offers a 7-day free trial on every plan but no ongoing free plan. AdRender\u2019s free tier renews every month, no card required.',
       },
     ],
   },
@@ -921,27 +921,27 @@ export const comparisons: ComparisonConfig[] = [
     slug: 'solara',
     competitor: 'Solara AI',
     competitorUrl: 'https://solaraai.com',
-    subheadline: 'Focused ad creative. Not a full autonomous marketing agency.',
+    subheadline: 'Ad creative from real running ads. Not a talking-head video editor.',
     documentTitle: 'AdRender vs Solara AI — AI Ad Generator Comparison',
     metaDescription:
-      'AdRender vs Solara AI: focused ad creative from real running templates, not a full autonomous marketing agency. Shopify sync, free to start.',
+      'AdRender vs Solara AI: static and video ad creative from 100M+ real running ads, with Shopify sync and a free tier, compared with an AI talking-head video editor.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Custom/subscription — not publicly listed' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Essential $29/mo, or $290 billed yearly (checked December 2026)' },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, no card required',
-        competitor: '❌ Not publicly offered',
+        competitor: 'Free try: 3 videos, one free download, no card (checked December 2026)',
       },
       {
         label: 'Scope',
         adrender: 'Focused: ad creative, static and video',
         competitor:
-          'Full autonomous marketing agency: site builds, SEO, content, campaign launch, budget optimization, lead handling via AI voice agent',
+          'AI video editor for talking-head social videos, with posting and scheduling',
       },
       {
         label: 'Real ad templates (source)',
         adrender: '✅ 100M+ real ads currently running',
-        competitor: 'Generates video/content as part of a broader autonomous system',
+        competitor: 'Edits videos you record yourself, not built from an ad template library',
       },
       {
         label: 'Shopify native sync',
@@ -951,44 +951,44 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Control',
         adrender: 'You review and approve every rendered ad',
-        competitor: 'Runs autonomously across the full campaign lifecycle, with autopilot or co-pilot modes',
+        competitor: 'AI agents edit your videos for you to approve',
       },
       {
         label: 'Pricing transparency',
         adrender: 'Published tiers, visible upfront',
-        competitor: 'Not publicly listed — requires direct inquiry',
+        competitor: 'Published: Essential $29/mo, Premium $59/mo (checked December 2026)',
       },
     ],
     cards: [
       {
-        title: 'An autonomous agency vs a creative tool you control',
-        body: 'Solara AI positions itself as a full AI marketing team — building your site, running SEO, launching campaigns, shifting ad budget, and even answering inbound leads autonomously. That\u2019s a much bigger commitment than a creative tool, and pricing isn\u2019t public — you\u2019d need to inquire directly. AdRender does one job: render the ad creative, with transparent published pricing and full control over what gets used.',
+        title: 'A talking-head video editor vs an ad renderer',
+        body: 'Solara AI is an AI video editor for people who film themselves: it cuts, captions and styles talking-head videos and posts them to social platforms, with plans from $29/month. AdRender does a different job: it renders static and video ad creative from real running-ad templates and your brand data, with transparent published pricing and full control over what gets used.',
       },
       {
-        title: 'Real running ads vs a closed system',
-        body: 'AdRender\u2019s templates are pulled from a library of 100M+ ads that are actually running and converting right now, so you can see exactly what you\u2019re starting from. Solara\u2019s creative output is one piece of a larger autonomous system without the same visibility into a template source.',
+        title: 'Real running-ad templates vs your own footage',
+        body: 'AdRender\u2019s templates are pulled from a library of 100M+ ads that are actually running and converting right now, so you can see exactly what you\u2019re starting from. Solara works from videos you record yourself rather than from an ad template library.',
       },
     ],
   },
   {
     slug: 'sphere123rf',
     competitor: 'Sphere by 123RF',
-    competitorUrl: 'https://sphere.123rf.ai',
-    subheadline: 'Self-serve and free to start. Not a demo-gated enterprise tool.',
+    competitorUrl: 'https://sphere.ad',
+    subheadline: 'Free to start, with real running-ad templates and Shopify sync.',
     documentTitle: 'AdRender vs Sphere by 123RF — AI Ad Generator Comparison',
     metaDescription:
-      'AdRender vs Sphere by 123RF: transparent self-serve pricing and a free tier, not a demo-gated enterprise tool. Real ad templates, Shopify sync.',
+      'AdRender vs Sphere by 123RF: a free tier that renews monthly, templates sourced from 100M+ real running ads, and native Shopify sync for product and variant ads.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'No public pricing — demo required' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Lite $39.90/mo billed annually (checked December 2026)' },
       {
         label: 'Access',
         adrender: 'Sign up and start rendering immediately',
-        competitor: 'Requires booking a demo to get pricing or access',
+        competitor: 'Self-serve Lite and Pro plans; Customised plan via sales (checked December 2026)',
       },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, no card required',
-        competitor: '❌ Not publicly offered',
+        competitor: '❌ No free plan or free trial (checked December 2026)',
       },
       {
         label: 'Real ad templates (source)',
@@ -1003,17 +1003,17 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Target user',
         adrender: 'Small businesses and solo marketers',
-        competitor: 'Marketing teams — built and priced for larger organizations',
+        competitor: 'Founders, creators and marketers, per their site',
       },
     ],
     cards: [
       {
-        title: 'Self-serve vs demo-gated',
-        body: 'Sphere requires booking a demo before you can see pricing or get access — a longer path aimed at marketing teams evaluating a bigger platform purchase. AdRender is fully self-serve: sign up, connect your brand, and start rendering immediately, with pricing published upfront.',
+        title: 'Annual plans vs a renewing free tier',
+        body: 'Sphere offers self-serve Lite and Pro plans, priced from $39.90/month billed annually, with no free plan or free trial. AdRender has a free tier that renews every month, so you can connect your brand and start rendering before you pay.',
       },
       {
-        title: 'Built for small teams, not enterprise procurement',
-        body: 'Sphere is positioned as an "AI creative operating system for marketing teams," which shows in its access model. AdRender is built specifically for small businesses and solo marketers who need to move fast without a sales process in the way.',
+        title: 'Built for small teams',
+        body: 'Sphere positions itself as an AI content engine for social, ads, copy and visuals. AdRender is built specifically for small businesses and solo marketers who need ad creative fast, rendered from real running-ad templates with native Shopify sync.',
       },
     ],
   },
@@ -1026,7 +1026,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Mintly: 100M+ real ad templates vs a smaller cloned-ad library, native Shopify sync, and unlimited concurrent rendering. Both free to start.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$19/mo (Starter, 100 ads)' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$19/mo (Starter, 100 ads, billed monthly, checked December 2026)' },
       {
         label: 'Real ad templates (source)',
         adrender: '✅ 100M+ real ads currently running',
@@ -1035,7 +1035,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Ad volume by tier',
         adrender: 'Scales with tier, unlimited concurrent on top tiers',
-        competitor: '100 ads (Starter) to 1,200 ads (Scale, $199/mo)',
+        competitor: '100 ads (Starter, $19/mo) to 1,200 ads (Scale, $199/mo), checked December 2026',
       },
       {
         label: 'Shopify native sync',
@@ -1050,7 +1050,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Video rendering',
         adrender: '✅ Included from the entry tier',
-        competitor: 'Included — product videoshoots and UGC-style clips',
+        competitor: 'AI video on Growth ($49/mo) and Scale only, not on Starter (checked December 2026)',
       },
       {
         label: 'Scope',
@@ -1124,12 +1124,12 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Starting price',
         adrender: '$0 free / $19 paid',
-        competitor: 'Paid plans, free trial only (no permanent free tier)',
+        competitor: 'Free (50 credits/mo, watermarked) / $39/mo Basic, billed monthly, checked December 2026',
       },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, no card required',
-        competitor: 'Free trial only, 7-day partial refund window on unused credits',
+        competitor: '50 credits/mo (~2 videos), watermarked, 9:16 only, up to 30s (checked December 2026)',
       },
       {
         label: 'Real ad templates (source)',
@@ -1149,7 +1149,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Video rendering',
         adrender: '✅ Included from the entry tier',
-        competitor: 'Video credit-based, separate from static generation',
+        competitor: 'Credit-based: ~20 videos/mo on Basic ($39), ~40 on Pro ($99), checked December 2026',
       },
     ],
     cards: [
@@ -1158,8 +1158,8 @@ export const comparisons: ComparisonConfig[] = [
         body: 'AdMaker.ai\u2019s core pitch is pasting a URL and getting an ad in 30 seconds — fast, but it\u2019s generating from your page content directly rather than starting from a template proven to work in your niche. AdRender\u2019s library reflects over 100 million ads that are actually running and converting right now.',
       },
       {
-        title: 'A free tier that renews vs a one-time trial',
-        body: 'AdMaker.ai offers a free trial with a 7-day partial refund window, not an ongoing free tier. AdRender\u2019s free tier renews every month for as long as you use it.',
+        title: 'Two free plans, different limits',
+        body: 'AdMaker.ai\u2019s free plan gives 50 credits a month (about 2 videos), watermarked and 9:16 only. AdRender\u2019s free tier gives 12 tokens every month, no card required, with templates drawn from over 100 million ads currently running.',
       },
     ],
   },
@@ -1254,7 +1254,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs AdForge: real ad templates from ads running now, native Shopify catalog sync, and unlimited concurrent rendering.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Freemium, paid plans from ~$19/mo' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free (10 video credits, watermarked) / $19/mo Creator, checked December 2026' },
       {
         label: 'Real ad templates (source)',
         adrender: '✅ 100M+ real ads currently running',
@@ -1297,7 +1297,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs AdsGo.ai: AI-generated ad creative from real running templates, not campaign launch automation. Shopify sync, video included.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free plan (8 credits); Growth $29/mo + 5% of ad spend (checked December 2026)' },
       {
         label: 'What it actually does',
         adrender: 'AI ad creative rendering — static and video',
@@ -1335,12 +1335,12 @@ export const comparisons: ComparisonConfig[] = [
     slug: 'creads',
     competitor: 'Creads',
     competitorUrl: 'https://www.creads.io',
-    subheadline: 'Real running ads. Transparent pricing.',
+    subheadline: 'Real running ads. A free tier that renews monthly.',
     documentTitle: 'AdRender vs Creads — AI Ad Generator Comparison',
     metaDescription:
-      'AdRender vs Creads: real ad templates from 100M+ running ads, native Shopify sync, and transparent published pricing.',
+      'AdRender vs Creads: ad templates from 100M+ real running ads, native Shopify sync, and a free tier that renews every month. Compare features and pricing.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Pricing not publicly listed' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '5 free credits once, then $20 one-time for 100 credits (checked December 2026)' },
       {
         label: 'What it actually does',
         adrender: 'AI ad creative rendering from real running templates',
@@ -1353,7 +1353,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       { label: 'Platform coverage', adrender: 'Any platform', competitor: 'Meta-focused' },
       { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: '❌ None specifically' },
-      { label: 'Pricing transparency', adrender: 'Published tiers, visible upfront', competitor: 'Requires inquiry' },
+      { label: 'Pricing transparency', adrender: 'Published tiers, visible upfront', competitor: 'Published: one-time credit packs, no subscription (checked December 2026)' },
     ],
     cards: [
       {
@@ -1361,8 +1361,8 @@ export const comparisons: ComparisonConfig[] = [
         body: 'Creads runs brand data through a multi-phase process — analysis, intelligence, brief generation, then production — aimed at Meta ad creative specifically. That depth may suit teams wanting a strategic layer before creative. AdRender goes straight from your brand and a real running-ad template to a finished ad, for any platform.',
       },
       {
-        title: 'Published pricing vs inquiry-based',
-        body: 'Creads doesn\u2019t publish pricing — you\u2019d need to reach out directly. AdRender\u2019s pricing is visible upfront, starting free.',
+        title: 'Credit packs vs a renewing free tier',
+        body: 'Creads sells one-time credit packs: 5 free credits per new account, then $20 for 100 credits, with no subscription. AdRender\u2019s free tier gives 12 tokens every month, with templates drawn from over 100 million ads currently running.',
       },
     ],
   },
@@ -1378,12 +1378,12 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Starting price',
         adrender: '$0 free / $19 paid',
-        competitor: '$0 free (watermarked, 50 credits) / $34–39/mo paid',
+        competitor: '$0 free (watermarked, 50 credits/mo) / $21/mo Starter ($244/yr), checked December 2026',
       },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, no watermarks on any plan, renews monthly',
-        competitor: 'Free tier watermarked; ~2 videos/month on free plan',
+        competitor: 'Free tier watermarked; up to 2 videos/month on free plan (checked December 2026)',
       },
       {
         label: 'Real ad templates (source)',
@@ -1425,7 +1425,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Starting price',
         adrender: '$0 free / $19 paid',
-        competitor: '$39/mo, 5 free creatives (not a renewing free tier)',
+        competitor: '$39/mo (Starter, billed monthly), no free plan or trial (checked December 2026)',
       },
       {
         label: 'Platform coverage',
@@ -1450,7 +1450,7 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, renews monthly',
-        competitor: '5 free creatives total, one-time',
+        competitor: '❌ No free plan or trial (checked December 2026)',
       },
     ],
     cards: [
@@ -1459,8 +1459,8 @@ export const comparisons: ComparisonConfig[] = [
         body: 'AdRiseLab is built specifically around Meta\u2019s ad ecosystem, including direct publishing to Facebook and Instagram. If Meta is your only channel, that native integration is genuinely useful. AdRender renders ads for any platform, not tied to one ad network\u2019s algorithm.',
       },
       {
-        title: 'A renewing free tier vs a one-time allotment',
-        body: 'AdRiseLab\u2019s free tier is 5 creatives total, not renewing. AdRender\u2019s free tier renews every month.',
+        title: 'A renewing free tier vs paid plans only',
+        body: 'AdRiseLab has no free plan or trial; plans start at $39/month. AdRender\u2019s free tier renews every month, with templates drawn from over 100 million ads currently running.',
       },
     ],
   },
@@ -1473,7 +1473,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs VEONIB: static and video ads from real running templates, not just video content from a product page. Shopify sync, free to start.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free (limited) / $11–47/mo paid' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free preview to start; paid prices not listed on their site (checked December 2026)' },
       { label: 'Output format', adrender: 'Static and video', competitor: 'Video only — product marketing videos and social content' },
       {
         label: 'Real ad templates (source)',
@@ -1567,7 +1567,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs POPJAM: real ad templates from 100M+ running ads, native Shopify sync. POPJAM focuses on AI persona testing before you generate volume.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free to start, no card' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free plan (500 credits/mo, no card) / €29–399/mo billed monthly (checked December 2026)' },
       {
         label: 'Core approach',
         adrender: 'Render from templates sourced from real running ads',
@@ -1684,7 +1684,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs Whatmore Studio: static and video ads from real running templates, native Shopify catalog sync, not just product-to-video conversion.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Free (5 videos) / $19–99/mo paid' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Studio prices not listed on their site, see their pricing page (checked December 2026)' },
       { label: 'Output format', adrender: 'Static and video', competitor: 'Video only — product URLs turned into videos' },
       {
         label: 'Real ad templates (source)',
@@ -1721,12 +1721,12 @@ export const comparisons: ComparisonConfig[] = [
     subheadline: 'Static and video ads. Not pay-per-video UGC only.',
     documentTitle: 'AdRender vs UGCFast — AI Ad Generator Comparison',
     metaDescription:
-      'AdRender vs UGCFast: static and video ads from real running templates, native Shopify sync. UGCFast is UGC-style video only, pay-as-you-go.',
+      'AdRender vs UGCFast: static and video ads from real running templates, native Shopify sync. UGCFast makes UGC-style video only, sold through monthly credit plans.',
     rows: [
       {
         label: 'Starting price',
         adrender: '$0 free / $19 paid',
-        competitor: '$1 trial, then $29–99/mo, or pay-as-you-go from $15/10 videos',
+        competitor: '$1 trial (1 credit), then $39–159/mo, or $20 for 5 credits (checked December 2026)',
       },
       { label: 'Output format', adrender: 'Static and video', competitor: 'UGC-style video only, AI actors' },
       {
@@ -1742,9 +1742,9 @@ export const comparisons: ComparisonConfig[] = [
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, no card required',
-        competitor: '$1 trial only, not a renewing free tier',
+        competitor: '$1 trial only, not a renewing free tier (checked December 2026)',
       },
-      { label: 'Batch rendering', adrender: 'Hundreds of ads per batch', competitor: 'Batch generation available on paid plans' },
+      { label: 'Batch rendering', adrender: 'Hundreds of ads per batch', competitor: 'Batch generation on all plans (public beta)' },
     ],
     cards: [
       {
@@ -1766,7 +1766,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs EzUGC: static and video ads from real running templates, native Shopify sync. EzUGC is UGC video-focused with AI actors.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: 'Paid plans, pricing not consistently published' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$49–399/mo billed monthly, or $490–3,990/yr (checked December 2026)' },
       {
         label: 'Output format',
         adrender: 'Static and video',
@@ -1777,13 +1777,13 @@ export const comparisons: ComparisonConfig[] = [
         adrender: '✅ 100M+ real ads currently running',
         competitor: 'AI-actor video templates, not sourced from a live running-ad index',
       },
-      { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: '❌ None' },
+      { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: 'Connect Shopify to load brand data' },
       {
         label: 'Brand auto-setup from URL',
         adrender: '✅ Scans site, pulls colors/logo/voice/products',
         competitor: 'Manual setup per project',
       },
-      { label: 'Free tier', adrender: '✅ 12 tokens every month, no card required', competitor: 'Not consistently offered' },
+      { label: 'Free tier', adrender: '✅ 12 tokens every month, no card required', competitor: 'No free plan listed; 3-day refund on paid plans (checked December 2026)' },
     ],
     cards: [
       {
@@ -1792,7 +1792,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         title: 'A renewing free tier',
-        body: 'AdRender\u2019s free tier renews every month, no card required — a straightforward starting point compared to EzUGC\u2019s less consistently published free access.',
+        body: 'AdRender\u2019s free tier renews every month, no card required — a straightforward starting point compared to EzUGC\u2019s paid plans, which start at $49/mo.',
       },
     ],
   },
