@@ -19,7 +19,7 @@ export function TermsPage() {
             Terms and Conditions
           </h1>
           <p className="mt-2 text-sm text-zinc-500">
-            Last updated: 29 November 2026 &nbsp;·&nbsp; Effective: 29 November 2026
+            Last updated: 12 December 2026 &nbsp;·&nbsp; Effective: 29 November 2026
           </p>
         </div>
 
@@ -78,6 +78,48 @@ export function TermsPage() {
             <p>Prices exclude applicable sales tax, VAT, GST, and other governmental fees, which are your sole responsibility.</p>
               </div>
             </div>
+          </section>
+
+          <section id="founding-seats" className="scroll-mt-24">
+            <h2 className="mb-3 text-lg font-semibold text-white">Founding seats</h2>
+            <ol className="list-none space-y-2 pl-0">
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-zinc-500">1.</span>
+                <span>Founding seats are a limited offer of up to 100 seats per plan. Once a batch is sold out, the offer closes. We may open, close or change future batches at any time.</span>
+              </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-zinc-500">2.</span>
+                <span>A Solo founding seat costs $99 for the first year. A Growth founding seat costs $299 for the first year. The price is paid up front and covers 12 months from the date of purchase (the &quot;founder year&quot;).</span>
+              </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-zinc-500">3.</span>
+                <span>During the founder year you get the plan&apos;s monthly token allowance each month, and unused tokens carry over for up to 2 months.</span>
+              </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-zinc-500">4.</span>
+                <span>When the founder year ends, your plan renews automatically on the same plan&apos;s normal monthly price (currently $19/mo for Solo and $49/mo for Growth), using your saved payment method, unless you cancel first. Token carry-over then follows the normal monthly rules.</span>
+              </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-zinc-500">5.</span>
+                <span>Upgrades: if you upgrade during the founder year, the founder price ends straight away. The unused part of your founder year is credited against the new plan, and you pay the difference.</span>
+              </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-zinc-500">6.</span>
+                <span>Downgrades: if you downgrade during the founder year, you keep your founder plan until the end of the founder year, then move to the lower plan&apos;s monthly price. No refund or credit is issued.</span>
+              </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-zinc-500">7.</span>
+                <span>Cancelling: you can cancel at any time. Your founder plan stays active until the end of the founder year and then ends. The founder payment is not refunded.</span>
+              </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-zinc-500">8.</span>
+                <span>One founding seat per account. Founding seats can&apos;t be transferred, resold or combined with other discounts, and affiliate commissions don&apos;t apply to them.</span>
+              </li>
+              <li className="flex gap-2.5">
+                <span className="shrink-0 text-zinc-500">9.</span>
+                <span>Once a founding seat ends or is changed to another plan, it can&apos;t be restored.</span>
+              </li>
+            </ol>
           </section>
 
           <section id="4a" className="scroll-mt-24">

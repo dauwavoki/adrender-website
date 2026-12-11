@@ -90,6 +90,16 @@ const CANCEL = item(
   "You drop to the Free plan and keep every ad and brand library you've built, forever. You can top up anytime for exactly the tokens you need — those top-ups never expire.",
 )
 
+const FOUNDING_SEAT = item(
+  'What is a founding seat?',
+  "A founding seat is our launch offer for early customers. You pay once for your first year: $99 for Solo (normally $228) or $299 for Growth (normally $588). You get your plan's tokens every month, and unused tokens carry over for 2 months. After the first year, your plan continues at the normal monthly price unless you cancel. Seats are limited to 100 per plan.",
+)
+
+const FOUNDING_SEAT_CHANGES = item(
+  'Changing or cancelling a founding seat',
+  "- Upgrade: your founder price ends, and we credit the unused part of your year to the new plan, so you only pay the difference.\n- Downgrade: you keep your founder plan until your founder year ends, then move to the lower plan. Nothing is charged until then.\n- Cancel: your plan stays active until the end of your founder year, then ends. The founder payment isn't refunded.\nYou can do all of this in Profile → Plans and billing.",
+)
+
 const WORKSPACES = item(
   'What are workspaces?',
   'Subscribed accounts can create multiple workspaces and invite other users into them by email. Where your plan includes team seats, the account owner may invite members and assign role-based permissions.',
@@ -166,7 +176,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
   },
   {
     label: 'Tokens and pricing',
-    items: [TOKEN_METER, VIDEO_COST, FAILED_RENDERS, MONTHLY_TOKENS_ROLLOVER, TOPUP_TOKENS_EXPIRE, CANCEL],
+    items: [TOKEN_METER, VIDEO_COST, FAILED_RENDERS, MONTHLY_TOKENS_ROLLOVER, TOPUP_TOKENS_EXPIRE, CANCEL, FOUNDING_SEAT, FOUNDING_SEAT_CHANGES],
   },
   {
     label: 'Shopify and accounts',
