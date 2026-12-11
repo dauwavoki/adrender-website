@@ -12,14 +12,19 @@ export const reviewComparisons: ComparisonConfig[] = [
     slug: 'adobe-express',
     competitor: 'Adobe Express',
     competitorUrl: 'https://www.adobe.com/express/',
-    subheadline: 'Start from ads that already run in your niche, not from a blank template.',
+    subheadline: 'Start from 100M+ real ads that are already running, not from a library of design templates.',
     documentTitle: 'AdRender vs Adobe Express: Ad Maker Comparison',
     metaDescription:
-      'Compare AdRender and Adobe Express for making ads: templates or real running ads, brand setup, ad sizes, video and plans. Checked December 2026.',
+      'Compare AdRender and Adobe Express for making ads: 100M+ real running ads or design templates, brand setup, ad sizes, video and plans. Checked December 2026.',
     review: true,
     batch: 2,
     order: 23,
     rows: [
+      {
+        label: 'Templates to start from',
+        adrender: '100M+ real ads that are already running, searchable by niche and platform',
+        competitor: '100,000+ static and video design templates on the Free plan, plus premium templates on Premium',
+      },
       {
         label: 'Starting point',
         adrender: 'A real ad that is already running, remade in your brand',
@@ -28,7 +33,7 @@ export const reviewComparisons: ComparisonConfig[] = [
       {
         label: 'Free plan',
         adrender: '12 tokens a month, no card needed',
-        competitor: 'Free plan with 100,000+ static and video templates and 5GB of storage',
+        competitor: 'Free plan with 5GB of storage, no subscription needed',
       },
       {
         label: 'Paid plan',
@@ -58,8 +63,8 @@ export const reviewComparisons: ComparisonConfig[] = [
     ],
     cards: [
       {
-        title: 'Remake what already runs.',
-        body: 'Adobe Express starts from a design template. AdRender starts from an ad that is already running in your niche, searched from 100M+ real ads, and remakes it with your logo, colors, products and copy.',
+        title: '100M+ real ads, not design templates.',
+        body: 'Adobe Express gives you design templates to edit. AdRender gives you 100M+ real ads that are already running, so you start from a layout that is out in the market in your niche, and AdRender remakes it with your logo, colors, products and copy.',
       },
       {
         title: 'Your brand from one scan.',

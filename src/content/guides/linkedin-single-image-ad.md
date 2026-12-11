@@ -94,11 +94,11 @@ Avoid generic stock photos of handshakes and meeting rooms. They look like every
 
 ## Render LinkedIn ads in AdRender
 
-AdRender's sizes include Square (1080 x 1080) and Feed Banner (1200 x 628), which cover LinkedIn's square and horizontal single image formats.
+AdRender's sizes include Square (1080 x 1080) and Feed Banner (1200 x 628), which cover LinkedIn's square and horizontal single image formats. The layout comes from one of 100M+ real ads that are already running.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan.
 2. **Upload supporting documents.** In the brand's Documents, upload a PDF, DOCX or TXT file, such as a one-pager, and press Scan documents. AdRender uses it when writing ad copy lines.
-3. **Pick a template.** Search over 100M+ real ads, filter by platform, and press Use on a LinkedIn ad that suits your message.
+3. **Pick a template.** Search 100M+ real ads, filter by platform, and press Use on a LinkedIn ad that suits your message.
 4. **Choose sizes.** In Settings select square and the 1200 x 628 landscape size, and the number of variations.
 5. **Press Render** and download from My Ads Library.
 

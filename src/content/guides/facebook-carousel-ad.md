@@ -91,7 +91,7 @@ AdRender has a Carousel Gallery skill for carousel and gallery ads, which works 
 3. **Choose the Carousel Gallery skill** in the cockpit, then pick the brand and the products for the cards.
 4. **Render**, then review the cards together in My Ads Library before you upload them.
 
-You can also build the cards yourself from single ads: pick one template, choose the square size in Settings, and render it once for each product. Because every card comes from the same template, the set looks consistent. Square ads from AdRender render at 1080 x 1080, which meets Meta's carousel minimum.
+You can also build the cards yourself from single ads: pick one template from the 100M+ real ads in Templates, choose the square size in Settings, and render it once for each product. Because every card comes from the same template, the set looks consistent. Square ads from AdRender render at 1080 x 1080, which meets Meta's carousel minimum.
 
 ## Common mistakes
 

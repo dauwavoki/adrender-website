@@ -86,10 +86,10 @@ Carousels let people swipe through 2 to 5 images. They work for showing a range,
 
 ## Render Pinterest ads in AdRender
 
-AdRender renders a 2:3 Pin alongside the sizes you use on other platforms.
+AdRender renders a 2:3 Pin alongside the sizes you use on other platforms, starting from one of 100M+ real ads that are already running.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan.
-2. **Pick a template.** Search over 100M+ real ads by niche and platform and press Use on one that suits a Pin, such as a clean product layout with a short headline.
+2. **Pick a template.** Search 100M+ real ads by niche and platform and press Use on one that suits a Pin, such as a clean product layout with a short headline.
 3. **Choose product and sizes.** In Settings choose the 2:3 Pinterest size, plus any others you need for the same campaign, and the number of variations.
 4. **Add a note if you want**, such as "save-worthy, how-to feel" or the season you are planning for.
 5. **Press Render**, then download from My Ads Library and upload to Pinterest Ads Manager.

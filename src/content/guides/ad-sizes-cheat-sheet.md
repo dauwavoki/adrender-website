@@ -103,7 +103,7 @@ Cropping a square into a story cuts off the top and bottom or leaves empty space
 AdRender's eleven sizes are Square (1080 x 1080), Portrait (1080 x 1350), Story/Reel (1080 x 1920), Landscape (1200 x 675), Feed Banner (1200 x 628), Pinterest Pin (1000 x 1500), Medium Rectangle (300 x 250), Half Page (300 x 600), Leaderboard (728 x 90), Wide Skyscraper (160 x 600) and Mobile Banner (320 x 50). Images can be rendered at 1K, 2K or 4K resolution.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan.
-2. **Pick a template** from over 100M+ real ads, filtered by niche and platform.
+2. **Pick a template** from 100M+ real running ads, filtered by niche and platform.
 3. **Choose your product and sizes.** In Settings select every size you need, or filter by platform.
 4. **Press Render.** Each size is laid out for its own shape, not stretched, cropped or pixelated.
 5. **Download** the set from My Ads Library.

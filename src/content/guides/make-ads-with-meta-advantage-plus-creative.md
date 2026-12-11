@@ -79,10 +79,10 @@ If you are not sure, test it. Run the same ad twice, once with a message-changin
 
 ## Where AdRender fits
 
-AdRender handles the step before Ads Manager: making the creative that Advantage+ works on.
+AdRender handles the step before Ads Manager: making the creative that Advantage+ works on. Instead of a blank layout, you start from one of 100M+ real ads that are already running, and AdRender remakes it in your brand.
 
 1. **Scan your brand once.** In Brands & Campaigns, press Add, type your website and press Scan. Your logo, colors, voice and products fill in, with ad copy lines for each product.
-2. **Pick a proven layout.** Open Templates and search over 100M+ real ads by niche and platform. Press Use on one that fits your offer.
+2. **Pick a proven layout.** Open Templates and search 100M+ real ads by niche and platform. Press Use on one that fits your offer.
 3. **Choose the shapes you need.** In Settings pick the ad sizes, including square, 4:5 and 9:16, and how many variations you want.
 4. **Press Render.** The finished ads appear in the Ready tab and in My Ads Library, ready to upload to Ads Manager.
 
@@ -97,6 +97,7 @@ The Free plan has 12 tokens a month and needs no card. Solo is $19 a month for 1
 | | Advantage+ creative | AdRender |
 | --- | --- | --- |
 | What it does | Adjusts your ad when Meta serves it | Renders the finished ad in your brand |
+| Starting point | The image or video you upload | One of 100M+ real running ads you pick |
 | Where it runs | Inside Meta Ads Manager | Before upload, in your AdRender account |
 | What you control | Each enhancement on or off | Template, brand, product, sizes and variations |
 | Best used for | Fitting and testing small changes at delivery | Making a set of placement-ready ads to start from |

@@ -96,7 +96,7 @@ Fatigue is easier to handle when the next version already exists. Waiting a week
 AdRender is built for that cycle. From one brand and product setup you can:
 
 1. **Render new hooks.** Use the ad copy lines AdRender writes for each product, which include hooks, headlines and calls to action with a performance score and a safety check, or add a short note.
-2. **Try a new template.** Search over 100M+ real ads by niche and platform and render the same product in a new layout.
+2. **Try a new template.** Search 100M+ real running ads by niche and platform and render the same product in a new layout.
 3. **Switch format.** Render the same product as a video by pressing Use on a video template.
 4. **Track brands in your niche.** On paid plans, press the Track icon next to Use to follow a brand, and its ads collect in Saved Templates, which gives you fresh starting points.
 

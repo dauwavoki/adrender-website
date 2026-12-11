@@ -74,11 +74,11 @@ A 4:5 image takes up more of the feed on a phone than a square one. Meta allows 
 
 ## The same job in AdRender
 
-AdRender is built to start from a product, so a URL is enough to begin.
+AdRender is built to start from a product, so a URL is enough to begin. The layout comes from one of 100M+ real ads that are already running, so you are not designing it from scratch.
 
 1. **Set up your brand once.** In Brands & Campaigns press Add, type your website and press Scan. Your logo, colors and brand voice fill in.
 2. **Import the product.** In the campaign, open Products and choose Import from URL. Paste the product link, press Fetch images, choose the images you want and press Import. AdRender writes ad copy lines for the product, such as hooks, headlines and calls to action, each with a performance score and a safety check.
-3. **Pick a template.** Open Templates and search over 100M+ real ads by niche and platform. Press Use on a Facebook feed ad with a layout that suits your product.
+3. **Pick a template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on a Facebook feed ad with a layout that suits your product.
 4. **Choose the size.** In the cockpit pick your brand and the product you imported. In Settings choose 4:5 for Facebook Feed, and add 1:1 or 9:16 if you also want square and Story versions. Set how many variations to render.
 5. **Press Render.** The ads land in the Ready tab and My Ads Library.
 6. **Check before you upload.** Read every line against the product page, especially prices and shipping promises.

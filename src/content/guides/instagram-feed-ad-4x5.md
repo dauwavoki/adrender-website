@@ -74,10 +74,10 @@ The image carries the hook. The primary text, shown below the image, carries the
 
 ## Render it in AdRender
 
-AdRender renders the 4:5 feed ad and the other shapes from one setup.
+AdRender renders the 4:5 feed ad and the other shapes from one setup, starting from a real Instagram ad that is already running. The template library holds 100M+ of them.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender reads your logo, colors, voice and products.
-2. **Pick an Instagram template.** In Templates, search over 100M+ real ads and filter by niche and platform. Press Use on a feed ad you like.
+2. **Pick an Instagram template.** In Templates, search 100M+ real ads and filter by niche and platform. Press Use on a feed ad you like.
 3. **Choose brand, product and sizes.** In the cockpit pick your brand and product. In Settings choose the 4:5 portrait size, and add 9:16 and 1:1 if you want matching versions. Set the number of variations.
 4. **Add a note if you want.** For example, the offer you are running this week. You can press Improve prompt to tidy it, but no prompt is needed.
 5. **Press Render** and download from My Ads Library.

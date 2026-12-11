@@ -82,10 +82,10 @@ If you need to say more than one thing, split it across a video or several cards
 
 ## Render Story ads in AdRender
 
-AdRender renders the Story size from the same setup as your feed ads.
+AdRender renders the Story size from the same setup as your feed ads, and you start from a real ad that is already running rather than a blank 9:16 frame.
 
 1. **Scan your brand** in Brands & Campaigns: press Add, type your website, press Scan.
-2. **Pick a template.** Search Templates for real Story ads in your niche, or press Use on a feed ad you like and render it in 9:16 as well.
+2. **Pick a template.** Search the 100M+ real ads in Templates for Story ads in your niche, or press Use on a feed ad you like and render it in 9:16 as well.
 3. **Choose your product and sizes.** In the cockpit pick the brand and product. In Settings choose 9:16, plus 4:5 and 1:1 if you want the full set for one campaign.
 4. **Press Render.** Each size is rendered for its own shape rather than stretched or cropped from one image.
 5. **Check the safe zones** on the finished ad before you upload. If something important sits at the very top or bottom, render another variation or add a note such as "keep text in the center".
