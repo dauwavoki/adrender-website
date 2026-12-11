@@ -5,7 +5,7 @@ import { tiers } from './pricing'
  * Must be false before this branch merges to main (app checkout not built yet).
  */
 export const founder = {
-  show: false, // Off on the live site until the app founder checkout exists. Set true (on a branch) to preview.
+  show: true, // Off on the live site until the app founder checkout exists. Set true (on a branch) to preview.
   seatsPerPlan: 100,
   // Shows "0 of 100 claimed" until the app checkout exists (Mark, Dec 8 2026). Later these come from the app. null = hide the counter.
   claimed: { solo: 0 as number | null, growth: 0 as number | null },
