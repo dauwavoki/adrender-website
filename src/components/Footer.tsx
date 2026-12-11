@@ -3,6 +3,7 @@ import { blogIndexPath } from '../data/blog'
 import { comparisonPath, comparisons } from '../data/comparisons'
 import { solutionPath, solutions } from '../data/solutions'
 import { BrandLogoLink } from './BrandLogoLink'
+import { CookieSettingsButton } from './CookieConsent'
 import { SplitTitle } from './site/SplitTitle'
 import { ThemeToggle } from './site/ThemeToggle'
 
@@ -83,6 +84,7 @@ export function Footer() {
             <div className="site-footer-legal">
               <Link to="/terms">Terms</Link>
               <Link to="/privacy">Privacy</Link>
+              <CookieSettingsButton />
               <ThemeToggle />
             </div>
           </div>

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en" class="light">
   <head>
+    <meta charset="UTF-8" />
     <script>
       (function () {
         var theme = 'light';
@@ -19,30 +20,138 @@
       })();
     </script>
 
-    <!-- Google Analytics 4. Live site only: Vercel previews and localhost never load it. -->
+    <!-- Cookie consent and tracking loader.
+         Google Analytics, Microsoft Clarity and the Meta Pixel load only on the live site (adrender.app), and only
+         when the visitor's choice allows it. Visitors whose device time zone is in the UK, EEA,
+         Switzerland or another opt-in region (or unknown, e.g. UTC) must opt in first. Everyone
+         else gets tracking by default and can turn it off from "Cookie settings".
+         Calls to gtag/fbq/clarity made before consent wait in a queue and are only sent if
+         consent is given. The choice is one first-party cookie, adr_consent, shared by
+         adrender.app and app.adrender.app. The banner UI is src/components/CookieConsent.tsx. -->
     <script>
-      if (['adrender.app','www.adrender.app'].indexOf(location.hostname) !== -1) {
-        var ga = document.createElement('script');
-        ga.async = true;
-        ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-LK6V8GWT1B';
-        document.head.appendChild(ga);
-        window.dataLayer = window.dataLayer || [];
-        window.gtag = function(){dataLayer.push(arguments);};
-        gtag('js', new Date());
-        gtag('config', 'G-LK6V8GWT1B');
-      }
+      (function (w, d) {
+        var LIVE = ['adrender.app', 'www.adrender.app'].indexOf(location.hostname) !== -1;
+        var GA_ID = 'G-LK6V8GWT1B';
+        var CLARITY_ID = 'xi0pdhof24';
+        var PIXEL_ID = '1865253175105137';
+        var COOKIE = 'adr_consent';
+        var MAX_AGE = 60 * 60 * 24 * 180; // ask again after about 6 months
+        var OPT_IN_TZ = /^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe|Faeroe)|Africa\/Ceuta|Asia\/(Nicosia|Famagusta)|Arctic\/|America\/(Guadeloupe|Martinique|Cayenne|Marigot|St_Barthelemy)|Indian\/(Reunion|Mayotte)|GB|Eire|Iceland|Poland|Portugal|UTC|UCT|GMT|Etc\/|Universal|Zulu|WET|CET|MET|EET)/;
+
+        function optInRequired() {
+          try {
+            var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+            return !tz || OPT_IN_TZ.test(tz);
+          } catch (e) {
+            return true;
+          }
+        }
+        function read() {
+          var m = d.cookie.match(/(?:^|;\s*)adr_consent=([^;]+)/);
+          if (!m) return null;
+          var p = decodeURIComponent(m[1]).split('.');
+          if (p[0] !== 'v1') return null;
+          return { analytics: p[1] === 'a1', marketing: p[2] === 'm1' };
+        }
+        function domainAttr() {
+          return /(^|\.)adrender\.app$/.test(location.hostname) ? '; Domain=adrender.app' : '';
+        }
+        function write(c) {
+          var v = 'v1.a' + (c.analytics ? 1 : 0) + '.m' + (c.marketing ? 1 : 0) + '.' + Math.floor(Date.now() / 1000);
+          d.cookie = COOKIE + '=' + v + '; Max-Age=' + MAX_AGE + '; Path=/; SameSite=Lax' + domainAttr() +
+            (location.protocol === 'https:' ? '; Secure' : '');
+        }
+        function add(src) {
+          var s = d.createElement('script');
+          s.async = true;
+          s.src = src;
+          d.head.appendChild(s);
+        }
+        function clearTrackingCookies() {
+          var names = d.cookie.split(';');
+          var host = location.hostname;
+          for (var i = 0; i < names.length; i++) {
+            var name = names[i].split('=')[0].replace(/^\s+|\s+$/g, '');
+            if (!/^(_ga|_gid|_gat|_fbp|_fbc|_clck|_clsk)/.test(name)) continue;
+            var gone = name + '=; Max-Age=0; Path=/';
+            d.cookie = gone;
+            d.cookie = gone + '; Domain=' + host;
+            d.cookie = gone + '; Domain=adrender.app';
+          }
+        }
+
+        // Queues only. Nothing leaves the browser until a tag script is added below.
+        w.dataLayer = w.dataLayer || [];
+        w.gtag = w.gtag || function () { w.dataLayer.push(arguments); };
+        w.gtag('consent', 'default', {
+          analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+        });
+        w.gtag('js', new Date());
+        if (!w.fbq) {
+          var n = (w.fbq = function () {
+            n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+          });
+          if (!w._fbq) w._fbq = n;
+          n.push = n;
+          n.loaded = true;
+          n.version = '2.0';
+          n.queue = [];
+        }
+        w.fbq('init', PIXEL_ID);
+        w.fbq('track', 'PageView');
+        w.clarity = w.clarity || function () { (w.clarity.q = w.clarity.q || []).push(arguments); };
+
+        var loaded = { analytics: false, marketing: false };
+        function apply(c) {
+          if (!LIVE) return;
+          if (c.analytics && !loaded.analytics) {
+            loaded.analytics = true;
+            w.gtag('consent', 'update', { analytics_storage: 'granted' });
+            w.gtag('config', GA_ID);
+            add('https://www.googletagmanager.com/gtag/js?id=' + GA_ID);
+            w.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+            add('https://www.clarity.ms/tag/' + CLARITY_ID);
+          }
+          if (c.marketing && !loaded.marketing) {
+            loaded.marketing = true;
+            add('https://connect.facebook.net/en_US/fbevents.js');
+          }
+        }
+
+        var required = optInRequired();
+        var stored = read();
+        var current = stored || (required ? null : { analytics: true, marketing: true });
+        if (current) apply(current);
+
+        function emit(type) {
+          try { w.dispatchEvent(new CustomEvent(type)); } catch (e) { /* very old browser */ }
+        }
+
+        w.adrConsent = {
+          required: required,
+          // The visitor's saved choice, or null if they have not chosen.
+          choice: function () { return stored; },
+          // What is in effect now (saved choice, or the default for this region).
+          current: function () { return current; },
+          save: function (c) {
+            c = { analytics: !!c.analytics, marketing: !!c.marketing };
+            stored = c;
+            current = c;
+            write(c);
+            if ((loaded.analytics && !c.analytics) || (loaded.marketing && !c.marketing)) {
+              // A tag is already running: remove its cookies and reload so it stops.
+              clearTrackingCookies();
+              location.reload();
+              return;
+            }
+            apply(c);
+            emit('adr-consent-change');
+          },
+          open: function () { emit('adr-consent-open'); }
+        };
+      })(window, document);
     </script>
 
-    <!-- Microsoft Clarity. Live site only. -->
-    <script type="text/javascript">
-      if (['adrender.app','www.adrender.app'].indexOf(location.hostname) !== -1) (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "xi0pdhof24");
-    </script>
-
-    <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/svg+xml" href="/brand/favicon/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon/favicon-32x32.png" />
@@ -88,25 +197,6 @@
       rel="stylesheet"
     />
 
-    <!-- Meta Pixel Code. Live site only. -->
-    <script>
-    if (['adrender.app','www.adrender.app'].indexOf(location.hostname) !== -1) {
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1865253175105137');
-    fbq('track', 'PageView');
-    }
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1865253175105137&ev=PageView&noscript=1"
-    /></noscript>
-    <!-- End Meta Pixel Code -->
   </head>
   <body>
     <div id="root"></div>
