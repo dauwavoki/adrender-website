@@ -105,7 +105,7 @@ A catalog covers your product data. It does not make the creative for your other
 AdRender connects to the same Shopify store. Under Connect Shopify Store, enter your your-store.myshopify.com address and approve read access to products, and your catalog syncs to AdRender on any plan, including Free. Then:
 
 1. **Pick a product** from the synced catalog.
-2. **Pick a template** from over 100M+ real ads in your niche.
+2. **Pick a template** from 100M+ real ads that are already running in your niche.
 3. **Choose sizes**, such as 1:1 and 4:5 for feed and 9:16 for Stories and Reels.
 4. **Press Render** for image or video.
 

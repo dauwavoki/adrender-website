@@ -64,10 +64,10 @@ The limit is the footage. Each new angle needs new clips, and each new product n
 
 ## Same result in AdRender, without footage
 
-AdRender starts from a different place. You pick a real video ad that is already running in your niche, and AdRender remakes it for your brand and product.
+AdRender starts from a different place. You pick a real video ad that is already running in your niche, from a library of 100M+ real ads, and AdRender remakes it for your brand and product.
 
 1. **Set up your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender picks up your logo, colors, voice and products. If you sell on Shopify, you can connect your store on any plan, including Free.
-2. **Find a video template.** Open Templates and search over 100M+ real ads by niche and platform. Press Use on a video ad with a structure you like.
+2. **Find a video template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on a video ad with a structure you like.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product. Add product photos or other references with the + button if you want them used.
 4. **Add a note if you want.** No script or prompt is needed. If you want a different hook or offer, write a short note or press Improve prompt.
 5. **Press Render.** The video is matched to the reference clip's length, up to 30 seconds, and to its aspect ratio. Pick a 9:16 template for TikTok, Reels and Shorts.
@@ -85,7 +85,7 @@ Video is priced per second, and the exact token cost is shown before you render.
 
 | | CapCut | AdRender |
 | --- | --- | --- |
-| Where you start | Your own clips and photos | A real running video ad you pick |
+| Where you start | Your own clips and photos | One of 100M+ real running ads you pick |
 | Footage needed | Yes | No |
 | Best for | Hand edits of filmed footage | Testing many video ads without a shoot |
 

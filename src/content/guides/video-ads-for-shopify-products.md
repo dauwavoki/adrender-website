@@ -73,9 +73,11 @@ Add captions or on-screen text so the video works with the sound off.
 
 ## Render product videos in AdRender
 
+You do not film anything. Each video starts from a real video ad picked from 100M+ that are already running, and AdRender remakes it with your product and brand.
+
 1. **Connect Shopify.** Under Connect Shopify Store, enter your your-store.myshopify.com address and approve read access to products. Products, images and variants sync on every plan, including Free.
 2. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan, so your logo, colors and voice are applied.
-3. **Pick a video template.** In Templates, switch to video and search over 100M+ real ads by niche and platform. Press Use on a video whose structure fits the product type above. Pick 9:16 for vertical placements.
+3. **Pick a video template.** In Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on a video whose structure fits the product type above. Pick 9:16 for vertical placements.
 4. **Choose brand and product** in the cockpit. Add extra product photos with + if you want specific angles used.
 5. **Add a note if useful**, such as the offer. No script or prompt is needed.
 6. **Press Render.** The video matches the reference clip's length, up to 30 seconds, and its shape. Video renders at resolutions up to 4K.

@@ -54,8 +54,10 @@ Feeds like TikTok, Reels and Shorts are full of creator content. Ads that look l
 
 ## Render UGC-style ads in AdRender
 
+AdRender starts from UGC-style video ads that are already running, picked from 100M+ real ads, and remakes them for your product without a creator shoot.
+
 1. **Set up your brand.** In Brands & Campaigns press Add, type your website and press Scan. Your logo, colors, voice and products fill in, with ad copy lines such as hooks and calls to action for each product.
-2. **Find a UGC-style template.** Open Templates, switch to video and search the library of over 100M+ real ads for UGC-style videos in your niche. Press Use on one whose format you want.
+2. **Find a UGC-style template.** Open Templates, switch to video and search the 100M+ real ads for UGC-style videos that are already running in your niche. Press Use on one whose format you want.
 3. **Choose brand and product.** In the cockpit pick the brand and the product the video should feature.
 4. **Add references.** Use the + button to add product photos or a look you like. If you want the same presenter or character across a campaign, add a reference image of them. AdRender supports image and video campaigns that keep your own characters, including UGC.
 5. **Steer it if needed.** A short note can set the angle, for example "reaction to how quickly it works". No script or prompt is required.

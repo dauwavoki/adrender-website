@@ -77,10 +77,10 @@ Instagram places the account name, caption, music label and buttons over the bot
 
 ## Make a Reels ad without filming in AdRender
 
-AdRender starts from a real running video ad rather than from your footage, so you can have Reels ads to test before you book a shoot.
+AdRender starts from a real running video ad rather than from your footage, picked from 100M+ real ads, so you can have Reels ads to test before you book a shoot.
 
 1. **Set up your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender picks up your logo, colors, voice and products, with ad copy lines for each product.
-2. **Choose a 9:16 video template.** In Templates, switch to video and search over 100M+ real ads by niche and platform. Press Use on a vertical video ad whose structure you like.
+2. **Choose a 9:16 video template.** In Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on a vertical video ad whose structure you like.
 3. **Pick brand and product.** In the cockpit choose your brand and product. Use + to add product photos or other references you want included.
 4. **Steer it if you want.** Write a short note, such as the offer or the angle, or leave it empty. No script is needed.
 5. **Press Render.** AdRender remakes the video for your brand. The length matches the reference clip, up to 30 seconds, and the shape matches the reference, so a 9:16 template gives a 9:16 Reel.

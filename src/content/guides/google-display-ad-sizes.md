@@ -91,7 +91,7 @@ Because Google mixes your assets, check that every headline works with every ima
 AdRender's sizes include the five core display banners: Medium Rectangle (300 x 250), Half Page (300 x 600), Leaderboard (728 x 90), Wide Skyscraper (160 x 600) and Mobile Banner (320 x 50). It also renders a Feed Banner at 1200 x 628, which matches the landscape image a responsive display ad recommends.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan.
-2. **Pick a template** among over 100M+ real ads. A clean layout with one product and a short headline works best for banners.
+2. **Pick a template** from 100M+ real ads that are already running, so the banner starts from a proven layout. A clean layout with one product and a short headline works best for banners.
 3. **Choose the sizes.** In Settings, select the display sizes you need. AdRender renders each one for its own shape, so a leaderboard and a skyscraper get different layouts rather than a squeezed copy.
 4. **Press Render** and download the set from My Ads Library.
 5. **Check file sizes** before uploading as uploaded display ads, and compress to JPG under 150 KB if needed.

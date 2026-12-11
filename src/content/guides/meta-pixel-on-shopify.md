@@ -90,7 +90,7 @@ Shopify lists these events as tracked automatically: PageView, ViewContent, Sear
 
 ## Next: give the pixel good ads to learn from
 
-Once purchases come through, the next limit is usually creative. Meta needs several ads to compare, and each one should be a real contender. AdRender connects to the same Shopify store: under Connect Shopify Store, enter your your-store.myshopify.com address and approve read access to products. Your catalog syncs, and you can render image and video ads for any product from real running ads in your niche. Connecting Shopify works on every plan, including Free, and there is also an optional AdRender app in the Shopify App Store. The post on [the AdRender Shopify app](/blog/adrender-shopify-app) explains both routes.
+Once purchases come through, the next limit is usually creative. Meta needs several ads to compare, and each one should be a real contender. AdRender starts each ad from one of 100M+ real ads that are already running. AdRender connects to the same Shopify store: under Connect Shopify Store, enter your your-store.myshopify.com address and approve read access to products. Your catalog syncs, and you can render image and video ads for any product from real running ads in your niche. Connecting Shopify works on every plan, including Free, and there is also an optional AdRender app in the Shopify App Store. The post on [the AdRender Shopify app](/blog/adrender-shopify-app) explains both routes.
 
 AdRender's Free plan has 12 tokens a month with no card. Solo is $19 a month with 150 tokens, Growth $49 with 400, Pro $99 with 1,000 and Scale $299 with 3,500.
 

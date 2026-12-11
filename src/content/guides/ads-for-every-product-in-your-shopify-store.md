@@ -66,7 +66,7 @@ In Brands & Campaigns, press Add, type your website and press Scan. AdRender pic
 
 ## Step 4: Pick a few templates per tier
 
-Browse Templates, which holds over 100M+ real ads searchable by niche and platform. For each tier, pick two or three layouts that suit those products:
+Browse Templates, which holds 100M+ real ads that are already running, searchable by niche and platform. For each tier, pick two or three layouts that suit those products:
 
 - **Tier A:** a mix, such as a benefit-led static ad, a review-led static ad and a video.
 - **Tier B:** a strong product layout and one alternative.

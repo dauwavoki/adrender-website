@@ -96,7 +96,7 @@ Testing only works if you have good versions to test. Making them by hand is usu
 
 In AdRender you can render several versions of one ad from a single setup:
 
-1. **Pick a template** from over 100M+ real ads in your niche.
+1. **Pick a template** from 100M+ real ads that are already running in your niche, so each version starts from a layout that is already out in the market.
 2. **Choose your brand and product.** The ad copy lines AdRender writes for each product include hooks, headlines and calls to action, each with a performance score and a safety check, which gives you hook options to test.
 3. **Set the number of variations** in Settings, or render the same product on two or three different templates to test the angle.
 4. **Press Render** and upload the set to your test.

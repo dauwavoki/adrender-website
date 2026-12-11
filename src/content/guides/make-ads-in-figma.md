@@ -65,10 +65,10 @@ The cost shows up at volume. Five sizes for three products in four variations is
 
 ## Same result in AdRender
 
-AdRender is not a general design tool. It is made for one job: ad creatives in your brand, in the sizes you need.
+AdRender is not a general design tool. It is made for one job: ad creatives in your brand, in the sizes you need. You start from one of 100M+ real ads that are already running, not from an empty frame.
 
 1. **Add your brand.** In Brands & Campaigns, press Add, type your website and press Scan. Your logo, colors, voice and products are picked up for you.
-2. **Pick a template.** Search over 100M+ real ads by niche and platform and press Use on a layout you like. You can also upload your own Figma export as a reference with the + button.
+2. **Pick a template.** Search 100M+ real ads by niche and platform and press Use on a layout you like. You can also upload your own Figma export as a reference with the + button.
 3. **Choose product and sizes.** Pick the product, then open Settings to choose the ad sizes and the number of variations. AdRender offers 11 ad sizes covering Facebook, Instagram, LinkedIn, Google, TikTok and more.
 4. **Press Render.** Each size is rendered for its shape rather than stretched or cropped from one image.
 5. **Download from My Ads Library.** The ads have no watermark on any plan.
@@ -85,7 +85,7 @@ AdRender's Free plan has 12 tokens a month and needs no card. Solo is $19 a mont
 
 | | Figma | AdRender |
 | --- | --- | --- |
-| Starting point | A blank frame | A real running ad you pick |
+| Starting point | A blank frame | One of 100M+ real running ads you pick |
 | Sizes | One frame per size, adapted by hand | Chosen in Settings and rendered for you |
 | Control | Every pixel | Template, brand, product, note and sizes |
 | Best for | Original hero designs | Many sizes and variations to test |

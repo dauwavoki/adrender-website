@@ -80,10 +80,10 @@ Add captions for spoken lines, and keep text and logos away from the edges and t
 
 ## Make a Shorts-ready video in AdRender
 
-AdRender renders vertical video ads without a shoot, which suits Shorts, TikTok and Reels at once.
+AdRender renders vertical video ads without a shoot, which suits Shorts, TikTok and Reels at once. Each one starts from a real video ad picked from 100M+ that are already running.
 
 1. **Set up your brand** in Brands & Campaigns: press Add, type your website, press Scan.
-2. **Pick a 9:16 video template.** Search over 100M+ real ads by niche and platform and press Use on a vertical video with a structure you like.
+2. **Pick a 9:16 video template.** Search 100M+ real ads by niche and platform and press Use on a vertical video with a structure you like.
 3. **Choose brand and product**, and add references with + if you want a specific product photo used.
 4. **Press Render.** AdRender remakes the video for your brand. The video matches the reference clip's length, up to 30 seconds, and its shape. Video renders at resolutions up to 4K.
 5. **Download it from My Ads Library** and upload it to YouTube.

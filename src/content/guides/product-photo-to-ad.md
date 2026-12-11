@@ -83,11 +83,11 @@ A layout that places these well is what separates an ad from a product photo. Re
 
 ## Render it in AdRender
 
-AdRender is built for exactly this job: a photo in, a full ad out.
+AdRender is built for exactly this job: a photo in, a full ad out. The layout around your photo comes from one of 100M+ real ads that are already running.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. Your logo, colors, voice and products fill in.
 2. **Add the product.** Import it from a URL with Fetch images, sync it from Shopify, or simply upload your photo with the + button in the cockpit.
-3. **Pick a template.** Search over 100M+ real ads by niche and platform and press Use on a layout that suits the product.
+3. **Pick a template.** Search 100M+ real ads by niche and platform and press Use on a layout that suits the product.
 4. **Choose brand, product and sizes.** In Settings choose 4:5, 1:1 and 9:16 or whichever sizes you need, and the number of variations.
 5. **Add a note if you want**, such as the offer. No prompt is needed.
 6. **Press Render.** AdRender builds the layout, headline and call to action around your product, sized for each placement rather than cropped.
