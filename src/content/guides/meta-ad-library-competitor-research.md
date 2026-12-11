@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: meta-ad-library-competitor-research
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 3
 order: 25
 steps:

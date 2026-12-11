@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: reddit-ad
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 3
 order: 17
 steps:

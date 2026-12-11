@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: write-video-ad-hooks
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 3
 order: 27
 steps:
