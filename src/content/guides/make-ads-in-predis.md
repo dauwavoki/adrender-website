@@ -57,11 +57,11 @@ Predis is the better fit if you want ads, captions and a posting calendar in one
 
 ## Same result in AdRender
 
-AdRender is built around paid ads rather than a content calendar, so the flow starts from an ad that is already running and not from a prompt.
+AdRender is built around paid ads rather than a content calendar, so the flow starts from an ad that is already running and not from a prompt. You pick it from 100M+ real ads, searchable by niche and platform.
 
 1. **Add your brand from your website.** In Brands & Campaigns press Add, type your website address and press Scan. Logo, colors, voice, audience and products fill in. You can also connect a Shopify store and sync your catalog on every plan, including Free.
 2. **Review the profile.** Check the colors, voice and products with their ready ad copies. AdRender can pull ad copy from your documents too, so you can upload them instead of writing it by hand.
-3. **Pick a template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on the image or video ads you like.
+3. **Pick a template.** Open Templates and search by niche and platform. Press Use on the image or video ads you like.
 4. **Choose brand, product and size.** In the cockpit pick your brand, then the product. AdRender offers 11 ad sizes covering Facebook, Instagram, LinkedIn, Google, TikTok and more. Set sizes and variations in Settings.
 5. **Add a note if you want.** You do not need a prompt. Brand details apply automatically, and you can write a note or press Improve prompt when you want to steer the result.
 6. **Press Render.** Find the ads in the Ready tab and My Ads Library, and download them for your ad account. Outputs carry no watermark on any plan.
@@ -80,7 +80,7 @@ AdRender uses tokens. The Free plan has 12 tokens a month and no card is needed.
 
 | | Predis | AdRender |
 | --- | --- | --- |
-| Where you start | A product link, image or short prompt | A real running ad you pick |
+| Where you start | A product link, image or short prompt | One of 100M+ real running ads you pick |
 | Posting | Calendar and posting built in | You find your ads in My Ads Library and download them |
 | Brand setup | Logo, colors and fonts, entered once | Scanned from your website |
 | Best for | Ads plus a posting calendar | Image and video ads at volume |

@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: how-to-spot-ad-fatigue
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 2
 order: 18
 steps:

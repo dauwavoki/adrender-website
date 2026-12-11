@@ -59,9 +59,11 @@ AdCreative.ai is the better fit if you want a performance score on each creative
 
 ## Same result in AdRender
 
+In AdRender you do not build the ad up from a size, text and a background. You start from one of 100M+ real ads that are already running in your niche, and AdRender remakes it in your brand.
+
 1. **Add your brand.** In Brands & Campaigns press Add, type your website address and press Scan. Logo, colors, voice, audience and products fill in. Unlike a manual brand kit, nothing is typed by hand.
 2. **Review the profile.** Check the products and their ready ad copies. AdRender writes hooks, headlines and calls to action per product, and you can upload documents for it to pull copy from.
-3. **Pick templates.** Open Templates, search 100M+ real ads by niche and platform, and press Use on image or video ads. Each one goes into the cockpit.
+3. **Pick templates.** Open Templates, search by niche and platform, and press Use on image or video ads. Each one goes into the cockpit.
 4. **Choose brand, product and size.** AdRender offers 11 ad sizes covering Facebook, Instagram, LinkedIn, Google, TikTok and more. Set sizes and variations in Settings.
 5. **Press Render.** The token cost is shown before you render, so a render never starts without you seeing what it will use. If a render fails, the tokens are returned.
 6. **Download.** Open the Ready tab or My Ads Library, and download. There is no watermark on any plan, including Free.
@@ -80,7 +82,7 @@ AdRender uses tokens. The Free plan has 12 tokens a month and no card is needed.
 
 | | AdCreative.ai | AdRender |
 | --- | --- | --- |
-| Starting point | Project, size, text and background | A real running ad you pick |
+| Starting point | Project, size, text and background | One of 100M+ real running ads you pick |
 | What you pay for | Credits per download | Tokens per render, shown before you start |
 | Picking winners | Predicted performance score on each creative | You pick from your own results |
 | Best for | Scored variants and direct ad account upload | Image and video ads from templates |

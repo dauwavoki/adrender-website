@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: pinterest-ad
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 2
 order: 9
 steps:

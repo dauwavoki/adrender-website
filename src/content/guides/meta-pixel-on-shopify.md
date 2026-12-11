@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: meta-pixel-on-shopify
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 2
 order: 15
 steps:

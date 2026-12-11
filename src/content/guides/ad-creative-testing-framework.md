@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: ad-creative-testing-framework
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 2
 order: 17
 steps:
