@@ -303,6 +303,15 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/vs-adobe-express",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }

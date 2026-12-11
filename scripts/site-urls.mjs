@@ -30,6 +30,24 @@ export function getComparisonSlugs() {
   return [...new Set(slugs)]
 }
 
+/**
+ * Comparison pages waiting for review (src/data/comparisonDrafts.ts). Live at /vs-<slug> but noindex,
+ * so they are never in getComparisonSlugs, the sitemap or llms.txt.
+ * @returns {string[]}
+ */
+export function getReviewComparisonSlugs() {
+  const file = path.join(ROOT, 'src/data/comparisonDrafts.ts')
+  if (!fs.existsSync(file)) return []
+  const src = fs.readFileSync(file, 'utf8')
+  const slugs = [...src.matchAll(/^\s*slug:\s*'([^']+)'/gm)].map((m) => m[1])
+  const published = new Set(getComparisonSlugs())
+  const both = slugs.filter((s) => published.has(s))
+  if (both.length > 0) {
+    throw new Error(`Comparison slug in both comparisons.tsx and comparisonDrafts.ts: ${both.join(', ')}`)
+  }
+  return [...new Set(slugs)]
+}
+
 /** @returns {string[]} solution URL slugs (e.g. 'creative-fatigue') */
 export function getSolutionSlugs() {
   const src = fs.readFileSync(path.join(ROOT, 'src/data/solutions.ts'), 'utf8')
@@ -184,7 +202,7 @@ export function getAllRoutes() {
 }
 
 /**
- * Prerendered but kept out of the sitemap, RSS and llms.txt: the admin pages, review guides and review tools,
+ * Prerendered but kept out of the sitemap, RSS and llms.txt: the admin pages, review guides, review tools and review comparisons,
  * and the /guides and /tools indexes while nothing is published on them (they carry noindex).
  * @returns {string[]}
  */
@@ -196,6 +214,7 @@ export function getHiddenRoutes() {
     ...(getPublishedTools().length === 0 ? ['/tools'] : []),
     ...getReviewGuides().map((g) => `/guides/${g.slug}`),
     ...getReviewTools().map((t) => `/tools/${t.slug}`),
+    ...getReviewComparisonSlugs().map((s) => `/vs-${s}`),
   ]
 }
 

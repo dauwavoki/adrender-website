@@ -25,7 +25,7 @@ import { VsPage } from './pages/VsPage'
 import { SolutionRoutePage } from './pages/SolutionPage'
 import { SolutionsIndexPage } from './pages/SolutionsIndexPage'
 import { LpPage } from './pages/LpPage'
-import { comparisons } from './data/comparisons'
+import { allComparisons } from './data/comparisons'
 import { landingPages } from './data/landingPages'
 import { solutions } from './data/solutions'
 import { SiteThemeProvider } from './hooks/useSiteTheme'
@@ -63,7 +63,7 @@ export function AppRoutes() {
           <Route path="tools/:slug" element={<ToolPage />} />
           <Route path="blog/:slug" element={<BlogPostPage />} />
           {/* Explicit paths preserve /vs-adcreative URLs under StaticRouter + BrowserRouter. */}
-          {comparisons.map((c) => (
+          {allComparisons.map((c) => (
             <Route key={c.slug} path={`vs-${c.slug}`} element={<VsPage slug={c.slug} />} />
           ))}
           <Route path="solutions" element={<SolutionsIndexPage />} />
