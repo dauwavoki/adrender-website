@@ -1,4 +1,5 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { CookieConsent } from './components/CookieConsent'
 import { HashScroll } from './components/HashScroll'
 import { Layout } from './components/Layout'
 import { ArticlesReviewPage } from './pages/ArticlesReviewPage'
@@ -85,6 +86,7 @@ export default function App() {
     <BrowserRouter>
       <HashScroll />
       <AppRoutes />
+      <CookieConsent />
     </BrowserRouter>
   )
 }

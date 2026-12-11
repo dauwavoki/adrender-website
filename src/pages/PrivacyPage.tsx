@@ -1,4 +1,5 @@
 import { PageMeta } from '../components/PageMeta'
+import { CookieSettingsButton } from '../components/CookieConsent'
 import { LegalHeader } from '../components/LegalHeader'
 
 const TITLE = 'Privacy Policy — AdRender'
@@ -19,7 +20,7 @@ export function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="mt-2 text-sm text-zinc-500">
-            Last updated: 4 December 2026 &nbsp;·&nbsp; Effective: 21 October 2026
+            Last updated: 12 December 2026 &nbsp;·&nbsp; Effective: 21 October 2026
           </p>
         </div>
 
@@ -53,7 +54,7 @@ export function PrivacyPage() {
               <li><span className="font-medium text-zinc-200">Usage data:</span> pages visited, features used, render history, filter selections, and session duration.</li>
               <li><span className="font-medium text-zinc-200">Device and connection data:</span> IP address, browser type, operating system, and referring URLs.</li>
               <li><span className="font-medium text-zinc-200">Log data:</span> error logs, performance data, and API request logs retained for up to 90 days.</li>
-              <li><span className="font-medium text-zinc-200">Advertising pixels:</span> on the marketing site and in the AdRender web application (app.adrender.app), the Meta Pixel and any other advertising pixels we use collect pages viewed, buttons clicked, sign-ups, plan purchases (the plan price, in US dollars), referring URLs, and device and browser data. Where you enter an email address or phone number on the marketing site or in the web application, Automatic Advanced Matching may send it to Meta. The Meta Pixel is not used when AdRender runs inside the Shopify admin. See Section 7.</li>
+              <li><span className="font-medium text-zinc-200">Advertising pixels:</span> on the marketing site and in the AdRender web application (app.adrender.app), the Meta Pixel and any other advertising pixels we use collect pages viewed, buttons clicked, sign-ups, plan purchases (the plan price, in US dollars), referring URLs, and device and browser data. They only run when your cookie choices allow them. Where advertising cookies are allowed and you enter an email address or phone number on the marketing site or in the web application, Automatic Advanced Matching may send it to Meta. The Meta Pixel is not used when AdRender runs inside the Shopify admin. See Section 7.</li>
             </ul>
             </div>
               </div>
@@ -96,7 +97,7 @@ export function PrivacyPage() {
               <li>Respond to support requests and resolve disputes.</li>
               <li>Detect, investigate, and prevent fraud, abuse, and security incidents.</li>
               <li>Improve and develop the Service, including training internal systems on aggregated, de-identified usage patterns (never on your brand assets or rendered ads without your explicit consent).</li>
-              <li>Measure ads and remarket to people who visit the marketing site or use the web application, using advertising pixels such as the Meta Pixel.</li>
+              <li>Measure ads and remarket to people who visit the marketing site or use the web application, using advertising pixels such as the Meta Pixel, when their cookie choices allow it.</li>
               <li>Comply with legal obligations.</li>
             </ul>
             <p>On the marketing site and in the web application we use advertising pixels, including the Meta Pixel, to measure our ads and to remarket, as described in Section 7. We do not sell your personal information.</p>
@@ -126,7 +127,7 @@ export function PrivacyPage() {
               </div>
               <div id="4-5" className="scroll-mt-24">
                 <h3 className="mb-1.5 font-medium text-zinc-200">4.5 Advertising and analytics</h3>
-            <p>On the marketing site we share visit data with advertising and analytics providers so we can measure traffic and ads. Those providers include Meta (Meta Pixel), Google (Google Analytics), and Microsoft (Microsoft Clarity). The web application (app.adrender.app) also uses Google Analytics and the Meta Pixel, so we share the same kind of visit data from it with Google and Meta. Meta and Google receive events such as page views, button clicks, sign-ups and plan purchases (the plan price), and Meta receives, through Automatic Advanced Matching, contact details you type on the marketing site or in the web application, such as an email address or phone number. Meta uses that information to attribute conversions and to reach people with remarketing campaigns. See Section 7.</p>
+            <p>When your cookie choices allow it (Section 7), we share visit data from the marketing site with advertising and analytics providers so we can measure traffic and ads. Those providers include Meta (Meta Pixel), Google (Google Analytics), and Microsoft (Microsoft Clarity). The web application (app.adrender.app) also uses Google Analytics and the Meta Pixel, so we share the same kind of visit data from it with Google and Meta. Meta and Google receive events such as page views, button clicks, sign-ups and plan purchases (the plan price), and Meta receives, through Automatic Advanced Matching, contact details you type on the marketing site or in the web application, such as an email address or phone number. Meta uses that information to attribute conversions and to reach people with remarketing campaigns. See Section 7.</p>
               </div>
             </div>
           </section>
@@ -169,7 +170,7 @@ export function PrivacyPage() {
               <li><span className="font-medium text-zinc-200">Right to object:</span> object to processing based on legitimate interests.</li>
               <li><span className="font-medium text-zinc-200">Right to withdraw consent:</span> where processing is based on consent, withdraw it at any time without affecting prior processing.</li>
             </ul>
-            <p>Our legal bases for processing are: performance of our contract with you (account management, service delivery, billing); our legitimate interests (security, fraud prevention, service improvement); compliance with legal obligations; and your consent where applicable.</p>
+            <p>Our legal bases for processing are: performance of our contract with you (account management, service delivery, billing); our legitimate interests (security, fraud prevention, service improvement); compliance with legal obligations; and your consent where applicable. We rely on your consent for analytics and advertising cookies and for the Meta Pixel: in the UK, the EEA and Switzerland they do not run until you agree, and you can withdraw consent at any time under Cookie settings (Section 7).</p>
             <p>ADRENDER LLC acts as the data controller for personal data processed through the Service. Business customers with a genuine compliance need may contact <a href="mailto:info@adrender.app" className="text-[#00e5ff] hover:underline">info@adrender.app</a> to request a Data Processing Addendum; requests are evaluated and fulfilled appropriate to the customer's actual data processing relationship with us.</p>
             </div>
               </div>
@@ -181,7 +182,7 @@ export function PrivacyPage() {
               <li>Know what personal information we collect, use, disclose, and sell (we do not sell personal information).</li>
               <li>Request deletion of personal information, subject to certain exceptions.</li>
               <li>Correct inaccurate personal information.</li>
-              <li>Opt out of the sale or sharing of personal information. We do not sell personal information. We do share marketing-site and web-application visit data, and contact details you enter there, with Meta for advertising measurement and remarketing (Section 7). You can opt out by blocking cookies in your browser, adjusting your ad settings on Meta, or emailing <a href="mailto:info@adrender.app" className="text-[#00e5ff] hover:underline">info@adrender.app</a>.</li>
+              <li>Opt out of the sale or sharing of personal information. We do not sell personal information. We do share marketing-site and web-application visit data, and contact details you enter there, with Meta for advertising measurement and remarketing (Section 7). You can opt out by turning off advertising cookies under Cookie settings (Section 7), blocking cookies in your browser, adjusting your ad settings on Meta, or emailing <a href="mailto:info@adrender.app" className="text-[#00e5ff] hover:underline">info@adrender.app</a>.</li>
               <li>Non-discrimination for exercising your privacy rights.</li>
             </ul>
             <p>Categories of personal information we collect: identifiers (name, email, IP address); commercial information (subscription and payment records); internet or network activity (usage logs); and user content (brand assets, text you submit, reference files, rendered ads). To submit a CCPA request, contact <a href="mailto:info@adrender.app" className="text-[#00e5ff] hover:underline">info@adrender.app</a>.</p>
@@ -193,10 +194,17 @@ export function PrivacyPage() {
           <section id="7" className="scroll-mt-24">
             <h2 className="mb-3 text-lg font-semibold text-white">7. Cookies and tracking</h2>
             <div className="space-y-3">
-            <p>This marketing site (adrender.app) uses analytics, advertising pixels, and similar tracking technologies. We use Google Analytics and Microsoft Clarity to understand how the site is used. We use the Meta Pixel, and we may use other advertising pixels, to measure our ads, see which visits came from an ad, and reach people again with remarketing campaigns. These tools set cookies and send information such as the page you viewed, your IP address, browser type, and referring URL to the provider.</p>
-            <p>We use Automatic Advanced Matching. Automatic Advanced Matching uses customer data provided to us, like an email address or phone number, to match visitors to Meta users. This attributes more conversions to our ads so we can reach more people with remarketing campaigns. <a href="https://www.facebook.com/business/help/611774685654668" className="text-[#00e5ff] hover:underline" target="_blank" rel="noopener noreferrer">Learn more</a>.</p>
-            <p>The AdRender web application (<a href="https://app.adrender.app" className="text-[#00e5ff] hover:underline">app.adrender.app</a>) stores a small cookie in the browser so you stay signed in, and uses Google Analytics to understand how the product is used. The web application also uses the Meta Pixel, as described above: it records the pages you view, the buttons you click, when you create an account, and when you buy a plan (the plan price, not your payment details), and Automatic Advanced Matching may send an email address you type in the app to Meta. When AdRender is used embedded inside the Shopify admin, authentication uses Shopify session tokens rather than that lasting sign-in cookie. The embedded app uses one first-party cookie to preserve your store context while navigating within the embedded admin. It does not use Google Analytics or the Meta Pixel, and it does not rely on third-party cookies or browser local storage. For full details on data collected within the application, see Section 2 (Information We Collect) above.</p>
-            <p>We do not sell personal information. You may block these cookies in your browser settings. Blocking the cookie will prevent you from staying signed in to the application. You can also limit how Meta uses this data in your Facebook or Instagram settings, or contact us at <a href="mailto:info@adrender.app" className="text-[#00e5ff] hover:underline">info@adrender.app</a>.</p>
+            <p>This marketing site (adrender.app) can use analytics, advertising pixels, and similar tracking technologies. We use Google Analytics and Microsoft Clarity to understand how the site is used. We use the Meta Pixel to measure our ads, see which visits came from an ad, and reach people again with remarketing campaigns. These tools set cookies and send information such as the page you viewed, your IP address, browser type, and referring URL to the provider.</p>
+            <p><span className="font-medium text-zinc-200">Your choices.</span> When you first visit from the United Kingdom, the European Economic Area, Switzerland, or another place where we ask first (we tell this from your device's time zone), we show a cookie banner. Analytics and advertising tools do not load until you agree, and "Reject all" is as easy as "Accept all". Elsewhere they are on by default and you can turn them off at any time. Either way, you can change your choice whenever you like under <CookieSettingsButton className="text-[#00e5ff] hover:underline" />, also linked in the site footer. Turning a category off stops it and removes its cookies from your browser. Your choice applies to both adrender.app and app.adrender.app.</p>
+            <ul className="list-disc space-y-2 pl-5">
+              <li><span className="font-medium text-zinc-200">Necessary:</span> <code>adr_consent</code> remembers your cookie choice for up to 6 months. The web application also uses a sign-in cookie or browser storage so you stay signed in. These are always on, because the Service needs them.</li>
+              <li><span className="font-medium text-zinc-200">Analytics:</span> Google Analytics (<code>_ga</code>, <code>_ga_*</code>, up to 2 years) on the marketing site and in the web application, and Microsoft Clarity (<code>_clck</code>, up to 1 year; <code>_clsk</code>, 1 day) on the marketing site.</li>
+              <li><span className="font-medium text-zinc-200">Advertising:</span> the Meta Pixel (<code>_fbp</code> and <code>_fbc</code>, up to 90 days) on the marketing site and in the web application.</li>
+            </ul>
+            <p>When advertising cookies are allowed, we use Automatic Advanced Matching. Automatic Advanced Matching uses customer data provided to us, like an email address or phone number, to match visitors to Meta users. This attributes more conversions to our ads so we can reach more people with remarketing campaigns. <a href="https://www.facebook.com/business/help/611774685654668" className="text-[#00e5ff] hover:underline" target="_blank" rel="noopener noreferrer">Learn more</a>.</p>
+            <p>In the AdRender web application (<a href="https://app.adrender.app" className="text-[#00e5ff] hover:underline">app.adrender.app</a>), when your choices allow them, Google Analytics helps us understand how the product is used, and the Meta Pixel records the pages you view, the buttons you click, when you create an account, and when you buy a plan (the plan price, not your payment details). Automatic Advanced Matching may send an email address you type in the app to Meta. When AdRender is used embedded inside the Shopify admin, authentication uses Shopify session tokens rather than that lasting sign-in cookie. The embedded app uses one first-party cookie to preserve your store context while navigating within the embedded admin. It does not use Google Analytics or the Meta Pixel, and it does not rely on third-party cookies or browser local storage. For full details on data collected within the application, see Section 2 (Information We Collect) above.</p>
+            <p>To tell which ad or page brought you to AdRender, we pass a short source tag (for example a campaign code or the <code>utm_</code> values in the link you followed) from the marketing site to the web application and save it with your account when you sign up. This uses no third-party cookies.</p>
+            <p>We do not sell personal information. You may also block cookies in your browser settings. Blocking the sign-in cookie will prevent you from staying signed in to the application. You can also limit how Meta uses this data in your Facebook or Instagram settings, or contact us at <a href="mailto:info@adrender.app" className="text-[#00e5ff] hover:underline">info@adrender.app</a>.</p>
             </div>
 
           </section>
@@ -250,6 +258,8 @@ export function PrivacyPage() {
       {/* Minimal footer */}
       <footer className="border-t border-white/[0.06] py-6 text-center text-xs text-zinc-600">
         © {new Date().getFullYear()} ADRENDER LLC. All rights reserved.
+        <span className="mx-2">·</span>
+        <CookieSettingsButton className="text-xs text-zinc-600 hover:underline" />
       </footer>
     </div>
   )
