@@ -27,7 +27,7 @@ faq:
   - q: Does AdRender need a brand kit to start?
     a: No. You can scan your website and AdRender builds the brand profile for you, or you can start without one.
 related:
-  - /vs-canva
+  - /vs-adobe-express
   - /solutions/no-design-skills
   - /solutions/too-many-tools
 ---
@@ -79,7 +79,7 @@ AdRender uses tokens. The Free plan has 12 tokens a month and no card is needed.
 
 | | Adobe Express | AdRender |
 | --- | --- | --- |
-| Starting point | A template you edit | A real running ad you remake |
+| Starting point | A template you edit | One of 100M+ real running ads, remade for you |
 | Brand | Saved in Brands, built by hand | Scanned from your website |
 | Sizes | Resize after you design | Pick the size before you Render |
 | Best for | Hands-on design inside Adobe tools | Image and video ads at volume |

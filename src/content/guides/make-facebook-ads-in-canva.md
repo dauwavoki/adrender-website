@@ -78,7 +78,7 @@ AdRender uses tokens. The Free plan has 12 tokens a month and no card is needed.
 
 | | Canva | AdRender |
 | --- | --- | --- |
-| Where the layout comes from | A general design template you edit | A real running ad you remake for your brand |
+| Where the layout comes from | A general design template you edit | One of 100M+ real running ads, remade for your brand |
 | Brand setup | Brand Kit, built by hand | Scanned from your website |
 | One ad vs many | One design at a time | Several products and sizes in one Render |
 | Best for | Custom layouts and mixed design work | Image and video ads at volume |

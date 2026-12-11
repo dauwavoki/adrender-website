@@ -5,7 +5,7 @@ category: Shopify
 slug: product-photo-to-ad
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 2
 order: 20
 steps:

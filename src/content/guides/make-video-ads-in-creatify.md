@@ -82,7 +82,7 @@ AdRender uses tokens. The Free plan has 12 tokens a month and no card is needed.
 
 | | Creatify | AdRender |
 | --- | --- | --- |
-| Starting point | A product link, then a script | A real running video ad you pick |
+| Starting point | A product link, then a script | One of 100M+ real running ads you pick |
 | Look of the video | Avatar and voice styles | Your brand, remade from a template |
 | Cost shown | Credit breakdown before Render | Token cost before Render |
 | Best for | A presenter talking to camera | Video and image ads from one flow |

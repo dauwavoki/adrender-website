@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: facebook-feed-ad-from-a-product-url
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 2
 order: 4
 steps:

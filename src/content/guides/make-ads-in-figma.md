@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-ads-in-figma
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 2
 order: 3
 steps:

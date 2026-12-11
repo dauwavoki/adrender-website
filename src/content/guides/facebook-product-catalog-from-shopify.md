@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: facebook-product-catalog-from-shopify
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 2
 order: 16
 steps:
