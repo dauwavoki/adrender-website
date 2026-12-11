@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-video-ads-in-invideo
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 3
 order: 2
 steps:

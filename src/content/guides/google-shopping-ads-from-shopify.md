@@ -5,7 +5,7 @@ category: Shopify
 slug: google-shopping-ads-from-shopify
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 3
 order: 23
 steps:

@@ -5,7 +5,7 @@ category: Shopify
 slug: ads-for-a-new-shopify-product-launch
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 3
 order: 20
 steps:

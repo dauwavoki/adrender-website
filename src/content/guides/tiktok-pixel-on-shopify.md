@@ -5,7 +5,7 @@ category: Shopify
 slug: tiktok-pixel-on-shopify
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 3
 order: 24
 steps:

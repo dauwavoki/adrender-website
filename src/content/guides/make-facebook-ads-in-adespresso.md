@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-facebook-ads-in-adespresso
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 3
 order: 5
 steps:
