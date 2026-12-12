@@ -72,7 +72,7 @@ const SECTIONS: FeatureSection[] = [
     imageLeft: false,
     paragraphs: [
       'One render produces every format you need, correctly sized. For static ads: Square (1080×1080), Portrait (1080×1350), Story/Reel (1080×1920), Landscape (1200×675), Feed Banner (1200×628), Pinterest Pin (1000×1500), Medium Rectangle (300×250), Half Page (300×600), Leaderboard (728×90), Wide Skyscraper (160×600), and Mobile Banner (320×50).',
-      'Video renders at every resolution up to 4K, at lengths up to 45 seconds with Pro Saver — with longer videos coming soon. Filter by platform — Facebook, Instagram, LinkedIn, Google, TikTok — or select all. For images, choose 1K, 2K, or 4K resolution, and Standard or Pro rendering quality. No resizing, no re-exporting, no cropping by hand.',
+      'Video renders at every resolution up to 4K, at lengths up to 45 seconds on Pro quality in Saver mode — with longer videos coming soon. Pick Flash, Prime or Saver mode, each in Standard or Pro quality. Filter by platform — Facebook, Instagram, LinkedIn, Google, TikTok — or select all. For images, choose 1K, 2K, or 4K resolution, and Standard or Pro rendering quality. No resizing, no re-exporting, no cropping by hand.',
     ],
   },
   {

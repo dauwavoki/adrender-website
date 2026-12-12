@@ -86,17 +86,17 @@ There's a search bar at the top that looks across everything. If you've already 
 
 ## Flash: test video ideas for less
 
-Video is where ad costs add up, and most ideas don't survive the first test. So both **Standard** and **Pro** video now come with a **Flash** switch: cheaper and faster, at 480p or 720p.
+Video is where ad costs add up, and most ideas don't survive the first test. So video now comes in three modes, **Flash**, **Prime** and **Saver**, each in **Standard** or **Pro** quality. Flash is the cheaper and faster one, at 480p or 720p.
 
 The workflow we recommend:
 
-1. Render a few versions on Flash at low resolution
+1. Render a few versions in Flash mode at low resolution
 2. Pick the one that works
 3. Upscale the winner to 720p, 1080p or 4K
 
-You only pay full price for the ad you're actually going to run. Video ads keep the template's original aspect ratio, and you can use templates up to 30 seconds on Standard and up to 45 seconds on Pro Saver.
+You only pay full price for the ad you're actually going to run. Video ads keep the template's original aspect ratio, and you can use templates up to 45 seconds on Pro quality in Saver mode. The app shows the length each mode allows.
 
-![Video settings with Standard and Pro, the Flash switch, resolutions and variations](/blog/new-cockpit/video-flash-settings.webp "Flash on Standard: 480p at 3 tokens a second, 720p at 6.")
+![Video settings with Standard and Pro, Flash, resolutions and variations](/blog/new-cockpit/video-flash-settings.webp "Flash on Standard: 480p at 3 tokens a second, 720p at 6.")
 
 It also means the **Free plan now includes a real video**. Free accounts get 12 tokens every month, enough for 12 image ads or a 4-second Standard Flash video at 480p.
 
