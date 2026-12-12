@@ -88,7 +88,7 @@ The two platforms agree on the main point: the opening has to work fast and be c
 2. **Find openings that already work.** Open Templates, switch to video and search 100M+ real running ads by niche and platform. Pick templates whose first seconds match the hook types you want and press Use.
 3. **Choose brand and product.** In the cockpit pick your brand, then the product. Add product photos with the + button.
 4. **Set the hook with a note.** No prompt is needed, but a short note such as "open on the cold coffee problem" steers the opening. Improve prompt expands it.
-5. **Set variations and press Render.** Choose the number of variations in Settings. Video follows the reference clip's length, up to 30 seconds, and its aspect ratio, so a 9:16 template gives a 9:16 ad.
+5. **Set variations and press Render.** Choose the number of variations in Settings. Video follows the reference clip's length, up to 45 seconds, and its aspect ratio, so a 9:16 template gives a 9:16 ad.
 6. **Check the opening muted, then with sound.** Download the versions from My Ads Library and test them against each other.
 
 For UGC-style openings with a presenter, the [UGC-style video ads guide](/guides/ugc-style-video-ads) covers the extra honesty rules.

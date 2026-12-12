@@ -116,7 +116,7 @@ LinkedIn suggests matching the bid to the goal, for example cost per view for vi
 
 ## Render LinkedIn video ads in AdRender
 
-AdRender renders video ads without filming, starting from real video ads that are already running. The video matches the reference clip's aspect ratio and length, up to 30 seconds, so a square template gives a square LinkedIn video.
+AdRender renders video ads without filming, starting from real video ads that are already running. The video matches the reference clip's aspect ratio and length, up to 45 seconds, so a square template gives a square LinkedIn video.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. Your logo, colors, voice and audience fill in.
 2. **Upload supporting documents.** In the brand's Documents, upload a PDF, DOCX or TXT file, such as a case study or one-pager, and press Scan documents. AdRender uses it when writing ad copy lines, each with a performance score and a safety check, which you can use for the introductory text and headline.

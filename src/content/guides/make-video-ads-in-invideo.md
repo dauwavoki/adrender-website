@@ -25,7 +25,7 @@ faq:
   - q: "Which aspect ratio should an InVideo ad use?"
     a: "InVideo's ad maker page offers 9:16, 1:1 and 16:9. Meta says Reels ads built in 9:16 with audio and key elements inside the safe zone performed best, so use 9:16 for Reels, Stories, TikTok and Shorts."
   - q: "Do I need footage to make a video ad in AdRender?"
-    a: "No. You start from a real video ad that is already running, and AdRender remakes it with your brand and product. The output matches the reference clip's length, up to 30 seconds, and its aspect ratio."
+    a: "No. You start from a real video ad that is already running, and AdRender remakes it with your brand and product. The output matches the reference clip's length, up to 45 seconds, and its aspect ratio."
   - q: "Can I use InVideo and AdRender together?"
     a: "Yes. You can render several video ads in AdRender to test, then open a winner in any editor, InVideo included, for extra cuts, a new voiceover or another language."
 related:
@@ -66,7 +66,7 @@ The trade-off is that the structure comes from your brief. If you are not sure w
 2. **Pick a running video ad.** Open the cockpit, choose video, then open Templates and search 100M+ real ads by niche and platform. Press Use on a video ad that fits your product and placement.
 3. **Choose brand and product.** Pick your brand, then the product. Press + to add product photos or other references you want used.
 4. **Add a note if you want.** No script or prompt is needed. For a different hook or offer, write a short note and press Improve prompt.
-5. **Press Render.** The Clone skill remakes the template video for your brand. The output matches the reference clip's length, up to 30 seconds, and its exact aspect ratio, so pick a 9:16 template for Reels and TikTok. Video renders at resolutions up to 4K.
+5. **Press Render.** The Clone skill remakes the template video for your brand. The output matches the reference clip's length, up to 45 seconds, and its exact aspect ratio, so pick a 9:16 template for Reels and TikTok. Video renders at resolutions up to 4K.
 6. **Download.** Open the Ready tab or My Ads Library and download the video. There is no watermark on any plan.
 
 To start from an idea instead of a template, use Playground in the same cockpit, with a template optional.
@@ -79,7 +79,7 @@ The two tools fit together. Render a few video ads in AdRender from ads that alr
 | --- | --- | --- |
 | Starting point | Your written brief, or an ad you upload as a reference | One of 100M+ real running ads you search by niche and platform |
 | Brand setup | Add logo, colors and assets per project | Scan your website once, reuse for every render |
-| Length and ratio | Set in the brief and settings | Matched to the reference clip, up to 30 seconds |
+| Length and ratio | Set in the brief and settings | Matched to the reference clip, up to 45 seconds |
 | Also makes | Long-form and explainer video | Static image ads in 11 sizes |
 
 ## What video costs in AdRender

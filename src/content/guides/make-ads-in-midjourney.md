@@ -104,7 +104,7 @@ AdRender starts from your real product photos and from ads that are already runn
 5. **Set sizes and variations.** In Settings, choose several of 11 ad sizes, such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920). The token cost shows before you render.
 6. **Press Render.** Ads appear in the Ready tab and My Ads Library with no watermark on any plan.
 
-For video, press Use on a running video ad. AdRender matches its length, up to 30 seconds, and its aspect ratio. AdRender is AI too, so check each render against your product. If you like a Midjourney image, you can add it with the + button in the cockpit and build the ad around it.
+For video, press Use on a running video ad. AdRender matches its length, up to 45 seconds, and its aspect ratio. AdRender is AI too, so check each render against your product. If you like a Midjourney image, you can add it with the + button in the cockpit and build the ad around it.
 
 ## What is different
 
@@ -114,7 +114,7 @@ For video, press Use on a running video ad. AdRender matches its length, up to 3
 | Brand knowledge | No brand profile, style references and moodboards guide the look | Website scan pulls logo, colors, voice, audience and products |
 | Product | Redrawn from references, details can drift | Starts from your real product photos |
 | Ad copy | You write and place it | Hooks, headlines and CTAs per product, scored and safety checked |
-| Video ads | Short videos made from images | Video ads remade from running video ads, up to 30 seconds |
+| Video ads | Short videos made from images | Video ads remade from running video ads, up to 45 seconds |
 | Starting price | $10 a month, no free plan listed | Free plan, 12 tokens a month, no card |
 
 ## What AdRender costs

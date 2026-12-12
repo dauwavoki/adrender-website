@@ -139,7 +139,7 @@ AdRender does not film your parcel, so the real unboxing footage comes from you 
 1. **Set up your brand.** In Brands & Campaigns press Add, type your website and press Scan, or connect your Shopify store on any plan, including Free. Hooks, headlines and calls to action are written for each product, each with a performance score and a safety check.
 2. **Find unboxing-style references.** Open Templates and search 100M+ real running ads by keyword, niche and platform for unboxing and "what's in the box" ads, image and video. Use them to plan your own shot list.
 3. **Make static versions from your stills.** Press Use on a flat-lay or "what's inside" layout, pick your brand and product, and press + to add frames from your own footage, such as the flat lay or the reveal. Render them in Square (1080 x 1080), Portrait (1080 x 1350) and Story/Reel (1080 x 1920).
-4. **Render video variations.** The Clone skill remakes a running video ad for your brand and product. Add photos of your real packaging as references, so the box on screen matches what customers receive, and check every frame before you use it. The video follows the reference clip's length, up to 30 seconds, and its shape.
+4. **Render video variations.** The Clone skill remakes a running video ad for your brand and product. Add photos of your real packaging as references, so the box on screen matches what customers receive, and check every frame before you use it. The video follows the reference clip's length, up to 45 seconds, and its shape.
 5. **Check and label.** Make sure the packaging and contents match your real order, and label AI-made video where the platform asks.
 
 ## What it costs in AdRender

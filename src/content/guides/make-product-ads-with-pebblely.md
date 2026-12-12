@@ -76,7 +76,7 @@ The trade-off for ads is that the photo is only one part. Layout, headline and o
 5. **Press Render.** You get finished ads with layout, copy, brand and product together, in each size. No prompt is needed. Add a note and press Improve prompt only for a specific angle.
 6. **Download.** Open the Ready tab or My Ads Library. There is no watermark on any plan.
 
-AdRender also renders video ads from real running video templates, up to 30 seconds and matched to the reference clip's length.
+AdRender also renders video ads from real running video templates, up to 45 seconds and matched to the reference clip's length.
 
 | | Pebblely | AdRender |
 | --- | --- | --- |

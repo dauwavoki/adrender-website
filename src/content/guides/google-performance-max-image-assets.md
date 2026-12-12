@@ -113,7 +113,7 @@ AdRender renders the landscape, square and portrait images from one template in 
 3. **Choose brand and product.** In the cockpit, choose image, then your brand and your product. Press + to add product photos.
 4. **Choose the sizes.** In Settings, select Feed Banner (1200 x 628) for the 1.91:1 landscape image, Square (1080 x 1080) for 1:1 and Portrait (1080 x 1350) for 4:5. All three are above Google's minimums, and 1200 x 628 matches its recommendation. If you want a larger square, the Upscale icon makes a finished ad bigger and sharper at 2K or 4K. Set variations so you get more than one image per shape.
 5. **Press Render.** Download the set from the Ready tab or My Ads Library.
-6. **Render the videos.** Switch the cockpit to video and press Use on one 16:9, one 1:1 and one 9:16 video template. Each video matches its template's aspect ratio and length, up to 30 seconds, so pick templates that run at least 10 seconds.
+6. **Render the videos.** Switch the cockpit to video and press Use on one 16:9, one 1:1 and one 9:16 video template. Each video matches its template's aspect ratio and length, up to 45 seconds, so pick templates that run at least 10 seconds.
 
 Your logo files come from your own brand kit. For text, open Ad copy on your product in Brands & Campaigns, where AdRender writes hooks, headlines and CTAs for each product, then trim them to Google's limits.
 

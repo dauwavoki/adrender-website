@@ -120,7 +120,7 @@ Spark Ads need organic posts, and posts need videos. AdRender renders video ads 
 
 1. **Set up your brand.** In Brands & Campaigns press Add, type your website and press Scan. Each product gets ad copy lines with a performance score and a safety check, which give you caption and hook ideas.
 2. **Pick vertical video templates.** Search 100M+ real ads by niche and filter by TikTok. Press Use on a few that match the style of your account.
-3. **Choose brand and product, then press Render.** The Clone skill remakes the video for your brand. The output matches the reference clip's length, up to 30 seconds, and its aspect ratio, so a 9:16 template gives a 9:16 video. Set variations to get several versions with different hooks.
+3. **Choose brand and product, then press Render.** The Clone skill remakes the video for your brand. The output matches the reference clip's length, up to 45 seconds, and its aspect ratio, so a 9:16 template gives a 9:16 video. Set variations to get several versions with different hooks.
 4. **Download from My Ads Library.** There is no watermark on any plan, so the video is ready to post.
 5. **Post the best ones organically** on your brand's TikTok account, with the final caption.
 6. **Promote the winners as Spark Ads** through your linked account, or use the same files as In-Feed ads.

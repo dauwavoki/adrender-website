@@ -122,7 +122,7 @@ You do not have to film to use the script. AdRender starts from a real video ad 
 2. **Find a video whose beats match your script.** In Templates, switch to video and search 100M+ real running ads by niche and platform. Look for one with a demo in the middle and the offer at the end, and press Use. To keep an eye on a competitor's new videos, press the Track icon on a template card, on paid plans.
 3. **Choose brand and product** in the cockpit, and add product photos with the + button.
 4. **Steer it with a note.** Paste the key lines of your script, such as the offer and the call to action, or press Improve prompt. The Clone skill remakes a running video without a prompt, and the Playground skill makes a new video from a description, with a template optional.
-5. **Set variations and press Render.** The video follows the reference clip's length, up to 30 seconds, and its aspect ratio, so pick a 15 second template for the short cut. The token cost shows before you render, and there is no watermark on any plan.
+5. **Set variations and press Render.** The video follows the reference clip's length, up to 45 seconds, and its aspect ratio, so pick a 15 second template for the short cut. The token cost shows before you render, and there is no watermark on any plan.
 
 ## What it costs in AdRender
 

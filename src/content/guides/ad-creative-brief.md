@@ -121,7 +121,7 @@ A brief maps closely onto how AdRender works, so most of it becomes settings rat
 2. **Campaign and must-nots.** In AdRender a campaign is one product, offer or season, which matches one brief. Add the must-not words from section 7 as negative words.
 3. **References.** Open Templates and search 100M+ real running ads by keyword, niche and platform. Press Use on the ads that match your references, image or video.
 4. **Single message and hooks.** In the cockpit pick your brand and product and write a short note with the message and the hook, such as "problem-first: sore legs after long runs". Improve prompt expands it if you want.
-5. **Deliverables.** In Settings pick sizes from 11 options, such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920), and the number of variations, then press Render. Video follows the reference clip's length, up to 30 seconds.
+5. **Deliverables.** In Settings pick sizes from 11 options, such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920), and the number of variations, then press Render. Video follows the reference clip's length, up to 45 seconds.
 6. **Approval.** Team workspaces, on paid plans, let you invite teammates or clients into a workspace with its own ad library, so the approver sees the ads where they were made.
 
 ## What it costs in AdRender

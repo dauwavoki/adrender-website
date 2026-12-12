@@ -5,7 +5,7 @@ category: Shopify
 slug: pinterest-catalog-from-shopify
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 18
 steps:
@@ -146,7 +146,7 @@ Where AdRender helps is everything around the catalog: standard image and video 
 1. **Connect your store.** In Brands & Campaigns, enter your store address and press Connect Shopify Store. Your catalog syncs on every plan, including Free, and each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 2. **Find templates.** Search 100M+ real ads already running, by niche and platform, and press Use on ones that fit a vertical feed.
 3. **Pick brand and product in the cockpit.**
-4. **Choose Pinterest Pin (1000 x 1500)** in Settings, which is Pinterest's recommended 2:3 shape, and press Render. For video, pick a vertical reference clip. Videos match the reference length, up to 30 seconds, and its aspect ratio.
+4. **Choose Pinterest Pin (1000 x 1500)** in Settings, which is Pinterest's recommended 2:3 shape, and press Render. For video, pick a vertical reference clip. Videos match the reference length, up to 45 seconds, and its aspect ratio.
 5. **Download** and upload the Pins in Pinterest Ads Manager yourself.
 
 The [Pinterest ad guide](/guides/pinterest-ad) has Pinterest's specs for standard and video Pins.

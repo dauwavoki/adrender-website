@@ -111,7 +111,7 @@ Try not to edit the campaign every day. Meta says a new ad set or a significant 
 2. **Read the copy for your product.** Each product gets ad copy lines written for it, including hooks, headlines and calls to action, each with a performance score and a safety check. Use them as your angle list.
 3. **Find templates.** Open Templates and search 100M+ real running ads by niche and platform. Press Use on three to five ads with clearly different angles, image or video.
 4. **Pick brand and product in the cockpit.** Add your best product photos with +. A short note such as "open on the leaking bag problem" steers an angle, and Improve prompt expands it.
-5. **Choose Portrait (1080 x 1350) and Story/Reel (1080 x 1920) in Settings,** set variations, and press Render. Video follows the reference clip's length, up to 30 seconds, and its aspect ratio.
+5. **Choose Portrait (1080 x 1350) and Story/Reel (1080 x 1920) in Settings,** set variations, and press Render. Video follows the reference clip's length, up to 45 seconds, and its aspect ratio.
 6. **Download from the Ready tab or My Ads Library** and upload the set to Ads Manager.
 
 ## What it costs in AdRender

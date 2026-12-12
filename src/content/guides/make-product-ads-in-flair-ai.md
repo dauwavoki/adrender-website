@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-product-ads-in-flair-ai
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 1
 steps:
@@ -103,7 +103,7 @@ In AdRender, the product photo is an input and the layout comes from an ad that 
 5. **Choose sizes and variations.** In Settings, pick from 11 ad sizes covering Facebook, Instagram, LinkedIn, Google, TikTok and more, and the number of variations.
 6. **Press Render.** No prompt is needed. A short note such as "lead with the bundle price" steers it. Finished ads appear in the Ready tab and My Ads Library, with no watermark on any plan.
 
-For video, press Use on a running video ad. AdRender remakes it for your product, matched to the template's length up to 30 seconds and to its aspect ratio. Video is priced per second and the token cost shows before you render.
+For video, press Use on a running video ad. AdRender remakes it for your product, matched to the template's length up to 45 seconds and to its aspect ratio. Video is priced per second and the token cost shows before you render.
 
 ## What is different
 
@@ -113,7 +113,7 @@ For video, press Use on a running video ad. AdRender remakes it for your product
 | Ad copy | You write it | Hooks, headlines and calls to action per product, with scores and a safety check |
 | Brand setup | Brand asset management in the app | Scanned from your website, or synced from Shopify |
 | Sizes | Formats such as social posts, banners and carousels | 11 sizes picked before you render |
-| Video | Short product videos from a still and a camera move | Remade from a running video ad, up to 30 seconds |
+| Video | Short product videos from a still and a camera move | Remade from a running video ad, up to 45 seconds |
 | Free plan | 5 generated images and 1 video | 12 tokens every month, no card |
 | Best for | Polished product photography | Finished image and video ads at volume |
 

@@ -116,7 +116,7 @@ Conversion tracking tells you which ads sell. It works best when you have severa
 1. **Connect your store.** In Brands & Campaigns, type your store address and press Connect Shopify Store, or install AdRender from the Shopify App Store. Shopify sync works on every plan, including Free, so your products, images and prices are ready to use.
 2. **Start from ads already running.** Pick templates from 100M+ real ads, searchable by niche and platform, and filter by Google for display and Performance Max layouts.
 3. **Render the Google sizes.** Choose Feed Banner (1200 x 628) and Square (1080 x 1080) for responsive display and Performance Max images, plus the display banners if you upload them. Several renders run at once, and the token cost is shown before you render.
-4. **Add video.** Remake a running video ad with your product for Performance Max and YouTube, matched to the reference clip's aspect ratio and length, up to 30 seconds.
+4. **Add video.** Remake a running video ad with your product for Performance Max and YouTube, matched to the reference clip's aspect ratio and length, up to 45 seconds.
 5. **Let the purchase data decide.** With the app's purchase action as the goal, compare asset performance in Google Ads and replace the weakest images with new renders. The [break-even ROAS guide](/guides/break-even-roas) shows the return each ad needs to pay for itself.
 
 ## What it costs in AdRender

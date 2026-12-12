@@ -102,7 +102,7 @@ With events flowing, TikTok needs several video ads to compare, and they should 
 2. **Find TikTok templates.** Open Templates and search real running ads by niche and platform. Press Use on 9:16 video ads with a hook you like.
 3. **Pick brand and product in the cockpit.** Use + to add product photos or clips as references.
 4. **Add a note if you want a different hook or offer,** or press Improve prompt. No script is needed.
-5. **Press Render.** The video matches the reference clip's aspect ratio and length, up to 30 seconds, so a 9:16 reference gives a 9:16 video.
+5. **Press Render.** The video matches the reference clip's aspect ratio and length, up to 45 seconds, so a 9:16 reference gives a 9:16 video.
 6. **Download from the Ready tab or My Ads Library** and upload the videos to TikTok Ads Manager.
 
 The Clone skill remakes a winning video for your brand, and Playground starts from your own idea when you do not want a template.

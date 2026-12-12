@@ -73,7 +73,7 @@ What it cannot do is decide what goes into the test. A split test only finds the
 5. **Press Render.** Find the ads in the Ready tab and My Ads Library and download them. There is no watermark on any plan.
 6. **Load them into AdEspresso.** Add the files as image variations in your split test. When a winner emerges, go back to AdRender, render more ads in that winning style, and start the next round.
 
-Video works the same way: press Use on a video template and AdRender remakes it, matched to the reference clip's length, up to 30 seconds, and its aspect ratio.
+Video works the same way: press Use on a video template and AdRender remakes it, matched to the reference clip's length, up to 45 seconds, and its aspect ratio.
 
 | | AdEspresso | AdRender |
 | --- | --- | --- |

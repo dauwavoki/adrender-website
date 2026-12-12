@@ -92,7 +92,7 @@ Make a few versions with different angles: the offer alone, the offer on your be
 6. **Check every ad** against your discount before you upload: the number, the products and the date.
 7. **Download from the Ready tab or My Ads Library** and run them with the shareable link as the destination.
 
-Video sale ads follow the reference clip's length, up to 30 seconds, and its aspect ratio, so pick a 9:16 reference for Reels and TikTok.
+Video sale ads follow the reference clip's length, up to 45 seconds, and its aspect ratio, so pick a 9:16 reference for Reels and TikTok.
 
 ## What it costs in AdRender
 

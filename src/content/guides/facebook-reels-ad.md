@@ -112,7 +112,7 @@ Meta's Reels ads page names three basics: 9:16 video, audio, and key messages in
 
 ## Render a Facebook Reels ad in AdRender
 
-AdRender remakes video ads from real ads that are already running, so you can test Reels ads without a shoot. The output matches the reference clip's aspect ratio and length, up to 30 seconds.
+AdRender remakes video ads from real ads that are already running, so you can test Reels ads without a shoot. The output matches the reference clip's aspect ratio and length, up to 45 seconds.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender picks up your logo, colors, voice, audience and products, and writes hooks, headlines and calls to action for each product with a performance score and a safety check. Use one of the short lines as your 40-character primary text. Shopify stores can connect and sync products on every plan, including Free.
 2. **Pick a 9:16 video template.** Switch Templates to video and search 100M+ real ads by niche, filtering by Facebook or Instagram. Press Use on a vertical ad whose text already sits clear of the bottom of the frame.

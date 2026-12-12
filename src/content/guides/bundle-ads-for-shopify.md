@@ -5,7 +5,7 @@ category: Shopify
 slug: bundle-ads-for-shopify
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 20
 steps:
@@ -135,7 +135,7 @@ The ad should open the bundle's own product page, with the same photo, price and
 5. **Add a short note** with the exact contents and price, such as "3-piece set, $58, $72 separately".
 6. **Choose sizes in Settings,** such as Square, Portrait and Story/Reel, and press Render. Check every ad against the bundle page before you upload: items, count and price.
 
-For video, pick an unboxing or product lineup clip as the reference. Videos follow the reference length, up to 30 seconds, and its aspect ratio.
+For video, pick an unboxing or product lineup clip as the reference. Videos follow the reference length, up to 45 seconds, and its aspect ratio.
 
 ## What it costs in AdRender
 

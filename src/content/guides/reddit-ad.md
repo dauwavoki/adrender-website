@@ -102,7 +102,7 @@ AdRender renders image and video ads from real templates, in the sizes Reddit li
 1. **Add your brand.** In Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products. You can also connect a Shopify store on any plan, including Free.
 2. **Pick a template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on an image or video ad that would make sense to the communities you target.
 3. **Choose your brand and product.** In the cockpit, choose image or video, then your brand and your product. Press + to add product photos or references.
-4. **Choose sizes.** For images, select Square (1080 x 1080) and Portrait (1080 x 1350) for mobile, and Landscape (1200 x 675) for a 16:9 version that also works on desktop. AdRender's 11 static sizes do not include 4:3, so use 16:9 when you want one file for every device. For video, the result follows the template's aspect ratio and length, up to 30 seconds, which fits Reddit's 5 to 30 second recommendation.
+4. **Choose sizes.** For images, select Square (1080 x 1080) and Portrait (1080 x 1350) for mobile, and Landscape (1200 x 675) for a 16:9 version that also works on desktop. AdRender's 11 static sizes do not include 4:3, so use 16:9 when you want one file for every device. For video, the result follows the template's aspect ratio and length, up to 45 seconds, which fits Reddit's 5 to 30 second recommendation.
 5. **Add a note if you want**, such as "plain, honest tone, no hype". Press Improve prompt to expand it, or leave it blank.
 6. **Press Render**, then download from the Ready tab or My Ads Library and upload to Reddit's Ads Manager. There is no watermark on any plan.
 

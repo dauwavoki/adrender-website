@@ -82,7 +82,7 @@ In AdRender you do not write a topic or chat through a brief. You pick an ad tha
 5. **Set sizes and variations.** In Settings, pick from 11 ad sizes, such as Square (1080 x 1080), Portrait (1080 x 1350) and Story/Reel (1080 x 1920), and the number of variations. The token cost shows before you start.
 6. **Press Render.** Your ads appear in the Ready tab and in My Ads Library, with no watermark on any plan. Several renders can run at once: 10 on Free, 30 on Solo, 40 on Growth, 50 on Pro and unlimited on Scale.
 
-For video, press Use on a running video ad. AdRender matches its length, up to 30 seconds, and its aspect ratio. To keep ideas coming on a paid plan, press the Track icon on a brand in your niche, and its new ads are saved into a folder for you.
+For video, press Use on a running video ad. AdRender matches its length, up to 45 seconds, and its aspect ratio. To keep ideas coming on a paid plan, press the Track icon on a brand in your niche, and its new ads are saved into a folder for you.
 
 | | Pencil | AdRender |
 | --- | --- | --- |

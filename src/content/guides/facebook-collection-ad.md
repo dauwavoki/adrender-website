@@ -119,7 +119,7 @@ AdRender does not build the Instant Experience, which you set up in Ads Manager.
 4. **Choose sizes.** In Settings pick Square (1080 x 1080) for the cover. Add Portrait (1080 x 1350) or Story/Reel (1080 x 1920) if you also want lifestyle images for a Lookbook.
 5. **Set variations and press Render.** Several variations give you covers to compare. The token cost shows before you render, and the finished ads land in My Ads Library with no watermark.
 
-Video covers follow the reference clip's length, up to 30 seconds, and its aspect ratio, so start from a square video template for a square cover. If you run catalog ads as well, the guide on [Meta catalog ads for Shopify](/guides/dynamic-product-ads-for-shopify) explains where custom creative fits next to them.
+Video covers follow the reference clip's length, up to 45 seconds, and its aspect ratio, so start from a square video template for a square cover. If you run catalog ads as well, the guide on [Meta catalog ads for Shopify](/guides/dynamic-product-ads-for-shopify) explains where custom creative fits next to them.
 
 ## What it costs in AdRender
 

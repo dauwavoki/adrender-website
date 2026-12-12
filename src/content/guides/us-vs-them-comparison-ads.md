@@ -88,7 +88,7 @@ People are already comparing. A buyer looking at your product usually has anothe
 2. **Make a campaign with negative words.** In AdRender a campaign is one product, offer or season. Add competitor names as negative words if you have decided not to name them, so they stay out of the copy.
 3. **Find comparison layouts.** Open Templates and search 100M+ real running ads by keyword, niche and platform for "vs" and comparison ads. Press Use on the layouts you like. On paid plans, the Track icon on a template card follows a brand and saves its new ads into a folder, which shows you how a rival talks about itself over time.
 4. **Pick brand and product, and write the rows in a note.** For example: "two-column table, ours vs regular razors: 5 blades vs 3, refills $2 vs $4, ships free vs paid shipping. Small line: prices checked 1 December 2026".
-5. **Choose sizes and variations, then press Render.** Pick from 11 ad sizes, such as Square (1080 x 1080) and Story/Reel (1080 x 1920). Video follows the reference clip's length, up to 30 seconds.
+5. **Choose sizes and variations, then press Render.** Pick from 11 ad sizes, such as Square (1080 x 1080) and Story/Reel (1080 x 1920). Video follows the reference clip's length, up to 45 seconds.
 6. **Check every number against your proof folder** before you download from My Ads Library.
 
 The [Meta Ad Library guide](/guides/meta-ad-library-competitor-research) shows how to see what a competitor is running before you decide what to compare.

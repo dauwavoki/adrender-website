@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: advantage-plus-sales-campaign-creative
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 13
 steps:
@@ -132,7 +132,7 @@ AdRender makes the static and video ads that sit next to your catalog creative. 
 1. **Connect Shopify,** on any plan, including Free, or scan your website. Products, logo, colors and voice come in, and each product gets hooks, headlines and calls to action with a performance score and a safety check.
 2. **Find distinct concepts.** Search 100M+ real image and video ads by niche and platform. Pick templates that argue different reasons to buy, not five versions of one layout.
 3. **Press Use, pick brand and product in the cockpit,** and choose 4:5 and 9:16. AdRender has 11 ad sizes covering Facebook, Instagram and more.
-4. **Render statics and video.** Clone remakes a running video ad for your brand, up to 30 seconds and matched to the reference clip. The token cost shows before you render.
+4. **Render statics and video.** Clone remakes a running video ad for your brand, up to 45 seconds and matched to the reference clip. The token cost shows before you render.
 5. **Track brands in your niche** on paid plans, so their new ads land in a folder for your next batch of concepts.
 
 ## What it costs in AdRender

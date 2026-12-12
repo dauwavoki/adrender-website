@@ -83,7 +83,7 @@ AdRender starts from a real running video ad rather than from your footage, pick
 2. **Choose a 9:16 video template.** In Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on a vertical video ad whose structure you like.
 3. **Pick brand and product.** In the cockpit choose your brand and product. Use + to add product photos or other references you want included.
 4. **Steer it if you want.** Write a short note, such as the offer or the angle, or leave it empty. No script is needed.
-5. **Press Render.** AdRender remakes the video for your brand. The length matches the reference clip, up to 30 seconds, and the shape matches the reference, so a 9:16 template gives a 9:16 Reel.
+5. **Press Render.** AdRender remakes the video for your brand. The length matches the reference clip, up to 45 seconds, and the shape matches the reference, so a 9:16 template gives a 9:16 Reel.
 6. **Review and upload.** Watch it with sound on and off, then upload it to Ads Manager.
 
 The Clone skill is built for this job: it remakes a winning video ad with your brand and product, without a prompt. If you would rather start from an idea, the Playground skill makes a new video from a description, with a template optional.

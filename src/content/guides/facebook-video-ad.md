@@ -94,7 +94,7 @@ AdRender renders video ads from real templates, so you can make a feed video wit
 2. **Find a 4:5 video template.** Open Templates and search 100M+ real ads by niche and platform. Filter by run time to see ads that have stayed live. Press Use on a 4:5 video ad whose structure fits your product.
 3. **Choose video, brand and product.** In the cockpit, choose video, then your brand and your product. Press + to add product photos or clips as references.
 4. **Add a note if you want.** No script or prompt is needed. If you want a different offer or hook, write a short note or press Improve prompt.
-5. **Press Render.** The video matches the template's aspect ratio and length, up to 30 seconds. A 4:5 template gives you a 4:5 video.
+5. **Press Render.** The video matches the template's aspect ratio and length, up to 45 seconds. A 4:5 template gives you a 4:5 video.
 6. **Download and upload.** Find the video in the Ready tab and My Ads Library, then upload it to Ads Manager. There is no watermark on any plan.
 
 For a Stories or Reels version of the same idea, press Use on a 9:16 video template and render again with the same brand and product.

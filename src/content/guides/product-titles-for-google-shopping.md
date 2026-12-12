@@ -5,7 +5,7 @@ category: Shopify
 slug: product-titles-for-google-shopping
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 16
 steps:

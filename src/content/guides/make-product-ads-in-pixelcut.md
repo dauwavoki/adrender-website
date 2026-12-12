@@ -81,7 +81,7 @@ In AdRender, the product photo is an input, and the layout comes from an ad that
 5. **Choose sizes and variations.** In Settings, pick from 11 ad sizes, such as Portrait (1080 x 1350), Square (1080 x 1080) and Pinterest Pin (1000 x 1500), and the number of variations.
 6. **Press Render.** Your ads appear in the Ready tab and in My Ads Library, ready to download with no watermark on any plan.
 
-For video, press Use on a running video ad. AdRender remakes it for your product, matched to the template's length up to 30 seconds and to its aspect ratio, so a 9:16 template gives a 9:16 ad.
+For video, press Use on a running video ad. AdRender remakes it for your product, matched to the template's length up to 45 seconds and to its aspect ratio, so a 9:16 template gives a 9:16 ad.
 
 | | Pixelcut | AdRender |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ For video, press Use on a running video ad. AdRender remakes it for your product
 | Ad layout | Template plus your edits | Taken from the running ad you pick |
 | Many products | Batch edits and bulk resize | Shopify sync on every plan, product link import |
 | Sizes | Set per export or in bulk | 11 sizes picked before you Render |
-| Video | AI actor videos and animated stills | Remade from a running video ad, up to 30 seconds |
+| Video | AI actor videos and animated stills | Remade from a running video ad, up to 45 seconds |
 
 ## Using both
 

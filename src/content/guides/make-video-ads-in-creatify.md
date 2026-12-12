@@ -25,7 +25,7 @@ faq:
   - q: When does Creatify use credits?
     a: Creatify's tutorial says the credit breakdown is shown before you render and that credits are used when you render. It also says each re-render uses one more credit, so check your plan's credit amount before you iterate.
   - q: How long can an AdRender video ad be?
-    a: AdRender renders video up to 30 seconds today, matched to the length of your reference clip. Longer video is listed as coming soon.
+    a: AdRender renders video up to 45 seconds today, matched to the length of your reference clip. Longer video is listed as coming soon.
   - q: Which one should I use for a presenter on camera?
     a: Creatify's styles center on avatars and voices, so if you want an AI presenter talking to camera, look at its styles first. AdRender remakes a template video for your brand.
 related:
@@ -65,7 +65,7 @@ In AdRender a video ad starts from a template video that is already running, and
 2. **Review the profile.** Check the products and their ready ad copies, and fix anything that is off.
 3. **Find a video template.** Open Templates, search by niche or platform, and press Use on the video ads you like. Each one goes into the cockpit.
 4. **Choose brand and product.** In the cockpit pick your brand, then your product. The brand adds its colors, logo, ad copy and audience.
-5. **Press Render.** Video output matches your reference video's exact aspect ratio, with no cropping. Video renders up to 30 seconds today, matched to the reference clip's length. The token cost is shown before you render.
+5. **Press Render.** Video output matches your reference video's exact aspect ratio, with no cropping. Video renders up to 45 seconds today, matched to the reference clip's length. The token cost is shown before you render.
 6. **Download.** Open the Ready tab or My Ads Library to watch and download. There is no watermark on any plan, including Free.
 
 Because the same flow makes images, you can also press Use on image templates in the same session and render both together.

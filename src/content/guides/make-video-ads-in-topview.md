@@ -27,7 +27,7 @@ faq:
   - q: "Can a Topview avatar hold my product?"
     a: "Yes. Topview's guide describes a product avatar tool where you upload a product image, drag it into the avatar's hands, confirm the position and turn the still into a talking video avatar."
   - q: "How long can an AdRender video ad be?"
-    a: "Up to 30 seconds today, matched to the length and aspect ratio of the reference video you pick. Longer video is listed as coming soon."
+    a: "Up to 45 seconds today, matched to the length and aspect ratio of the reference video you pick. Longer video is listed as coming soon."
 related:
   - /vs-topview
   - /guides/make-video-ads-in-creatify
@@ -94,7 +94,7 @@ In AdRender you do not write a script or cast a presenter. You pick a video ad t
 2. **Find a video template.** Open Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on the ones whose format you like, such as a product demo or a UGC-style clip. You can add several.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product. Press + to add your own photos or a reference image.
 4. **Steer it only if needed.** No prompt is needed. The Clone skill takes everything from the brand you picked. To change the angle, write a short note.
-5. **Press Render.** The video matches the reference clip's length, up to 30 seconds, and its exact aspect ratio, with no cropping. The cockpit lists Standard up to 15 seconds and Pro up to 30. The token cost shows before you render, and several renders can run at once.
+5. **Press Render.** The video matches the reference clip's length, up to 45 seconds, and its exact aspect ratio, with no cropping. Standard runs up to 30 seconds and Pro Saver up to 45. The token cost shows before you render, and several renders can run at once.
 6. **Download.** Open the Ready tab or My Ads Library, watch it with the sound on and off, and download it with no watermark on any plan.
 
 Because the same cockpit makes images, you can press Use on image templates in the same session and render static ads for the same product in 11 sizes. On a paid plan, press the Track icon on a brand in your niche and its new ads are saved into a folder for you.
@@ -105,7 +105,7 @@ Because the same cockpit makes images, you can press Use on image templates in t
 | --- | --- | --- |
 | Where you start | A product link, an avatar and an AI script | One of 100M+ real running ads you pick |
 | Presenter | 1,000+ stock avatars, your own, or one holding the product | The look of the template, remade with your brand |
-| Video length | Set by the script | Up to 30 seconds, matched to the reference clip |
+| Video length | Set by the script | Up to 45 seconds, matched to the reference clip |
 | Image ads | Image models listed on its plans | 11 sizes from the same cockpit |
 | Free plan | No free plan on the pricing page, free credits to try | 12 tokens every month, no card |
 | Best for | Talking presenter and product-in-hand videos | Video and image ads at volume from one brand setup |

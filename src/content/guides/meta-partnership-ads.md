@@ -117,7 +117,7 @@ What AdRender is good for in a partnership program:
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender picks up your logo, colors, voice, audience and products, and writes hooks, headlines and calls to action for each product with a performance score and a safety check. Shopify stores can connect and sync products on every plan, including Free.
 2. **Pick templates.** Search 100M+ real ads by niche and platform, filtering by Facebook or Instagram, and press Use on ads whose angle you want to test.
 3. **Choose brand and product** in the cockpit, and add product photos with + if you want a specific shot.
-4. **Choose sizes.** In Settings pick Story/Reel (1080 x 1920) and Portrait (1080 x 1350). For video, press Use on a 9:16 video template. The output matches the reference's shape and length, up to 30 seconds.
+4. **Choose sizes.** In Settings pick Story/Reel (1080 x 1920) and Portrait (1080 x 1350). For video, press Use on a 9:16 video template. The output matches the reference's shape and length, up to 45 seconds.
 5. **Set variations and press Render.** The token cost shows before you render, and there is no watermark on any plan.
 6. **Run them under your own brand** in the same campaign as your partnership ads, and compare results by ad.
 

@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: tiktok-gmv-max-video-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 15
 steps:
@@ -115,7 +115,7 @@ AdRender does not run GMV Max or connect to TikTok Shop. It makes the videos you
 1. **Add your brand.** Connect Shopify on any plan, including Free, or scan your website. Each product gets hooks, headlines and calls to action with a performance score and a safety check.
 2. **Find TikTok templates.** Open Templates and search 100M+ real ads already running by niche and platform. Press Use on several 9:16 videos that open in different ways: a demo, a reaction, a result.
 3. **Pick brand and product in the cockpit.** Add product photos or clips with +. A short note can steer the hook or offer, and no script is needed.
-4. **Render.** Clone remakes the template video for your brand, up to 30 seconds, matched to the reference clip's length and aspect ratio. Video is priced per second and the token cost shows before you render.
+4. **Render.** Clone remakes the template video for your brand, up to 45 seconds, matched to the reference clip's length and aspect ratio. Video is priced per second and the token cost shows before you render.
 5. **Post with a product anchor.** Download the videos, with no watermark on any plan, post them to your TikTok business account with the product link or add them as custom posts, and let GMV Max test them.
 
 On a paid plan, press the Track icon next to Use on a brand in your niche and its new ads are saved into a folder, which keeps your list of fresh templates growing.

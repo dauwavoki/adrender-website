@@ -110,7 +110,7 @@ Google lets you mix 6, 15 and 30 second videos in a non-skippable setup, so cutt
 
 ## Render an in-stream video in AdRender
 
-AdRender renders video without a shoot, starting from a real video ad that is already running. The output matches the reference clip's aspect ratio and length, up to 30 seconds, which covers 6, 15 and 30 second in-stream cuts.
+AdRender renders video without a shoot, starting from a real video ad that is already running. The output matches the reference clip's aspect ratio and length, up to 45 seconds, which covers 6, 15 and 30 second in-stream cuts.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. Each product gets ad copy lines, including hooks, headlines and calls to action, with a performance score and a safety check.
 2. **Pick a 16:9 video template.** Switch Templates to video and search 100M+ real ads by niche, filtering by Google. Choose a horizontal reference of the length you need, such as 15 seconds, and press Use.

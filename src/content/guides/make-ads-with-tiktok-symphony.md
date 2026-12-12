@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-ads-with-tiktok-symphony
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 7
 steps:
@@ -81,7 +81,7 @@ The steps follow TikTok's help article on Symphony Agent, checked December 2026.
 6. **Ask for variations.** The agent can make up to 3 variations at a time, which gives you a small A/B test.
 7. **Export or sync.** Export the creative, or sync it straight to TikTok Ads Manager.
 
-TikTok gives time examples, not promises: its help center says a 15-second video in about 5 minutes, and its June 2026 blog post says about 3 minutes for 12 seconds and about 5 minutes for 20 seconds. The November post says Symphony, with the Dreamina Seedance 2.5 model, now supports video up to 30 seconds and up to 50 multimodal references.
+TikTok gives time examples, not promises: its help center says a 15-second video in about 5 minutes, and its June 2026 blog post says about 3 minutes for 12 seconds and about 5 minutes for 20 seconds. The November post says Symphony, with the Dreamina Seedance 2.5 model, now supports video up to 45 seconds and up to 50 multimodal references.
 
 TikTok also says the agent does not copy existing ads: it studies hooks, storytelling and calls to action, then makes original content. Non-compliant images or text are blocked before generation.
 
@@ -125,7 +125,7 @@ AdRender starts from video ads that are already running, including TikTok ads, a
 2. **Use the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check. The hooks give you openings to test.
 3. **Find a TikTok template.** Open Templates and search 100M+ real ads already running by niche and platform. Press Use on 9:16 video ads whose first seconds you like.
 4. **Choose brand and product.** In the cockpit, pick your brand and the product, and press + to add product photos or clips. No script or prompt is needed. A short note can steer the hook or the offer.
-5. **Press Render.** Clone remakes the template video for your brand, up to 30 seconds, matched to the reference clip's length and aspect ratio, so a 9:16 reference gives a 9:16 video. Playground makes a new video from a prompt if you do not want a template. Video is priced per second and the token cost shows before you render.
+5. **Press Render.** Clone remakes the template video for your brand, up to 45 seconds, matched to the reference clip's length and aspect ratio, so a 9:16 reference gives a 9:16 video. Playground makes a new video from a prompt if you do not want a template. Video is priced per second and the token cost shows before you render.
 6. **Upload to TikTok Ads Manager.** Download from the Ready tab or My Ads Library, with no watermark on any plan, and check TikTok's AI disclosure setting for each ad.
 
 The same cockpit makes image ads in 11 sizes, so the Meta and Google versions of the campaign come from the same brand setup.
@@ -136,7 +136,7 @@ The same cockpit makes image ads in 11 sizes, so the Meta and Google versions of
 | --- | --- | --- |
 | Where you start | A trend, a TikTok template, a reference video or a prompt | One of 100M+ real running ads you pick, by niche and platform |
 | Brand setup | Product inputs and brand details you give the agent | Website scan, uploads or Shopify connection |
-| Video length | Up to 30 seconds per TikTok's November 2026 post | Up to 30 seconds, matched to the reference clip |
+| Video length | Up to 30 seconds per TikTok's November 2026 post | Up to 45 seconds, matched to the reference clip |
 | Avatars | Voiceover and product avatars | The look of the template, remade with your brand |
 | Platforms | TikTok, with sync to TikTok Ads Manager | 11 ad sizes covering Facebook, Instagram, LinkedIn, Google, TikTok and more |
 | Price | Free tool, weekly credits tied to ad spend for video | Free plan with 12 tokens a month, paid plans from $19 |

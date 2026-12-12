@@ -31,7 +31,7 @@ faq:
   - q: "Do I have to label AI UGC ads on TikTok?"
     a: "TikTok's ads policy on misleading and false content says completely AI-generated images, video or audio need the AIGC label or a clear disclaimer, caption, watermark or sticker, and that undisclosed AI content may be rejected or restricted. Read the current policy before you run the ad."
   - q: "How long can an AdRender video ad be?"
-    a: "Up to 30 seconds today, matched to the length of the reference clip you pick. The aspect ratio also matches the reference video, so a vertical template gives a vertical ad."
+    a: "Up to 45 seconds today, matched to the length of the reference clip you pick. The aspect ratio also matches the reference video, so a vertical template gives a vertical ad."
 related:
   - /vs-arcads
   - /guides/ugc-style-video-ads
@@ -85,7 +85,7 @@ In AdRender you do not write the script or cast an actor from scratch. You pick 
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product the video should feature.
 4. **Add references.** Press + to add product photos. If you want the same presenter or character across a campaign, add a reference image of them. AdRender supports image and video campaigns that keep your own characters, including UGC.
 5. **Steer it only if needed.** No script or prompt is required. For a specific angle, write a short note or press Improve prompt. The Clone skill remakes a winning video ad with your brand and product without a prompt.
-6. **Press Render.** The video follows the reference clip's length, up to 30 seconds, and its exact aspect ratio, with no cropping. The token cost is shown before you render, and several renders can run at once.
+6. **Press Render.** The video follows the reference clip's length, up to 45 seconds, and its exact aspect ratio, with no cropping. The token cost is shown before you render, and several renders can run at once.
 7. **Review and download.** Watch it with the sound on and off, check every claim, then download it from the Ready tab or My Ads Library with no watermark on any plan.
 
 On paid plans you can also track a brand that runs a lot of UGC-style ads. Click the Track icon on its template card, and AdRender saves that brand's new ads into a folder, so you see new formats as they start running.
@@ -94,7 +94,7 @@ On paid plans you can also track a brand that runs a lot of UGC-style ads. Click
 | --- | --- | --- |
 | Where you start | A script and an AI actor | One of 100M+ real running ads |
 | Product in the video | Image of the actor holding it, then a talking video | Your brand and product applied to the template |
-| Length | Talking actor up to 2 minutes | Up to 30 seconds, matched to the reference clip |
+| Length | Talking actor up to 2 minutes | Up to 45 seconds, matched to the reference clip |
 | Cost shown | Credits on the Generate button | Tokens before you Render |
 | Best for | Scripted talking actors in many languages | Video and image ads from one brand setup |
 

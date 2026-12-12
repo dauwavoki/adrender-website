@@ -141,7 +141,7 @@ AdRender renders static image ads and video ads. It does not export animated GIF
 5. **Render the other frames.** Render again with a different headline or product shot for the hook and offer frames, then put the frames together in your animation tool and export the GIF under 150 KB.
 6. **Add the responsive set.** Render a Feed Banner (1200 x 628) and a Square (1080 x 1080) for the responsive display ad that runs next to the animated one.
 
-If you want real motion without building banners, AdRender also remakes running video ads with your brand and product, matched to the reference clip's aspect ratio and length, up to 30 seconds, for the Google campaign types that accept video.
+If you want real motion without building banners, AdRender also remakes running video ads with your brand and product, matched to the reference clip's aspect ratio and length, up to 45 seconds, for the Google campaign types that accept video.
 
 ## What it costs in AdRender
 

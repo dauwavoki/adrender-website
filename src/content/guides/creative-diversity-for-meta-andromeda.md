@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: creative-diversity-for-meta-andromeda
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 27
 steps:
@@ -132,7 +132,7 @@ Five ads, five ideas. Compare that with five copies of ad 1 in different colors,
 
 1. **Add your brand** by scanning your website, uploading assets, or connecting Shopify on any plan, including Free. Each product gets hooks, headlines and calls to action written for it, each with a performance score and a safety check. Use them to fill your list of reasons and openings.
 2. **Search templates by niche and platform** among 100M+ real ads already running. Pick ones that argue different reasons to buy and use different formats, rather than the same layout several times.
-3. **Press Use and pick brand and product in the cockpit.** Render static ads in 4:5 and 9:16. For video, Clone remakes a running video ad for your brand, up to 30 seconds, and Playground makes a new video from a prompt with a template optional.
+3. **Press Use and pick brand and product in the cockpit.** Render static ads in 4:5 and 9:16. For video, Clone remakes a running video ad for your brand, up to 45 seconds, and Playground makes a new video from a prompt with a template optional.
 4. **Track brands** in your niche on paid plans, so their new ads land in a folder and your next batch starts from fresh concepts.
 
 ## What it costs in AdRender

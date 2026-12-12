@@ -125,7 +125,7 @@ When hook rate is the weak number, you need several new openings on the same ide
 1. **Add your brand** by scanning your website, or connect Shopify on any plan, including Free. Each product gets hooks, headlines and calls to action written for it, each with a performance score and a safety check. Use the hooks as your opening list.
 2. **Find video templates** among 100M+ real ads already running, searchable by niche and platform. Pick a few whose first seconds open in clearly different ways: a problem, a result, a demo.
 3. **Press Use and pick your brand and product in the cockpit.** Clone remakes the template video for your brand. A short note such as "open on the spilled coffee" steers the opening.
-4. **Render.** Video length follows the reference clip, up to 30 seconds, and the output keeps its aspect ratio. Video is priced per second and the token cost shows before you render.
+4. **Render.** Video length follows the reference clip, up to 45 seconds, and the output keeps its aspect ratio. Video is priced per second and the token cost shows before you render.
 5. **Upload the versions together** and compare hook rate, hold rate and, above all, cost per purchase after a week.
 
 ## What it costs in AdRender

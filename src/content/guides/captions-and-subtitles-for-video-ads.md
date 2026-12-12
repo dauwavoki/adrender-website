@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: captions-and-subtitles-for-video-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 26
 steps:
@@ -126,7 +126,7 @@ AdRender makes the ad. It does not list a captioning feature, so plan captions a
 
 1. **Pick templates that already work on mute.** In Templates, search 100M+ real running video ads by niche and platform, and press Use on ones whose on-screen text carries the hook and the offer with the sound off.
 2. **Add your brand and product.** Scan your website, or connect Shopify on any plan, including Free. Each product gets hooks, headlines and calls to action, each with a performance score and a safety check, which you can use as on-screen lines.
-3. **Render.** Pick your brand and product in the cockpit and press Render. The video matches the reference clip's length, up to 30 seconds, and its aspect ratio, and the token cost shows before you render.
+3. **Render.** Pick your brand and product in the cockpit and press Render. The video matches the reference clip's length, up to 45 seconds, and its aspect ratio, and the token cost shows before you render.
 4. **Add captions if there is speech.** Use an editor such as CapCut, covered in the [CapCut guide](/guides/make-video-ads-in-capcut), or the platform tools above. Then check the safe zones again.
 
 ## What it costs in AdRender

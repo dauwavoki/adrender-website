@@ -106,7 +106,7 @@ AdRender's sizes include Portrait (1080 x 1350) and Square (1080 x 1080), which 
 3. **Choose brand and product** in the cockpit, and add a product photo with + if you want a specific shot.
 4. **Choose sizes.** In Settings pick Portrait for single image ads and Square for carousel cards, plus the number of variations. For a full carousel, the Carousel Gallery skill renders carousel and gallery ads from the same brand and product setup.
 5. **Press Render.** The ads appear in the Ready tab and in My Ads Library with no watermark on any plan.
-6. **For video**, press Use on a 4:5 or 1:1 video template. AdRender's video matches the reference clip's aspect ratio and length, up to 30 seconds, so a 4:5 reference gives a 4:5 video that Threads shows uncropped.
+6. **For video**, press Use on a 4:5 or 1:1 video template. AdRender's video matches the reference clip's aspect ratio and length, up to 45 seconds, so a 4:5 reference gives a 4:5 video that Threads shows uncropped.
 
 ## What it costs in AdRender
 

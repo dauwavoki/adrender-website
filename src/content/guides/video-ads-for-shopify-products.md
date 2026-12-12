@@ -23,7 +23,7 @@ faq:
   - q: "Do I need footage to make a Shopify video ad?"
     a: "No. In AdRender you pick a real video ad as the template and it is remade with your brand and the product synced from your store. Your product photos are enough."
   - q: "How long can AdRender video ads be?"
-    a: "Up to 30 seconds. The length matches the reference clip you pick, and the shape matches it too."
+    a: "Up to 45 seconds. The length matches the reference clip you pick, and the shape matches it too."
   - q: "What shape should a product video ad be?"
     a: "9:16 for TikTok, Instagram Reels and Stories and YouTube Shorts. 4:5 or 1:1 for Facebook and Instagram feeds. Pinterest accepts shapes from 1:1 to 9:16 for video."
   - q: "How is video priced in AdRender?"
@@ -80,7 +80,7 @@ You do not film anything. Each video starts from a real video ad picked from 100
 3. **Pick a video template.** In Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on a video whose structure fits the product type above. Pick 9:16 for vertical placements.
 4. **Choose brand and product** in the cockpit. Add extra product photos with + if you want specific angles used.
 5. **Add a note if useful**, such as the offer. No script or prompt is needed.
-6. **Press Render.** The video matches the reference clip's length, up to 30 seconds, and its shape. Video renders at resolutions up to 4K.
+6. **Press Render.** The video matches the reference clip's length, up to 45 seconds, and its shape. Video renders at resolutions up to 4K.
 7. **Review and download.** Watch it with sound on and off, check every claim against the product page, then download it from My Ads Library.
 
 Two skills help with video. Clone remakes a winning video ad with your brand and product, without a prompt. Playground starts from an idea when you do not want a template, with a template optional.

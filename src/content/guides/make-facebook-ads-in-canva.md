@@ -64,7 +64,7 @@ AdRender starts from a different place. Instead of a generic layout, you start f
 5. **Choose a size.** AdRender offers 11 ad sizes covering Facebook, Instagram, LinkedIn, Google, TikTok and more. Set sizes and variations in Settings. Pick the Facebook feed size you decided on earlier.
 6. **Press Render.** Your finished ads appear in the Ready tab and in My Ads Library, where you can download them. Outputs have no watermark on any plan, including Free.
 
-Video works the same way. Press Use on a video template instead of an image, and AdRender remakes it for your brand. Video renders up to 30 seconds, matched to the length of the reference clip.
+Video works the same way. Press Use on a video template instead of an image, and AdRender remakes it for your brand. Video renders up to 45 seconds, matched to the length of the reference clip.
 
 ## A note on picking the size first
 

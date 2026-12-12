@@ -89,7 +89,7 @@ In AdRender you do not design the layout. You pick a real ad that is already run
 | Where you start | Your product photo and a design template | One of 100M+ real ads that are already running |
 | Ad layout | You build it | Taken from the running ad you pick |
 | Sizes | Resize after you design | Picked before you Render |
-| Video | Video Ad Maker on Max and Ultra | On every plan, remade from a running video ad, up to 30 seconds |
+| Video | Video Ad Maker on Max and Ultra | On every plan, remade from a running video ad, up to 45 seconds |
 
 ## Using both
 

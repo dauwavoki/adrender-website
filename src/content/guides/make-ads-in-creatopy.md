@@ -68,7 +68,7 @@ The trade-off is that you still design the master layout yourself. The structure
 5. **Press Render.** One render produces each size you selected. No prompt is needed. Add a short note and press Improve prompt only if you want a different angle.
 6. **Download.** Your ads appear in the Ready tab and My Ads Library. There is no watermark on any plan.
 
-AdRender also makes video. Press Use on a video template and the output matches the reference clip's length, up to 30 seconds, and its aspect ratio.
+AdRender also makes video. Press Use on a video template and the output matches the reference clip's length, up to 45 seconds, and its aspect ratio.
 
 | | The Brief (formerly known as Creatopy) Ad Studio | AdRender |
 | --- | --- | --- |

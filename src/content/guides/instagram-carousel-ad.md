@@ -113,7 +113,7 @@ AdRender renders the card images and videos. You assemble the carousel and links
 4. **Pick the sizes before you Render.** In Settings choose Portrait (1080 x 1350) for an image-only Feed carousel, Square (1080 x 1080) if any card is a video, and Story/Reel (1080 x 1920) for Stories and Reels. Choosing several sizes renders each shape for its own frame rather than cropping one.
 5. **Press Render.** Renders run concurrently, 10 at a time on Free and 30 on Solo, so a ten-card set renders together. Review the cards side by side in My Ads Library, with no watermark on any plan.
 
-For video cards in Stories, start from a reference clip of 15 seconds or less. AdRender's video follows the reference clip's length, up to 30 seconds, and its aspect ratio.
+For video cards in Stories, start from a reference clip of 15 seconds or less. AdRender's video follows the reference clip's length, up to 45 seconds, and its aspect ratio.
 
 ## What it costs in AdRender
 

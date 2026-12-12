@@ -71,7 +71,7 @@ The trade-off is the starting point. A design template gives you a layout, not a
 5. **Set sizes and variations.** In Settings, pick Portrait (1080 x 1350) for a 4:5 feed ad, and add Square, Story/Reel or others if you need them. AdRender has 11 static sizes and lets you choose 1K, 2K or 4K resolution for images.
 6. **Press Render.** Your ads appear in the Ready tab and in My Ads Library, ready to download and upload to Ads Manager. There is no watermark on any plan.
 
-Video works from the same cockpit: press Use on a video template instead and AdRender remakes it for your brand, up to 30 seconds and matched to the reference clip's length.
+Video works from the same cockpit: press Use on a video template instead and AdRender remakes it for your brand, up to 45 seconds and matched to the reference clip's length.
 
 | | Simplified | AdRender |
 | --- | --- | --- |

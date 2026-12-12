@@ -82,7 +82,7 @@ Creative Center shows you what works on TikTok. The next job is making your own 
 2. **Find a matching template.** Open Templates, switch to video and search 100M+ real running ads by niche and platform. Pick one with the hook type or format you noted in Top Ads and press Use.
 3. **Choose brand and product.** In the cockpit pick your brand, then the product. Add product photos with the + button.
 4. **Steer the angle if you want.** No prompt is needed. A short note such as "open on the result" works, and Improve prompt expands it.
-5. **Press Render.** The video follows the reference clip's length, up to 30 seconds, and its aspect ratio, so a 9:16 template gives a 9:16 ad for TikTok.
+5. **Press Render.** The video follows the reference clip's length, up to 45 seconds, and its aspect ratio, so a 9:16 template gives a 9:16 ad for TikTok.
 6. **Test the set.** Download from My Ads Library and run two to five versions side by side.
 
 To keep an eye on brands you found in Top Ads, open a brand from any template and press Track. New ads from that brand land in a collection in Saved Templates. Tracking is included from Solo, which covers 20 brands.

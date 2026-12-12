@@ -144,7 +144,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds',
+        adrender: 'Remade from a running video ad, up to 45 seconds',
         competitor: 'Video templates and standard video editing tools',
       },
       {
@@ -346,45 +346,79 @@ export const comparisons: ComparisonConfig[] = [
     slug: 'flair',
     competitor: 'Flair',
     competitorUrl: 'https://flair.ai',
-    subheadline: 'Full ads. Not just product photos.',
-    documentTitle: 'AdRender vs Flair — AI Ad Generator Comparison',
+    subheadline: 'Start from 100M+ real ads that are already running, not from a staged product scene.',
+    documentTitle: 'AdRender vs Flair: AI Product Ad Generator Comparison',
     metaDescription:
-      'AdRender vs Flair: full ad creative, not just product photos. Real ad templates, Shopify sync, ad copy included. Free to start, no watermarks.',
+      'AdRender vs Flair: 100M+ real running ads or staged product scenes and ad templates. Free plan, prices, license, ad copy, video and Shopify compared.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '$0 free (5 images) / from $8/mo (Pro, checked December 2026)' },
       {
-        label: 'What it actually does',
-        adrender: 'Complete ad creative — layout, copy, and product imagery',
-        competitor: 'Product photos, plus AI ads and short videos with monthly limits',
+        label: 'Templates to start from',
+        adrender: '100M+ real ads that are already running, image and video, searchable by niche and platform',
+        competitor: 'Customizable templates and styles in AI Ad Generation, for social posts, banner ads and carousel ads',
       },
-      { label: 'Ad copy auto-generation', adrender: '✅ Hooks, headlines, CTAs per product', competitor: '❌ None — visual tool only' },
       {
-        label: 'Real ad templates (source)',
-        adrender: '✅ 100M+ real ads currently running',
-        competitor: '❌ None — you compose scenes manually from a prop library',
+        label: 'Starting point',
+        adrender: 'A real ad that is already running, remade in your brand',
+        competitor: 'Your product photo, staged on a drag and drop canvas or made with a custom model trained on your product',
       },
-      { label: 'Shopify native sync', adrender: '✅ Auto-imports products, images, variants', competitor: '❌ Manual upload' },
-      { label: 'Brand auto-setup from URL', adrender: '✅ Scans site, pulls colors/logo/voice/products', competitor: '❌ Manual brand kit / moodboard setup' },
       {
-        label: 'Video rendering',
-        adrender: '✅ Included from the entry tier — real video from winning templates',
-        competitor: '1–5 AI video generations/mo by plan (checked December 2026)',
+        label: 'Free plan',
+        adrender: '12 tokens a month, no card needed, no watermark',
+        competitor: '5 generated images, 1 video and 1 custom model. Ads use 4 times the image quota (checked December 2026)',
       },
-      { label: 'No prompt needed', adrender: '✅ Brand info applies automatically', competitor: '❌ Manual drag-and-drop scene composition required' },
-      { label: 'Complexity', adrender: 'Simple — hundreds of ads in under 10 minutes', competitor: 'Moderate — hands-on scene design per image' },
+      {
+        label: 'Paid plans',
+        adrender: 'Solo is $19 a month with 150 tokens, Growth $49, Pro $99, Scale $299',
+        competitor: 'Pro $8, Pro+ $26 with 80 images and 3 videos, Scale $38 with 150 images and 5 videos, Enterprise custom, with an annual discount offered (checked December 2026)',
+      },
+      {
+        label: 'Watermark and license',
+        adrender: 'No watermarks on any plan, including Free',
+        competitor: 'Company commercial license listed on Pro+, Scale and Enterprise, not on Free or Pro',
+      },
+      {
+        label: 'Brand setup',
+        adrender: 'Scanned from your website: logo, colors, voice, audience and products',
+        competitor: 'Upload product images, and train a custom model on 6 to 10 consistent photos',
+      },
+      {
+        label: 'Ad copy',
+        adrender: 'Hooks, headlines and calls to action written per product, each with a performance score and a safety check',
+        competitor: 'Its ads page does not say it writes ad copy, so you bring the words',
+      },
+      {
+        label: 'Video ads',
+        adrender: 'Remade from a running video ad, up to 45 seconds, matched to its aspect ratio, on every plan',
+        competitor: 'Short product videos from one image with chosen camera movements, 1 to 5 a month by plan',
+      },
+      {
+        label: 'Shopify',
+        adrender: 'Shopify sync on every plan, including Free',
+        competitor: 'Upload your product images',
+      },
+      {
+        label: 'Unused credits',
+        adrender: 'Monthly tokens reset; annual plans carry unused tokens forward, and top-ups never expire',
+        competitor: 'Unused image or model credits do not roll over, per its FAQ',
+      },
+      {
+        label: 'Best for',
+        adrender: 'Image and video ads at volume for a store or brand',
+        competitor: 'Polished product photography and product models you reuse',
+      },
     ],
     cards: [
       {
-        title: 'Ad creative vs. product photography',
-        body: 'Flair is built around product photography — placing your product into a lit scene — with AI ads and short videos added on monthly limits. AdRender renders the complete ad: layout, copy, hooks, and CTAs, sourced from real templates that are actually running as ads.',
+        title: '100M+ real ads, not a blank scene.',
+        body: 'Flair starts from your product photo, staged in a scene you build or made with a model trained on your product, and its ad tool adds templates and styles on top. AdRender starts from 100M+ real ads that are already running, searchable by niche and platform, and remakes the one you pick with your brand and product.',
       },
       {
-        title: 'No manual scene-building required',
-        body: 'Flair requires you to drag and drop your product into a scene by hand for every image. AdRender applies your brand automatically — no manual composition per creative.',
+        title: 'Copy and video from one setup.',
+        body: "Scan your website once and every product gets hooks, headlines and calls to action, each with a performance score and a safety check. Render still ads in 11 sizes and video up to 45 seconds from the same cockpit, with the token cost shown before you render and no watermark on any plan, Free included.",
       },
       {
-        title: 'Built for volume',
-        body: 'Flair is designed around one image at a time. AdRender is built to render hundreds of complete, ready-to-run ads in minutes.',
+        title: 'When Flair fits better.',
+        body: 'If the product photo itself is the hard part and you want a reusable model of your product, Flair is a good fit, and its shots work well as product photos inside AdRender. For paid ads, check which Flair plan includes the commercial license. Flair facts on this page come from its pricing page, FAQ and feature pages, checked December 2026.',
       },
     ],
   },
@@ -1209,7 +1243,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, on every plan',
         competitor: 'No longer available',
       },
     ],
@@ -1786,7 +1820,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, on every plan',
         competitor: 'Video Ad Maker on Max and Ultra: 5, 8 or 10 seconds from up to 6 product photos',
       },
       {
@@ -1856,7 +1890,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, on every plan',
         competitor: 'Animate ads and templates, with a royalty-free stock video library',
       },
       {
@@ -1921,7 +1955,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, on every plan',
         competitor: 'Video ad templates and animations, downloaded as MP4 or GIF',
       },
       {
@@ -1991,7 +2025,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, on every plan',
         competitor: 'AI actor and UGC-style talking-head videos, with video credits counted per 5 seconds',
       },
       {
@@ -2056,7 +2090,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, on every plan',
         competitor: 'Talking actor videos up to 2 minutes, in 74 languages with accents',
       },
       {
@@ -2087,7 +2121,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         title: 'Image and video from one brand setup.',
-        body: 'Scan your website once and your logo, colors, voice, audience and products fill in, with ad copy for each product. Render video up to 30 seconds and still ads in 11 sizes from the same cockpit, see the token cost before you Render, and download with no watermark on any plan.',
+        body: 'Scan your website once and your logo, colors, voice, audience and products fill in, with ad copy for each product. Render video up to 45 seconds and still ads in 11 sizes from the same cockpit, see the token cost before you Render, and download with no watermark on any plan.',
       },
       {
         title: 'When Arcads fits better.',
@@ -2136,7 +2170,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, on every plan',
         competitor: 'AI video generation listed on Core and up',
       },
       {
@@ -2216,7 +2250,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, matched to its aspect ratio, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, matched to its aspect ratio, on every plan',
         competitor: 'Avatar marketing videos, product avatars that hold your product, and many third-party video models',
       },
       {
@@ -2237,7 +2271,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         title: 'Image and video from one brand setup.',
-        body: 'Scan your website once and every product gets ad copy with scores and safety checks. Render video up to 30 seconds and still ads in 11 sizes from the same cockpit, see the token cost before you Render, and download with no watermark on any plan.',
+        body: 'Scan your website once and every product gets ad copy with scores and safety checks. Render video up to 45 seconds and still ads in 11 sizes from the same cockpit, see the token cost before you Render, and download with no watermark on any plan.',
       },
       {
         title: 'When Topview fits better.',
@@ -2286,7 +2320,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, matched to its aspect ratio, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, matched to its aspect ratio, on every plan',
         competitor: '9:16 video with AI avatars, up to 30 seconds depending on the model, priced in credits per second',
       },
       {
@@ -2366,7 +2400,7 @@ export const comparisons: ComparisonConfig[] = [
       },
       {
         label: 'Video ads',
-        adrender: 'Remade from a running video ad, up to 30 seconds, matched to its aspect ratio, on every plan',
+        adrender: 'Remade from a running video ad, up to 45 seconds, matched to its aspect ratio, on every plan',
         competitor: 'Avatar videos up to 30 minutes on Creator and Pro and 60 on Business, product placement videos under 180 seconds, 175+ languages',
       },
       {
@@ -2397,6 +2431,256 @@ export const comparisons: ComparisonConfig[] = [
       {
         title: 'When HeyGen fits better.',
         body: "If you want a presenter reading your own script to camera, a digital twin of yourself, or one video in many languages, HeyGen is a good fit. Its help center asks for a recorded consent video before anyone's custom avatar is made, a rule worth keeping in any tool. HeyGen facts on this page come from HeyGen's pricing page, help center and website, checked December 2026.",
+      },
+    ],
+  },
+  {
+    slug: 'claid',
+    competitor: 'Claid',
+    competitorUrl: 'https://claid.ai',
+    subheadline: 'Finished ads from 100M+ real running ads, not only better product photos.',
+    documentTitle: 'AdRender vs Claid: AI Ad Maker vs AI Product Photo Tool',
+    metaDescription:
+      'AdRender vs Claid: finished ads from 100M+ real running ads, or AI product photos. Free plan, prices, ad copy, sizes and video compared. Checked December 2026.',
+    rows: [
+      {
+        label: 'Templates to start from',
+        adrender: '100M+ real ads that are already running, image and video, searchable by niche and platform',
+        competitor: 'AI Backgrounds templates and your own reference images for product scenes, not ad layouts',
+      },
+      {
+        label: 'Main output',
+        adrender: 'Finished image and video ads with layout, headline and call to action',
+        competitor: 'Product photos, fashion model images and short clips from a still',
+      },
+      {
+        label: 'Free plan',
+        adrender: '12 tokens every month, no card needed, no watermark',
+        competitor: 'A free trial with 50 credits to use on any operation, plus 50 API credits',
+      },
+      {
+        label: 'Paid plans',
+        adrender: 'Solo is $19 a month with 150 tokens, Growth $49, Pro $99, Scale $299',
+        competitor: 'Essential is $15 a month with 500 credits and Pro $49 a month with 2,000 credits, per its help center. Business on custom pricing (checked December 2026)',
+      },
+      {
+        label: 'Cost per image',
+        adrender: 'Token cost shown before every render, failed renders refunded',
+        competitor: 'AI Photoshoot uses 4 to 24 credits by quality, background removal 1 credit. Cost shown before you generate',
+      },
+      {
+        label: 'Brand setup',
+        adrender: 'Scanned from your website: logo, colors, voice, audience and products',
+        competitor: 'Brand kits on Pro and Business',
+      },
+      {
+        label: 'Ad copy',
+        adrender: 'Hooks, headlines and calls to action written per product, each with a performance score and a safety check',
+        competitor: 'You write it. The Add Text tool places overlay text with preset styles',
+      },
+      {
+        label: 'Sizes',
+        adrender: '11 ad sizes covering Facebook, Instagram, LinkedIn, Google, TikTok and more',
+        competitor: 'AI Photoshoot ratios from 16:9 to 9:16, and Resize & Expand presets for Instagram, Amazon and Shopify',
+      },
+      {
+        label: 'Video ads',
+        adrender: 'Remade from a running video ad, up to 45 seconds, matched to its aspect ratio, on every plan',
+        competitor: 'Image to Video makes 5 or 10 second clips from a still, on paid plans',
+      },
+      {
+        label: 'Shopify',
+        adrender: 'Shopify sync on every plan, including Free',
+        competitor: 'Upload images, or connect through its API or Zapier',
+      },
+      {
+        label: 'Best for',
+        adrender: 'Finished image and video ads at volume for a store or brand',
+        competitor: 'Clean, consistent product and fashion images at scale',
+      },
+    ],
+    cards: [
+      {
+        title: 'A finished ad, not only a better photo.',
+        body: 'Claid makes the product image: a clean cutout, a new scene, the right resolution. You still need a headline, an offer and a layout for each size. AdRender starts from 100M+ real ads that are already running, searchable by niche and platform, and renders the complete ad around your product.',
+      },
+      {
+        title: 'Ad copy and sizes in one render.',
+        body: "Scan your website once and every product gets hooks, headlines and calls to action with scores and safety checks. Pick from 11 ad sizes before you render, and get video from the same cockpit. The Free plan gives you 12 tokens every month with no card and no watermark.",
+      },
+      {
+        title: 'When Claid fits better.',
+        body: "If your main job is clean, consistent product or fashion images for a store or marketplace, in bulk or through an API, Claid is a good fit, and its photos work well as inputs for AdRender. Claid facts on this page come from Claid's pricing page, help center and website, checked December 2026.",
+      },
+    ],
+  },
+{
+    slug: 'synthesia',
+    competitor: 'Synthesia',
+    competitorUrl: 'https://www.synthesia.io',
+    subheadline: 'Start from 100M+ real ads that are already running, not from an AI presenter reading a script.',
+    documentTitle: 'AdRender vs Synthesia: AI Video Ad Maker Comparison',
+    metaDescription:
+      'AdRender vs Synthesia: 100M+ real running ads or AI avatars reading a script. Paid ad rules, free plan, prices and downloads compared. Checked December 2026.',
+    rows: [
+      {
+        label: 'Templates to start from',
+        adrender: '100M+ real ads that are already running, image and video, searchable by niche and platform',
+        competitor: 'Video templates and a stock avatar library: 125+ avatars on Starter, 180+ on Pro, the full selection on Enterprise',
+      },
+      {
+        label: 'Starting point',
+        adrender: 'A real ad that is already running, remade in your brand',
+        competitor: 'An avatar, your script and a canvas, for presenter, training and explainer videos',
+      },
+      {
+        label: 'Free plan',
+        adrender: '12 tokens a month, no card needed, no watermark, downloads included',
+        competitor: 'Basic: 500 credits a month, 10 minutes of Studio video or dubbing, watermarked, no downloads',
+      },
+      {
+        label: 'Paid plans',
+        adrender: 'Solo is $19 a month with 150 tokens, Growth $49, Pro $99, Scale $299',
+        competitor: 'Starter is $19 a month ($14 billed yearly) with 1,250 credits, Pro $89 a month ($59 billed yearly) with 6,000 credits. Team and Enterprise on a separate tab (checked December 2026)',
+      },
+      {
+        label: 'Watermark',
+        adrender: 'No watermarks on any plan, including Free',
+        competitor: 'Watermark on Basic, Synthesia logo removed from Starter up',
+      },
+      {
+        label: 'People in paid ads',
+        adrender: 'No avatar library. Add a reference image of a presenter you have the right to use',
+        competitor: 'Its licence bars stock avatars in paid social ads without Synthesia\'s written consent. Personal avatars need the person\'s own live consent video',
+      },
+      {
+        label: 'Brand setup',
+        adrender: 'Scanned from your website: logo, colors, voice, audience and products',
+        competitor: 'Custom fonts from Pro, brand kits on Team, personal avatars and voice clones (3 on Starter, 5 on Pro)',
+      },
+      {
+        label: 'Ad copy',
+        adrender: 'Hooks, headlines and calls to action written per product, each with a performance score and a safety check',
+        competitor: 'You write the script the avatar reads',
+      },
+      {
+        label: 'Video ads',
+        adrender: 'Remade from a running video ad, up to 45 seconds, matched to its aspect ratio, on every plan',
+        competitor: 'Avatar videos in 16:9, 9:16, 1:1, 4:5 and 5:4, MP4 download at 1080p, dubbing in 70+ languages, burned-in or styled captions',
+      },
+      {
+        label: 'Shopify',
+        adrender: 'Shopify sync on every plan, including Free',
+        competitor: 'Upload product images and media to the canvas',
+      },
+      {
+        label: 'Team',
+        adrender: 'Team workspaces on every paid plan',
+        competitor: '1 editor on Starter and Pro, with 3 and 5 guests. Team plan for 1 to 5 members sharing one credit pool, Enterprise for 6 or more',
+      },
+      {
+        label: 'Best for',
+        adrender: 'Image and video ads at volume for a store or brand',
+        competitor: 'Presenter, training and translated videos for companies',
+      },
+    ],
+    cards: [
+      {
+        title: '100M+ real ads, not a blank script.',
+        body: 'Synthesia starts from an avatar and a script you write. AdRender starts from 100M+ real ads that are already running, searchable by niche and platform, so you pick a UGC-style or product video that is out in the market and AdRender remakes it with your brand and product.',
+      },
+      {
+        title: 'Made for paid ads, free to start.',
+        body: "AdRender's Free plan gives you 12 tokens every month with no card, and you can download what you render with no watermark on any plan. Scan your website once and every product gets ad copy with scores and safety checks, and you can render still ads in 11 sizes from the same cockpit as your video.",
+      },
+      {
+        title: 'When Synthesia fits better.',
+        body: "If you need a presenter video for training, onboarding or an explainer, in many languages, Synthesia is a good fit. For paid social ads, its licence does not allow stock avatars without Synthesia's written consent, so plan on a personal avatar recorded with the person's own consent. Synthesia facts on this page come from Synthesia's pricing page, help center and acceptable use policy, checked December 2026.",
+      },
+    ],
+  },
+{
+    slug: 'pomelli',
+    competitor: 'Pomelli (by Google Labs)',
+    competitorUrl: 'https://labs.google.com/pomelli/about',
+    subheadline: 'Start from 100M+ real ads that are already running, not from a campaign idea built from your website.',
+    documentTitle: 'AdRender vs Pomelli: AI Ad Maker Comparison',
+    metaDescription:
+      'AdRender vs Google Pomelli: 100M+ real running ads or on-brand campaigns from your Business DNA. Price, sizes, video, publishing and limits. Checked December 2026.',
+    rows: [
+      {
+        label: 'Templates to start from',
+        adrender: '100M+ real ads that are already running, image and video, searchable by niche and platform',
+        competitor: 'Campaign ideas generated from your Business DNA, plus studio and lifestyle Photoshoot templates (up to 6 per shoot)',
+      },
+      {
+        label: 'Starting point',
+        adrender: 'A real ad that is already running, remade in your brand',
+        competitor: 'Your website, a product from your Catalog and a campaign idea or prompt',
+      },
+      {
+        label: 'Price',
+        adrender: 'Free plan with 12 tokens a month and no card. Solo $19 a month, Growth $49, Pro $99, Scale $299',
+        competitor: 'No charge as of December 2026, with several hundred image and video generations. Caps may change (checked December 2026)',
+      },
+      {
+        label: 'Status',
+        adrender: 'Paid product with a Free plan',
+        competitor: 'Google Labs experiment, built with Google DeepMind. English only, ages 18 and over, in listed countries',
+      },
+      {
+        label: 'Brand setup',
+        adrender: 'Scanned from your website: logo, colors, voice, audience and products. Or upload assets or connect Shopify',
+        competitor: 'Business DNA from your website, an optional Google Business Profile import, up to 20 uploaded files or a template',
+      },
+      {
+        label: 'Ad copy',
+        adrender: 'Hooks, headlines and calls to action written per product, each with a performance score and a safety check',
+        competitor: 'A campaign brief, then a header, description and call to action on each creative that you can edit',
+      },
+      {
+        label: 'Product images',
+        adrender: 'Starts from your real product photos inside a proven ad layout',
+        competitor: 'Photoshoot turns a simple product photo into studio or lifestyle shots. Google warns AI can change colors, logos or textures',
+      },
+      {
+        label: 'Video ads',
+        adrender: 'Remade from a running video ad, up to 45 seconds, matched to its length and aspect ratio',
+        competitor: 'Animate for 9:16 creatives, plus promo videos, highlight reels and motion images made from your photos and clips',
+      },
+      {
+        label: 'Ad sizes',
+        adrender: 'Several of 11 ad sizes in one render, covering Facebook, Instagram, LinkedIn, Google, TikTok and more',
+        competitor: 'Resize per image. Instagram sharing takes 9:16, 4:5 or 1:1',
+      },
+      {
+        label: 'Publishing',
+        adrender: 'None. You download the ads and upload them to your ad accounts',
+        competitor: 'Shares assets to Google Ads (does not launch campaigns) and posts to a professional Instagram account',
+      },
+      {
+        label: 'Watermark',
+        adrender: 'No watermarks on any plan, including Free',
+        competitor: 'Optional watermark on exported images, set in Account Settings',
+      },
+      {
+        label: 'Best for',
+        adrender: 'Image and video ads at volume for a store or brand, based on what already runs in your niche',
+        competitor: 'Free, on-brand social posts, product shots and simple ads for a small business',
+      },
+    ],
+    cards: [
+      {
+        title: '100M+ real ads, not a blank campaign idea.',
+        body: 'Pomelli builds campaign ideas from your own website and prompts. AdRender starts from 100M+ real ads that are already running, searchable by niche and platform, so you pick a format that is out in the market and AdRender remakes it with your brand and product, in several of 11 sizes or as a video up to 45 seconds.',
+      },
+      {
+        title: 'Copy that is checked before you spend.',
+        body: 'Scan your website once and every product in AdRender gets hooks, headlines and calls to action, each with a performance score and a safety check. The Free plan gives you 12 tokens every month with no card and no watermark, and paid plans add brand tracking and team workspaces.',
+      },
+      {
+        title: 'When Pomelli fits better.',
+        body: 'If you want free, on-brand social posts and cleaner product photos for a small business, and you mostly post to Instagram or send assets to Google Ads, Pomelli is a good fit and costs nothing while it is a Google Labs experiment. Its features, limits and countries can change. Pomelli facts on this page come from Google\'s blog posts and the Pomelli help center, checked December 2026.',
       },
     ],
   },

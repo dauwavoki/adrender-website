@@ -96,7 +96,7 @@ A line from a real buyer answers the question a stranger is asking: does this wo
 3. **Find review layouts.** Open Templates and search 100M+ real running ads by keyword, niche and platform for review and testimonial ads. Press Use on the layouts you want, image or video.
 4. **Pick brand and product in the cockpit,** and add product photos with the + button.
 5. **Put the exact quote in a note.** For example: "quote card, use this review word for word: 'Fits my size 11 feet with room to spare', Sam R., 5 stars".
-6. **Choose sizes and variations, then press Render.** Pick from 11 ad sizes, such as Square, Portrait and Story/Reel. Video follows the reference clip's length, up to 30 seconds.
+6. **Choose sizes and variations, then press Render.** Pick from 11 ad sizes, such as Square, Portrait and Story/Reel. Video follows the reference clip's length, up to 45 seconds.
 7. **Check every word against the original review** before you download from My Ads Library, and add any disclosure the ad needs.
 
 For video ads with a rendered presenter, the [UGC-style video ads guide](/guides/ugc-style-video-ads) covers how to keep it clear that the presenter is not the customer.

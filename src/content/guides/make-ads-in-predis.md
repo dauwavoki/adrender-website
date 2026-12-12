@@ -66,7 +66,7 @@ AdRender is built around paid ads rather than a content calendar, so the flow st
 5. **Add a note if you want.** You do not need a prompt. Brand details apply automatically, and you can write a note or press Improve prompt when you want to steer the result.
 6. **Press Render.** Find the ads in the Ready tab and My Ads Library, and download them for your ad account. Outputs carry no watermark on any plan.
 
-Video follows the same path. Press Use on a video template and AdRender remakes it for your brand, up to 30 seconds and matched to the reference clip.
+Video follows the same path. Press Use on a video template and AdRender remakes it for your brand, up to 45 seconds and matched to the reference clip.
 
 ## A note on copy and checking the result
 
