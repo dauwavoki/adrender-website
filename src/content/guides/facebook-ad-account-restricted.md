@@ -140,7 +140,7 @@ When the account is back:
 AdRender makes ad creatives. It does not publish ads, manage ad accounts, contact Meta or lift a restriction. What it can do is help you have clean replacement ads ready when you are allowed to advertise again.
 
 1. **Add your brand.** In Brands & Campaigns press Add, type your website and press Scan, or connect your Shopify store on any plan, including Free.
-2. **Read the copy checks.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check. Read the safety check before you pick a line, and still check the final ad against Meta's policy, because approval is Meta's decision.
+2. **Read the copy checks.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check that looks for words on AdRender's banned-words list and words Meta is most likely to reject. Read it before you pick a line, and still check the final ad against Meta's policy, because approval is Meta's decision.
 3. **Add negative words** to the campaign for claims you never want in your ads.
 4. **Pick templates.** Open Templates and search 100M+ real running ads by niche and platform. Use them for the format, then render with your own product and claims.
 5. **Render in the sizes you need** and download from My Ads Library. Read every ad before you upload it.

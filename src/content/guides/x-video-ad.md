@@ -139,13 +139,13 @@ X's creative best practices and Video Views page give a short list:
 
 AdRender makes the video. You upload it, write the post copy and set up the campaign in X Ads Manager. AdRender does not publish ads, run campaigns or manage ad accounts.
 
-AdRender's video matches the reference video's aspect ratio, so the template you pick sets the shape: a square template gives a 1:1 video for the timeline, a vertical one gives 9:16 for the Media Viewer. Standard video runs up to 30 seconds and Pro Saver up to 45 seconds, which covers X's 15-second recommendation with room to spare.
+AdRender's video matches the reference video's aspect ratio, so the template you pick sets the shape: a square template gives a 1:1 video for the timeline, a vertical one gives 9:16 for the Media Viewer. Length follows the reference, up to 45 seconds on Pro quality in Saver mode, which covers X's 15-second recommendation with room to spare.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender picks up your logo, colors, voice and audience, and writes hooks, headlines and calls to action for each product with a performance score and a safety check. A short line makes good post copy.
 2. **Pick a video template in the right shape.** Switch Templates to video and search 100M+ real ads by niche. Press Use on a square, landscape or vertical ad of 15 seconds or less that moves from the first frame.
 3. **Choose brand and product** in the cockpit, and press + to add product photos or clips you want used.
 4. **Add a note if you want.** No prompt is needed. A short note such as "show the logo in the first three seconds" steers the result.
-5. **Test cheaply, then upscale.** Render a few versions with Flash on at 480p or 720p, pick the one that works, and upscale it. For X, 1080p is usually enough: X's recommended sizes are around 1080 pixels on the short side, and it suggests files under 30 MB.
+5. **Test cheaply, then upscale.** Render a few versions in Flash mode at 480p or 720p, pick the one that works, and upscale it. For X, 1080p is usually enough: X's recommended sizes are around 1080 pixels on the short side, and it suggests files under 30 MB.
 6. **Download and finish.** Videos come from the Ready tab or My Ads Library with no watermark on any plan. Clone and Playground renders do not keep the reference ad's music, so add a track you have the rights to in your editor if you want one. The [music for video ads guide](/guides/music-for-video-ads) covers licensing. Add burned-in captions there too if the render does not already include them.
 
 For a still image to run next to the video, render the same template as an image in Square (1080 x 1080) or Feed Banner (1200 x 628). The [X image ad guide](/guides/x-image-ad) has those specs.

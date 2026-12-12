@@ -148,7 +148,7 @@ AdRender makes video and image ads from real ads that are already running. It do
 2. **Find green screen style ads in your niche.** Switch Templates to video and search the 100M+ real running ads by niche and platform. Look for talk-over-background formats that are running now, and press Use on one you like.
 3. **Choose brand and product, and add references.** Press + to add product photos, or a screenshot of a review or your product page as a reference image to guide the render.
 4. **Add a short note if you want.** No prompt is needed. A note such as "speaker points at the review, keep it in the upper half" steers the layout.
-5. **Press Render.** The Clone skill remakes the template for your brand. The output matches the reference video's aspect ratio, up to 30 seconds on Standard or 45 seconds with Pro Saver. The token cost shows before you render.
+5. **Press Render.** The Clone skill remakes the template for your brand. The output matches the reference video's aspect ratio, up to 45 seconds on Pro quality in Saver mode. The token cost shows before you render.
 6. **Check it and add sound.** A Clone or Playground render does not keep the reference ad's music, so add a track you are licensed to use, and check every on-screen claim against your real reviews and pages.
 
 You can also use the rendered versions to find the background and angle that work, then film the winner yourself with a real speaker.

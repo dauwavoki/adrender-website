@@ -134,7 +134,7 @@ With events flowing, Snapchat needs full-screen vertical ads that look like Snap
 1. **Connect your store.** In Brands & Campaigns, enter your your-store.myshopify.com address, press Connect Shopify Store and approve read access to products. Your catalog syncs on every plan, including Free.
 2. **Find vertical templates.** Open Templates and search 100M+ real running ads by niche and platform, then press Use on 9:16 image or video ads with a hook you like.
 3. **Pick brand and product in the cockpit.** With Clone you do not need a prompt. Add a note if you want a different hook or offer.
-4. **Choose Story/Reel (1080 x 1920)** for images. For video, the result matches the reference clip's aspect ratio, so a 9:16 reference gives a 9:16 video, up to 45 seconds with Pro Saver or 30 seconds on Standard.
+4. **Choose Story/Reel (1080 x 1920)** for images. For video, the result matches the reference clip's aspect ratio, so a 9:16 reference gives a 9:16 video, up to 45 seconds on Pro quality in Saver mode.
 5. **Keep key text away from the edges.** Snapchat shows the brand name, headline and call to action over your creative, so keep the product and main text in the middle. The [vertical video safe zones guide](/guides/vertical-video-safe-zones) covers safe areas for vertical ads.
 6. **Download from the Ready tab or My Ads Library** and upload the ads in Snapchat Ads Manager.
 

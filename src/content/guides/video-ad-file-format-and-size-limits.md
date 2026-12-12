@@ -144,11 +144,11 @@ That file is well under every size limit listed here for any ad up to several mi
 AdRender makes the video itself; it does not upload files to ad accounts or run campaigns. You pick a real video ad that is already running in your niche, from 100M+ ads searchable by niche and platform, and AdRender remakes it with your brand and product.
 
 - **Shape.** The output matches the reference video's aspect ratio, so pick a 9:16 template for TikTok, Reels and Shorts, or a 16:9 one for YouTube in-stream or Amazon Sponsored Brands.
-- **Length.** Output matches the reference clip's length, up to 30 seconds on Standard and 45 seconds on Pro Saver, which sits inside Amazon's 6 to 45 second range if the reference does.
-- **Resolution.** Video renders at resolutions up to 4K. Flash renders at 480p or 720p for cheap tests, and the Upscale skill takes the winner to 720p, 1080p or 4K. For upload, 1080p is usually enough.
+- **Length.** Output matches the reference clip's length, up to 45 seconds on Pro quality in Saver mode, which sits inside Amazon's 6 to 45 second range if the reference does.
+- **Resolution.** Video renders at resolutions up to 4K. Flash mode renders at 480p or 720p for cheap tests, and the Upscale skill takes the winner to 720p, 1080p or 4K. For upload, 1080p is usually enough.
 - **Cost.** Video is priced per second and the token cost shows before you render. The Free plan has 12 tokens a month with no card and no watermark; Solo is $19 a month, up to 12 video ads.
 
-Check the downloaded file against the limits above like any other export. If a platform needs a different frame rate or a smaller file, re-export it in your editor. A Clone or Playground render does not keep the reference ad's music, so add a licensed track before you upload.
+Video ads download as MP4. Check the file against the limits above like any other export. If a platform needs a different frame rate or a smaller file, re-export it in your editor. A Clone or Playground render does not keep the reference ad's music, so add a licensed track before you upload.
 
 ## Next step
 

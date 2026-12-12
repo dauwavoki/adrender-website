@@ -145,7 +145,7 @@ A gift ad that opens the homepage makes the buyer search again. Send a recipient
 5. **Add a short note.** No prompt is needed, but a note such as "for dad, $45, arrives gift-boxed" keeps every variation on message.
 6. **Pick sizes and render.** In Settings choose Square, Portrait and Story/Reel, set the number of variations, and press Render. The token cost shows before you render.
 
-For video, pick an unboxing or gift-reveal ad as the reference. Videos follow the reference's aspect ratio and length, up to 45 seconds with Pro Saver. Clone and Playground renders do not keep the reference's music, so add your own. On paid plans, you can also Track brands whose gift ads you like, and AdRender saves their new ads into a folder for you.
+For video, pick an unboxing or gift-reveal ad as the reference. Videos follow the reference's aspect ratio and length, up to 45 seconds on Pro quality in Saver mode. Clone and Playground renders do not keep the reference's music, so add your own. On paid plans, you can also Track brands whose gift ads you like, and AdRender saves their new ads into a folder for you.
 
 AdRender makes the ads; you upload them and set up campaigns in Meta, TikTok, Google or wherever you advertise. Check the product, price and any date on every render before you launch.
 

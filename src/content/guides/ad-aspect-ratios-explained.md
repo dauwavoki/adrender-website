@@ -161,7 +161,7 @@ AdRender's 11 image sizes map to these ratios:
 3. **Choose several sizes.** In Settings, tick the ratios you need, and choose 1K, 2K or 4K and Standard or Pro quality.
 4. **Press Render.** Each size is laid out for its own shape, not stretched or cropped. The token cost shows before you render, and there is no watermark on any plan.
 
-For video, AdRender matches the aspect ratio of the reference video you pick, so a 9:16 reference gives a 9:16 ad, up to 30 seconds on Standard and 45 seconds with Pro Saver. AdRender makes the creative. It does not upload ads to the platforms or choose placements for you.
+For video, AdRender matches the aspect ratio of the reference video you pick, so a 9:16 reference gives a 9:16 ad, up to 45 seconds on Pro quality in Saver mode. AdRender makes the creative. It does not upload ads to the platforms or choose placements for you.
 
 ## What it costs in AdRender
 

@@ -111,7 +111,7 @@ AdRender starts from your real product photos and from ads that are already runn
 4. **Choose sizes.** Pick several of 11 sizes, including Portrait (1080 x 1350), Story/Reel (1080 x 1920) and Square (1080 x 1080), at 1K, 2K or 4K. Each size is laid out for its own shape. The token cost shows before you render.
 5. **Press Render.** Ads land in My Ads Library with no watermark on any plan.
 
-For video, a reference clip gives a video ad in the same aspect ratio, up to 30 seconds on Standard and up to 45 seconds with Pro Saver. Clone and Playground renders do not keep the reference ad's music, so add your own track.
+For video, a reference clip gives a video ad in the same aspect ratio, up to 45 seconds on Pro quality in Saver mode. Clone and Playground renders do not keep the reference ad's music, so add your own track.
 
 AdRender makes the creative. It does not publish ads, set budgets or manage your Meta account, so you still upload the ads yourself or let a tool like Autopilot run the campaign.
 

@@ -150,7 +150,7 @@ No prompt is needed for Clone, which remakes the template for your brand. If you
 | Ad copy | You write and place it in another app | Hooks, headlines and CTAs per product, scored and safety checked |
 | Sizes | Crop and expand each version | Several of 11 sizes in one render |
 | Free plan | Limited daily generations | 12 tokens a month, no card, no watermark |
-| Video ads | Five-second clips from credits | Video ads remade from running video ads, up to 45 seconds with Pro Saver |
+| Video ads | Five-second clips from credits | Video ads remade from running video ads, up to 45 seconds on Pro quality in Saver mode |
 
 Neither tool publishes ads. AdRender makes the creatives. You still upload them to Meta, TikTok or Google and run the campaign there.
 

@@ -107,8 +107,8 @@ AdRender does not need footage or a prompt. You pick a video ad that is already 
 1. **Add your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender picks up your logo, colors, voice, audience and products, and writes hooks, headlines and calls to action per product, each with a performance score and a safety check. Shopify stores can connect on every plan, including Free.
 2. **Pick a video template.** Switch the cockpit to Video, open Templates and search 100M+ real running ads by niche and platform. Press Use on one or two with different hooks.
 3. **Choose brand and product.** Pick them in the cockpit, or press + to add product photos or clips you want used.
-4. **Set quality and variations.** Choose Standard or Pro. Turn on Flash to test cheaply at 480p or 720p, then upscale the winner. The token cost shows before you render. No prompt is needed; add a short note only if you want to steer something.
-5. **Press Render.** The video matches the reference clip's aspect ratio and length, up to 30 seconds on Standard and up to 45 seconds on Pro Saver. Finished ads land in the Ready tab and My Ads Library, with no watermark on any plan.
+4. **Set mode, quality and variations.** Pick Flash, Prime or Saver mode, each in Standard or Pro quality. Flash tests cheaply at 480p or 720p, then upscale the winner. The token cost shows before you render. No prompt is needed; add a short note only if you want to steer something.
+5. **Press Render.** The video matches the reference clip's aspect ratio and length, up to 45 seconds on Pro quality in Saver mode. Finished ads land in the Ready tab and My Ads Library, with no watermark on any plan.
 
 A Clone or Playground render does not keep the reference ad's music, so add a licensed track afterwards. VEED is a fine place to do that, along with a last caption pass. AdRender makes the creative only. You upload it to Meta, TikTok or Google and run the campaign there.
 
@@ -138,6 +138,6 @@ Video is priced per second, and the exact token cost shows before you render. Th
 
 ## Next step
 
-Keep VEED for footage you have filmed and for caption work. To test more angles without a shoot, pick two running video ads in your niche in AdRender, render them on Flash for your best seller, and run the winner next to your VEED edit with the same budget. If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+Keep VEED for footage you have filmed and for caption work. To test more angles without a shoot, pick two running video ads in your niche in AdRender, render them in Flash mode for your best seller, and run the winner next to your VEED edit with the same budget. If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
 
 [Start free in AdRender](https://app.adrender.app/signup?src=guide-make-video-ads-in-veed)

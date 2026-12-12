@@ -29,7 +29,7 @@ faq:
   - q: "When can I call something Made in USA?"
     a: "The FTC says an unqualified Made in USA claim needs the product to be all or virtually all made in the US, with final assembly and significant processing done here and negligible foreign content. Flags and US maps can imply the claim too. Otherwise, use a qualified claim such as Made in USA of US and imported parts."
   - q: "Does AdRender check my ad claims for me?"
-    a: "No. AdRender writes ad copy with a safety check and makes the creative, but it is not a legal review and does not know what proof you hold. You are responsible for every claim in an ad you run."
+    a: "No. AdRender writes ad copy with a safety check for banned words and makes the creative, but that check is not a legal review and does not know what proof you hold. You are responsible for every claim in an ad you run."
 related:
   - /guides/customer-review-ads
   - /guides/us-vs-them-comparison-ads
@@ -146,7 +146,7 @@ AdRender makes ad creative: it remakes real running ads, from 100M+ searchable b
 
 A few things help keep claims clean:
 
-- **Copy you control.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check. Treat that check as a first pass, not legal review. In the cockpit your ad copies load as chips you can remove one by one, so drop any line you cannot prove before you press Render.
+- **Copy you control.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check that looks for words on AdRender's banned-words list and words Meta is most likely to reject. It catches risky wording, not unproven claims, so treat it as a first pass, not legal review. In the cockpit your ad copies load as chips you can remove one by one, so drop any line you cannot prove before you press Render.
 - **Your own proven copy.** Upload a brand document with claims your team has already checked, and AdRender pulls in those hooks, headlines and calls to action product by product.
 - **Templates are structure, not proof.** A running ad in your niche may make a claim that is true for that brand and not for yours. Copy the layout and angle, not the promise.
 - **Check every render.** AdRender is AI. Look at the product, every number and every line of text before you spend.

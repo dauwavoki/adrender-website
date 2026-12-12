@@ -132,7 +132,7 @@ CTA tests are easy to set up and easy to misread.
 AdRender makes the creative, including the CTA line on the image. It does not set the platform's button or publish the ad. You pick the button in Ads Manager or TikTok Ads Manager when you upload.
 
 1. **Add your brand.** Scan your website, upload brand assets or connect your Shopify store, on every plan including Free.
-2. **Read the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check. You can also upload a brand document and AdRender pulls in the calls to action you have already written, product by product.
+2. **Read the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check that looks for words on AdRender's banned-words list and words Meta is most likely to reject. You can also upload a brand document and AdRender pulls in the calls to action you have already written, product by product.
 3. **See how running ads place their CTA.** Browse 100M+ real running ads by niche and platform, and pick templates whose CTA placement suits the size you need.
 4. **Render several versions.** Choose several of 11 ad sizes and up to 200 variations per click. The token cost shows before you render, and no plan adds a watermark.
 5. **Check the line.** AdRender is AI, so read every CTA on every render and make sure it matches your landing page and offer.
