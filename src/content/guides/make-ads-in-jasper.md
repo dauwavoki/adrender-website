@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-ads-in-jasper
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 7
 order: 11
 steps:

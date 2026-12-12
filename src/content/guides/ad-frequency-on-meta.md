@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: ad-frequency-on-meta
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 7
 order: 42
 steps:

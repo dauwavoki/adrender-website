@@ -5,7 +5,7 @@ category: Sizes
 slug: shopify-product-image-size-for-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 7
 order: 26
 steps:

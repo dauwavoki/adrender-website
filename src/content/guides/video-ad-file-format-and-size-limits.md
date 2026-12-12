@@ -5,7 +5,7 @@ category: Sizes
 slug: video-ad-file-format-and-size-limits
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 7
 order: 28
 steps:
