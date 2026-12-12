@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-ugc-video-ads-in-arcads
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 4
 order: 6
 steps:
@@ -33,6 +33,7 @@ faq:
   - q: "How long can an AdRender video ad be?"
     a: "Up to 30 seconds today, matched to the length of the reference clip you pick. The aspect ratio also matches the reference video, so a vertical template gives a vertical ad."
 related:
+  - /vs-arcads
   - /guides/ugc-style-video-ads
   - /guides/write-video-ad-hooks
   - /vs-creatify

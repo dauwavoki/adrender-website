@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: youtube-in-stream-ad
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 4
 order: 13
 steps:

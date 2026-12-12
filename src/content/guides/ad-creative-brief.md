@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: ad-creative-brief
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 4
 order: 23
 steps:
