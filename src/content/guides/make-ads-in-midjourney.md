@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-ads-in-midjourney
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 5
 order: 3
 steps:
