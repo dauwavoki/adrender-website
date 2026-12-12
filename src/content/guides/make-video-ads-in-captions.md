@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-video-ads-in-captions
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 6
 steps:
@@ -29,7 +29,7 @@ faq:
   - q: "Can I use Captions AI Ads videos commercially?"
     a: "Captions' help center says videos made with AI Ads can be used commercially, subject to its terms. You are still responsible for the claims in the script and for any AI labels the ad platform asks for."
   - q: "How long can an AdRender video ad be?"
-    a: "Up to 30 seconds today, matched to the length and aspect ratio of the reference video you pick."
+    a: "Up to 45 seconds today, matched to the length and aspect ratio of the reference video you pick."
 related:
   - /guides/ugc-style-video-ads
   - /guides/make-avatar-video-ads-in-heygen
@@ -105,7 +105,7 @@ In AdRender you do not write a script or cast an actor. You pick a video ad that
 2. **Find a template.** Open Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on the UGC-style or demo formats you like. You can add several.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product. Press + to add product photos or a reference image of a presenter you have the right to use.
 4. **Steer it only if needed.** The Clone skill needs no prompt. A short note such as "open on the before shot" changes the angle.
-5. **Press Render.** The video matches the reference clip's length, up to 30 seconds, and its aspect ratio. The token cost shows before you render, and several renders can run at once.
+5. **Press Render.** The video matches the reference clip's length, up to 45 seconds, and its aspect ratio. The token cost shows before you render, and several renders can run at once.
 6. **Download.** Open the Ready tab or My Ads Library, watch it with the sound on and off, and download it with no watermark on any plan. AdRender does not list a captioning feature, so check that the text on screen carries the message with the sound off, or add captions in an editor or the ad platform before you upload.
 
 ## What is different
@@ -114,7 +114,7 @@ In AdRender you do not write a script or cast an actor. You pick a video ad that
 | --- | --- | --- |
 | Where you start | Your product URL, a script and an actor | One of 100M+ real running ads you pick |
 | Presenter | Library actors or your AI Twin | The look of the template, remade with your brand |
-| Length | Script up to 1 minute | Up to 30 seconds, matched to the reference clip |
+| Length | Script up to 1 minute | Up to 45 seconds, matched to the reference clip |
 | Image ads | Image models listed on Max and Frontier | 11 sizes from the same cockpit |
 | Free plan | Free version with a limited feature set | 12 tokens every month, no card |
 | Best for | Talking-head ads from a link, and captioning your own footage | Video and image ads at volume from one brand setup |

@@ -94,7 +94,7 @@ The workflow we recommend:
 2. Pick the one that works
 3. Upscale the winner to 720p, 1080p or 4K
 
-You only pay full price for the ad you're actually going to run. Video ads keep the template's original aspect ratio, and you can use templates up to 15 seconds on Standard and up to 30 seconds on Pro.
+You only pay full price for the ad you're actually going to run. Video ads keep the template's original aspect ratio, and you can use templates up to 30 seconds on Standard and up to 45 seconds on Pro Saver.
 
 ![Video settings with Standard and Pro, the Flash switch, resolutions and variations](/blog/new-cockpit/video-flash-settings.webp "Flash on Standard: 480p at 3 tokens a second, 720p at 6.")
 

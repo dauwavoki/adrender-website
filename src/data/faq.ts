@@ -38,7 +38,7 @@ const TRACK_BRANDS = item(
 
 const VIDEO_LENGTH = item(
   'How long can my video ads be?',
-  "Video renders up to 30 seconds today, matched exactly to your reference clip's length — longer videos are coming soon.",
+  "Video renders up to 45 seconds with Pro Saver, matched exactly to your reference clip's length — longer videos are coming soon.",
 )
 
 const VIDEO_ASPECT = item(

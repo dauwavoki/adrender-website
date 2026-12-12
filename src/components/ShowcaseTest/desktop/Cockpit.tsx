@@ -375,7 +375,7 @@ function SettingsPanel({ state, ads, price }: { state: SceneState; ads: number; 
       <p className="cockpit-pop-title">Settings</p>
       <div className="scv2-set-sub">
         <span>Quality</span>
-        {video ? <span>Standard up to 15s · Pro up to 30s</span> : null}
+        {video ? <span>Standard up to 30s · Pro Saver up to 45s</span> : null}
       </div>
       <div className="scv2-set-seg is-two" data-sc="sc-set-quality">
         <span className="is-on">Standard</span>

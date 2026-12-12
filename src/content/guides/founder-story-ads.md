@@ -127,7 +127,7 @@ The founder on camera has to be you, filmed for real. AdRender helps with everyt
 3. **Add your real photo.** In the cockpit pick your brand and product, then press + to add your own founder photo and workshop shots as references.
 4. **Paste the real line.** Put the exact quote in a short note, for example: "quote card, use this line exactly, founder photo, no extra claims".
 5. **Render and check.** Choose sizes such as Square (1080 x 1080) and Portrait (1080 x 1350), press Render, and check that the quote, the photo and any numbers are exactly right.
-6. **Render product video to run alongside.** The Clone skill remakes a running product video ad for your brand, up to 30 seconds. Run it as a separate ad, not as founder footage.
+6. **Render product video to run alongside.** The Clone skill remakes a running product video ad for your brand, up to 45 seconds. Run it as a separate ad, not as founder footage.
 
 For a written example of a founder story, see [why AdRender was created](/blog/why-i-created-adrender).
 

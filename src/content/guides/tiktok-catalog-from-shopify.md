@@ -5,7 +5,7 @@ category: Shopify
 slug: tiktok-catalog-from-shopify
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 17
 steps:
@@ -131,7 +131,7 @@ AdRender connects to the same Shopify store and makes the videos and images you 
 1. **Connect your store.** In Brands & Campaigns, enter your your-store.myshopify.com address, press Connect Shopify Store and approve read access to products. Your catalog syncs on every plan, including Free. Each product gets hooks, headlines and calls to action with a performance score and a safety check.
 2. **Find TikTok templates.** Open Templates and search 100M+ real ads already running by niche and platform. Press Use on 9:16 product videos you like.
 3. **Pick the product in the cockpit.** It comes straight from your synced catalog. Add photos or clips with + if you want more references.
-4. **Render.** Clone remakes the template video for your brand, up to 30 seconds, matched to the reference clip's length and aspect ratio. The token cost shows before you render.
+4. **Render.** Clone remakes the template video for your brand, up to 45 seconds, matched to the reference clip's length and aspect ratio. The token cost shows before you render.
 5. **Add the videos to TikTok.** Download them with no watermark, then in Catalog Ads add them as your own videos and link each one to its product.
 
 Because the same cockpit makes image ads in 11 sizes, you can render square and vertical product images for the same products at the same time. The page on [scaling across a full catalog](/solutions/full-catalog-scale) shows the approach.

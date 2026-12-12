@@ -141,7 +141,7 @@ The hard part of flexible format is having ten different, finished creatives for
 3. **Pick different templates.** Search the templates, ads remade from 100M+ real running ads searchable by niche and platform, and filter by Facebook or Instagram. Press Use on several different angles: a review ad, an offer ad, a lifestyle ad, a comparison.
 4. **Choose sizes.** In Settings pick Portrait (1080 x 1350), Story/Reel (1080 x 1920) and Square (1080 x 1080).
 5. **Press Render.** Several renders run at the same time, and the ads appear in My Ads Library with no watermark on any plan.
-6. **Add video.** Press Use on a video template and AdRender remakes it with your brand and product, matched to the reference clip's aspect ratio and length, up to 30 seconds.
+6. **Add video.** Press Use on a video template and AdRender remakes it with your brand and product, matched to the reference clip's aspect ratio and length, up to 45 seconds.
 
 ## What it costs in AdRender
 

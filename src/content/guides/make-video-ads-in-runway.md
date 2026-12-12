@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-video-ads-in-runway
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 3
 steps:
@@ -29,7 +29,7 @@ faq:
   - q: "Does Runway publish ads to Meta, Google or TikTok?"
     a: "Runway Ads, announced on September 30, 2026, connects to Meta, Google and TikTok ad accounts, publishes approved variants and reads performance back. Runway's product page says it is included with every paid plan and uses your credits. AdRender does not publish ads: you download the files and upload them yourself."
   - q: "How long can an AdRender video ad be?"
-    a: "Up to 30 seconds today, matched to the length and aspect ratio of the reference video you pick."
+    a: "Up to 45 seconds today, matched to the length and aspect ratio of the reference video you pick."
 related:
   - /guides/video-ad-script-template
   - /guides/write-video-ad-hooks
@@ -108,7 +108,7 @@ In AdRender you do not prompt shot by shot. You pick a video ad that is already 
 2. **Find a video template.** Open Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on a product demo or close-up ad with pacing you like.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product. Press + to add your own product photos.
 4. **Steer it only if needed.** The Clone skill remakes the template video with your brand and product with no prompt. A short note such as "open on the cap twisting off" changes the angle. Playground makes a new video from a prompt if you want to start from an idea.
-5. **Press Render.** The video matches the reference clip's length, up to 30 seconds, and its aspect ratio. The token cost shows before you render.
+5. **Press Render.** The video matches the reference clip's length, up to 45 seconds, and its aspect ratio. The token cost shows before you render.
 6. **Download and upload.** Find it in the Ready tab or My Ads Library and download it with no watermark on any plan. AdRender does not publish to ad platforms, so upload it in Ads Manager yourself.
 
 The same cockpit makes image ads, in 11 sizes, so you can render static ads for the same product in one session.
@@ -118,7 +118,7 @@ The same cockpit makes image ads, in 11 sizes, so you can render static ads for 
 | | Runway | AdRender |
 | --- | --- | --- |
 | Where you start | Your prompt and product photo, clip by clip | One of 100M+ real running ads you pick |
-| Clip length | 2 to 10 seconds per Gen-4.5 clip, assembled on a timeline | Up to 30 seconds in one render, matched to the reference |
+| Clip length | 2 to 10 seconds per Gen-4.5 clip, assembled on a timeline | Up to 45 seconds in one render, matched to the reference |
 | Ad structure | You plan the hook, shots and end card | Comes from the template you pick |
 | Publishing | Runway Ads publishes to Meta, Google and TikTok | Download and upload yourself |
 | Free plan | 125 one-time credits | 12 tokens every month, no card |

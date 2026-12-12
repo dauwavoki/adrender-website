@@ -94,7 +94,7 @@ Rendering several variations of the same Story ad is a quick way to test headlin
 
 ## Image or video for Stories
 
-Image Story ads are quick to make and easy to test. Video Story ads can hold attention longer and show the product in use. In AdRender, video templates follow the same path: press Use on a 9:16 video ad and AdRender remakes it for your brand, up to 30 seconds and matched to the reference clip's length and shape. Video costs more tokens than an image, and the cost is shown before you render.
+Image Story ads are quick to make and easy to test. Video Story ads can hold attention longer and show the product in use. In AdRender, video templates follow the same path: press Use on a 9:16 video ad and AdRender remakes it for your brand, up to 45 seconds and matched to the reference clip's length and shape. Video costs more tokens than an image, and the cost is shown before you render.
 
 ## What it costs
 

@@ -29,7 +29,7 @@ faq:
   - q: "How long can a HeyGen product placement video be?"
     a: "HeyGen's help center says a product placement video must stay under 180 seconds to generate, at 720p or 1080p."
   - q: "How long can an AdRender video ad be?"
-    a: "Up to 30 seconds today, matched to the length and aspect ratio of the reference video you pick."
+    a: "Up to 45 seconds today, matched to the length and aspect ratio of the reference video you pick."
 related:
   - /vs-heygen
   - /guides/ugc-style-video-ads
@@ -106,7 +106,7 @@ In AdRender you do not script or cast from scratch. You pick a video ad that is 
 2. **Find a UGC-style template.** Open Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on the formats you like.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product the video should feature.
 4. **Add references.** Press + to add product photos, or a reference image of a presenter or character you have the right to use.
-5. **Press Render.** No prompt is needed with the Clone skill. The video matches the reference clip's length, up to 30 seconds, and its exact aspect ratio, with no cropping. The token cost shows before you render.
+5. **Press Render.** No prompt is needed with the Clone skill. The video matches the reference clip's length, up to 45 seconds, and its exact aspect ratio, with no cropping. The token cost shows before you render.
 6. **Review and download.** Check every claim, then download from the Ready tab or My Ads Library with no watermark on any plan.
 
 On paid plans, press the Track icon on a brand that runs a lot of UGC-style ads, and its new ads are saved into a folder, so you see new formats as they start running.
@@ -117,7 +117,7 @@ On paid plans, press the Track icon on a brand that runs a lot of UGC-style ads,
 | --- | --- | --- |
 | Where you start | An avatar, a product photo and your script | One of 100M+ real running ads you pick |
 | Product in the video | Combined image of the avatar holding it, then a talking video | Your brand and product applied to the template |
-| Length | Product placement under 180 seconds | Up to 30 seconds, matched to the reference clip |
+| Length | Product placement under 180 seconds | Up to 45 seconds, matched to the reference clip |
 | Free plan | 3 watermarked videos a month, up to 1 minute | 12 tokens every month, no card, no watermark |
 | Your own presenter | Custom avatar with a recorded consent video | A reference image of a presenter you have the right to use |
 | Best for | Presenters, voice cloning and many languages | Video and image ads at volume from one brand setup |

@@ -119,7 +119,7 @@ If you want a single vertical ad for TikTok, Reels, Stories and Shorts:
 4. **Steer the layout if needed.** A short note such as "keep text in the center" helps. No prompt is needed otherwise.
 5. **Set variations and press Render.** Check each result against the margins above before you upload, and render another variation if text sits too low.
 
-For video, a 9:16 reference clip gives a 9:16 ad, up to 30 seconds and matched to the clip's length. The token cost shows before you render, and there is no watermark on any plan.
+For video, a 9:16 reference clip gives a 9:16 ad, up to 45 seconds and matched to the clip's length. The token cost shows before you render, and there is no watermark on any plan.
 
 ## What it costs in AdRender
 

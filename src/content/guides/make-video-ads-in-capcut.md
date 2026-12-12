@@ -27,7 +27,7 @@ faq:
   - q: "Can CapCut send videos to TikTok Ads Manager?"
     a: "Yes. TikTok's help center says the CapCut web version can upload straight to TikTok Ads Manager, where the video appears under Videos. From the desktop app you save the file and upload it yourself."
   - q: "Do I need footage to make a video ad in AdRender?"
-    a: "No. You pick a real video ad as a template and AdRender remakes it with your brand and product, up to 30 seconds and in the same aspect ratio as the reference."
+    a: "No. You pick a real video ad as a template and AdRender remakes it with your brand and product, up to 45 seconds and in the same aspect ratio as the reference."
 related:
   - /solutions/no-filming
   - /solutions/tiktok-ad-maker
@@ -70,7 +70,7 @@ AdRender starts from a different place. You pick a real video ad that is already
 2. **Find a video template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on a video ad with a structure you like.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product. Add product photos or other references with the + button if you want them used.
 4. **Add a note if you want.** No script or prompt is needed. If you want a different hook or offer, write a short note or press Improve prompt.
-5. **Press Render.** The video is matched to the reference clip's length, up to 30 seconds, and to its aspect ratio. Pick a 9:16 template for TikTok, Reels and Shorts.
+5. **Press Render.** The video is matched to the reference clip's length, up to 45 seconds, and to its aspect ratio. Pick a 9:16 template for TikTok, Reels and Shorts.
 6. **Download and upload.** Find it in the Ready tab and My Ads Library, then upload it to your ad account. There is no watermark on any plan.
 
 The Clone skill remakes a winning video ad with your brand and product, and Playground starts from an idea when you do not want a template. Both live in the same cockpit.

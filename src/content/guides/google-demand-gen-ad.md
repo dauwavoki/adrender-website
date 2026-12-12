@@ -108,7 +108,7 @@ From Google Ads Help, checked December 2026:
 5. **Press Render.** AdRender has a system that chooses and calibrates the right setup for each size, so each one is laid out for its shape, not cropped.
 6. **Download and upload.** Open the Ready tab or My Ads Library, download the files and add them to your Demand Gen ad.
 
-AdRender's Square size is 1080 x 1080, which is above Google's 300 x 300 minimum but under its 1200 x 1200 recommendation. For video, pick a video template in the ratio you need. The video matches the reference clip's aspect ratio and length, up to 30 seconds, so pick references of 10 seconds or more for In-stream, then upload the file to your YouTube channel. AdRender also has Medium Rectangle, Leaderboard, Half Page, Wide Skyscraper and Mobile Banner sizes for classic Display; check each file against Google's 150 KB limit before you upload.
+AdRender's Square size is 1080 x 1080, which is above Google's 300 x 300 minimum but under its 1200 x 1200 recommendation. For video, pick a video template in the ratio you need. The video matches the reference clip's aspect ratio and length, up to 45 seconds, so pick references of 10 seconds or more for In-stream, then upload the file to your YouTube channel. AdRender also has Medium Rectangle, Leaderboard, Half Page, Wide Skyscraper and Mobile Banner sizes for classic Display; check each file against Google's 150 KB limit before you upload.
 
 | Demand Gen slot | AdRender size |
 | --- | --- |

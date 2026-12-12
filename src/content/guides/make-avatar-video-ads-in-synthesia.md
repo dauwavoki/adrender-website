@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-avatar-video-ads-in-synthesia
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 4
 steps:
@@ -29,7 +29,7 @@ faq:
   - q: "Can I download videos on Synthesia's free plan?"
     a: "No. Synthesia's help center says Basic and trial users are unable to download videos. Downloads start on Starter, at Full HD 1080p."
   - q: "How long can an AdRender video ad be?"
-    a: "Up to 30 seconds today, matched to the length and aspect ratio of the reference video you pick."
+    a: "Up to 45 seconds today, matched to the length and aspect ratio of the reference video you pick."
 related:
   - /vs-synthesia
   - /vs-heygen
@@ -120,7 +120,7 @@ AdRender does not make a talking avatar read your script. You pick a video ad th
 2. **Find a template.** Open Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on the presenter or UGC-style formats you like.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product.
 4. **Add references.** Press + to add product photos, or a reference image of a presenter you have the right to use.
-5. **Press Render.** No prompt is needed with the Clone skill. The video matches the reference clip's length, up to 30 seconds, and its aspect ratio. The token cost shows before you render.
+5. **Press Render.** No prompt is needed with the Clone skill. The video matches the reference clip's length, up to 45 seconds, and its aspect ratio. The token cost shows before you render.
 6. **Review and download.** Check every claim, then download from the Ready tab or My Ads Library with no watermark on any plan, and upload it to your ad account.
 
 ## What is different

@@ -68,7 +68,7 @@ In AdRender you do not build the ad up from a size, text and a background. You s
 5. **Press Render.** The token cost is shown before you render, so a render never starts without you seeing what it will use. If a render fails, the tokens are returned.
 6. **Download.** Open the Ready tab or My Ads Library, and download. There is no watermark on any plan, including Free.
 
-Video works through the same cockpit. Press Use on a video template, and AdRender remakes it for your brand, up to 30 seconds and matched to the reference clip.
+Video works through the same cockpit. Press Use on a video template, and AdRender remakes it for your brand, up to 45 seconds and matched to the reference clip.
 
 ## A note on running tests
 

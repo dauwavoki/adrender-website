@@ -91,7 +91,7 @@ Each product in Brands & Campaigns also gets hooks, headlines and calls to actio
 | Brand setup | Brand kits, depending on your account | Scan your website, then review |
 | Text in the ad | Drawn text may have spelling errors | Ad copy written per product, with scores and safety checks |
 | Sizes | One size per post | 11 sizes picked before you Render |
-| Video | Not covered in Microsoft's Designer help | Remade from a running video ad, up to 30 seconds |
+| Video | Not covered in Microsoft's Designer help | Remade from a running video ad, up to 45 seconds |
 
 ## What it costs
 

@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: facebook-stories-ad
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 11
 steps:
@@ -135,7 +135,7 @@ AdRender makes the 9:16 version from the same setup as your feed ads, starting f
 1. **Add your brand** by scanning your website, uploading your own assets, or connecting Shopify on any plan, including Free. Each product gets hooks, headlines and calls to action written for it, with a performance score and a safety check. Pick a headline short enough for Facebook's 40-character guidance.
 2. **Pick a template.** Search 100M+ real image and video ads by niche and platform, and press Use on one that fits your offer.
 3. **Choose brand, product and sizes in the cockpit.** AdRender has 11 ad sizes covering Facebook, Instagram and more. Pick 9:16 for Stories and 4:5 for the feed.
-4. **Render.** For video, Clone remakes the template video for your brand. Video runs up to 30 seconds, matches the reference clip's length and keeps its aspect ratio, so start from a 9:16 video template. The token cost shows before you render.
+4. **Render.** For video, Clone remakes the template video for your brand. Video runs up to 45 seconds, matches the reference clip's length and keeps its aspect ratio, so start from a 9:16 video template. The token cost shows before you render.
 5. **Check the safe zones** on the finished ad. If text sits too close to the top or bottom, render another variation with a short note such as "keep text in the center".
 
 ## What it costs in AdRender

@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: product-demo-video-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 21
 steps:
@@ -27,7 +27,7 @@ faq:
   - q: "Can I speed up the footage in a demo?"
     a: "Only if it does not change what the viewer believes about the product. If a speed, a time or a result is the point of the demo, show it at real speed or say on screen that the clip is sped up."
   - q: "Can AdRender make a demo video without filming?"
-    a: "Yes. Clone remakes a running demo video ad for your brand and product, up to 30 seconds, matched to the reference clip's length and aspect ratio. Check every shot against what your product really does before you run it."
+    a: "Yes. Clone remakes a running demo video ad for your brand and product, up to 45 seconds, matched to the reference clip's length and aspect ratio. Check every shot against what your product really does before you run it."
 related:
   - /guides/video-ad-script-template
   - /guides/write-video-ad-hooks
@@ -120,7 +120,7 @@ Keep text and the product away from the bottom and right edges of vertical video
 | Speed to a first ad | A shoot and an edit | A render, once your brand is set up |
 | Best for | The proof shot, real results, stress tests | Testing openings, pacing and structures quickly |
 | What to check | Light, sound, honest timing | That every shot matches what your product really does |
-| Length | Any | Up to 30 seconds, matched to the reference clip |
+| Length | Any | Up to 45 seconds, matched to the reference clip |
 
 Many brands use both: remake two or three running demo structures to find which one people watch, then film that structure for real with your own product.
 
@@ -143,7 +143,7 @@ Many brands use both: remake two or three running demo structures to find which 
 2. **Find a running demo.** In Templates, switch to video and search 100M+ real ads already running by niche and platform. Look for demos whose structure matches your product: a single task, a setup, a feature walk.
 3. **Press Use and pick your brand and product in the cockpit.** Add your own product photos with the + button so the product on screen matches what you sell.
 4. **Choose Clone.** Clone remakes the template video for your brand. A short note such as "open on the grout half cleaned" steers it. Playground makes a new video from a prompt if you would rather describe the demo, with a template optional.
-5. **Render and check.** The video follows the reference clip's length, up to 30 seconds, and keeps its aspect ratio, so pick a short reference for Stories and Shorts. Watch every shot and cut anything your product cannot really do. Label AI-made video where the platform asks.
+5. **Render and check.** The video follows the reference clip's length, up to 45 seconds, and keeps its aspect ratio, so pick a short reference for Stories and Shorts. Watch every shot and cut anything your product cannot really do. Label AI-made video where the platform asks.
 
 ## What it costs in AdRender
 

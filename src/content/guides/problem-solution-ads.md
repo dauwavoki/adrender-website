@@ -127,7 +127,7 @@ AdRender starts from real ads that are already running, searchable by niche and 
 3. **Find problem-solution templates.** Open Templates and search by keyword, niche and platform for split panels, problem headlines and demo videos. Press Use on the ones whose structure fits.
 4. **Pick brand and product, add references.** In the cockpit choose the brand and product, and press + to add your own photo or clip of the fix if you have one.
 5. **Steer it with a short note.** For example: "problem: cables tangled behind desk, fix: organizer holds six cables, no claims beyond tidying". For video, the Clone skill remakes a running video ad without a prompt.
-6. **Choose sizes and press Render.** Pick from 11 sizes in Settings, such as Square (1080 x 1080), Portrait (1080 x 1350) and Story/Reel (1080 x 1920). Video follows the reference clip's length, up to 30 seconds, and its shape. The token cost shows before you render.
+6. **Choose sizes and press Render.** Pick from 11 sizes in Settings, such as Square (1080 x 1080), Portrait (1080 x 1350) and Story/Reel (1080 x 1920). Video follows the reference clip's length, up to 45 seconds, and its shape. The token cost shows before you render.
 7. **Check every version.** The product must be yours, the fix must be real and every claim must match your landing page.
 
 ## What it costs in AdRender

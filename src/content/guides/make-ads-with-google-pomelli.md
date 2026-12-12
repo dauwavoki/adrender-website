@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-ads-with-google-pomelli
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 5
 steps:
@@ -31,7 +31,7 @@ faq:
   - q: "Do Pomelli images carry a watermark?"
     a: "Google's help center says you can choose in Account Settings to add a watermark to exported images so viewers know they were made with AI. It does not describe a watermark that is always on."
   - q: "How is AdRender different from Pomelli?"
-    a: "Pomelli makes campaign ideas and creatives from your Business DNA and your prompts. AdRender starts from one of 100M+ real ads already running in your niche and remakes it with your brand and product, in 11 ad sizes or as a video up to 30 seconds."
+    a: "Pomelli makes campaign ideas and creatives from your Business DNA and your prompts. AdRender starts from one of 100M+ real ads already running in your niche and remakes it with your brand and product, in 11 ad sizes or as a video up to 45 seconds."
 related:
   - /vs-pomelli
   - /guides/make-ads-with-google-gemini
@@ -107,7 +107,7 @@ AdRender also builds your brand from your website, but the creative starts from 
 2. **Check the copy.** Each product gets hooks, headlines and calls to action written for it, each with a performance score and a safety check.
 3. **Pick templates.** Open Templates and search 100M+ real ads already running, image and video, by niche and platform. Press Use on a few with different angles: a product demo, a review, an offer.
 4. **Choose brand and product.** In the cockpit, pick the brand and the product, or press + to add your own photo. No prompt is needed, and a short note can steer the angle.
-5. **Choose sizes and render.** Pick several of 11 ad sizes, covering Facebook, Instagram, LinkedIn, Google, TikTok and more, and press Render. For video, Clone remakes the template video for your brand, up to 30 seconds, matched to the reference clip's length and aspect ratio. The token cost shows before you render.
+5. **Choose sizes and render.** Pick several of 11 ad sizes, covering Facebook, Instagram, LinkedIn, Google, TikTok and more, and press Render. For video, Clone remakes the template video for your brand, up to 45 seconds, matched to the reference clip's length and aspect ratio. The token cost shows before you render.
 6. **Download and upload.** Download from the Ready tab or My Ads Library, with no watermark on any plan, and upload the ads to your ad accounts.
 
 ## What is different
@@ -118,7 +118,7 @@ AdRender also builds your brand from your website, but the creative starts from 
 | Brand setup | Website, Google Business Profile or up to 20 uploaded files | Website scan, uploaded assets or Shopify connection |
 | Ad copy | Headers, descriptions and calls to action in each creative | Hooks, headlines and CTAs per product, each scored and safety checked |
 | Sizes | Resize per image, Animate in 9:16 only | Several of 11 ad sizes in one render |
-| Video | Animate, promo videos, highlight reels and motion images | Clone a running video ad for your brand, up to 30 seconds |
+| Video | Animate, promo videos, highlight reels and motion images | Clone a running video ad for your brand, up to 45 seconds |
 | Publishing | Shares to Google Ads and posts to Instagram | None, you download and upload |
 | Price | No charge as of December 2026, several hundred generations | Free plan with 12 tokens a month, paid plans from $19 |
 | Status | Google Labs experiment | Paid product with a Free plan |

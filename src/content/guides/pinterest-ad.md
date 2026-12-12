@@ -94,7 +94,7 @@ AdRender renders a 2:3 Pin alongside the sizes you use on other platforms, start
 4. **Add a note if you want**, such as "save-worthy, how-to feel" or the season you are planning for.
 5. **Press Render**, then download from My Ads Library and upload to Pinterest Ads Manager.
 
-For a carousel, the Carousel Gallery skill renders carousel and gallery ads from the same brand and product setup. For video Pins, press Use on a video template. The video follows the reference clip's length, up to 30 seconds, and its shape.
+For a carousel, the Carousel Gallery skill renders carousel and gallery ads from the same brand and product setup. For video Pins, press Use on a video template. The video follows the reference clip's length, up to 45 seconds, and its shape.
 
 ## Categories that tend to fit Pinterest
 

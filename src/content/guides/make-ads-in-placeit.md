@@ -82,7 +82,7 @@ Placeit lists Facebook ad templates built around t-shirt mockups, where your des
 5. **Choose sizes and variations.** In Settings, pick from 11 ad sizes, such as Portrait (1080 x 1350) for a 4:5 feed ad, Square (1080 x 1080) and Story/Reel (1080 x 1920), and the number of variations.
 6. **Press Render.** Your ads appear in the Ready tab and in My Ads Library, ready to download with no watermark on any plan.
 
-Each product also gets hooks, headlines and calls to action written for it in Brands & Campaigns, each with a performance score and a safety check, so the text for Ads Manager is ready too. For video, press Use on a running video ad and AdRender remakes it for your brand, up to 30 seconds.
+Each product also gets hooks, headlines and calls to action written for it in Brands & Campaigns, each with a performance score and a safety check, so the text for Ads Manager is ready too. For video, press Use on a running video ad and AdRender remakes it for your brand, up to 45 seconds.
 
 | | Placeit | AdRender |
 | --- | --- | --- |

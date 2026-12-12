@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: listicle-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 22
 steps:
@@ -138,7 +138,7 @@ This is general information, not legal advice. Health, finance and weight loss p
 2. **Find list layouts that are already running.** Search Templates, 100M+ real ads searchable by niche and platform, for list and "reasons" ads, image and video. Pick a layout with the number of lines you need.
 3. **Press Use and pick your brand and product in the cockpit.** A short note such as "list: cold 24 hours, fits cup holder, one-hand lid" steers the lines on the image.
 4. **Choose sizes.** Square (1080 x 1080) for carousel cards and feed, Portrait (1080 x 1350) for feed, Story/Reel (1080 x 1920) for vertical. AdRender has 11 ad sizes in all.
-5. **For a carousel,** render the same template once per reason so the cards look like one set. For video, press Use on a list-style video template and Clone remakes it for your product, up to 30 seconds.
+5. **For a carousel,** render the same template once per reason so the cards look like one set. For video, press Use on a list-style video template and Clone remakes it for your product, up to 45 seconds.
 6. **Check every reason** against what your product really does before you upload the ads to your ad platform.
 
 ## What it costs in AdRender

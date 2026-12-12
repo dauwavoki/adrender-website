@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: microsoft-advertising-image-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 14
 steps:

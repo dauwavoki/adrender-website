@@ -129,7 +129,7 @@ If you only have longer videos, Google's Trim video tool in Asset studio can mak
 
 ## Render bumper ads in AdRender
 
-AdRender remakes video ads from real ads that are already running. The output matches the reference clip's aspect ratio and length, up to 30 seconds, so a 6-second horizontal reference gives you a 6-second horizontal bumper.
+AdRender remakes video ads from real ads that are already running. The output matches the reference clip's aspect ratio and length, up to 45 seconds, so a 6-second horizontal reference gives you a 6-second horizontal bumper.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender pulls in your logo, colors, voice, audience and products, and writes short hooks and headlines for each product with a performance score and a safety check. Pick a line of 15 characters or fewer for the bumper headline.
 2. **Pick a short 16:9 video template.** Switch Templates to video, search 100M+ real ads by niche and filter by Google. Choose a horizontal reference of about 6 seconds and press Use.

@@ -61,7 +61,7 @@ AdRender starts from UGC-style video ads that are already running, picked from 1
 3. **Choose brand and product.** In the cockpit pick the brand and the product the video should feature.
 4. **Add references.** Use the + button to add product photos or a look you like. If you want the same presenter or character across a campaign, add a reference image of them. AdRender supports image and video campaigns that keep your own characters, including UGC.
 5. **Steer it if needed.** A short note can set the angle, for example "reaction to how quickly it works". No script or prompt is required.
-6. **Press Render.** The video follows the reference clip's length, up to 30 seconds, and its shape, so a vertical template gives a vertical ad.
+6. **Press Render.** The video follows the reference clip's length, up to 45 seconds, and its shape, so a vertical template gives a vertical ad.
 7. **Review it with the sound on and off**, then download it from My Ads Library.
 
 The Clone skill remakes a winning video ad with your brand and product without a prompt, which suits a UGC format you have already seen working.

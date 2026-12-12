@@ -65,7 +65,7 @@ AdRender does not start from a blank layout or a stock template. You start from 
 4. **Choose brand, product and size.** In the cockpit pick your brand and then the product. AdRender has 11 ad sizes covering Facebook, Instagram, LinkedIn, Google, TikTok and more. Set the sizes and the number of variations in Settings.
 5. **Press Render.** The ads appear in the Ready tab and in My Ads Library, where you can download them. There is no watermark on any plan, including Free.
 
-You do not need to resize afterwards, because you chose the size before you rendered. Video comes from the same flow. Press Use on a video template, and AdRender remakes it for your brand, up to 30 seconds and matched to the reference clip.
+You do not need to resize afterwards, because you chose the size before you rendered. Video comes from the same flow. Press Use on a video template, and AdRender remakes it for your brand, up to 45 seconds and matched to the reference clip.
 
 ## A note on templates and brand rules
 

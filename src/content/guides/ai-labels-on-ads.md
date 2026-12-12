@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: ai-labels-on-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 30
 steps:

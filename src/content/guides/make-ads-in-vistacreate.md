@@ -81,7 +81,7 @@ AdRender starts from the ad instead of the design. You find a running ad in your
 | Where you start | A ready-made design template | One of 100M+ real ads that are already running |
 | Brand | Brand Kit you fill in and apply | Scanned from your website, applied when you pick the brand |
 | Sizes | Resize after you design | Picked in Settings before you Render |
-| Video | Animated designs and video templates | Remade from a running video ad, up to 30 seconds |
+| Video | Animated designs and video templates | Remade from a running video ad, up to 45 seconds |
 
 ## Keeping score
 

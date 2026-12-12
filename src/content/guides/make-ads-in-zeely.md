@@ -91,7 +91,7 @@ In AdRender you do not pick a format from a short list. You pick an ad that is a
 2. **Pick templates.** Open Templates and search 100M+ real running ads by niche and platform. Press Use on several image or video ads with different angles.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product. Press + to add your own photos.
 4. **Set sizes and variations.** Pick from 11 ad sizes, such as Square (1080 x 1080), Portrait (1080 x 1350) and Story/Reel (1080 x 1920), and the number of variations. The token cost shows before you render.
-5. **Press Render.** Your ads appear in the Ready tab and My Ads Library with no watermark on any plan. Video matches the reference clip's length, up to 30 seconds, and its aspect ratio.
+5. **Press Render.** Your ads appear in the Ready tab and My Ads Library with no watermark on any plan. Video matches the reference clip's length, up to 45 seconds, and its aspect ratio.
 6. **Upload them.** Download the ads and upload them to Meta, TikTok or any other ad account you run yourself.
 
 ## What is different
@@ -101,7 +101,7 @@ In AdRender you do not pick a format from a short list. You pick an ad that is a
 | Where you start | Your product page, then templates or a reference format | One of 100M+ real running ads you pick |
 | Brand setup | Product details and market intelligence per product | Scan your website once, then review |
 | Free plan | No free plan or free trial, paid trials from $19.95 | 12 tokens every month, no card |
-| Video | 9:16, up to 30 seconds depending on model | Up to 30 seconds, matched to the reference clip's ratio |
+| Video | 9:16, up to 30 seconds depending on model | Up to 45 seconds, matched to the reference clip's ratio |
 | Getting ads live | Meta campaigns from the app, export for TikTok | Download and upload to any ad account |
 | Shopify | Pulls product details from your store link | Shopify sync on every plan, including Free |
 

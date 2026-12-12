@@ -90,7 +90,7 @@ AdRender does not ask you to describe the ad. You pick one that is already runni
 5. **Choose sizes and variations.** In Settings, pick Feed Banner (1200 x 628) for landscape, Square (1080 x 1080) and Portrait (1080 x 1350). For uploaded display ads, add Medium Rectangle (300 x 250), Leaderboard (728 x 90) or Half Page (300 x 600). Our [Google display ad sizes guide](/guides/google-display-ad-sizes) explains which banners to make first.
 6. **Press Render.** Download from the Ready tab or My Ads Library, with no watermark on any plan, and upload them to Asset studio's Asset library or straight into your asset group.
 
-For YouTube and video placements, switch the cockpit to video and press Use on a running video ad. The video matches the template's aspect ratio and length, up to 30 seconds.
+For YouTube and video placements, switch the cockpit to video and press Use on a running video ad. The video matches the template's aspect ratio and length, up to 45 seconds.
 
 | | Google Ads Asset studio | AdRender |
 | --- | --- | --- |

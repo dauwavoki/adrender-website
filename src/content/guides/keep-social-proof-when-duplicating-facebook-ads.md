@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: keep-social-proof-when-duplicating-facebook-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 28
 steps:
@@ -118,7 +118,7 @@ AdRender does not publish ads, read post IDs or move engagement. It makes the cr
 
 1. **Add your brand** by scanning your website, uploading assets, or connecting Shopify on any plan, including Free. Each product gets hooks, headlines and calls to action with a performance score and a safety check, so the copy is settled before launch, which matters once ads share a post.
 2. **Render several concepts** from 100M+ real ads already running, searchable by niche and platform, in 4:5 and 9:16.
-3. **Test, then scale the winner by post ID** as described above, and render fresh concepts to test next to it. Clone remakes a running video ad for your brand, up to 30 seconds, and the token cost shows before you render.
+3. **Test, then scale the winner by post ID** as described above, and render fresh concepts to test next to it. Clone remakes a running video ad for your brand, up to 45 seconds, and the token cost shows before you render.
 
 ## What it costs in AdRender
 

@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: whatsapp-status-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 12
 steps:
@@ -131,7 +131,7 @@ AdRender makes the 9:16 creative. You upload it and set up the campaign in Meta'
 1. **Add your brand** by scanning your website, uploading your own photos and documents, or connecting Shopify on any plan, including Free. Each product gets hooks, headlines and calls to action, with a performance score and a safety check.
 2. **Pick a template** from 100M+ real ads already running, searchable by niche and platform. Vertical ads from messaging-led brands in your niche are a good place to start.
 3. **Choose 9:16 in the cockpit** with your brand and product. Add 4:5 if the same campaign also runs in feeds.
-4. **Render image or video.** Clone remakes a video template for your brand, up to 30 seconds and in the reference clip's aspect ratio. Playground makes a new video from a prompt. The token cost shows before you render.
+4. **Render image or video.** Clone remakes a video template for your brand, up to 45 seconds and in the reference clip's aspect ratio. Playground makes a new video from a prompt. The token cost shows before you render.
 5. **Download and upload** the files to your campaign, then preview the WhatsApp Status placement.
 
 ## What it costs in AdRender

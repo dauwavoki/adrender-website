@@ -85,10 +85,10 @@ AdRender renders vertical video ads without a shoot, which suits Shorts, TikTok 
 1. **Set up your brand** in Brands & Campaigns: press Add, type your website, press Scan.
 2. **Pick a 9:16 video template.** Search 100M+ real ads by niche and platform and press Use on a vertical video with a structure you like.
 3. **Choose brand and product**, and add references with + if you want a specific product photo used.
-4. **Press Render.** AdRender remakes the video for your brand. The video matches the reference clip's length, up to 30 seconds, and its shape. Video renders at resolutions up to 4K.
+4. **Press Render.** AdRender remakes the video for your brand. The video matches the reference clip's length, up to 45 seconds, and its shape. Video renders at resolutions up to 4K.
 5. **Download it from My Ads Library** and upload it to YouTube.
 
-A 30-second limit fits Google's own advice for Shorts ads that ask for an action. Render a few versions with different hooks and add them all to the campaign, so Google has more than one vertical video to work with.
+A 45-second limit leaves room for Google's own advice for Shorts ads that ask for an action. Render a few versions with different hooks and add them all to the campaign, so Google has more than one vertical video to work with.
 
 ## Reusing the same video across platforms
 

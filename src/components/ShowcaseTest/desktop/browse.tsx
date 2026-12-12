@@ -187,14 +187,14 @@ function Duration() {
         <em style={{ left: 0, right: 0 }} />
       </span>
       <span className="scv2-dur-row">
-        Max duration <b>30s</b>
+        Max duration <b>45s</b>
       </span>
       <span className="scv2-slider">
         <em style={{ left: 0, right: 0 }} />
         <i style={{ left: '100%' }} />
       </span>
       <span className="scv2-dur-row is-muted">
-        Working range: 4-30s <b>Reset</b>
+        Working range: 4-45s <b>Reset</b>
       </span>
     </div>
   )

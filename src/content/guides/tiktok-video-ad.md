@@ -80,7 +80,7 @@ AdRender makes the video ad itself, without filming. You pick a real video ad th
 1. **Add your brand.** In Brands & Campaigns press Add, type your website, press Scan. Logo, colors, voice and products fill in. Shopify stores can connect and sync products on every plan.
 2. **Pick a vertical video template.** Search Templates for TikTok ads in your niche among 100M+ real ads. Press Use on one that matches the feel you want.
 3. **Choose brand and product.** Add references with + if you want a particular product photo or look.
-4. **Press Render.** AdRender remakes the video for your brand and product. The length follows the reference clip, up to 30 seconds, and a 9:16 reference gives a 9:16 video.
+4. **Press Render.** AdRender remakes the video for your brand and product. The length follows the reference clip, up to 45 seconds, and a 9:16 reference gives a 9:16 video.
 5. **Download and upload** to TikTok Ads Manager from My Ads Library. There is no watermark on any plan.
 
 Render a few versions with different hooks, then use TikTok's split test or a simple side-by-side ad group to see which one holds. The [TikTok ad maker page](/solutions/tiktok-ad-maker) has more on sizing for each placement.

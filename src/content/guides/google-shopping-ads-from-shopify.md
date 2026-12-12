@@ -98,7 +98,7 @@ Your Shopping listings use the clean product photos from your feed, and those sh
 3. **Pick brand and product in the cockpit.** Add references with + if you want a particular photo used.
 4. **Choose sizes in Settings.** Feed Banner (1200 x 628) for the horizontal slot, Square (1080 x 1080) and Portrait (1080 x 1350) for 4:5. Square is above Google's 300 x 300 minimum, though under its 1200 x 1200 recommendation.
 5. **Press Render,** then download from the Ready tab or My Ads Library.
-6. **For video,** pick video templates in 16:9, 1:1 and 9:16. Each video matches its reference clip's aspect ratio and length, up to 30 seconds, so choose references of 10 seconds or more. Upload them to the asset group so Google does not need to make its own.
+6. **For video,** pick video templates in 16:9, 1:1 and 9:16. Each video matches its reference clip's aspect ratio and length, up to 45 seconds, so choose references of 10 seconds or more. Upload them to the asset group so Google does not need to make its own.
 
 Because your whole catalog syncs, you can build a separate asset group, with its own images and videos, for each product line.
 

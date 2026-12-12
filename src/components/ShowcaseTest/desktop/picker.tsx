@@ -15,7 +15,7 @@ import { cx } from '../../site/cx'
 type PickItem = { id: string; src: string; video?: string; tag?: string }
 
 const UPLOAD_NOTE =
-  'Your latest 60 uploads are kept in each of Image and Video mode; older uploads are removed automatically. Images: JPG, PNG or WebP, up to 10 MB. Videos: MP4, MOV or WebM, up to 100 MB and 30 seconds.'
+  'Your latest 60 uploads are kept in each of Image and Video mode; older uploads are removed automatically. Images: JPG, PNG or WebP, up to 10 MB. Videos: MP4, MOV or WebM, up to 100 MB and 45 seconds.'
 
 const MAIN_TABS = ['Add template', 'Add reference', 'Assets'] as const
 const SUB_TABS: Record<0 | 1, readonly string[]> = { 0: ['Upload', 'Saved templates', 'My Ads Library'], 1: ['Upload', 'My Ads Library'] }

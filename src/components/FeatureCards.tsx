@@ -47,8 +47,8 @@ const FEATURES: FeatureCard[] = [
   {
     anchor: 'sizes',
     heading: 'Every size, ready.',
-    sub: '11 image formats and video up to 30 seconds, in one render.',
-    body: 'Choose 1K, 2K or 4K and Standard or Pro quality for images. Video renders at up to 30 seconds, with longer coming soon. No resizing, no re-exporting and no cropping by hand.',
+    sub: '11 image formats and video up to 45 seconds, in one render.',
+    body: 'Choose 1K, 2K or 4K and Standard or Pro quality for images. Video renders at up to 45 seconds with Pro Saver, with longer coming soon. No resizing, no re-exporting and no cropping by hand.',
     imageId: 'F5',
   },
   {

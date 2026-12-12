@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: music-for-video-ads
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 6
 order: 29
 steps:
@@ -27,7 +27,7 @@ faq:
   - q: "Can I use YouTube Audio Library music in an ad on another platform?"
     a: "YouTube's help page calls Audio Library tracks copyright-safe for YouTube videos and says you can monetize them, but it does not say they can be used in ads or off YouTube. Do not assume they can. Use a license that names paid ads on the platforms you need."
   - q: "Does AdRender add licensed music to video ads?"
-    a: "AdRender's product pages do not list a music library or music licensing. Check the audio of every rendered video before you run it, and add or replace music with a track you are licensed to use in ads."
+    a: "No. AdRender does not add a music library, and a Clone or Playground render does not carry over the reference ad's music. Add a track you are licensed to use in ads, in an editor or from the platform's business library."
 related:
   - /guides/tiktok-carousel-ad
   - /guides/meta-partnership-ads
@@ -111,11 +111,11 @@ Music generated with an AI tool still needs the tool's terms to allow commercial
 
 ## Where AdRender fits
 
-AdRender makes the video creative. AdRender's product pages do not list a music library or music licensing, so plan the audio yourself.
+AdRender makes the video creative. A Clone or Playground render does not carry over the reference ad's music, and AdRender has no music library, so the music is yours to add.
 
-1. **Render the video.** Press Use on a video template from 100M+ real ads already running, searchable by niche and platform, pick your brand and product in the cockpit and press Render. Clone remakes the template video for your brand, and Playground makes a new video from a prompt. Videos run up to 30 seconds and keep the reference clip's aspect ratio.
-2. **Check the audio of every render.** Listen to what came out and decide whether it suits the ad.
-3. **Add or replace music in an editor.** Open the video in an editor such as [CapCut](/guides/make-video-ads-in-capcut) and add a track you are licensed to use in ads, or add it in the platform's ads tool from its business library.
+1. **Render the video.** Press Use on a video template from 100M+ real ads already running, searchable by niche and platform, pick your brand and product in the cockpit and press Render. Clone remakes the template video for your brand, and Playground makes a new video from a prompt. Videos run up to 45 seconds and keep the reference clip's aspect ratio.
+2. **Pick the music for the ad.** The reference ad's track does not come with the render, so choose one you are licensed to use.
+3. **Add the music in an editor.** Open the video in an editor such as [CapCut](/guides/make-video-ads-in-capcut) and add a track you are licensed to use in ads, or add it in the platform's ads tool from its business library.
 4. **Add captions,** so the ad works on mute.
 5. **Upload the finished file** to your ad platform. AdRender does not publish ads.
 

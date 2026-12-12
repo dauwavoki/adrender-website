@@ -103,7 +103,7 @@ When reviews and customer photos come in, a third set of ads speaks to the peopl
 5. **Choose sizes and variations in Settings,** such as Square, Portrait and Story/Reel, then press Render.
 6. **Download from the Ready tab or My Ads Library** and schedule each set in your ad account for its wave.
 
-Video ads follow the reference clip's length, up to 30 seconds, and its aspect ratio. On paid plans you can also use the Track icon on a template card to follow a brand in your niche; when it starts running new ads, AdRender saves them into a folder, which is a useful way to see how others launch.
+Video ads follow the reference clip's length, up to 45 seconds, and its aspect ratio. On paid plans you can also use the Track icon on a template card to follow a brand in your niche; when it starts running new ads, AdRender saves them into a folder, which is a useful way to see how others launch.
 
 ## What it costs in AdRender
 

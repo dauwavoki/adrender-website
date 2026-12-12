@@ -83,7 +83,7 @@ In AdRender the layout comes from an ad that is already out in the market, so yo
 | Where you start | A social ad template you edit | One of 100M+ real ads that are already running |
 | Brand | Brand kit you set up and apply | Scanned from your website and applied when you pick the brand |
 | Sizes | Resize each design after you make it | Picked in Settings before you Render |
-| Video | Animation tools and stock video | Remade from a running video ad, up to 30 seconds |
+| Video | Animation tools and stock video | Remade from a running video ad, up to 45 seconds |
 
 ## What it costs in AdRender
 

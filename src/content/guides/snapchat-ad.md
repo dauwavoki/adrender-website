@@ -88,7 +88,7 @@ AdRender renders full-screen 9:16 images and video from real ads, so you can mak
 1. **Scan your brand.** In Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products. You can also connect a Shopify store on any plan, including Free.
 2. **Pick a vertical template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on a 9:16 image or video ad with a layout you like.
 3. **Choose your brand and product.** In the cockpit, choose image or video, then your brand and your product. Press + to add product photos or other references.
-4. **Choose sizes.** For images, select Story/Reel (1080 x 1920) in Settings, along with any other sizes you want from the same render, and the number of variations. For video, the result follows the template's aspect ratio and length, up to 30 seconds, so a 9:16 template gives you a 9:16 Snap ad.
+4. **Choose sizes.** For images, select Story/Reel (1080 x 1920) in Settings, along with any other sizes you want from the same render, and the number of variations. For video, the result follows the template's aspect ratio and length, up to 45 seconds, so a 9:16 template gives you a 9:16 Snap ad.
 5. **Add a note if you want**, such as the offer or the season. You can press Improve prompt to expand it. No prompt is needed.
 6. **Press Render**, then download from the Ready tab or My Ads Library and upload to Snap's Ads Manager. There is no watermark on any plan.
 
