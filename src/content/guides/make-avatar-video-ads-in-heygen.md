@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-avatar-video-ads-in-heygen
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 5
 order: 7
 steps:

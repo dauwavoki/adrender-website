@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: how-many-ads-per-ad-set
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 5
 order: 28
 steps:

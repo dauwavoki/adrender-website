@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: hook-rate-and-hold-rate
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 5
 order: 29
 steps:
