@@ -148,8 +148,8 @@ The useful part for search is volume: you need a different video or carousel for
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan, or connect your Shopify store so products sync, on every plan including Free. Each product gets hooks, headlines and calls to action with a performance score and a safety check.
 2. **Find templates by niche.** Search 100M+ real ads by niche and filter by TikTok. Look for ads that open on a question or a problem, since they translate well to search.
 3. **Render one set per keyword theme.** Press Use, choose the brand and product, and add a short note with the search topic, for example "open with the text Red wine on a white sofa? then show the product". No prompt is needed otherwise.
-4. **Video or carousel.** For video, the output matches the reference video's aspect ratio, so pick a 9:16 template. Standard runs up to 30 seconds and Pro Saver up to 45. For a carousel, use the Carousel Gallery skill or render one image template per card in Story/Reel (1080 x 1920).
-5. **Test on Flash first.** Render a few versions per theme with Flash on at 480p or 720p, then upscale the winners.
+4. **Video or carousel.** For video, the output matches the reference video's aspect ratio, so pick a 9:16 template. Length follows the reference, up to 45 seconds on Pro quality in Saver mode. For a carousel, use the Carousel Gallery skill or render one image template per card in Story/Reel (1080 x 1920).
+5. **Test in Flash mode first.** Render a few versions per theme in Flash mode at 480p or 720p, then upscale the winners.
 6. **Download and add sound.** Files come with no watermark on any plan. Clone and Playground renders do not keep the reference ad's music, so add sound in TikTok or your editor. TikTok carousels require music.
 
 ## What it costs in AdRender

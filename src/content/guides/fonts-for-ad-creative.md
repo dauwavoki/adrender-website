@@ -29,7 +29,7 @@ faq:
   - q: "How many fonts should one ad use?"
     a: "One or two. A single family in two weights is often enough. More fonts make a small ad harder to read and less recognizable as your brand."
   - q: "Does AdRender use my brand font?"
-    a: "AdRender's website scan picks up your logo, colors, voice, audience and products, and fonts are not on that list. The type comes from the template you pick, so choose templates whose type is close to yours, and check each render."
+    a: "AdRender's website scan picks up your logo, colors, voice, audience and products, and fonts are not on that list. The type comes from the template you pick. A note such as \"bold sans-serif headline\" steers the style, but it cannot promise your exact typeface, so choose templates whose type is close to yours and check each render."
 related:
   - /guides/text-on-ad-images
   - /guides/build-a-brand-kit-for-ads
@@ -148,7 +148,7 @@ AdRender remakes real running ads, from 100M+ searchable by niche and platform, 
 
 1. **Add your brand.** Scan your website, upload brand documents or connect your Shopify store, on every plan including Free. The scan picks up your logo, colors, voice, audience and products. Fonts are not on that list.
 2. **Pick templates with type close to yours.** Browse running ads in your niche and press Use on ones whose headline type suits your brand: bold sans serif, elegant serif or playful display.
-3. **Add a note if it matters.** Prompting is optional, but you can add a short note such as "bold sans-serif headline" before you render. Check whether the render follows it.
+3. **Add a note if it matters.** Prompting is optional, but you can add a short note such as "bold sans-serif headline" before you render. AdRender passes it on and the render tries to follow it. The image models behind it take type as a described style, as their makers' own prompt guides describe it, not as a font file, so a note can steer the look toward bold, serif or script but cannot promise an exact typeface. Check each render.
 4. **Render several sizes.** Choose several of 11 ad sizes, from 1080 x 1920 down to the 320 x 50 Mobile Banner, and check the text in each. Small banners need the shortest copy.
 5. **Check every render on a phone.** AdRender is AI, so read every line, price and call to action at real size before you spend.
 

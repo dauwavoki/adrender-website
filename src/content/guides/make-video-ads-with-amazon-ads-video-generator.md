@@ -112,10 +112,10 @@ AdRender starts from video ads that are already running, so you pick a pace and 
 2. **Pick a 16:9 video template.** Switch to Video and search 100M+ real ads by niche. Sponsored Brands video wants 16:9, and AdRender's output matches the reference video's aspect ratio, so press Use on a landscape ad. For a Store campaign with vertical video, pick a 9:16 one.
 3. **Choose brand and product** in the cockpit, or press + to add your own product photos and clips.
 4. **Add a note if you want.** No prompt is needed. A note such as "no prices, product in the first two seconds, large captions" helps the render fit Amazon's rules.
-5. **Test cheaply, then upscale.** Render a few versions with Flash on, then upscale the one you will run. Amazon's minimum is 1280 x 720, so the final file should be 720p or higher.
+5. **Test cheaply, then upscale.** Render a few versions in Flash mode, then upscale the one you will run. Amazon's minimum is 1280 x 720, so the final file should be 720p or higher.
 6. **Download and upload.** Find the video in My Ads Library, with no watermark on any plan, and add it to your Sponsored Brands video ad in Amazon's console.
 
-Two things to know. Clone and Playground renders do not keep the reference ad's music, and Amazon's ads start muted, so use clear on-screen text and add your own licensed audio if you want sound. Amazon's moderation guide says a silent video should make it obvious nobody is speaking, or carry a "No audio" note. Length follows the reference clip: up to 30 seconds on Standard and up to 45 seconds with Pro Saver, which sits inside Amazon's 6 to 45 second range.
+Two things to know. Clone and Playground renders do not keep the reference ad's music, and Amazon's ads start muted, so use clear on-screen text and add your own licensed audio if you want sound. Amazon's moderation guide says a silent video should make it obvious nobody is speaking, or carry a "No audio" note. Length follows the reference clip: up to 45 seconds on Pro quality in Saver mode, which sits inside Amazon's 6 to 45 second range.
 
 AdRender is AI too, so check the product, text and claims on every render before you upload.
 

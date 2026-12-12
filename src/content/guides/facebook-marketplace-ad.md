@@ -144,7 +144,7 @@ AdRender makes the image and video ads. It does not publish them, choose placeme
 6. **Set variations and press Render.** The token cost shows before you render.
 7. **Download** from the Ready tab or My Ads Library, with no watermark on any plan.
 
-For video, switch Templates to video and press Use on a square ad. The output matches the reference video's aspect ratio, up to 45 seconds with Pro Saver. A Clone or Playground render does not keep the reference ad's music, so add a track you are licensed to use.
+For video, switch Templates to video and press Use on a square ad. The output matches the reference video's aspect ratio, up to 45 seconds on Pro quality in Saver mode. A Clone or Playground render does not keep the reference ad's music, so add a track you are licensed to use.
 
 ## What it costs in AdRender
 

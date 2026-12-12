@@ -149,7 +149,7 @@ AdRender makes the creative for in-feed ads: the video and the thumbnail. It doe
 
 1. **Add your brand.** In Brands & Campaigns press Add and scan your website, upload assets, or connect your Shopify store on any plan, including Free. AdRender picks up your logo, colors, voice and products, and writes hooks, headlines and calls to action for each product. Use a short headline as your in-feed headline.
 2. **Pick a video template.** Switch to Video and search 100M+ real running ads by niche, filtering by Google. Choose a horizontal or square reference, since the output matches the reference video's aspect ratio. Clone remakes it for your brand and product, with no prompt needed. Playground makes a new video from a prompt, with a template optional.
-3. **Render and download.** Video runs up to 45 seconds with Pro Saver and up to 30 seconds on Standard, at resolutions up to 4K. The token cost shows before you render. Clone and Playground renders do not keep the reference ad's music, so add your own licensed track if you want one.
+3. **Render and download.** Length follows the reference, up to 45 seconds on Pro quality in Saver mode, at resolutions up to 4K. The token cost shows before you render. Clone and Playground renders do not keep the reference ad's music, so add your own licensed track if you want one.
 4. **Make the thumbnail as a still.** Switch to Image, pick a template with one bold subject, and choose Landscape (1200 x 675), which is 16:9. Google asks for 1280 x 720, so choose 2K resolution and check the exported file's pixel size and file size (under 2 MB) before you upload it to YouTube Studio.
 
 There is no watermark on any plan.

@@ -98,8 +98,8 @@ AdRender starts from a video ad that is already running, so there is no blank ti
 1. **Add your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender pulls your logo, colors, voice, audience and products, and writes hooks, headlines and calls to action for each product, each with a performance score and a safety check. Shopify stores can connect on every plan, including Free.
 2. **Pick a video template.** Switch the cockpit to Video, open Templates and search 100M+ real running ads by niche and platform. Press Use on ads in the shape you need, since the output keeps the reference video's aspect ratio.
 3. **Choose brand and product.** Pick them in the cockpit, or press + to add your own photos or clips.
-4. **Set quality and variations.** Choose Standard or Pro. Flash renders at 480p or 720p for fewer tokens, so you can test several and upscale only the winner. The token cost shows before you render, and no prompt is needed.
-5. **Press Render.** Length matches the reference, up to 30 seconds on Standard and 45 seconds on Pro Saver. Ads land in the Ready tab and My Ads Library, with no watermark on any plan.
+4. **Set mode, quality and variations.** Pick Flash, Prime or Saver mode, each in Standard or Pro quality. Flash mode renders at 480p or 720p for fewer tokens, so you can test several and upscale only the winner. The token cost shows before you render, and no prompt is needed.
+5. **Press Render.** Length matches the reference, up to 45 seconds on Pro quality in Saver mode. Ads land in the Ready tab and My Ads Library, with no watermark on any plan.
 
 A Clone or Playground render does not keep the reference ad's music, so add a licensed track. Clipchamp works well for that last step, and for a caption pass. AdRender makes the creative; it does not publish ads or run campaigns, so you upload the file to your ad account as usual.
 
@@ -128,6 +128,6 @@ Video is priced per second, and you see the token cost before rendering. Free is
 
 ## Next step
 
-Keep Clipchamp for quick edits of footage you already have. To test more angles, render two running video ads from your niche in AdRender on Flash, pick the better one, and run it against your Clipchamp edit with the same budget. If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+Keep Clipchamp for quick edits of footage you already have. To test more angles, render two running video ads from your niche in AdRender in Flash mode, pick the better one, and run it against your Clipchamp edit with the same budget. If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
 
 [Start free in AdRender](https://app.adrender.app/signup?src=guide-make-video-ads-in-clipchamp)

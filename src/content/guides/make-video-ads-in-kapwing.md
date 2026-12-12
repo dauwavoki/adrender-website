@@ -102,8 +102,8 @@ AdRender skips the blank timeline and the prompt. You pick a video ad that is al
 1. **Add your brand.** In Brands & Campaigns press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in, along with hooks, headlines and calls to action for each product, each with a performance score and a safety check. You can also upload brand documents, or connect a Shopify store on any plan, including Free.
 2. **Pick a video template.** Switch the cockpit to Video, open Templates and search 100M+ real running ads by niche and platform. Press Use on ads with the shape you need, since the output keeps the reference's aspect ratio.
 3. **Choose brand and product.** Pick them in the cockpit, or press + to add your own product photos or clips.
-4. **Set quality and variations.** Choose Standard or Pro and the number of variations. Turn on Flash to test at 480p or 720p for fewer tokens, then upscale the winner up to 4K. The cost shows before you render.
-5. **Press Render.** Length matches the reference clip, up to 30 seconds on Standard and 45 seconds on Pro Saver. Ads appear in the Ready tab and My Ads Library with no watermark on any plan.
+4. **Set mode, quality and variations.** Pick Flash, Prime or Saver mode, each in Standard or Pro quality, and the number of variations. Flash tests at 480p or 720p for fewer tokens, then upscale the winner up to 4K. The cost shows before you render.
+5. **Press Render.** Length matches the reference clip, up to 45 seconds on Pro quality in Saver mode. Ads appear in the Ready tab and My Ads Library with no watermark on any plan.
 
 A Clone or Playground render does not keep the reference ad's music, so add a track you are licensed to use. If you want a final subtitle pass or a different cut, open the AdRender file in Kapwing. AdRender only makes the creative; you upload it and run the campaign in your ad account.
 
@@ -133,6 +133,6 @@ Video is priced per second and the token cost is shown before every render. The 
 
 ## Next step
 
-Use Kapwing for team edits, footage you have filmed and subtitle work. To test more angles without a shoot, pick two running video ads in your niche in AdRender, render them on Flash for your best product, and run them against your Kapwing edit with the same budget. If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+Use Kapwing for team edits, footage you have filmed and subtitle work. To test more angles without a shoot, pick two running video ads in your niche in AdRender, render them in Flash mode for your best product, and run them against your Kapwing edit with the same budget. If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
 
 [Start free in AdRender](https://app.adrender.app/signup?src=guide-make-video-ads-in-kapwing)

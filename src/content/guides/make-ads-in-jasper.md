@@ -133,7 +133,7 @@ AdRender is AI too, so check the product, the text and every claim on each rende
 | Brand setup | Brand Voice, Audiences and Knowledge you set up | Website scan, uploads or Shopify connect |
 | Ad layout | You build it in another tool | Comes from the template you pick |
 | Sizes | You resize each design | Several of 11 sizes in one render |
-| Video ads | Not covered in this guide | Video remade from running video ads, up to 30 seconds on Standard and 45 on Pro Saver |
+| Video ads | Not covered in this guide | Video remade from running video ads, up to 45 seconds on Pro quality in Saver mode |
 | Price to start | 7-day Pro trial, then $59 to $69 per seat a month | Free plan, 12 tokens a month, no card |
 
 ## What AdRender costs

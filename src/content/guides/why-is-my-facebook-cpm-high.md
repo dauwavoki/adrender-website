@@ -131,7 +131,7 @@ Creative is the part of CPM you control most directly: a more relevant, higher-q
 
 1. **Add your brand** by scanning your website, uploading assets, or connecting your Shopify store on any plan, including Free. Each product gets hooks, headlines and calls to action, with a performance score and a safety check.
 2. **Find new concepts** among 100M+ real ads already running, searchable by niche and platform. Choose angles different from your tired ad, not the same layout again.
-3. **Render every placement shape.** Choose sizes such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920) so Advantage+ placements have a file for each. For video, Clone remakes a running video ad for your brand, matched to the reference's aspect ratio, up to 45 seconds with Pro Saver.
+3. **Render every placement shape.** Choose sizes such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920) so Advantage+ placements have a file for each. For video, Clone remakes a running video ad for your brand, matched to the reference's aspect ratio, up to 45 seconds on Pro quality in Saver mode.
 4. **Track brands** in your niche on paid plans, so their new ads collect in Saved Templates as starting points for your next refresh.
 
 The token cost shows before each render, and no plan adds a watermark.

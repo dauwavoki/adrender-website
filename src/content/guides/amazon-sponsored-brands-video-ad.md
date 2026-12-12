@@ -134,10 +134,10 @@ AdRender remakes video ads from real ads that are already running, so you can te
 2. **Pick a landscape video template.** Switch to Video and search 100M+ real ads by niche. AdRender's output matches the reference video's aspect ratio, so press Use on a 16:9 ad for a product detail page campaign, or a 9:16 one for a Store campaign.
 3. **Choose brand and product** in the cockpit. Press + to add product photos or clips.
 4. **Add a note if you want.** No prompt is needed, but a note like "product in the first two seconds, no prices, captions above the bottom right" steers the render toward Amazon's rules.
-5. **Set variations and press Render.** The token cost shows first. Use Flash for cheap tests, then upscale the one you will run to 720p or higher, since Amazon's smallest size is 1280 x 720.
+5. **Set variations and press Render.** The token cost shows first. Use Flash mode for cheap tests, then upscale the one you will run to 720p or higher, since Amazon's smallest size is 1280 x 720.
 6. **Download and upload.** Find it in My Ads Library, with no watermark on any plan.
 
-Length follows the reference clip, up to 30 seconds on Standard and up to 45 seconds with Pro Saver, which fits Amazon's 6 to 45 second range. Pick a reference of about 15 to 20 seconds to stay near Amazon's advice. Clone and Playground renders do not keep the reference ad's music, so add your own licensed audio or rely on captions.
+Length follows the reference clip, up to 45 seconds on Pro quality in Saver mode, which fits Amazon's 6 to 45 second range. Pick a reference of about 15 to 20 seconds to stay near Amazon's advice. Clone and Playground renders do not keep the reference ad's music, so add your own licensed audio or rely on captions.
 
 ## What it costs in AdRender
 

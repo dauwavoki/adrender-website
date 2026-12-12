@@ -145,7 +145,7 @@ AdRender makes the image and video ads you add to the campaign. It does not run 
 5. **Choose sizes.** In Settings pick Portrait (1080 x 1350) and Story/Reel (1080 x 1920), add Square (1080 x 1080) for carousel cards, set variations and press Render. The token cost shows before you render.
 6. **Download and upload.** The ads appear in the Ready tab and My Ads Library with no watermark on any plan.
 
-For video, press Use on a video template. The output matches the reference video's aspect ratio, up to 45 seconds with Pro Saver. A Clone or Playground render does not keep the reference ad's music.
+For video, press Use on a video template. The output matches the reference video's aspect ratio, up to 45 seconds on Pro quality in Saver mode. A Clone or Playground render does not keep the reference ad's music.
 
 ## What it costs in AdRender
 
