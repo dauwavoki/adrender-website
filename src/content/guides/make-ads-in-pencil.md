@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-ads-in-pencil
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 4
 order: 3
 steps:
@@ -31,6 +31,7 @@ faq:
   - q: "Do I need ad copy before I start in AdRender?"
     a: "No. When you scan your website, AdRender writes hooks, headlines and calls to action for each product, each with a performance score and a safety check."
 related:
+  - /vs-pencil
   - /guides/make-ads-in-adcreative-ai
   - /guides/ad-creative-testing-framework
   - /solutions/test-before-spending

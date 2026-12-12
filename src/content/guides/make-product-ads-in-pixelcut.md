@@ -5,7 +5,7 @@ category: Make ads in other tools
 slug: make-product-ads-in-pixelcut
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 4
 order: 4
 steps:
@@ -29,6 +29,7 @@ faq:
   - q: "Do I need product photos to use AdRender?"
     a: "No. A website or Shopify store lets AdRender pull in your products and images, and you can also upload your own photos with the + button. You can even start with neither."
 related:
+  - /vs-pixelcut
   - /guides/product-photo-to-ad
   - /guides/make-ads-in-photoroom
   - /solutions/photo-to-full-ad

@@ -5,7 +5,7 @@ category: Shopify
 slug: retargeting-ads-for-shopify-abandoned-carts
 date: 2026-12-11
 checked: December 2026
-review: true
+review: false
 batch: 4
 order: 24
 steps:
