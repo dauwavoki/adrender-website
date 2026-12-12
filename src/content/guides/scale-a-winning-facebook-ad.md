@@ -5,7 +5,7 @@ category: Ad ops and testing
 slug: scale-a-winning-facebook-ad
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 7
 order: 39
 steps:

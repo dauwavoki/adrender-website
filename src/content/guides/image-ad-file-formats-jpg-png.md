@@ -5,7 +5,7 @@ category: Sizes
 slug: image-ad-file-formats-jpg-png
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 7
 order: 29
 steps:

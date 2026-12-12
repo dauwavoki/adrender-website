@@ -5,7 +5,7 @@ category: Shopify
 slug: free-shipping-ads-for-shopify
 date: 2026-12-12
 checked: December 2026
-review: true
+review: false
 batch: 7
 order: 35
 steps:
