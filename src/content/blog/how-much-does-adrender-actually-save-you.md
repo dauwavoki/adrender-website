@@ -44,7 +44,7 @@ A single hired video ad runs $1,000+. Twenty a month — a realistic testing cad
 
 On AdRender's Pro plan, the same $99/mo that produces your static ads also covers up to 83 video ads a month* — no separate subscription, no separate bill.
 
-*Based on 4-second Standard Flash clips at 480p; longer clips, higher resolutions or the Pro model draw more tokens per video — see pricing for exact costs.
+*Based on 4-second Standard Flash clips at 480p; longer clips, higher resolutions or Pro quality draw more tokens per video — see pricing for exact costs.
 
 ## Why it's this different
 
