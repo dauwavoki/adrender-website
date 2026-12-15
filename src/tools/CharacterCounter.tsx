@@ -1,6 +1,7 @@
 import { useId, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { COPY_PLACEMENTS, PLATFORMS, SPECS_CHECKED, countCharacters, type TextField } from './adSpecs'
+import { FitForMe } from './FitForMe'
 
 type Status = { tone: 'ok' | 'warn' | 'over'; text: string }
 
@@ -117,6 +118,17 @@ export function CharacterCounter() {
                 </span>
               </div>
               <p className="tool-hint">{field.note}</p>
+              {status.tone !== 'ok' && (field.suggested ?? field.max) !== undefined ? (
+                <FitForMe
+                  key={`${placement.id}-${field.field}`}
+                  text={value}
+                  field={field.field}
+                  placement={placement.placement}
+                  target={(field.suggested ?? field.max) as number}
+                  doubleWidth={placement.doubleWidth}
+                  onUse={(next) => setTexts((prev) => ({ ...prev, [field.field]: next }))}
+                />
+              ) : null}
             </div>
           )
         })}

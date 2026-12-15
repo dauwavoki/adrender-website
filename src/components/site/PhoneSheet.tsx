@@ -62,9 +62,11 @@ type PhoneSheetProps = {
   signInHref: string
   /** Kept for the caller; Start free stays in the phone header. */
   signupHref: string
+  /** Signed in to the app on this device: the link reads Open app. */
+  signedIn?: boolean
 }
 
-export function PhoneSheet({ onClose, signInHref }: PhoneSheetProps) {
+export function PhoneSheet({ onClose, signInHref, signedIn = false }: PhoneSheetProps) {
   const closeRef = useRef<HTMLButtonElement>(null)
   const [open, setOpen] = useState<string | null>(null)
 
@@ -144,7 +146,7 @@ export function PhoneSheet({ onClose, signInHref }: PhoneSheetProps) {
           })}
 
           <a className="site-sheet-link site-sheet-signin" href={signInHref} onClick={onClose}>
-            Sign in
+            {signedIn ? 'Open app' : 'Sign in'}
           </a>
         </div>
       </div>
