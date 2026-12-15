@@ -1,4 +1,5 @@
 import type { ComponentType } from 'react'
+import { AdResizer } from './AdResizer'
 import { AdSizeFinder } from './AdSizeFinder'
 import { AspectRatioCalculator } from './AspectRatioCalculator'
 import { CharacterCounter } from './CharacterCounter'
@@ -14,4 +15,5 @@ export const TOOL_COMPONENTS: Record<string, ComponentType> = {
   'ad-copy-character-limits': CharacterCounter,
   'aspect-ratio-and-size-calculator': AspectRatioCalculator,
   'store-ad-maker': StoreAdMaker,
+  'ad-resizer': AdResizer,
 }

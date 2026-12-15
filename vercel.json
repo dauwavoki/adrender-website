@@ -122,6 +122,15 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/tools/ad-resizer",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }
