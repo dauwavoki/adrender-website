@@ -5970,3 +5970,107 @@ html.dark .rv-card:hover {
     padding: 0;
   }
 }
+
+/* Website chat as support tickets: staff label, email box, unread dot (Dec 15 2026). */
+.site-chat-launch {
+  position: fixed;
+}
+
+.site-chat-unread {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: var(--danger);
+}
+
+.site-chat-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.site-chat-row.is-client {
+  align-items: flex-end;
+}
+
+.site-chat-row.is-ai,
+.site-chat-row.is-admin {
+  align-items: flex-start;
+}
+
+.site-chat-who {
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.site-chat-msg.is-client {
+  align-self: flex-end;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.site-chat-msg.is-ai,
+.site-chat-msg.is-admin {
+  align-self: flex-start;
+  background: var(--bg-inset);
+  color: var(--text-primary);
+}
+
+.site-chat-msg.is-admin {
+  border: 1px solid var(--border-strong);
+}
+
+.site-chat-email {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.site-chat-email label {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.site-chat-email div {
+  display: flex;
+  gap: 6px;
+}
+
+.site-chat-email input {
+  flex: 1;
+  min-width: 0;
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-input);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.site-chat-email button {
+  height: 36px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.site-chat-email button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

@@ -8,7 +8,7 @@ import { readSitePass } from './sitePass'
 const FREE_TOOL_AI_URL = 'https://oxxsgplmsqajhvjveact.supabase.co/functions/v1/free-tool-ai'
 
 export type FreeToolAiResult =
-  | { ok: true; versions?: string[]; reply?: string; remaining: number; signedIn: boolean }
+  | { ok: true; versions?: string[]; remaining: number; signedIn: boolean; raw: Record<string, unknown> }
   | { ok: false; limit: boolean; signedIn: boolean; message: string }
 
 export async function callFreeToolAi(body: Record<string, unknown>): Promise<FreeToolAiResult> {
@@ -25,9 +25,9 @@ export async function callFreeToolAi(body: Record<string, unknown>): Promise<Fre
       return {
         ok: true,
         versions: Array.isArray(data.versions) ? data.versions.filter((v): v is string => typeof v === 'string') : undefined,
-        reply: typeof data.reply === 'string' ? data.reply : undefined,
         remaining: typeof data.remaining === 'number' ? data.remaining : 0,
         signedIn,
+        raw: data,
       }
     }
     if (res.status === 429 || data.code === 'limit') {
