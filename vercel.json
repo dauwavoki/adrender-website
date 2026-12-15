@@ -113,6 +113,15 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/tools/store-ad-maker",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }

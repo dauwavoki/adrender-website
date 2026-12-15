@@ -22,5 +22,13 @@
     "category": "Sizes",
     "date": "2026-12-15",
     "review": false
+  },
+  {
+    "slug": "store-ad-maker",
+    "title": "Store scanner and free ad maker",
+    "description": "Enter your store's web address to see the products AdRender finds, then pick a product and a template to copy and render an ad. The same scan and Clone skill as the AdRender app, free to try.",
+    "category": "Try AdRender",
+    "date": "2026-12-15",
+    "review": true
   }
 ]
