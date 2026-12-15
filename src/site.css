@@ -1579,7 +1579,8 @@ html.is-banner-peek .site-header {
   gap: 8px;
 }
 
-@media (min-width: 900px) {
+/* Desktop menu from 1120px: with Free Tools added it needs the room (Dec 15 2026). Below that, the phone menu. */
+@media (min-width: 1120px) {
   .site-header-nav {
     position: absolute;
     top: 50%;
@@ -1614,7 +1615,14 @@ html.is-banner-peek .site-header {
   font-weight: 500;
   line-height: 1;
   text-decoration: none;
+  white-space: nowrap;
   cursor: pointer;
+}
+
+@media (max-width: 1279px) {
+  .site-nav-link {
+    padding: 0 9px;
+  }
 }
 
 .site-nav-link:hover,
