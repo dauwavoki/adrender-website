@@ -38,7 +38,7 @@ export function CharacterCounter() {
   const [placementId, setPlacementId] = useState(COPY_PLACEMENTS[0].id)
   const [texts, setTexts] = useState<Record<string, string>>({})
   const [group, setGroup] = useState<Group>('Headline')
-  const [line, setLine] = useState('Free shipping on every order')
+  const [line, setLine] = useState('')
 
   const placement = COPY_PLACEMENTS.find((p) => p.id === placementId) ?? COPY_PLACEMENTS[0]
 
@@ -149,46 +149,58 @@ export function CharacterCounter() {
           <label className="site-label" htmlFor={`${id}-line`}>
             Your {group.toLowerCase()}
           </label>
-          <input id={`${id}-line`} className="site-input" value={line} onChange={(event) => setLine(event.target.value)} />
+          <input
+            id={`${id}-line`}
+            className="site-input"
+            value={line}
+            placeholder={`Type your ${group.toLowerCase()}`}
+            onChange={(event) => setLine(event.target.value)}
+          />
         </div>
-        <p className="tool-count" aria-live="polite">
-          Fits {fitCount} of {everywhere.length}
-        </p>
-        <div className="site-table-wrap">
-          <table className="site-table site-table-stack tool-table">
-            <thead>
-              <tr>
-                <th scope="col">Placement</th>
-                <th scope="col">Field</th>
-                <th scope="col">Limit</th>
-                <th scope="col">Count</th>
-                <th scope="col">Result</th>
-              </tr>
-            </thead>
-            <tbody>
-              {everywhere.map(({ placement: p, field, count }) => {
-                const status = statusFor(count, field)
-                return (
-                  <tr key={`${p.id}-${field.field}`}>
-                    <td data-label="Placement">
-                      <Link to={p.guide} className="tool-link">
-                        {p.placement}
-                      </Link>
-                    </td>
-                    <td data-label="Field">{field.field}</td>
-                    <td data-label="Limit">{limitText(field)}</td>
-                    <td data-label="Count" className="num">
-                      {count}
-                    </td>
-                    <td data-label="Result">
-                      <span className={`tool-status is-${status.tone}`}>{status.text}</span>
-                    </td>
-                  </tr>
-                )
-              })}
-            </tbody>
-          </table>
-        </div>
+        {line.trim() === '' ? (
+          <p className="tool-empty">Type a line above to see which platforms it fits.</p>
+        ) : (
+          <>
+          <p className="tool-count" aria-live="polite">
+            Fits {fitCount} of {everywhere.length}
+          </p>
+          <div className="site-table-wrap">
+            <table className="site-table site-table-stack tool-table">
+              <thead>
+                <tr>
+                  <th scope="col">Placement</th>
+                  <th scope="col">Field</th>
+                  <th scope="col">Limit</th>
+                  <th scope="col">Count</th>
+                  <th scope="col">Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                {everywhere.map(({ placement: p, field, count }) => {
+                  const status = statusFor(count, field)
+                  return (
+                    <tr key={`${p.id}-${field.field}`}>
+                      <td data-label="Placement">
+                        <Link to={p.guide} className="tool-link">
+                          {p.placement}
+                        </Link>
+                      </td>
+                      <td data-label="Field">{field.field}</td>
+                      <td data-label="Limit">{limitText(field)}</td>
+                      <td data-label="Count" className="num">
+                        {count}
+                      </td>
+                      <td data-label="Result">
+                        <span className={`tool-status is-${status.tone}`}>{status.text}</span>
+                      </td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+          </>
+        )}
       </section>
 
       <p className="tool-source">

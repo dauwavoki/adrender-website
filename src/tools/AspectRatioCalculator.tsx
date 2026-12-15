@@ -29,9 +29,9 @@ function gapText(gap: number): string {
 /** Enter a width and height: get the ratio, the nearest standard shape and the ad placements it fits. */
 export function AspectRatioCalculator() {
   const id = useId()
-  const [widthText, setWidthText] = useState('1080')
-  const [heightText, setHeightText] = useState('1350')
-  const [targetText, setTargetText] = useState('1440')
+  const [widthText, setWidthText] = useState('')
+  const [heightText, setHeightText] = useState('')
+  const [targetText, setTargetText] = useState('')
   const [ratioLabel, setRatioLabel] = useState('9:16')
 
   const width = parseSize(widthText)
@@ -74,6 +74,7 @@ export function AspectRatioCalculator() {
               id={`${id}-w`}
               className="site-input"
               inputMode="numeric"
+              placeholder="1080"
               value={widthText}
               onChange={(event) => setWidthText(event.target.value)}
             />
@@ -89,13 +90,16 @@ export function AspectRatioCalculator() {
               id={`${id}-h`}
               className="site-input"
               inputMode="numeric"
+              placeholder="1350"
               value={heightText}
               onChange={(event) => setHeightText(event.target.value)}
             />
           </div>
         </div>
 
-        {!valid || !result ? (
+        {widthText.trim() === '' || heightText.trim() === '' ? (
+          <p className="tool-empty">Type a width and a height to see the ratio and the placements it fits.</p>
+        ) : !valid || !result ? (
           <p className="tool-empty">Enter a width and a height in whole pixels, up to 20,000.</p>
         ) : (
           <>
@@ -201,12 +205,15 @@ export function AspectRatioCalculator() {
               id={`${id}-target`}
               className="site-input"
               inputMode="numeric"
+              placeholder="1440"
               value={targetText}
               onChange={(event) => setTargetText(event.target.value)}
             />
           </div>
         </div>
-        {target === undefined ? (
+        {targetText.trim() === '' ? (
+          <p className="tool-empty">Type a width to see the height for this ratio.</p>
+        ) : target === undefined ? (
           <p className="tool-empty">Enter a width in whole pixels, up to 20,000.</p>
         ) : (
           <p className="tool-answer">
