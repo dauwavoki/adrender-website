@@ -5494,3 +5494,255 @@ html.dark .rv-card:hover {
   outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
+
+/* Free tools (/tools/*), Dec 15 2026. Built from the site's pills, inputs and hairline tables. */
+.tool {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.tool-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  border: 1px solid var(--hairline);
+  border-radius: 20px;
+  background: var(--bg-surface);
+}
+
+.tool-panel .site-h3,
+.tool-notes .site-h3 {
+  margin: 0;
+}
+
+.tool-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.tool-filter legend {
+  margin-bottom: 8px;
+  padding: 0;
+}
+
+.site-pills button.site-pill {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.tool-count {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.tool-empty {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+}
+
+.tool-table td .tool-sub,
+.tool-stats .tool-sub {
+  display: block;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.tool-link {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+}
+
+.tool-link:hover {
+  text-decoration-color: currentColor;
+}
+
+.tool-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.tool-copy {
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.tool-copy:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-hover);
+}
+
+.tool-source,
+.tool-hint {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.tool-hint a,
+.tool-source a,
+.tool-notes a {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tool-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 760px;
+}
+
+.tool-notes p {
+  margin: 0 0 8px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.tool-select {
+  max-width: 420px;
+}
+
+.tool-field-head,
+.tool-field-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tool-limit,
+.tool-field-foot {
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.tool-textarea {
+  min-height: 44px;
+}
+
+.tool-copy-field {
+  padding-top: 8px;
+}
+
+.tool-status {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.tool-status.is-ok {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.tool-status.is-warn {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.tool-status.is-over {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.tool-size-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.tool-size-inputs .site-field {
+  flex: 1 1 160px;
+  max-width: 240px;
+}
+
+.tool-times {
+  padding-bottom: 12px;
+  color: var(--text-muted);
+}
+
+.tool-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.tool-stats div {
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--bg-inset);
+}
+
+.tool-stats dt {
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.tool-stats dd {
+  margin: 4px 0 0;
+  color: var(--text-primary);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 30px;
+}
+
+.tool-h4 {
+  margin: 8px 0 0;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.tool-answer {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.tool-answer strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .tool-panel {
+    padding: 16px;
+  }
+}
