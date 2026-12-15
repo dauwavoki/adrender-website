@@ -2,6 +2,7 @@ import type { ComponentType } from 'react'
 import { AdSizeFinder } from './AdSizeFinder'
 import { AspectRatioCalculator } from './AspectRatioCalculator'
 import { CharacterCounter } from './CharacterCounter'
+import { StoreAdMaker } from './StoreAdMaker'
 
 /**
  * One React component per tool, keyed by the slug in src/data/tools.json.
@@ -12,4 +13,5 @@ export const TOOL_COMPONENTS: Record<string, ComponentType> = {
   'ad-size-finder': AdSizeFinder,
   'ad-copy-character-limits': CharacterCounter,
   'aspect-ratio-and-size-calculator': AspectRatioCalculator,
+  'store-ad-maker': StoreAdMaker,
 }
