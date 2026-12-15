@@ -6075,12 +6075,12 @@ html.dark .rv-card:hover {
   cursor: default;
 }
 
-<<<<<<< HEAD
 /* Rewrite with AI button reads as unavailable until there is text, Dec 15 2026. */
 .tool-fit .site-btn:disabled {
   opacity: 0.5;
   cursor: not-allowed;
-=======
+}
+
 /* Store scanner and free ad maker, Dec 15 2026. */
 .tool-scan-form {
   display: flex;
@@ -6165,5 +6165,4 @@ html.dark .rv-card:hover {
 
 .tool-cockpit-value {
   font-weight: 500;
->>>>>>> feat/store-ad-maker
 }
