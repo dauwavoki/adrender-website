@@ -6074,3 +6074,9 @@ html.dark .rv-card:hover {
   opacity: 0.5;
   cursor: default;
 }
+
+/* Rewrite with AI button reads as unavailable until there is text, Dec 15 2026. */
+.tool-fit .site-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

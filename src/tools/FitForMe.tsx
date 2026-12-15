@@ -33,7 +33,8 @@ export function FitForMe({ text, field, placement, target, doubleWidth, over, on
     const result = await callFreeToolAi({ action: 'fit', text, field, placement, limit: target })
     setBusy(false)
     if (result.ok) {
-      const list = result.versions ?? []
+      // Leave out a version that only repeats what was typed.
+      const list = (result.versions ?? []).filter((v) => v.trim() !== text.trim())
       setVersions(list)
       if (list.length === 0) setNote('No version fit this time. Try again, or shorten it by hand.')
       else if (!result.signedIn) {
