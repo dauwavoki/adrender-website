@@ -4,6 +4,11 @@ import { getSignupUrl } from '../lib/appUrl'
 import { browseTemplates, type LibraryAd } from '../lib/freeToolTry'
 
 const SRC = 'tool-ad-template-library'
+const PER_BRAND = 2
+
+function brandKey(ad: LibraryAd): string {
+  return (ad.brand ?? '').trim().toLowerCase() || ad.image
+}
 
 const NICHES = [
   ['', 'All niches'],
@@ -45,16 +50,38 @@ export function TemplateLibrary() {
   async function load(next: number) {
     setBusy(true)
     setNote(null)
-    const result = await browseTemplates({ niche: niche || undefined, q: q.trim() || undefined, offset: next })
+    // At most PER_BRAND ads from one brand, so one advertiser can't fill the page. Reads up to
+    // 4 pages of the library to find enough different brands.
+    const kept: LibraryAd[] = next === 0 ? [] : [...ads]
+    const counts = new Map<string, number>()
+    for (const ad of kept) counts.set(brandKey(ad), (counts.get(brandKey(ad)) ?? 0) + 1)
+    const before = kept.length
+    let at = next
+    let more = false
+    let failed: string | null = null
+    for (let i = 0; i < 4; i++) {
+      const result = await browseTemplates({ niche: niche || undefined, q: q.trim() || undefined, offset: at })
+      if (!result.ok) {
+        failed = result.limit ? 'You have looked through a lot of ads today. Sign up free to keep browsing.' : result.message
+        break
+      }
+      for (const ad of result.templates) {
+        const key = brandKey(ad)
+        const n = counts.get(key) ?? 0
+        if (n >= PER_BRAND) continue
+        counts.set(key, n + 1)
+        kept.push(ad)
+      }
+      more = result.hasMore
+      if (kept.length - before >= 12 || !more) break
+      at += 24
+    }
     setBusy(false)
     setSearched(true)
-    if (result.ok) {
-      setAds(next === 0 ? result.templates : [...ads, ...result.templates])
-      setOffset(next)
-      setHasMore(result.hasMore)
-      return
-    }
-    setNote(result.limit ? 'You have looked through a lot of ads today. Sign up free to keep browsing.' : result.message)
+    setAds(kept)
+    setOffset(at)
+    setHasMore(more && !failed)
+    if (failed) setNote(failed)
   }
 
   function onSearch(event: FormEvent) {
