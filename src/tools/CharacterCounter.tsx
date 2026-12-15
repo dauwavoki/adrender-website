@@ -118,7 +118,7 @@ export function CharacterCounter() {
                 </span>
               </div>
               <p className="tool-hint">{field.note}</p>
-              {status.tone !== 'ok' && (field.suggested ?? field.max) !== undefined ? (
+              {(field.suggested ?? field.max) !== undefined ? (
                 <FitForMe
                   key={`${placement.id}-${field.field}`}
                   text={value}
@@ -126,6 +126,7 @@ export function CharacterCounter() {
                   placement={placement.placement}
                   target={(field.suggested ?? field.max) as number}
                   doubleWidth={placement.doubleWidth}
+                  over={status.tone !== 'ok'}
                   onUse={(next) => setTexts((prev) => ({ ...prev, [field.field]: next }))}
                 />
               ) : null}

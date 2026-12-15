@@ -13,11 +13,13 @@ type Props = {
   /** Character target: the suggested length where there is one, else the limit. */
   target: number
   doubleWidth?: boolean
+  /** True when the text is over the target: the button reads "Fit it for me". Otherwise "Rewrite with AI". */
+  over: boolean
   onUse: (text: string) => void
 }
 
 /** "Fit it for me": AdRender's AI rewrites text that runs long, in three versions that fit. */
-export function FitForMe({ text, field, placement, target, doubleWidth, onUse }: Props) {
+export function FitForMe({ text, field, placement, target, doubleWidth, over, onUse }: Props) {
   const signedIn = useSignedIn()
   const [busy, setBusy] = useState(false)
   const [versions, setVersions] = useState<string[]>([])
@@ -59,11 +61,18 @@ export function FitForMe({ text, field, placement, target, doubleWidth, onUse }:
   return (
     <div className="tool-fit">
       <div className="tool-fit-row">
-        <button type="button" className="site-btn site-btn-secondary site-btn-sm" onClick={run} disabled={busy}>
-          {busy ? 'Rewriting…' : 'Fit it for me'}
+        <button
+          type="button"
+          className="site-btn site-btn-secondary site-btn-sm"
+          onClick={run}
+          disabled={busy || !text.trim()}
+        >
+          {busy ? 'Rewriting…' : over ? 'Fit it for me' : 'Rewrite with AI'}
         </button>
         <span className="tool-hint">
-          AdRender’s AI rewrites it to {target} characters or fewer.{' '}
+          {over
+            ? `AdRender’s AI rewrites it to ${target} characters or fewer.`
+            : `AdRender’s AI writes 3 new versions in ${target} characters or fewer.`}{' '}
           {signedIn ? 'Free with your account.' : 'A few free tries a day, free to use when you sign up.'}
         </span>
       </div>
