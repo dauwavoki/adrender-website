@@ -1,9 +1,13 @@
 import type { ComponentType } from 'react'
+import { AdCloner } from './AdCloner'
+import { AdCopyWriter } from './AdCopyWriter'
 import { AdResizer } from './AdResizer'
 import { AdSizeFinder } from './AdSizeFinder'
 import { AspectRatioCalculator } from './AspectRatioCalculator'
 import { CharacterCounter } from './CharacterCounter'
+import { ProductPhotoStudio } from './ProductPhotoStudio'
 import { StoreAdMaker } from './StoreAdMaker'
+import { TemplateLibrary } from './TemplateLibrary'
 
 /**
  * One React component per tool, keyed by the slug in src/data/tools.json.
@@ -16,4 +20,8 @@ export const TOOL_COMPONENTS: Record<string, ComponentType> = {
   'aspect-ratio-and-size-calculator': AspectRatioCalculator,
   'store-ad-maker': StoreAdMaker,
   'ad-resizer': AdResizer,
+  'ad-cloner': AdCloner,
+  'ad-template-library': TemplateLibrary,
+  'product-photo-studio': ProductPhotoStudio,
+  'ad-copy-writer': AdCopyWriter,
 }

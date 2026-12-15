@@ -15,6 +15,8 @@ export type ToolMeta = {
   /** ISO date, YYYY-MM-DD. */
   date: string
   review: boolean
+  /** Optional motion graphic shown above the tool: a scene id or name from src/components/scenes. */
+  scene?: string
 }
 
 export const tools: ToolMeta[] = toolsMeta as ToolMeta[]
