@@ -30,5 +30,13 @@
     "category": "Try AdRender",
     "date": "2026-12-15",
     "review": true
+  },
+  {
+    "slug": "ad-resizer",
+    "title": "Ad resizer: one ad in new sizes",
+    "description": "Upload an ad and AdRender re-renders it as a square, portrait or vertical ad, moving the text, product and logo to fit each shape instead of cropping. The same resize as the AdRender app, free to try.",
+    "category": "Try AdRender",
+    "date": "2026-12-15",
+    "review": true
   }
 ]
