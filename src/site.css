@@ -6193,3 +6193,27 @@ html.dark .rv-card:hover {
 .tool-sizes .tool-product {
   gap: 4px;
 }
+
+.tool-library .tool-product {
+  cursor: default;
+}
+
+.tool-library-img {
+  aspect-ratio: 4 / 5;
+}
+
+.tool-library-img img {
+  object-fit: contain;
+}
+
+/* Motion graphic above app-based tools, Dec 15 2026. */
+.tool-scene-section {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.tool-scene {
+  overflow: hidden;
+  border: 1px solid var(--hairline);
+  border-radius: 20px;
+}

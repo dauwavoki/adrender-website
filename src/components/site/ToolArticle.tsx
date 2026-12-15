@@ -2,6 +2,7 @@ import { withSrc } from '../../data/guides'
 import { type ToolMeta } from '../../data/tools'
 import { getSignupUrl } from '../../lib/appUrl'
 import { TOOL_COMPONENTS } from '../../tools'
+import { SceneByName } from '../scenes'
 import { ClosingCta } from './ClosingCta'
 import { SplitHero } from './SplitHero'
 
@@ -21,6 +22,15 @@ export function ToolArticle({ tool }: { tool: ToolMeta }) {
           { label: tool.title },
         ]}
       />
+      {tool.scene ? (
+        <section className="site-section tool-scene-section">
+          <div className="site-column">
+            <div className="tool-scene">
+              <SceneByName name={tool.scene} size="wide" />
+            </div>
+          </div>
+        </section>
+      ) : null}
       <section className="site-section">
         <div className="site-column">
           <Tool />

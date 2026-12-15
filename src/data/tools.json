@@ -29,7 +29,8 @@
     "description": "Enter your store's web address to see the products AdRender finds, then pick a product and a template to copy and render an ad. The same scan and Clone skill as the AdRender app, free to try.",
     "category": "Try AdRender",
     "date": "2026-12-15",
-    "review": true
+    "review": true,
+    "scene": "brands"
   },
   {
     "slug": "ad-resizer",
@@ -37,6 +38,43 @@
     "description": "Upload an ad and AdRender re-renders it as a square, portrait or vertical ad, moving the text, product and logo to fit each shape instead of cropping. The same resize as the AdRender app, free to try.",
     "category": "Try AdRender",
     "date": "2026-12-15",
-    "review": true
+    "review": true,
+    "scene": "sizes"
+  },
+  {
+    "slug": "ad-cloner",
+    "title": "Ad cloner: copy an ad that works for your product",
+    "description": "Upload an ad you like and a photo of your product, and AdRender rebuilds the ad for you, keeping its layout and style and changing the product and words to yours. The Clone skill from the AdRender app, free to try.",
+    "category": "Try AdRender",
+    "date": "2026-12-15",
+    "review": true,
+    "scene": "generation"
+  },
+  {
+    "slug": "ad-template-library",
+    "title": "Ad template library: real ads by niche",
+    "description": "Browse real image ads from AdRender's ad library by niche, longest running first, and pick one to remake for your brand. A free slice of the 100M+ ads in the AdRender app.",
+    "category": "Try AdRender",
+    "date": "2026-12-15",
+    "review": true,
+    "scene": "templates"
+  },
+  {
+    "slug": "product-photo-studio",
+    "title": "Product photo studio: clean backgrounds for ads",
+    "description": "Upload a product photo and pick a background, from clean white to a real setting, and AdRender renders an ad-ready product shot. Free to try.",
+    "category": "Try AdRender",
+    "date": "2026-12-15",
+    "review": true,
+    "scene": "playground"
+  },
+  {
+    "slug": "ad-copy-writer",
+    "title": "Ad copy writer: headlines and primary text",
+    "description": "Tell AdRender's AI what you sell and who it is for, and get headlines, primary text and descriptions that fit Facebook, Instagram, TikTok, Google and more. Free to try.",
+    "category": "Try AdRender",
+    "date": "2026-12-15",
+    "review": true,
+    "scene": "easy-to-use"
   }
 ]
