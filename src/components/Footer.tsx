@@ -48,6 +48,7 @@ export function Footer() {
                 <a href="/#pricing">Pricing</a>
                 <Link to="/faq">FAQ</Link>
                 <Link to="/tutorials">Tutorials</Link>
+                <Link to="/tools">Free Tools</Link>
                 <Link to="/blog/adrender-shopify-app">Shopify app</Link>
               </div>
               <div className="site-footer-col">

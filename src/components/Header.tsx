@@ -53,6 +53,9 @@ export function Header() {
           <NavLink className="site-nav-link" to="/tutorials">
             Tutorials
           </NavLink>
+          <NavLink className="site-nav-link" to="/tools">
+            Free Tools
+          </NavLink>
           {SHOW_GUIDES_IN_MENUS ? (
             <NavLink className="site-nav-link" to="/guides">
               Guides

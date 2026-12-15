@@ -18,6 +18,7 @@ const TOP_LINKS: SheetLink[] = [
   { to: blogIndexPath(), label: 'Blog' },
   { to: '/faq', label: 'FAQ' },
   { to: '/tutorials', label: 'Tutorials' },
+  { to: '/tools', label: 'Free Tools' },
   ...(SHOW_GUIDES_IN_MENUS ? [{ to: '/guides', label: 'Guides' }] : []),
 ]
 
