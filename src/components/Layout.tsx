@@ -2,6 +2,7 @@ import { Outlet } from 'react-router-dom'
 import { BetaBanner } from './BetaBanner'
 import { Footer } from './Footer'
 import { Header } from './Header'
+import { SiteChat } from './site/SiteChat'
 
 export function Layout() {
   return (
@@ -14,6 +15,7 @@ export function Layout() {
         <Outlet />
       </main>
       <Footer />
+      <SiteChat />
     </div>
   )
 }

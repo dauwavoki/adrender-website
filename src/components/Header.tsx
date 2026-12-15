@@ -3,6 +3,7 @@ import { List } from '@phosphor-icons/react'
 import { NavLink } from 'react-router-dom'
 import { useAppUrl } from '../hooks/useAppUrl'
 import { getSignupUrl } from '../lib/appUrl'
+import { useSignedIn } from '../lib/sitePass'
 import { BrandLogoLink } from './BrandLogoLink'
 import { SolutionsNav } from './SolutionsNav'
 import { PrimaryLink } from './site/Buttons'
@@ -18,6 +19,8 @@ export function Header() {
   const menuBtnRef = useRef<HTMLButtonElement>(null)
   const appUrl = useAppUrl()
   const signupUrl = getSignupUrl()
+  // Signed in to the app on this device: one Open app button instead of Sign in and Start free.
+  const signedIn = useSignedIn()
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8)
@@ -58,16 +61,24 @@ export function Header() {
         </nav>
         <div className="site-header-actions">
           <ThemeToggle />
-          <a className="site-signin" href={appUrl}>
-            Sign in
-          </a>
-          <PrimaryLink href={signupUrl} size="header">
-            Start free
-          </PrimaryLink>
+          {signedIn ? (
+            <PrimaryLink href={appUrl} size="header">
+              Open app
+            </PrimaryLink>
+          ) : (
+            <>
+              <a className="site-signin" href={appUrl}>
+                Sign in
+              </a>
+              <PrimaryLink href={signupUrl} size="header">
+                Start free
+              </PrimaryLink>
+            </>
+          )}
         </div>
         <div className="site-header-phone">
-          <PrimaryLink href={signupUrl} arrow={false} size="sm">
-            Start free
+          <PrimaryLink href={signedIn ? appUrl : signupUrl} arrow={false} size="sm">
+            {signedIn ? 'Open app' : 'Start free'}
           </PrimaryLink>
           <button
             ref={menuBtnRef}
@@ -81,7 +92,7 @@ export function Header() {
           </button>
         </div>
       </div>
-      {open ? <PhoneSheet onClose={closeSheet} signInHref={appUrl} signupHref={signupUrl} /> : null}
+      {open ? <PhoneSheet onClose={closeSheet} signInHref={appUrl} signupHref={signupUrl} signedIn={signedIn} /> : null}
     </header>
   )
 }

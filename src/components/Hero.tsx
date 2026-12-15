@@ -2,6 +2,7 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Globe } from '@phosphor-icons/react'
 import { HomeShowcase } from './ShowcaseTest/HomeShowcase'
 import { getSignupUrl } from '../lib/appUrl'
+import { withSignupPages } from '../lib/signupPages'
 import { PrimaryLink, SecondaryLink } from './site/Buttons'
 import { SplitTitle } from './site/SplitTitle'
 import { Stage } from './site/Stage'
@@ -116,7 +117,7 @@ export function Hero({
     e.preventDefault()
     if (isNavigating) return
     setIsNavigating(true)
-    window.location.assign(getSignupUrl(websiteUrl))
+    window.location.assign(withSignupPages(getSignupUrl(websiteUrl)))
   }
 
   return (
