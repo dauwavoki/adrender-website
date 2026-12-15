@@ -5,14 +5,15 @@ import { ComparisonArticle } from '../components/ComparisonPage'
 import { PageMeta } from '../components/PageMeta'
 import { GuideArticle } from '../components/site/GuideArticle'
 import { ToolArticle } from '../components/site/ToolArticle'
+import { ToolsShowcase } from '../components/site/ToolsShowcase'
 import { comparisonPath, getComparisonBySlug, reviewComparisons } from '../data/comparisons'
 import { getGuideBySlug, guidePath, reviewGuides } from '../data/guides'
-import { getToolBySlug, reviewTools, toolPath } from '../data/tools'
+import { getToolBySlug, reviewTools, toolPath, tools } from '../data/tools'
 
 const TITLE = 'Articles review — AdRender'
 const DESCRIPTION = 'Admin review list for guides, tools and comparisons that are live but not published.'
 
-type Kind = 'Guide' | 'Tool' | 'Comparison'
+type Kind = 'Guide' | 'Tool' | 'Comparison' | 'Page'
 
 type Row = {
   kind: Kind
@@ -113,6 +114,17 @@ function buildRows(): Row[] {
         order,
       }
     }),
+    // The Free tools page in its new layout, with every tool, published or not (Dec 15 2026).
+    {
+      kind: 'Page' as const,
+      slug: 'free-tools-page',
+      title: 'Free tools page (new layout)',
+      category: 'Page',
+      to: '/tools',
+      label: '',
+      batch: 0,
+      order: 0,
+    },
   ]
   rows.sort(compareRows)
   return rows
@@ -225,6 +237,7 @@ export function ArticlesReviewPage() {
                     <option value="Guide">Guide</option>
                     <option value="Tool">Tool</option>
                     <option value="Comparison">Comparison</option>
+                    <option value="Page">Page</option>
                   </select>
                 </label>
                 <label className="review-field">
@@ -319,6 +332,13 @@ function ArticlePane({ row }: { row: Row }) {
           rows={comparison.rows}
           cards={comparison.cards}
         />
+      </div>
+    )
+  }
+  if (row.kind === 'Page') {
+    return (
+      <div className="review-article" key={row.to}>
+        <ToolsShowcase tools={tools} />
       </div>
     )
   }

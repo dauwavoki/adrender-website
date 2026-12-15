@@ -6217,3 +6217,232 @@ html.dark .rv-card:hover {
   border: 1px solid var(--hairline);
   border-radius: 20px;
 }
+
+/* Six more free tools (image cropper, safe zones, ad cost, break-even ROAS, UTM, headline ideas), Dec 15 2026. */
+.tool-calc-inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 4px 16px;
+}
+
+.tool-calc-inputs .tool-hint {
+  margin-top: 4px;
+}
+
+.site-label .tool-sub,
+.tool-check .tool-sub {
+  margin-left: 6px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.tool-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px 16px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.tool-choices legend {
+  margin-bottom: 8px;
+}
+
+.tool-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--text-primary);
+  font-size: 15px;
+  line-height: 22px;
+  cursor: pointer;
+}
+
+.tool-check input {
+  margin-top: 4px;
+  accent-color: var(--text-primary);
+}
+
+.tool-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 8px 20px;
+  align-items: end;
+}
+
+.tool-controls input[type='range'] {
+  width: 100%;
+  accent-color: var(--text-primary);
+}
+
+.tool-segment {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-inset);
+}
+
+.tool-segment button {
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.tool-segment button[aria-pressed='true'] {
+  background: var(--bg-page);
+  color: var(--text-primary);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.tool-crop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  align-items: end;
+}
+
+.tool-crop-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+
+.tool-crop-canvas {
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  object-fit: contain;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-inset);
+}
+
+.tool-crop-item figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.tool-safe-wrap {
+  display: grid;
+  gap: 20px;
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .tool-safe-wrap {
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  }
+}
+
+.tool-safe-phone {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--bg-inset);
+}
+
+.tool-safe-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tool-safe-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.tool-safe-cover {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  background: rgba(220, 38, 38, 0.32);
+  color: #fff;
+  font-size: 11px;
+  line-height: 14px;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.tool-safe-cover.is-top {
+  top: 0;
+}
+
+.tool-safe-cover.is-bottom {
+  bottom: 0;
+}
+
+.tool-safe-cover.is-left {
+  right: auto;
+  padding: 0;
+}
+
+.tool-safe-cover.is-right {
+  left: auto;
+  padding: 0;
+}
+
+.tool-safe-cover.is-column {
+  left: auto;
+  writing-mode: vertical-rl;
+}
+
+.tool-safe-box {
+  position: absolute;
+  border: 2px dashed rgba(255, 255, 255, 0.9);
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+}
+
+.tool-utm-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.tool-code {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-inset);
+  color: var(--text-primary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  line-height: 20px;
+  word-break: break-all;
+}
+
+.tool-status.is-ok,
+.tool-status.is-over {
+  display: block;
+}

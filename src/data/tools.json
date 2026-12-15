@@ -76,5 +76,53 @@
     "date": "2026-12-15",
     "review": true,
     "scene": "easy-to-use"
+  },
+  {
+    "slug": "image-crop-for-ad-sizes",
+    "title": "Image cropper for ad sizes",
+    "description": "Crop or pad one image to square, portrait, vertical, landscape and Pin ad sizes in your browser, and download each as JPG or PNG.",
+    "category": "Sizes",
+    "date": "2026-12-15",
+    "review": true
+  },
+  {
+    "slug": "safe-zone-checker",
+    "title": "Safe zone checker for Stories, Reels and TikTok",
+    "description": "Lay your vertical ad over the parts of the screen Instagram and Facebook Stories, Reels and TikTok cover, and see the margins to keep clear.",
+    "category": "Sizes",
+    "date": "2026-12-15",
+    "review": true
+  },
+  {
+    "slug": "ad-cost-calculator",
+    "title": "Ad cost calculator: CPM, CPC and cost per conversion",
+    "description": "Enter a budget, CPM, click-through rate and conversion rate to see impressions, clicks, cost per click, conversions and cost per conversion.",
+    "category": "Budget",
+    "date": "2026-12-15",
+    "review": true
+  },
+  {
+    "slug": "break-even-roas-calculator",
+    "title": "Break-even ROAS calculator",
+    "description": "Enter your price, product cost, shipping and fees to get the return on ad spend where an order neither makes nor loses money.",
+    "category": "Budget",
+    "date": "2026-12-15",
+    "review": true
+  },
+  {
+    "slug": "utm-link-builder",
+    "title": "UTM link builder for Meta, Google and TikTok ads",
+    "description": "Build a tracked link for your ad with UTM parameters, using each platform's dynamic values for campaign, ad set and ad names.",
+    "category": "Tracking",
+    "date": "2026-12-15",
+    "review": true
+  },
+  {
+    "slug": "ai-headline-ideas",
+    "title": "AI ad headline ideas",
+    "description": "Describe what you sell and AdRender's AI writes short ad headlines that fit the length of the placement you pick.",
+    "category": "Ad copy",
+    "date": "2026-12-15",
+    "review": true
   }
 ]
