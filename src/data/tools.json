@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "slug": "ad-size-finder",
+    "title": "Ad size finder: every ad size by platform",
+    "description": "Pick a platform and see every recommended image, video and banner ad size for Facebook, Instagram, TikTok, YouTube, Pinterest, Google, LinkedIn and more, with one-click copy.",
+    "category": "Sizes",
+    "date": "2026-12-15",
+    "review": true
+  },
+  {
+    "slug": "ad-copy-character-limits",
+    "title": "Ad copy character counter and limits",
+    "description": "Count your headline, primary text and description against the character limits of Facebook, Instagram, Google, TikTok, LinkedIn, Pinterest, X, Snapchat, Reddit and Amazon ads.",
+    "category": "Ad copy",
+    "date": "2026-12-15",
+    "review": true
+  },
+  {
+    "slug": "aspect-ratio-and-size-calculator",
+    "title": "Aspect ratio and ad size calculator",
+    "description": "Enter a width and height to get the aspect ratio, the nearest standard ad shape and the platform placements it fits, or work out the pixels for any ratio.",
+    "category": "Sizes",
+    "date": "2026-12-15",
+    "review": true
+  }
+]
