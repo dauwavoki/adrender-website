@@ -1,11 +1,11 @@
 import { useEffect, useRef } from 'react'
 
-/** Brand colors (logo blue → violet → orange) over a near-black base. */
-const BASE: [number, number, number] = [14, 13, 18]
+/** Holiday colors (red → pine green → gold) over a deep green-black base. Brand colors were blue, violet, orange. */
+const BASE: [number, number, number] = [10, 20, 14]
 const COLORS: [number, number, number][] = [
-  [31, 95, 214],
-  [115, 64, 212],
-  [232, 101, 15],
+  [200, 30, 45],
+  [22, 128, 72],
+  [222, 170, 52],
 ]
 
 /** 4×4 Bayer matrix, normalised to 0–1 thresholds. */
@@ -60,7 +60,7 @@ export function BannerDither() {
           const edge = Math.min(1, Math.abs(x - mid) / (width * 0.32))
           const density = wave * (0.28 + 0.72 * edge)
           const on = density > BAYER[(y & 3) * 4 + (x & 3)]
-          // Color band drifts along the strip: blue → violet → orange → blue.
+          // Color band drifts along the strip: red → green → gold → red.
           const band = (((x / width) * 1.5 - t * 0.08) % 1 + 1) % 1
           const color = on ? COLORS[Math.floor(band * COLORS.length) % COLORS.length] : BASE
           const i = (y * width + x) * 4

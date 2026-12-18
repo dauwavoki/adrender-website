@@ -3,6 +3,7 @@
  * `endsAt` is the last calendar day the banner is visible, through end of day in America/New_York.
  * The banner and the Add Discount! button both read from here.
  */
+/** Same 50% code as the Black Friday run (Dec 2026), renamed on the site only. */
 const refCode = 'BLACKFRIDDZF'
 
 export const BANNER_PEEK_EVENT = 'adrender:banner-peek'
@@ -13,21 +14,21 @@ export function dispatchBannerPeek(active: boolean) {
 }
 
 export const banner = {
-  name: 'Black Friday + Cyber Monday',
-  shortName: 'Black Friday',
+  name: 'Holiday prices',
+  shortName: 'Holiday prices',
   discountPercent: 50,
   refCode,
   firstMonthOnly: true,
   href: 'https://app.adrender.app/?ref=' + refCode,
   endsAt: '2026-12-31',
   wide: {
-    before: '🖤 Black Friday + Cyber Monday 🔥 ',
-    strong: '50% Super Discount',
-    after: ' on your first month — until Dec 31! ',
+    before: '🎄 Holiday prices ✨ ',
+    strong: '50% off',
+    after: ' your first month, until Dec 31! ',
     cta: 'Claim it →',
   },
   narrow: {
-    before: '🔥 Black Friday + Cyber Monday: ',
+    before: '🎄 Holiday prices: ',
     strong: '50% off',
     after: ' until Dec 31 →',
   },

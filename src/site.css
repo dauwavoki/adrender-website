@@ -1436,12 +1436,12 @@ html.dark .site-image-card:hover .site-image-card-media {
   color: var(--text-primary);
 }
 
-/* Promo banner: brand-color dither strip with a solid dark label on top. Same look in both themes. */
+/* Promo banner: holiday-color dither strip with a solid dark label on top. Same look in both themes. */
 .site-banner.is-promo {
   position: relative;
   min-height: 40px;
   overflow: hidden;
-  background: #0e0d12;
+  background: #0a140e;
 }
 
 .site-banner-dither {
@@ -1459,7 +1459,7 @@ html.dark .site-image-card:hover .site-image-card-media {
   max-width: calc(100% - 8px);
   padding: 4px 14px;
   border-radius: 999px;
-  background: #0e0d12;
+  background: #0b1f14;
   color: #ffffff;
   font-weight: 500;
 }
@@ -1471,7 +1471,7 @@ html.dark .site-image-card:hover .site-image-card-media {
 
 .site-banner.is-promo strong {
   font-weight: 700;
-  color: #ffb27a;
+  color: #f4c95d;
 }
 
 .site-banner-cta {
@@ -3084,7 +3084,7 @@ html.dark .pbf-card > .pbf-num {
   height: 100%;
   padding: 0 14px;
   border-radius: 999px;
-  background: #0e0d12;
+  background: #0b1f14;
   color: #ffffff;
   white-space: nowrap;
 }
