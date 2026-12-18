@@ -114,7 +114,7 @@ When we checked, the page also ran a holiday offer, from 9 to 21 December 2026, 
 
 ## Same result in AdRender
 
-AdRender does not make a talking avatar read your script. You pick a video ad that is already running and AdRender remakes it around your product.
+AdRender starts from a video ad that is already running and remakes it around your product, so you do not write a script first. For a recurring face, make a character or avatar in Playground, keep it in your Assets library, and reuse it across image and video campaigns, including UGC-style ads.
 
 1. **Add your brand.** In Brands & Campaigns press Add, type your website and press Scan. Your logo, colors, voice, audience and products fill in, and each product gets hooks, headlines and calls to action, each with a performance score and a safety check. On Shopify, connect your store on any plan, including Free.
 2. **Find a template.** Open Templates, switch to video and search 100M+ real ads by niche and platform. Press Use on the presenter or UGC-style formats you like.
@@ -128,7 +128,7 @@ AdRender does not make a talking avatar read your script. You pick a video ad th
 | | Synthesia | AdRender |
 | --- | --- | --- |
 | Where you start | An avatar, your script and a canvas | One of 100M+ real running ads you pick |
-| Avatars in paid ads | Personal avatars with consent; stock avatars need Synthesia's written consent | No avatar library; use a reference image of a presenter you have the right to use |
+| Avatars in paid ads | Personal avatars with consent; stock avatars need Synthesia's written consent | Make characters and avatars in Playground, keep them in your Assets library and reuse them; or use a reference image of a presenter you have the right to use |
 | Shapes | 16:9, 9:16, 1:1, 4:5 and 5:4 | Matches the reference clip; image ads in 11 sizes |
 | Free plan | Basic, watermarked, no downloads | 12 tokens every month, no card, no watermark |
 | Best for | Presenter videos, training and many languages | Video and image ads at volume from one brand setup |
