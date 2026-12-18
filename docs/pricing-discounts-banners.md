@@ -66,9 +66,9 @@ What a token sells for, per plan:
 ## 4. Promo banner
 
 - Text, discount and code live in `src/data/banner.ts`. Change them there only; the banner and the Add Discount! button both read from that file.
-- Current banner (Dec 2026): "Black Friday + Cyber Monday", **50% off your first month**, code `BLACKFRIDDZF`, shows through **Dec 31, 2026** (end of day, New York time).
+- Current banner (from Dec 18, 2026): **"Holiday prices"**, **50% off your first month**, same code `BLACKFRIDDZF` as the Black Friday + Cyber Monday banner it replaced, shows through **Dec 31, 2026** (end of day, New York time).
 - 50% off the first month on each plan: Solo $9.50, Growth $24.50, Pro $49.50, Scale $149.50 (then the normal monthly price).
-- Look: brand-colour pixel dither (`BannerDither`) with a black pill holding the text.
+- Look: holiday-colour pixel dither (`BannerDither`: deep red, pine green and gold over dark evergreen) with a dark evergreen pill holding the text and the discount in gold. The same dither runs in the Add Discount! button and the "discounted price" underline. Before Dec 18, 2026 it used the brand colours (blue, violet, orange) over near-black with a black pill; put those back in `BannerDither.tsx` and `site.css` after the holidays.
 - Behaviour: shows at the top on page load and scrolls away with the page. Scroll up and it slides back down to sit directly above the sticky header (both stay stuck at the top). Scroll down and it slides away. At the very top of the page it is in its normal place. Hover or focus on the Add Discount! button fires the window event `adrender:banner-peek` and slides the banner in the same way. It stays while the pointer is on the button and slides away about 1.5s after the pointer leaves, unless you are scrolling up. The motion is a slide (no fade). The page content does not jump. `prefers-reduced-motion` shows and hides it instantly.
 - When `endsAt` has passed, the banner and the Add Discount! button are both hidden, and none of the scroll behaviour runs.
 
