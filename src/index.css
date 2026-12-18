@@ -284,6 +284,49 @@ html.dark {
     border-radius: 14px;
   }
 
+  .blog-prose .visual-placeholder-box {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px 22px;
+    border: 2px dashed var(--border-strong);
+    border-radius: 14px;
+    background: repeating-linear-gradient(135deg, transparent 0 14px, rgba(127, 127, 127, 0.06) 14px 28px);
+  }
+
+  .blog-prose .visual-placeholder-kicker {
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+  }
+
+  .blog-prose .visual-placeholder dl {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .blog-prose .visual-placeholder dl > div {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: 12px;
+  }
+
+  .blog-prose .visual-placeholder dt {
+    font-weight: 600;
+    color: var(--text-primary);
+    text-transform: capitalize;
+  }
+
+  .blog-prose .visual-placeholder dd {
+    margin: 0;
+    color: var(--text-secondary);
+  }
+
   .blog-prose .blog-figure figcaption {
     max-width: 680px;
     margin: 12px auto 0;

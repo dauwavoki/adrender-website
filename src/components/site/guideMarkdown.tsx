@@ -1,12 +1,66 @@
 import type { Components } from 'react-markdown'
 import { withGuideSrc } from '../../data/guides'
 
+type MdNode = { type: string; tagName?: string; value?: string; properties?: Record<string, unknown>; children?: MdNode[] }
+
+/** The text of a ```visual fence, or null when the block is any other code. */
+function visualFence(node: MdNode | undefined): string | null {
+  const code = node?.children?.[0]
+  if (!code || code.type !== 'element' || code.tagName !== 'code') return null
+  const className = code.properties?.className
+  const classes = Array.isArray(className) ? className.map(String) : typeof className === 'string' ? [className] : []
+  if (!classes.includes('language-visual')) return null
+  return (code.children ?? []).map((child) => child.value ?? '').join('')
+}
+
+/**
+ * A visual still to be made (ad packs). Written in a guide as a fenced block:
+ *
+ *   ```visual
+ *   id: FASH-JEW-01
+ *   format: Static image ad
+ *   size: Portrait 1080 x 1350 (4:5)
+ *   shows: ...
+ *   ```
+ *
+ * It renders as a labelled box until the visual exists. Then replace the whole block with
+ * ![alt](/ad-packs/... "caption"). Ad pack guides stay review: true until every box is replaced.
+ */
+function VisualPlaceholder({ source }: { source: string }) {
+  const rows = source
+    .split(/\r?\n/)
+    .map((line) => /^([A-Za-z][\w -]*):\s*(.*)$/.exec(line.trim()))
+    .filter((match): match is RegExpExecArray => match !== null)
+    .map((match) => ({ key: match[1].trim(), value: match[2].trim() }))
+  const id = rows.find((row) => row.key.toLowerCase() === 'id')?.value ?? ''
+  const rest = rows.filter((row) => row.key.toLowerCase() !== 'id')
+  return (
+    <figure className="blog-figure visual-placeholder" data-visual-id={id}>
+      <div className="visual-placeholder-box">
+        <p className="visual-placeholder-kicker">Visual to make{id ? ` · ${id}` : ''}</p>
+        <dl>
+          {rest.map((row) => (
+            <div key={row.key}>
+              <dt>{row.key}</dt>
+              <dd>{row.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </figure>
+  )
+}
+
 /**
  * Markdown rendering for guides. Same as blog posts: an image alone on its line becomes a wide figure
  * (`![alt](src "caption")`), tables scroll inside a wrapper. Links into the app get ?src=guide-<slug>.
  */
 export function guideMarkdownComponents(slug: string): Components {
   return {
+    pre: ({ node, children }) => {
+      const visual = visualFence(node as unknown as MdNode | undefined)
+      return visual === null ? <pre>{children}</pre> : <VisualPlaceholder source={visual} />
+    },
     p: ({ node, children }) => {
       const kids = node?.children ?? []
       const onlyImage = kids.length === 1 && kids[0].type === 'element' && kids[0].tagName === 'img'

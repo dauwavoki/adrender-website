@@ -1,4 +1,4 @@
-import { ChartBar, FrameCorners, Storefront, TestTube, Wrench, type Icon } from '@phosphor-icons/react'
+import { ChartBar, FrameCorners, Package, Storefront, TestTube, Wrench, type Icon } from '@phosphor-icons/react'
 import type { GuideCategory } from '../../data/guides'
 import type { CoverTone } from '../../data/blogCovers'
 import { cx } from './cx'
@@ -12,6 +12,7 @@ const COVERS: Record<GuideCategory, CoverSpec> = {
   'Ad ops and testing': { toneA: 'amber', toneB: 'blue', icon: TestTube, side: 'right' },
   Shopify: { toneA: 'green', toneB: 'blue', icon: Storefront, side: 'left' },
   Sizes: { toneA: 'orange', toneB: 'violet', icon: FrameCorners, side: 'right' },
+  'Ad packs': { toneA: 'violet', toneB: 'green', icon: Package, side: 'left' },
 }
 
 type GuideCoverProps = {
