@@ -66,14 +66,21 @@ export function guideMarkdownComponents(slug: string): Components {
       const onlyImage = kids.length === 1 && kids[0].type === 'element' && kids[0].tagName === 'img'
       return onlyImage ? <>{children}</> : <p>{children}</p>
     },
-    img: ({ src, alt, title }) => (
-      <figure className="blog-figure">
-        <a href={src} target="_blank" rel="noopener noreferrer">
-          <img src={src} alt={alt ?? ''} loading="lazy" decoding="async" />
-        </a>
-        {title ? <figcaption>{title}</figcaption> : null}
-      </figure>
-    ),
+    img: ({ src, alt, title }) =>
+      typeof src === 'string' && /\.(mp4|webm)$/i.test(src) ? (
+        // A video in image syntax, e.g. an ad pack's video ad: ![alt](/ad-packs/x.mp4 "caption").
+        <figure className="blog-figure">
+          <video src={src} aria-label={alt ?? undefined} controls muted loop playsInline preload="metadata" />
+          {title ? <figcaption>{title}</figcaption> : null}
+        </figure>
+      ) : (
+        <figure className="blog-figure">
+          <a href={src} target="_blank" rel="noopener noreferrer">
+            <img src={src} alt={alt ?? ''} loading="lazy" decoding="async" />
+          </a>
+          {title ? <figcaption>{title}</figcaption> : null}
+        </figure>
+      ),
     table: ({ children }) => (
       <div className="blog-table-wrap">
         <table>{children}</table>

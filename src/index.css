@@ -327,6 +327,16 @@ html.dark {
     color: var(--text-secondary);
   }
 
+  .blog-prose .blog-figure video {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid var(--border-strong);
+    border-radius: 14px;
+  }
+
   .blog-prose .blog-figure figcaption {
     max-width: 680px;
     margin: 12px auto 0;
