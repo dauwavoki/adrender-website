@@ -917,7 +917,7 @@ export const comparisons: ComparisonConfig[] = [
     metaDescription:
       'AdRender vs AdFuse AI: real ad templates from ads running now, native Shopify sync, and a free tier that renews monthly.',
     rows: [
-      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '£8–135/mo billed monthly (GBP), Enterprise custom (checked December 2026)' },
+      { label: 'Starting price', adrender: '$0 free / $19 paid', competitor: '£8–135/mo billed monthly (Basic to Agency), Enterprise custom. AdFuse AI publishes prices in GBP only, no USD (checked December 2026)' },
       {
         label: 'Free tier',
         adrender: '✅ 12 tokens every month, no card required',
