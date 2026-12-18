@@ -1685,9 +1685,10 @@ html.is-banner-peek .site-header {
 
 .site-solutions-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(200px, 260px);
+  /* Solutions, Compare, Guides (Mark, Dec 18 2026). Guides gets the widest column for its long titles. */
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 0.8fr) minmax(0, 1.5fr);
   gap: 8px 16px;
-  width: min(920px, calc(100vw - 48px));
+  width: min(1040px, calc(100vw - 48px));
 }
 
 .site-menu-label {
@@ -1765,6 +1766,25 @@ html.is-banner-peek .site-header {
   max-height: min(64vh, 520px);
   overflow: auto;
   padding-right: 4px;
+}
+
+.site-menu-sublabel {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 10px 0 2px;
+  padding: 4px 8px;
+  background: var(--bg-raised);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.site-menu-guide {
+  min-height: 32px;
+  font-size: 13px;
+  line-height: 18px;
 }
 
 .site-featured {
@@ -2011,6 +2031,25 @@ html.is-banner-peek .site-header {
   font-size: 15px;
   font-weight: 500;
   text-decoration: none;
+}
+
+.site-sheet-sublink-small {
+  min-height: 40px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.site-sheet-sublabel {
+  margin: 12px 0 2px;
+  padding-left: 12px;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 
 .site-sheet-sublink:hover,

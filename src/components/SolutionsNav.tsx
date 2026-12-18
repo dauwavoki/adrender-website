@@ -3,15 +3,17 @@ import { CaretDown, ArrowRight } from '@phosphor-icons/react'
 import { NavLink } from 'react-router-dom'
 import { blogIndexPath } from '../data/blog'
 import { comparisonPath, comparisons } from '../data/comparisons'
+import { guidePath, guidesByCategory } from '../data/guides'
 import { solutionPath, solutions } from '../data/solutions'
 import { cx } from './site/cx'
 import { useMegaMenu } from './site/useMegaMenu'
 
-const mid = Math.ceil(solutions.length / 2)
-const solutionCols = [solutions.slice(0, mid), solutions.slice(mid)]
+/** Published guides only (review drafts are filtered out in data/guides), grouped by category. */
+const guideGroups = guidesByCategory()
 
 /**
- * Desktop Solutions mega menu. Phone uses the sheet in Header.
+ * Desktop Solutions mega menu: Solutions, Compare and Guides, one scrolling column each
+ * (Mark, Dec 18 2026). Phone uses the sheet in Header.
  * Links stay in the HTML when the panel is closed.
  */
 export function SolutionsNav() {
@@ -54,17 +56,21 @@ export function SolutionsNav() {
       <div ref={panelRef} id={menuId} className="site-mega-panel">
         <div className="site-mega-card">
           <div className="site-solutions-grid">
-            {solutionCols.map((col, index) => (
-              <div key={index}>
-                {index === 0 ? <p className="site-menu-label">Solutions</p> : <p className="site-menu-label" aria-hidden>&nbsp;</p>}
-                {col.map((item) => (
+            <div>
+              <p className="site-menu-label">Solutions</p>
+              <div className="site-menu-scroll">
+                {solutions.map((item) => (
                   <NavLink key={item.slug} to={solutionPath(item.slug)} className="site-menu-simple" onClick={close}>
                     {item.navLabel}
                     <ArrowRight size={14} aria-hidden />
                   </NavLink>
                 ))}
+                <NavLink to="/solutions" end className="site-menu-simple" onClick={close}>
+                  All solutions
+                  <ArrowRight size={14} aria-hidden />
+                </NavLink>
               </div>
-            ))}
+            </div>
             <div>
               <p className="site-menu-label">Compare</p>
               <div className="site-menu-scroll">
@@ -83,6 +89,31 @@ export function SolutionsNav() {
                   All comparisons
                   <ArrowRight size={14} aria-hidden />
                 </NavLink>
+              </div>
+            </div>
+            <div>
+              <p className="site-menu-label">Guides</p>
+              <div className="site-menu-scroll">
+                <NavLink to="/guides" end className="site-menu-simple" onClick={close}>
+                  All guides
+                  <ArrowRight size={14} aria-hidden />
+                </NavLink>
+                {guideGroups.map((group) => (
+                  <div key={group.category} className="site-menu-group">
+                    <p className="site-menu-sublabel">{group.category}</p>
+                    {group.guides.map((guide) => (
+                      <NavLink
+                        key={guide.slug}
+                        to={guidePath(guide.slug)}
+                        className="site-menu-simple site-menu-guide"
+                        onClick={close}
+                      >
+                        {guide.title}
+                        <ArrowRight size={14} aria-hidden />
+                      </NavLink>
+                    ))}
+                  </div>
+                ))}
               </div>
             </div>
           </div>

@@ -98,7 +98,8 @@ export const COMPANY_LINKS = [
 ] as const
 
 /**
- * Master switch for the "Guides" entry in the header and the phone menu.
- * Off until Mark says to turn it on (set to true). Nothing else depends on it.
+ * Switch for a separate top-level "Guides" link in the header bar and the phone menu.
+ * Guides are listed under the Solutions menu (desktop) and a Guides dropdown (phone) since
+ * Dec 18 2026, per Mark, so this extra link stays off. Nothing else depends on it.
  */
 export const SHOW_GUIDES_IN_MENUS = false

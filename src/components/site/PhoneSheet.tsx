@@ -4,12 +4,15 @@ import { CaretDown, X } from '@phosphor-icons/react'
 import { NavLink } from 'react-router-dom'
 import { blogIndexPath } from '../../data/blog'
 import { comparisonPath, comparisons } from '../../data/comparisons'
+import { guidePath, guidesByCategory } from '../../data/guides'
 import { solutionPath, solutions } from '../../data/solutions'
 import { COMPANY_LINKS, PRODUCT_BRAND, PRODUCT_MAKE, SHOW_GUIDES_IN_MENUS } from './navData'
 import { ThemePill } from './ThemeToggle'
 
-type SheetLink = { to: string; label: string }
-type SheetGroup = { id: string; label: string; links: SheetLink[] }
+type SheetLink = { to: string; label: string; small?: boolean }
+type SheetHeading = { heading: string }
+type SheetItem = SheetLink | SheetHeading
+type SheetGroup = { id: string; label: string; links: SheetItem[] }
 
 /** Always-visible rows at the top of the phone menu (Mark, Dec 2 2026). Everything else sits in a dropdown. */
 const TOP_LINKS: SheetLink[] = [
@@ -49,6 +52,18 @@ const groups: SheetGroup[] = [
     links: [
       { to: blogIndexPath('comparisons'), label: 'All comparisons' },
       ...comparisons.map((item) => ({ to: comparisonPath(item.slug), label: item.competitor })),
+    ],
+  },
+  {
+    // Published guides only, grouped by category (Mark, Dec 18 2026: guides live under Solutions).
+    id: 'guides',
+    label: 'Guides',
+    links: [
+      { to: '/guides', label: 'All guides' },
+      ...guidesByCategory().flatMap((group): SheetItem[] => [
+        { heading: group.category },
+        ...group.guides.map((guide) => ({ to: guidePath(guide.slug), label: guide.title, small: true })),
+      ]),
     ],
   },
   {
@@ -130,12 +145,22 @@ export function PhoneSheet({ onClose, signInHref, signedIn = false }: PhoneSheet
                 <div id={panelId} className="site-sheet-drop" inert={!isOpen || undefined}>
                   <div className="site-sheet-drop-inner">
                     {group.links.map((link) =>
-                      link.to.startsWith('/#') ? (
+                      'heading' in link ? (
+                        <p key={`h-${link.heading}`} className="site-sheet-sublabel">
+                          {link.heading}
+                        </p>
+                      ) : link.to.startsWith('/#') ? (
                         <a key={link.to} className="site-sheet-sublink" href={link.to} onClick={onClose}>
                           {link.label}
                         </a>
                       ) : (
-                        <NavLink key={link.to} className="site-sheet-sublink" to={link.to} onClick={onClose}>
+                        <NavLink
+                          key={link.to}
+                          className={link.small ? 'site-sheet-sublink site-sheet-sublink-small' : 'site-sheet-sublink'}
+                          to={link.to}
+                          end={link.to === '/guides' || undefined}
+                          onClick={onClose}
+                        >
                           {link.label}
                         </NavLink>
                       ),
