@@ -76,10 +76,11 @@ AdRender starts from a video ad that is already running. Scan your website and y
 - **No shoot and no script.** Clone remakes the template video for your brand and product. Playground makes a new video from your prompt, with a template optional.
 - **Modes for testing and finishing.** Flash, Prime and Saver modes, each in Standard or Pro quality. Videos run up to 45 seconds on Pro quality in Saver mode, and the token cost shows before you render.
 - **The right frame.** Output matches the reference video's aspect ratio, so there is no cropping.
+- **Characters you can reuse.** Make a character or avatar in Playground, keep it in your Assets library, and reuse it across image and video campaigns.
 - **Copy you can check.** Hooks, headlines and calls to action per product, each with a performance score and a safety check.
 - **Image ads too.** The same cockpit renders still ads in several of 11 ad sizes, and downloads come as PNG, JPG or MP4 with no watermark on any plan.
 
-**Where it falls short.** Clone and Playground videos do not keep the reference ad's music, so you add a licensed track. There is no avatar library and no timeline editor, and AdRender does not publish ads: you download and upload them.
+**Where it falls short.** Clone and Playground videos do not keep the reference ad's music, so you add a licensed track. There is no timeline editor, and AdRender does not publish ads: you download and upload them.
 
 **Price.** Free plan with 12 tokens a month, no card. Solo $19 a month (up to 12 video ads or 150 image ads), Growth $49, Pro $99 (up to 83 video ads), Scale $299 (up to 291).
 
@@ -95,7 +96,7 @@ Creatify makes video ads from a product link with AI avatars. Its site lists 1,5
 
 **Price.** Standard $10 a month and Pro $27 a month, both billed yearly, with higher prices for monthly billing. Free gives 10 credits a month, up to 2 video ads, watermarked.
 
-**Pick this instead of AdRender if** you want avatar ads and want to push them to ad accounts from one place. See [AdRender vs Creatify](/vs-creatify).
+**Pick this instead of AdRender if** you want a ready library of stock AI actors and want to push ads to ad accounts from one place. See [AdRender vs Creatify](/vs-creatify).
 
 ## InVideo
 

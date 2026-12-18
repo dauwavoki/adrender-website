@@ -89,7 +89,7 @@ Creatify turns a product link into avatar ads. Its site lists 1,500+ actors and 
 
 **Price.** Standard $10 a month and Pro $27 a month, billed yearly. Pro allows exports up to 10 minutes and 3 custom avatars. Free gives 10 credits a month, up to 2 video ads.
 
-**Pick it if** you want avatar ads and launching in one tool. See [AdRender vs Creatify](/vs-creatify).
+**Pick it if** you want a ready library of stock AI actors and launching from the same tool. See [AdRender vs Creatify](/vs-creatify).
 
 ## HeyGen
 
@@ -146,11 +146,11 @@ AdRender takes the format-first route. You scan your website, or connect Shopify
 **Where it does well.**
 
 - **Hooks from the market.** You start from UGC-style formats that already run, and each product gets hooks, headlines and calls to action with a performance score and a safety check.
-- **Your own characters.** Add a reference image of a presenter you have the right to use to keep the same person across a campaign.
+- **Your own characters and avatars.** Make a character or avatar in Playground, keep it in your Assets library, and reuse it across image and video campaigns, so the same person fronts every UGC-style ad. You can also add a reference image of a presenter you have the right to use.
 - **Video and image from one setup.** Videos match the reference video's aspect ratio and run up to 45 seconds on Pro quality in Saver mode, and still ads come in several of 11 ad sizes.
 - **No watermark** on any plan, and failed renders return their tokens.
 
-**Where it falls short.** There is no avatar library or script-to-presenter flow, and Clone and Playground videos do not keep the reference ad's music. AdRender does not publish ads; you download and upload them.
+**Where it falls short.** Clone and Playground videos do not keep the reference ad's music, so add a track you have the rights to. AdRender does not publish ads; you download and upload them.
 
 **Price.** Free plan with 12 tokens a month, no card. Solo $19 a month for up to 12 video ads or 150 image ads, Growth $49, Pro $99, Scale $299.
 

@@ -302,8 +302,8 @@ export const reviewComparisons: ComparisonConfig[] = [
         competitor: 'Starter is $59 a month billed monthly, or $41.30 a month billed quarterly, with 1,500 credits a month. Growth is $79, or $55.30 billed quarterly. Pro is $149, or $104.30 billed quarterly. Yearly billing 50% off. Enterprise on custom pricing (checked December 2026)',
       },
       {
-        label: 'AI actors',
-        adrender: 'No avatar library. Add a reference image of a presenter you have the right to use, to keep the same character across a campaign',
+        label: 'Actors and characters',
+        adrender: 'Make your own characters and avatars in Playground, keep them in your Assets library and reuse them across image and video campaigns, including UGC-style ads. Or add a reference image of a presenter you have the right to use',
         competitor: '300+ AI actors on Starter, 500+ on Growth and 1,000+ on Pro, custom avatars, talking actors in 50+ languages with lip-sync, and Product in Hand',
       },
       {

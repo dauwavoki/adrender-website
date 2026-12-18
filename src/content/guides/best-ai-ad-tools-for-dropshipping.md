@@ -71,9 +71,9 @@ What we looked at:
 
 AdRender remakes real ads that are already running. You search 100M+ of them by niche and platform, press Use on the ones whose hook and layout fit your product, and AdRender renders them with your brand and product as image ads in several of 11 sizes, or as video.
 
-**Why it fits dropshipping.** You can see what is already running for products like yours before you make anything, so each test starts from an angle that is out in the market rather than a guess. Connect your Shopify store on any plan, or scan a product page, and every product comes in with hooks, headlines and calls to action, each with a performance score and a safety check against a banned-words list and words likely to be banned by Meta. Concurrent renders run 10 at a time on Free, 30 on Solo and unlimited on Scale, so a new product's ads can render together. Paid plans track brands, 20 on Solo and up to unlimited on Scale: when a brand you follow starts running new ads, AdRender saves them to a folder for you. Video is on every plan, and you can test cheaply in Flash mode before you spend more tokens on the winner.
+**Why it fits dropshipping.** You can see what is already running for products like yours before you make anything, so each test starts from an angle that is out in the market rather than a guess. Connect your Shopify store on any plan, or scan a product page, and every product comes in with hooks, headlines and calls to action, each with a performance score and a safety check against a banned-words list and words likely to be banned by Meta. Concurrent renders run 10 at a time on Free, 30 on Solo and unlimited on Scale, so a new product's ads can render together. Paid plans track brands, 20 on Solo and up to unlimited on Scale: when a brand you follow starts running new ads, AdRender saves them to a folder for you. Video is on every plan, and you can test cheaply in Flash mode before you spend more tokens on the winner. For a recurring face across product tests, make a character or avatar in Playground, keep it in your Assets library, and reuse it in every image and video campaign, including UGC-style ads.
 
-**Where it falls short.** AdRender does not run ads or find winning products for you. It does not have an AI avatar library: for a talking presenter, use one of the video tools below. Clone and Playground videos do not keep the reference ad's music, so add a licensed track before you upload to TikTok or Meta.
+**Where it falls short.** AdRender does not run ads or find winning products for you. Clone and Playground videos do not keep the reference ad's music, so add a licensed track before you upload to TikTok or Meta.
 
 **Price.** Free is $0 with 12 tokens a month and no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, Pro $99 for up to 1,000 image ads or 83 video ads, and Scale $299 for up to 3,500 image ads or 291 video ads. Failed renders are refunded.
 
@@ -89,7 +89,7 @@ Creatify turns a product link into a video ad with an AI actor reading an AI-wri
 
 **Price.** Standard is $10 a month billed yearly in a holiday sale ending December 31, 2026, with 55 credits a month. Pro is $27 a month billed yearly with 280 credits. Unused credits roll over for one extra month.
 
-**Pick Creatify instead of AdRender if** your test needs a person talking to camera about the product. See [AdRender vs Creatify](/vs-creatify).
+**Pick Creatify instead of AdRender if** you want a stock AI actor reading a script about the product to camera. See [AdRender vs Creatify](/vs-creatify).
 
 ## Pippit (formerly known as CapCut Commerce Pro)
 

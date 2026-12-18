@@ -101,7 +101,7 @@ Our criteria:
 
 **Price.** The Free plan has 10 credits a month, enough for up to 2 video ads or 20 image ads, with watermarked exports. During a holiday sale ending December 31, Standard shows $10 a month billed annually with 55 credits, and Pro $27 a month billed annually with 280 credits. See Creatify's pricing page for regular prices after the sale. Unused credits roll over for one extra month.
 
-**Pick it instead of AdRender if** AI avatar and UGC-style presenter videos are the main thing you need.
+**Pick it instead of AdRender if** you want a ready library of stock AI actors reading a script from your product link.
 
 ## Pencil
 

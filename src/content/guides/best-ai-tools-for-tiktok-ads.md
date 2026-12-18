@@ -100,10 +100,11 @@ AdRender starts from ads that are already running. You scan your website, or con
 - **No footage and no script.** Clone remakes the template video for your brand. Playground makes a new video from your prompt, with a template optional.
 - **The right shape.** Video output matches the reference video's aspect ratio, so a 9:16 template gives a 9:16 ad. Videos run up to 45 seconds on Pro quality in Saver mode.
 - **Hooks to test.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check against banned words and words likely to be banned by Meta.
+- **A face you can reuse.** Make a character or avatar in Playground, keep it in your Assets library, and reuse it in every TikTok video and image ad.
 - **The rest of the campaign.** The same cockpit renders image ads in several of 11 ad sizes for Meta, Google and more.
 - **No watermark** on any plan, including Free.
 
-**Where it falls short.** Clone and Playground videos do not keep the reference ad's music, so add a licensed track before upload. AdRender does not publish to TikTok Ads Manager: you download the MP4 and upload it. It has no avatar library, so if you want a presenter reading your own script, a presenter tool fits better.
+**Where it falls short.** Clone and Playground videos do not keep the reference ad's music, so add a licensed track before upload. AdRender does not publish to TikTok Ads Manager: you download the MP4 and upload it.
 
 **Price.** Free plan with 12 tokens a month, no card. Solo is $19 a month for 150 tokens, up to 150 image ads or up to 12 video ads. Growth is $49, Pro $99 and Scale $299 a month.
 
@@ -119,7 +120,7 @@ Creatify turns a product link into video ads with AI avatars. Its site lists 1,5
 
 **Price.** Its pricing page lists Standard at $10 a month and Pro at $27 a month, both billed yearly, with higher prices shown for monthly billing. The Free plan gives 10 credits a month, up to 2 video ads, watermarked.
 
-**Pick this instead of AdRender if** you want avatar ads and launching from the same tool. Compare in [AdRender vs Creatify](/vs-creatify).
+**Pick this instead of AdRender if** you want a ready library of stock AI actors and launching from the same tool. Compare in [AdRender vs Creatify](/vs-creatify).
 
 ## Arcads
 

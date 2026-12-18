@@ -151,7 +151,7 @@ Creatify turns a product link or images into video ads with AI actors, and also 
 
 **Price.** Standard is $10 a month billed yearly during a holiday sale ending December 31, 2026, with 55 credits a month. Pro is $27 a month billed yearly.
 
-**Pick Creatify instead of AdRender if** your ads need a presenter talking to camera and you have no one to film. More in [AdRender vs Creatify](/vs-creatify).
+**Pick Creatify instead of AdRender if** you want a stock AI actor reading your script to camera. More in [AdRender vs Creatify](/vs-creatify).
 
 ## How to choose
 
