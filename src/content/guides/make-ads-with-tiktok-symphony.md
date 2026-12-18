@@ -81,7 +81,7 @@ The steps follow TikTok's help article on Symphony Agent, checked December 2026.
 6. **Ask for variations.** The agent can make up to 3 variations at a time, which gives you a small A/B test.
 7. **Export or sync.** Export the creative, or sync it straight to TikTok Ads Manager.
 
-TikTok gives time examples, not promises: its help center says a 15-second video in about 5 minutes, and its June 2026 blog post says about 3 minutes for 12 seconds and about 5 minutes for 20 seconds. The November post says Symphony, with the Dreamina Seedance 2.5 model, now supports video up to 45 seconds and up to 50 multimodal references.
+TikTok gives time examples, not promises: its help center says a 15-second video in about 5 minutes, and its June 2026 blog post says about 3 minutes for 12 seconds and about 5 minutes for 20 seconds. TikTok's November 8, 2026 post says Symphony now supports video generation up to 30 seconds, up from 15 seconds before.
 
 TikTok also says the agent does not copy existing ads: it studies hooks, storytelling and calls to action, then makes original content. Non-compliant images or text are blocked before generation.
 

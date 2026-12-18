@@ -14,7 +14,7 @@ steps:
   - name: "Start from a template or an ad idea"
     text: "Open a template, pick a ready-made ad idea in Marketing Studio, or brief the Creative Agent in plain words."
   - name: "Add your product and brand"
-    text: "Upload the product photo, remove its background with the AI Background Remover, and set your logo, fonts and colors."
+    text: "Upload the product photo, remove its background with the AI Background Remover, and import your logo, fonts and colors from your URL in Brand Studio."
   - name: "Edit with the AI tools"
     text: "Use Reframe to change the aspect ratio, AI Erase and Fill or Edit Area to fix parts, and the AI Image Upscaler for size."
   - name: "Export in the right format"
@@ -67,7 +67,7 @@ Kittl's help center says Pro also includes premium templates, mockups, fonts, gr
 1. **Pick a starting point.** Open a template, or use Marketing Studio, which Kittl's help center describes as ready-made ad ideas on your dashboard that you pick and customize. You can also brief the Creative Agent: Kittl says you describe what you are making, add a product photo, pick a direction from the concepts it shows and then refine.
 2. **Set the canvas size.** Use the placement size, for example 1080 x 1350 for a 4:5 feed ad.
 3. **Add the product.** Upload your photo and run the AI Background Remover, which saves the cutout to Uploads. Use Edit Cutout to restore any part it removed by mistake.
-4. **Set your brand.** Add your logo, fonts and colors. Kittl does not pull these from your website, so set them by hand.
+4. **Set your brand.** In Brand Studio, paste your website or store URL and Kittl pulls in your colors, fonts, logo and graphics as a brand kit, which you can then check and edit. Kittl says a brand kit is included on every account, and managing more than one brand is on paid plans.
 5. **Build the scene.** Generate a background with the AI Image Generator, which offers model and aspect ratio choices, or use Edit Area to paint over part of an image and describe the change. AI Erase and Fill removes objects and fills the gap.
 6. **Write the copy.** Add the headline, proof or offer and a call to action. Kittl's type tools are one of its strengths, so take time over the headline.
 7. **Make other sizes.** Kittl's Reframe tool changes an image's aspect ratio and extends the canvas. Rearrange the layout for each size rather than stretching it.
@@ -80,7 +80,7 @@ Kittl is good for designers and brands who care about type and layout. Templates
 For performance ads, the trade-offs are:
 
 - **You still design.** Even with templates and the Creative Agent, the layout, sizing and copy are your job.
-- **No brand scan.** Logo, colors and voice are set by hand, not pulled from your site.
+- **Brand import covers the look, not the products.** Brand Studio pulls colors, fonts, logo and graphics from your URL, but you still add each product photo and write the copy yourself.
 - **AI images can drift.** Kittl's AI tools generate or edit images, and a product redrawn by AI can lose label details. Keep your real photo as the product layer where you can.
 - **License limits.** The 500,000 cap per design on Pro and Expert can matter for a scaled ad.
 - **Templates are shared.** Kittl's licensing page says you cannot register Kittl Content, such as templates, illustrations and fonts, as trademarks, and other users can start from the same template.
@@ -105,7 +105,7 @@ AdRender is AI too, so check the product and text on every render before you spe
 | | Kittl | AdRender |
 | --- | --- | --- |
 | Where you start | Templates, Marketing Studio ideas or a Creative Agent brief | One of 100M+ real running ads you pick, by niche and platform |
-| Brand setup | Logo, fonts and colors added by hand | Website scan pulls logo, colors, voice, audience and products |
+| Brand setup | Brand Studio imports colors, fonts, logo and graphics from your URL | Website scan pulls logo, colors, voice, audience and products |
 | Product | Your photo, plus AI edits that can change details | Starts from your real product photos |
 | Ad copy | You write it | Hooks, headlines and CTAs per product, scored and safety checked |
 | Sizes | Reframe and rearrange each design | Several of 11 sizes in one render |

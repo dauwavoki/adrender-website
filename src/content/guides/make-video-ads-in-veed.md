@@ -23,7 +23,7 @@ steps:
     text: "Scan your website, press Use on a real running video ad in your niche, pick your product and press Render."
 faq:
   - q: "How much does VEED cost?"
-    a: "As of December 2026, VEED's pricing page lists Free at $0, Creator at $25 a month or $147 a year, and Pro at $45 a month or $265 a year, per editor seat in US dollars. Enterprise is priced through sales. Local prices can differ."
+    a: "As of December 2026, VEED's pricing page lists Free at €0, Creator at €22 a month billed monthly or €132 a year (€11 a month), and Pro at €47 a month billed monthly or €282 a year (€23.50 a month), in euros for its default market. Enterprise is priced through sales. Prices in US dollars and other currencies are on VEED's pricing page and can differ."
   - q: "Does VEED put a watermark on videos?"
     a: "On the Free plan, yes. VEED's help center says projects exported on a free account, or while not logged in, carry a VEED watermark. Its pricing page lists Creator and Pro as watermark-free."
   - q: "What resolution does VEED export?"
@@ -52,13 +52,13 @@ This guide follows VEED's own pricing page and help center as of December 2026. 
 
 ## VEED plans as of December 2026
 
-From VEED's pricing page, in US dollars, per editor seat. VEED says local prices can differ.
+From VEED's pricing page, which shows euro prices for its default market. Prices in US dollars and other currencies are on VEED's pricing page and can differ.
 
 | Plan | Monthly billing | Yearly billing | Export | Watermark | AI credits |
 | --- | --- | --- | --- | --- | --- |
-| Free | $0 | $0 | 720p | Yes | 50 a month |
-| Creator | $25 a month | $147 a year ($12.25 a month) | 1080p | No | 500 a month (6,000 a year) |
-| Pro | $45 a month | $265 a year ($22.08 a month) | 4K | No | 1,500 a month (18,000 a year) |
+| Free | €0 | €0 | 720p | Yes | 50 a month |
+| Creator | €22 a month | €132 a year (€11 a month) | 1080p | No | 500 a month (6,000 a year) |
+| Pro | €47 a month | €282 a year (€23.50 a month) | 4K | No | 2,500 a month (30,000 a year) |
 | Enterprise | Custom | Custom | 4K | No | Custom |
 
 Other limits from the same page:
@@ -66,7 +66,7 @@ Other limits from the same page:
 - **Uploads and length.** Free allows 1GB uploads and 10-minute exports. Paid plans list unlimited upload size and export length.
 - **Subtitles.** Free includes 10 minutes of auto subtitles a month. Paid plans list unlimited, under a fair use limit of 50 hours a month.
 - **Brand Kit.** None on Free, limited on Creator, multiple brands on Pro.
-- **Credits.** AI credits pay for generation and do not roll over.
+- **Credits.** AI credits pay for generation and do not roll over. Creator and Pro can also be bought with a larger monthly credit allowance at a higher price.
 
 One label to watch: VEED's help center article on watermarks still names the entry paid plan "Lite", while the pricing page calls it Creator.
 
