@@ -13,6 +13,7 @@ export const GUIDE_CATEGORIES = [
   'Ad ops and testing',
   'Shopify',
   'Sizes',
+  'Best tools and alternatives',
 ] as const
 
 export type GuideCategory = (typeof GUIDE_CATEGORIES)[number]
