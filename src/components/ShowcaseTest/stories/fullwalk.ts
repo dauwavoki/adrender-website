@@ -30,7 +30,8 @@ const W = {
   cockpit: 'Templates land in the cockpit.',
   render: 'Render dozens of ads from different templates, all at once.',
   brands: 'Brands & Campaigns. Your business lives here.',
-  scan: 'Scan your site URL or Shopify store URL, or upload docs and images. AdRender loads your ad copies word for word, or writes new ones in your brand voice. Product images, ad copies and assets (characters, props) live here.',
+  scan: 'Scan your site URL or Shopify store URL.',
+  docs: 'Upload docs for even more brand data. Load your written ad copies word for word, or render new ones in your brand voice.',
   pickBrand: 'Pick the brand you just made.',
   pickProduct: 'Then its product.',
   pills: 'Colors, logo, ad copies, audience. All from your brand, ready every time. Clone needs no prompt.',
@@ -99,9 +100,13 @@ function walk(s: Script) {
   s.after(0.8, P({ scan: 4 }))
   s.after(2.6, P({ scan: 6 }, { tag: null }))
   // Scroll slowly down while everything fills in; stop at the end, runners last.
-  s.after(0.3, { scroll: 'bp-tabs', scrollMs: 2200 })
-  s.after(2.4, { scroll: 'bp-prod-p1', scrollMs: 2600 })
-  s.after(2.8, {})
+  s.after(0.3, { scroll: 'bp-tabs', scrollMs: 1600 })
+  s.after(1.8, { scroll: 'bp-docs', scrollMs: 1800 })
+  s.after(2.0, P({ docs: 1 }))
+  point('bp-docs', 'top', T.docs, 700)
+  s.after(0, { tag: null, focus: null })
+  s.after(0.2, { scroll: 'bp-prod-p1', scrollMs: 2400 })
+  s.after(2.6, {})
 
   // ── Back to the cockpit: brand, product, pills ────────────────────────────
   glide('sc-dock-bar', 900)

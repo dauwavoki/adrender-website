@@ -66,8 +66,8 @@ const LIST: Tutorial[] = [
   {
     id: "full-walkthrough-1",
     category: "Getting started",
-    title: "The whole app in one minute",
-    summary: "Browse, the cockpit, Brands & Campaigns, Render, your Library and Home, in one smooth take. Shortest wording.",
+    title: "Quick Walkthrough",
+    summary: "Browse, the cockpit, Brands & Campaigns, Render, your Library and Home, in one smooth take.",
     tags: ["walkthrough", "overview", "full tour", "getting started"],
     stories: { desktop: FULLWALK_1, phone: HOMETOUR_PHONE },
     captions: FULLWALK_CAPTIONS,
