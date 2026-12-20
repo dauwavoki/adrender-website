@@ -22,6 +22,8 @@ import { PrimaryLink } from './site/Buttons'
 function founderHref(planId: 'solo' | 'growth'): string {
   const url = new URL(getSignupUrl())
   url.searchParams.delete('ref')
+  url.searchParams.delete('ref_click')
+  url.searchParams.delete('ref_at')
   url.searchParams.set('founder', planId)
   return url.toString()
 }
