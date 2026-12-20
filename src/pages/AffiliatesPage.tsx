@@ -34,7 +34,11 @@ const PERKS: {
   { icon: ChartBar, title: 'Real-time dashboard', body: 'Track clicks, signups, and earnings as they happen.' },
   { icon: ChatCircle, title: 'Private Discord', body: 'Access a private community built for AdRender affiliates.' },
   { icon: Gift, title: 'Leaderboard prizes', body: 'Top performers earn prizes on top of standard commission.' },
-  { icon: LinkIcon, title: 'Simple tracking', body: 'Share your unique referral code or link — that’s it.' },
+  {
+    icon: LinkIcon,
+    title: 'Simple tracking',
+    body: 'Share your referral link or code. A link counts for 60 days after the last click, and it stays with the customer’s account once they sign up.',
+  },
   {
     icon: VideoCamera,
     title: 'Make your promos with AdRender',
@@ -93,6 +97,18 @@ const FAQ = [
   {
     q: 'How long does the customer’s discount last?',
     a: 'The discount from your code applies to the customer’s first month on a monthly plan. Yearly plans are not discounted, but your link still earns commission on the yearly payment.',
+  },
+  {
+    q: 'How long does my referral link count?',
+    a: 'Your link is any adrender.app page with ?ref= and your code added. A purchase counts for you when the customer pays within 60 days of last clicking your link. Once they sign up, the link is saved on their account, so it still counts if they pay later on another device. If they click links from more than one affiliate, the last link clicked before they first pay counts.',
+  },
+  {
+    q: 'What if a customer uses my link but types a different code?',
+    a: 'A code the customer types at checkout counts over any link. Sharing your code alongside your link helps, especially in the UK, the EEA and Switzerland, where the link is only remembered in the browser if the visitor accepts marketing cookies. If they don’t accept, the link still counts when they sign up during that same visit.',
+  },
+  {
+    q: 'Which purchases don’t earn commission?',
+    a: 'Plans billed through the Shopify app, AppSumo licences and founder seats. You also don’t earn on your own purchases: your own account, an account you own, or a payment card your account uses. Clicks and sign-ups still show in your stats.',
   },
   {
     q: 'When do payouts start?',
