@@ -61,20 +61,9 @@ export type Tutorial = {
 }
 
 import { FULLWALK_1, FULLWALK_CAPTIONS } from "./stories/fullwalk";
+import { CAPTIONS } from "./showcaseData";
 
 const LIST: Tutorial[] = [
-  {
-    id: "full-walkthrough-1",
-    category: "Getting started",
-    title: "Quick Walkthrough",
-    summary: "Browse, the cockpit, Brands & Campaigns, Render, your Library and Home, in one smooth take.",
-    tags: ["walkthrough", "overview", "full tour", "getting started"],
-    stories: { desktop: FULLWALK_1, phone: HOMETOUR_PHONE },
-    captions: FULLWALK_CAPTIONS,
-    closer: "Pick a template, add your brand, render. Your first ads are free.",
-    look: "a",
-    test: true,
-  },
   {
     id: 'intro',
     page: true,
@@ -94,6 +83,47 @@ const LIST: Tutorial[] = [
       'Open Templates and add two image and two video templates to the cockpit.',
       'Choose your brand, choose a skill such as Clone, and press Render.',
       'Open the Ready tab or My Ads Library to see and download your ads.',
+    ],
+  },
+  {
+    id: "full-walkthrough-1",
+    category: "Getting started",
+    title: "Quick Walkthrough",
+    summary: "Browse, the cockpit, Brands & Campaigns, Render, your Library and Home, in one smooth take.",
+    tags: ["walkthrough", "overview", "full tour", "getting started"],
+    stories: { desktop: FULLWALK_1, phone: HOMETOUR_PHONE },
+    captions: FULLWALK_CAPTIONS,
+    closer: "Pick a template, add your brand, render. Your first ads are free.",
+    look: "a",
+    learn: [
+      "Browse over 100 million community templates, image or video, and add the ones you like to the cockpit.",
+      "Add your brand by scanning your site URL or Shopify store URL, then upload docs for even more brand data.",
+      "Pick the brand and product, choose a tier, and render dozens of ads from different templates at once.",
+    ],
+    steps: [
+      "Browse templates, then use Save, Track or Use on any template.",
+      "Open Brands & Campaigns, paste your site URL and press Scan.",
+      "Open the cockpit, choose your brand and product, then choose a tier in Settings.",
+      "Press Render and keep working. Ready ads land in My Ads Library.",
+    ],
+  },
+  {
+    id: 'linear-walkthrough',
+    category: 'Getting started',
+    title: 'Linear Walkthrough',
+    summary: 'The step by step version: create your brand from its website, find templates, and get your ads.',
+    tags: ['walkthrough', 'getting started', 'brand', 'templates', 'render', 'library'],
+    stories: { desktop: INTRO_DESKTOP, phone: INTRO_PHONE },
+    captions: CAPTIONS,
+    learn: [
+      'Three steps from start to finished ads: create your brand or campaign, find templates, get your ads.',
+      'Your brand is built from its website: logo, colors, voice, audience and products fill in for you.',
+      'Finished image and video ads open in My Ads Library, ready to download.',
+    ],
+    steps: [
+      'Create your brand or campaign: type your website on Home and press Scan.',
+      'Find templates: add image and video templates to the cockpit.',
+      'Get your ads: choose your brand, press Render, then open your ads in My Ads Library.',
     ],
   },
   {

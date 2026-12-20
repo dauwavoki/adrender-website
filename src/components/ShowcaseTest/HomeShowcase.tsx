@@ -3,7 +3,8 @@ import { DESKTOP_APP, PHONE_APP, usePhoneWidth, useWarmStills } from './engine/h
 import type { SceneState } from './engine/story'
 import { DesktopApp } from './desktop/DesktopApp'
 import { PhoneApp } from './phone/PhoneApp'
-import { INTRO_DESKTOP, INTRO_PHONE } from './stories/intro'
+import { INTRO_PHONE } from './stories/intro'
+import { FULLWALK_1, FULLWALK_CAPTIONS } from './stories/fullwalk'
 import { CAPTIONS } from './showcaseData'
 import '../Showcase/Showcase.css'
 import './v2.css'
@@ -15,8 +16,8 @@ const LABEL =
   'AdRender walkthrough: create a brand from a website, add templates in the cockpit, render, and open the finished image and video ads.'
 
 /**
- * Homepage hero: the current-app intro walkthrough (same story as the /tutorials intro),
- * desktop or phone by screen width. No controls.
+ * Homepage hero: the Quick Walkthrough on desktop (same story as the /tutorials Quick Walkthrough),
+ * the intro walkthrough on phones (the Quick Walkthrough has no phone version yet). No controls.
  */
 export function HomeShowcase() {
   const phone = usePhoneWidth()
@@ -35,7 +36,15 @@ export function HomeShowcase() {
           className="is-phone"
         />
       ) : (
-        <Player key="desktop" story={INTRO_DESKTOP} app={DESKTOP_APP} renderApp={desktopApp} captions={CAPTIONS} ariaLabel={LABEL} />
+        <Player
+          key="desktop"
+          story={FULLWALK_1}
+          app={DESKTOP_APP}
+          renderApp={desktopApp}
+          captions={FULLWALK_CAPTIONS}
+          ariaLabel={LABEL}
+          className="is-look-a"
+        />
       )}
     </div>
   )
