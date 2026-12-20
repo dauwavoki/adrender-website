@@ -6485,3 +6485,179 @@ html.dark .rv-card:hover {
 .tool-status.is-over {
   display: block;
 }
+
+/* AppSumo deal banner (under the pricing section). AppSumo's colours: deep green, taco yellow. */
+.site-appsumo {
+  --appsumo-green: #1f3a2b;
+  --appsumo-green-deep: #142a1e;
+  --appsumo-yellow: #ffbc00;
+  --appsumo-yellow-hover: #ffcb33;
+  --appsumo-ink: #10180f;
+  margin-top: 72px;
+}
+
+.site-appsumo-link {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  overflow: hidden;
+  padding: 32px 40px;
+  border: 1px solid rgba(255, 188, 0, 0.28);
+  border-radius: 20px;
+  background: linear-gradient(110deg, var(--appsumo-green-deep) 0%, var(--appsumo-green) 55%, #2a4d38 100%);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 18px 40px -24px rgba(20, 42, 30, 0.7);
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.site-appsumo-link:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 188, 0, 0.55);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 24px 48px -24px rgba(20, 42, 30, 0.85);
+}
+
+.site-appsumo-link:focus-visible {
+  outline: 2px solid var(--appsumo-yellow);
+  outline-offset: 3px;
+}
+
+.site-appsumo-glow {
+  position: absolute;
+  z-index: -1;
+  top: -60%;
+  right: -10%;
+  width: 55%;
+  height: 220%;
+  background: radial-gradient(closest-side, rgba(255, 188, 0, 0.22), rgba(255, 188, 0, 0) 70%);
+  pointer-events: none;
+}
+
+.site-appsumo-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.site-appsumo-mark {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.site-appsumo-word {
+  font-weight: 800;
+  color: #fff;
+}
+
+.site-appsumo-divider {
+  width: 1px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.site-appsumo-program {
+  font-weight: 500;
+  color: var(--appsumo-yellow);
+}
+
+.site-appsumo-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.site-appsumo-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #4ade80;
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.25);
+}
+
+.site-appsumo-title {
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: #fff;
+}
+
+.site-appsumo-body {
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.site-appsumo-cta {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: var(--appsumo-yellow);
+  color: var(--appsumo-ink);
+  font-size: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color 200ms ease;
+}
+
+.site-appsumo-link:hover .site-appsumo-cta {
+  background: var(--appsumo-yellow-hover);
+}
+
+@media (max-width: 767px) {
+  .site-appsumo {
+    margin-top: 56px;
+  }
+
+  .site-appsumo-link {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    padding: 24px 20px;
+  }
+
+  .site-appsumo-glow {
+    top: auto;
+    right: -30%;
+    bottom: -60%;
+    width: 100%;
+    height: 120%;
+  }
+
+  .site-appsumo-cta {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-appsumo-link,
+  .site-appsumo-cta {
+    transition: none;
+  }
+
+  .site-appsumo-link:hover {
+    transform: none;
+  }
+}

@@ -14,6 +14,7 @@ Where the live values are kept in code (website repo `dauwavoki/adrender-website
 | Founder seats card | `src/components/FounderSeats.tsx` |
 | Pricing section (cards, Monthly/Annual switch) | `src/components/Pricing.tsx` |
 | Add Discount! button | `src/components/AddDiscountButton.tsx` |
+| AppSumo deal banner: link, copy, on/off | `src/data/appsumo.ts`, `src/components/AppSumoBanner.tsx` |
 | Banner on screen | `src/components/BetaBanner.tsx`, `src/components/BannerDither.tsx` |
 
 The app (repo `dauwavoki/AdRender`) holds what is actually charged: Stripe prices, the `subscription_tiers` table, and affiliate codes and campaigns (Admin → Affiliates). The website only shows prices. If the two ever differ, the app is right and the website must be fixed.
@@ -127,3 +128,11 @@ Money check (every founder uses every token, $0.06 per token, Stripe 2.9% + $0.3
 
 Mark accepted the small worst-case loss on Solo (Dec 8, 2026): profit is counted on overall usage.
 Note: the Solo founder token ($0.055) is below the $0.06 worst-case cost, so a founder who only renders the lowest-margin items (1080p/4K video) can cost slightly more than they paid. Accepted.
+
+## AppSumo deal banner
+
+- Added Dec 20, 2026, when the AdRender deal went live on AppSumo (Radar, from $49 paid once, three license tiers).
+- A full-width row in AppSumo's colours (deep green, yellow button, "AppSumo | Radar" wordmark as text, not their logo file) at the very bottom of the pricing section, under the plans, founder seats and token buys. Because it lives in `Pricing.tsx` it shows on the home page and every `/lp/` page.
+- Whole row links to Mark's AppSumo partner link (`href` in `src/data/appsumo.ts`), new tab, `rel="noopener"`. Buyers new to AppSumo who come through that link count at the partner rate.
+- Turn it off with `show: false` in `src/data/appsumo.ts` when the deal ends.
+- While the deal is listed, AppSumo's lowest-price rule bars lifetime or one-time offers elsewhere. Founder seats are a one-year prepay, not lifetime; check with AppSumo before adding any lifetime or one-time offer to the site.
