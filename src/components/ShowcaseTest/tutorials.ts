@@ -58,7 +58,29 @@ export type Tutorial = {
   motion?: { src: string; seconds: number; phoneOnly?: boolean }
 }
 
+import { FULLWALK_A, FULLWALK_B, FULLWALK_A_CAPTIONS, FULLWALK_B_CAPTIONS } from "./stories/fullwalk";
+
 const LIST: Tutorial[] = [
+  {
+    id: "full-walkthrough-a",
+    category: "Getting started",
+    title: "The whole app in one minute (version A)",
+    summary: "Browse, the cockpit, Saved Templates, your Ads Library, Brands & Campaigns and Home. A quick look at what AdRender does.",
+    tags: ["walkthrough", "overview", "full tour", "getting started"],
+    stories: { desktop: FULLWALK_A, phone: HOMETOUR_PHONE },
+    captions: FULLWALK_A_CAPTIONS,
+    test: true,
+  },
+  {
+    id: "full-walkthrough-b",
+    category: "Getting started",
+    title: "The whole app in one minute (version B)",
+    summary: "Set up your brand first, then watch every step use it: Browse, the cockpit, Saved Templates, your Ads Library and Home.",
+    tags: ["walkthrough", "overview", "full tour", "getting started"],
+    stories: { desktop: FULLWALK_B, phone: HOMETOUR_PHONE },
+    captions: FULLWALK_B_CAPTIONS,
+    test: true,
+  },
   {
     id: 'intro',
     page: true,

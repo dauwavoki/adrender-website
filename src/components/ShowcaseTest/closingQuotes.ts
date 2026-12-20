@@ -27,6 +27,8 @@ const QUOTES: Record<string, ClosingQuote> = {
   'track-brands': { text: "Pause the losers without guilt. They'd do the same to you.", by: 'Ruthless Marketer' },
   'workspaces-tokens-teams': { text: 'Hustle smart. Nap strategically.', by: 'Balanced Hustler' },
   affiliates: { text: 'Every dollar you spend should come back with friends.', by: 'ROI Enthusiast' },
+  'full-walkthrough-a': { text: 'Coffee in one hand, confidence in the other.', by: 'Caffeinated Creator' },
+  'full-walkthrough-b': { text: 'Weekend plans: sell things while doing absolutely nothing.', by: 'Relaxed Entrepreneur' },
   'full-course': { text: 'Patience, entrepreneur. Even Rome needed a few Renders.', by: 'History Buff' },
 }
 
