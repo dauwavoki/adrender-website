@@ -13,6 +13,7 @@ import { cx } from './site/cx'
 import { AddDiscountButton } from './AddDiscountButton'
 import { FounderSeats } from './FounderSeats'
 import { BannerDither } from './BannerDither'
+import { AppSumoBanner } from './AppSumoBanner'
 
 /** Landing pages still include the rollover FAQ. The homepage links to /faq. */
 function tokenRolloverHref(pathname: string): string {
@@ -215,6 +216,7 @@ export function Pricing() {
           ))}
         </div>
         <TokenBuys />
+        <AppSumoBanner />
       </div>
     </section>
   )
