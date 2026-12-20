@@ -1,4 +1,5 @@
 import { APP_BASE } from './appUrl'
+import { currentAffiliateRef } from './affiliateRef'
 
 /**
  * Records which website pages a signup came through, for Admin → Settings → Stats → Signups:
@@ -41,6 +42,23 @@ function rememberLanding(): void {
   }
 }
 
+/**
+ * Affiliate link (adr_ref / this visit): add ref, ref_click and ref_at to an app
+ * link that has no other code on it, so the app keeps the same click even when
+ * the link was rendered before the page knew about it. Founder links never
+ * carry an affiliate code, and a link with another code keeps its own.
+ */
+function addAffiliateRef(url: URL): void {
+  if (url.searchParams.has('founder')) return
+  const ref = currentAffiliateRef()
+  if (!ref) return
+  const existing = url.searchParams.get('ref')
+  if (existing && existing.toLowerCase() !== ref.code.toLowerCase()) return
+  url.searchParams.set('ref', ref.code)
+  url.searchParams.set('ref_click', ref.clickId)
+  url.searchParams.set('ref_at', String(ref.at))
+}
+
 function tagAppLink(anchor: HTMLAnchorElement): void {
   const href = anchor.getAttribute('href') ?? ''
   if (!href.startsWith(APP_BASE)) return
@@ -49,6 +67,7 @@ function tagAppLink(anchor: HTMLAnchorElement): void {
     const lp = storedLanding()
     if (lp && !url.searchParams.has('lp')) url.searchParams.set('lp', lp)
     url.searchParams.set('from', cleanPath(window.location.pathname))
+    addAffiliateRef(url)
     anchor.setAttribute('href', url.toString())
   } catch {
     // Leave the link as it is.
@@ -84,6 +103,7 @@ export function withSignupPages(href: string): string {
     const lp = storedLanding()
     if (lp && !url.searchParams.has('lp')) url.searchParams.set('lp', lp)
     url.searchParams.set('from', cleanPath(window.location.pathname))
+    addAffiliateRef(url)
     return url.toString()
   } catch {
     return href
