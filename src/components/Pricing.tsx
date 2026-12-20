@@ -33,6 +33,11 @@ function formatFirstMonth(monthly: number, percent: number): string {
 
 function withRef(href: string, ref: string): string {
   const url = new URL(href)
+  if ((url.searchParams.get('ref') ?? '').toLowerCase() !== ref.toLowerCase()) {
+    // A different code than the remembered affiliate link: drop that link's click.
+    url.searchParams.delete('ref_click')
+    url.searchParams.delete('ref_at')
+  }
   url.searchParams.set('ref', ref)
   return url.toString()
 }

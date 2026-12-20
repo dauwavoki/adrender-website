@@ -1,3 +1,5 @@
+import { currentAffiliateRef } from './affiliateRef'
+
 export const APP_BASE = 'https://app.adrender.app'
 
 const ATTR_PARAMS = ['src', 'utm_source', 'utm_medium', 'utm_campaign'] as const
@@ -106,8 +108,18 @@ export function getAppUrl(path = ''): string {
       if (value) url.searchParams.set(key, value)
     }
 
+    // Affiliate link: the code on this page, or the one remembered for this
+    // visit / in the adr_ref cookie, plus its click id and time so the app
+    // keeps the same click (last click wins, 60-day window from the click).
     const ref = search.get('ref')
-    if (ref) url.searchParams.set('ref', ref)
+    const remembered = currentAffiliateRef()
+    if (remembered && (!ref || ref.toLowerCase() === remembered.code.toLowerCase())) {
+      url.searchParams.set('ref', remembered.code)
+      url.searchParams.set('ref_click', remembered.clickId)
+      url.searchParams.set('ref_at', String(remembered.at))
+    } else if (ref) {
+      url.searchParams.set('ref', ref)
+    }
   }
   const href = url.toString()
   // Avoid trailing slash-only path noise for the root app URL
