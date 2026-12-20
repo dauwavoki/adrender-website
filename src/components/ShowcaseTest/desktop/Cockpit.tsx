@@ -27,6 +27,9 @@ import {
   InstagramLogo,
   LinkedinLogo,
   TiktokLogo,
+  Info,
+  PiggyBank,
+  Star,
 } from '@phosphor-icons/react'
 import { buildFrame, localTabPath, type FramePaths, type TabBox } from './flapShape'
 import { ACCOUNT, BRAND, PICKED_IMAGE, PICKED_VIDEO } from '../showcaseData'
@@ -319,6 +322,87 @@ function RatioIcon({ ratio }: { ratio: string }) {
 
 const PRESETS = [1, 2, 3, 5, 8, 10, 15, 20, 30, 50, 80, 100, 150, 200]
 
+/** Video settings, as in the app now: tier (Flash, Prime, Saver), quality, resolution, audio, variations. */
+function VideoSettings({ state, ads, price }: { state: SceneState; ads: number; price: number }) {
+  const balance = balanceFor(state)
+  const low = price > 0 && price >= balance
+  const res = [
+    ['480p', '5 tokens/s'],
+    ['720p', '8 tokens/s'],
+    ['1080p', '13 tokens/s'],
+    ['4K', '22 tokens/s'],
+  ]
+  return (
+    <div className="cockpit-panel sc-settings scv2-settings sc-pop-up is-video" data-sc="sc-settings-panel">
+      <p className="cockpit-pop-title">Settings</p>
+      <div className="scv2-set-modes">
+        <div className="scv2-set-seg is-three" data-sc="sc-set-mode">
+          <span><Lightning size={16} /> Flash</span>
+          <span className="is-on"><Star size={16} /> Prime</span>
+          <span><PiggyBank size={16} /> Saver</span>
+        </div>
+        <span className="scv2-set-best">
+          Most capable <Info size={14} /> <CaretDown size={12} />
+        </span>
+      </div>
+      <div className="scv2-set-sub">
+        <span>Quality</span>
+        <span>Standard up to 30s · Pro up to 30s</span>
+      </div>
+      <div className="scv2-set-seg is-two" data-sc="sc-set-quality">
+        <span className="is-on">Standard <b className="scv2-score">9/10</b></span>
+        <span>Pro <b className="scv2-score">10/10</b></span>
+      </div>
+      <p className="scv2-set-label">Resolution · Kling 4.0</p>
+      <div className="scv2-set-seg" data-sc="sc-set-res">
+        {res.map(([name, rate]) => (
+          <span key={name} className={cx(name === '1080p' && 'is-on')}>
+            {name}
+            <small>{rate}</small>
+          </span>
+        ))}
+      </div>
+      <div className="scv2-set-audio">
+        <span>Size: Auto output size</span>
+        <span className="scv2-set-audio-r">
+          Render audio
+          <i className="scv2-toggle is-on" />
+        </span>
+      </div>
+      <p className="scv2-set-label">Variations</p>
+      <div className="scv2-var" data-sc="sc-set-var">
+        <span className="scv2-var-track">
+          <span className="scv2-var-fill" style={{ width: '0%' }} />
+          <span className="scv2-var-knob" style={{ left: '0%' }} />
+        </span>
+        <span className="scv2-var-step">
+          1
+          <span>
+            <CaretUp size={10} />
+            <CaretDown size={10} />
+          </span>
+        </span>
+      </div>
+      <div className={cx('scv2-set-seg is-presets', low && 'is-capped')}>
+        {PRESETS.map((n) => (
+          <span key={n} className={cx(n === 1 && 'is-on')}>
+            {n}
+          </span>
+        ))}
+      </div>
+      <div className="scv2-set-foot">
+        <span>
+          {state.templates.video} {state.templates.video === 1 ? 'template' : 'templates'} = {ads} {ads === 1 ? 'ad' : 'ads'} · {price} tokens
+        </span>
+        <span className={cx('scv2-topup', low && 'is-lit')} data-sc="sc-set-topup">
+          <Coins size={15} />
+          Top up
+        </span>
+      </div>
+    </div>
+  )
+}
+
 /** Settings, as in the app: quality, resolution (live token rates), size (images), variations, total. */
 function SettingsPanel({ state, ads, price }: { state: SceneState; ads: number; price: number }) {
   const video = state.mode === 'video'
@@ -337,7 +421,7 @@ function SettingsPanel({ state, ads, price }: { state: SceneState; ads: number; 
         ['2K', '2 tokens'],
         ['4K', '4 tokens'],
       ]
-  const on = video ? '720p' : '1K'
+  const on = video ? '1080p' : '1K'
   if (state.x.skill === 'upscale') {
     return (
       <div className="cockpit-panel sc-settings scv2-settings sc-pop-up" data-sc="sc-settings-panel">
@@ -370,6 +454,7 @@ function SettingsPanel({ state, ads, price }: { state: SceneState; ads: number; 
       </div>
     )
   }
+  if (video) return <VideoSettings state={state} ads={ads} price={price} />
   return (
     <div className={cx('cockpit-panel sc-settings scv2-settings sc-pop-up', video && 'is-video')} data-sc="sc-settings-panel">
       <p className="cockpit-pop-title">Settings</p>
@@ -577,7 +662,7 @@ export function Cockpit({ state }: { state: SceneState }) {
   const summary = upscale
     ? `Standard · ${UPSCALE_RES[state.x.res]} · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
     : mode === 'video'
-      ? `Standard · 720p · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
+      ? `Standard · 1080p · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
       : `Standard · 1K · ${sizeLabel} · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
   const lit = upscale ? count > 0 : playground ? (mode === 'video' || state.sizes > 0) && state.note.length > 0 : count > 0 && (mode === 'video' || state.sizes > 0)
   const price = tokensFor(state)

@@ -28,7 +28,6 @@ const QUOTES: Record<string, ClosingQuote> = {
   'workspaces-tokens-teams': { text: 'Hustle smart. Nap strategically.', by: 'Balanced Hustler' },
   affiliates: { text: 'Every dollar you spend should come back with friends.', by: 'ROI Enthusiast' },
   'full-walkthrough-1': { text: 'Coffee in one hand, confidence in the other.', by: 'Caffeinated Creator' },
-  'full-walkthrough-2': { text: 'Weekend plans: sell things while doing absolutely nothing.', by: 'Relaxed Entrepreneur' },
   'full-course': { text: 'Patience, entrepreneur. Even Rome needed a few Renders.', by: 'History Buff' },
 }
 

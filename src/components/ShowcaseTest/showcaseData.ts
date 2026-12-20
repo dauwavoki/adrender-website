@@ -60,6 +60,8 @@ export const VIDEO_TEMPLATES: Media[] = [
   { id: 'v6', src: videoPoster('01'), video: videoClip('01'), title: 'Iron Form', niche: 'Sports/Fitness', days: 71, tint: '#4f8df7', brand: 'Iron Form', secs: 9, kw: 'gym dumbbell fitness strength' },
   { id: 'v7', src: videoPoster('08'), video: videoClip('08'), title: 'Morning Root', niche: 'Food/Drink', days: 54, tint: '#f08a3d', brand: 'Morning Root', secs: 11, kw: 'coffee drink mushroom' },
   { id: 'v8', src: videoPoster('05'), video: videoClip('05'), title: 'Dew Skin', niche: 'Beauty', days: 39, tint: '#00b8d9', brand: 'Dew Skin', secs: 7, kw: 'skincare serum beauty' },
+  { id: 'v9', src: videoPoster('09'), video: videoClip('09'), title: 'Sun Tribe', niche: 'UGC', days: 27, tint: '#f08a3d', brand: 'Sun Tribe', secs: 7, kw: 'ugc swimwear summer beach' },
+  { id: 'v10', src: videoPoster('10'), video: videoClip('10'), title: 'Form Active', niche: 'Sports/Fitness', days: 18, tint: '#d6409f', brand: 'Form Active', secs: 6, kw: 'sports bra activewear fitness' },
 ]
 
 /** Home rows. Use again = templates rendered before. Get inspired = fresh winners. */

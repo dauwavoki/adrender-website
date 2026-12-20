@@ -317,9 +317,11 @@ function StatusTabs({ state, phone }: { state: SceneState; phone: boolean }) {
     ['rendering', 'Rendering', counts.rendering, ''],
     ['failed', 'Failed', counts.failed, 'is-bad'],
   ] as const
+  // The video Library never shows failed alerts (full walkthrough).
+  const shown = state.mode === 'video' ? tabs.filter(([key]) => key !== 'failed') : tabs
   return (
     <span className={cx('scv2-status', phone && 'is-phone')} data-sc="sc-lb-tabs">
-      {tabs.map(([key, label, n, tone]) => (
+      {shown.map(([key, label, n, tone]) => (
         <span key={key} className={cx('scv2-status-tab', state.lt.tab === key && 'is-on')} data-sc={`sc-lb-tab-${key}`}>
           {label}
           <b className={cx(n > 0 && tone)}>{n}</b>

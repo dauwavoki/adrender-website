@@ -146,7 +146,8 @@ function TagLabel({ state, instant }: { state: SceneState; instant: boolean }) {
     const box = boxOf(tag.anchor, app)
     if (!box) return
     // Never wider than the window, so long labels wrap instead of running off the edge.
-    el.style.maxWidth = `${Math.min(app.offsetWidth - 24, app.offsetWidth < 600 ? 300 : 460)}px`
+    const wide = tag.text.length > 110 && !!el.closest('.is-look-a')
+    el.style.maxWidth = `${Math.min(app.offsetWidth - 24, app.offsetWidth < 600 ? 300 : wide ? 720 : 460)}px`
     const gap = el.closest('.is-touch-app') ? 16 : 22
     const W = app.offsetWidth
     const H = app.offsetHeight
@@ -504,6 +505,8 @@ export function Player({
     const ms = instant ? 0 : state.scrollMs
     scroller.style.transition = ms ? `transform ${ms}ms ${EASE}` : 'none'
     scroller.style.transform = `translate3d(0, ${-y}px, 0)`
+    scroller.style.setProperty('--sc-scroll-y', `${y}px`)
+    scroller.style.setProperty('--sc-scroll-t', ms ? `transform ${ms}ms ${EASE}` : 'none')
   }, [state.scroll, state.scrollMs, state.screen, state.mode, instant, app.h])
 
   // Point the camera: at the story's target, else follow the cursor, else show the whole app.
@@ -564,7 +567,7 @@ export function Player({
   return (
     <div
       ref={sectionRef}
-      className={cx('sc', className, controls && !instant && 'has-controls', clock.paused && 'is-paused', active && 'is-active')}
+      className={cx('sc', className, state.light && 'is-app-light', controls && !instant && 'has-controls', clock.paused && 'is-paused', active && 'is-active')}
       onPointerMove={controls ? wake : undefined}
       onPointerDown={controls ? wake : undefined}
       onPointerLeave={controls ? () => { window.clearTimeout(idleTimer.current); setActive(false) } : undefined}

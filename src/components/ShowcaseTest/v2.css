@@ -3332,3 +3332,179 @@
   background: #ffffff;
   box-shadow: 2px -2px 0 0 #d6409f;
 }
+
+/* Video settings: tier row, score pills, audio toggle. */
+.sc-v2 .scv2-set-modes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.sc-v2 .scv2-set-seg.is-three {
+  flex: none;
+}
+.sc-v2 .scv2-set-seg.is-three > span {
+  flex-direction: row;
+  gap: 6px;
+  padding: 6px 12px;
+}
+.sc-v2 .scv2-set-best {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ps-text-2, var(--text-secondary));
+  font-size: 13.5px;
+}
+.sc-v2 .scv2-set-seg.is-two > span {
+  flex-direction: row;
+  justify-content: center;
+  gap: 8px;
+}
+.sc-v2 .scv2-score {
+  border-radius: 6px;
+  background: var(--accent-soft, rgba(115, 64, 212, 0.18));
+  padding: 1px 7px;
+  color: var(--accent, #8b6bf2);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.sc-v2 .scv2-set-audio {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+  color: var(--ps-text-2, var(--text-secondary));
+  font-size: 13.5px;
+}
+.sc-v2 .scv2-set-audio-r {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.sc-v2 .scv2-toggle {
+  position: relative;
+  display: inline-block;
+  width: 38px;
+  height: 22px;
+  border-radius: 11px;
+  background: var(--accent, #7b5cf0);
+}
+.sc-v2 .scv2-toggle::after {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  content: '';
+}
+
+/* ── The drawn app in light mode (Appearance → Light), inside the player only ── */
+.sc.is-app-light {
+  color-scheme: light;
+  --bg-page: #fafaf9;
+  --bg-sidebar: #f4f3f1;
+  --bg-surface: #ffffff;
+  --bg-raised: #ffffff;
+  --bg-inset: #f4f3f1;
+  --bg-input: #f2f1ef;
+  --bg-hover: #efeeec;
+  --bg-selected: #e9e8e5;
+  --bg-soft: #ecebe8;
+  --bg-segment: #ffffff;
+  --border: #e6e4e1;
+  --border-strong: #d6d3cf;
+  --text-primary: #1f1e1d;
+  --text-secondary: #6b6763;
+  --text-muted: #8e8a85;
+  --btn-primary-bg: #1f1e1d;
+  --btn-primary-text: #fafaf9;
+  --success: #2f8a3b;
+  --warning: #b9770e;
+  --danger: #c9353a;
+  --info: #1f5fd6;
+  --focus-ring: #6b6763;
+  --accent: #6a48d6;
+  --accent-soft: rgba(106, 72, 214, 0.1);
+  --success-soft: rgba(47, 138, 59, 0.1);
+  --warning-soft: rgba(185, 119, 14, 0.1);
+  --danger-soft: rgba(201, 53, 58, 0.1);
+  --info-soft: rgba(31, 95, 214, 0.14);
+  --brand-from: #1f5fd6;
+  --brand-via: #7340d4;
+  --brand-to: #e8650f;
+  --tile-blue: #1f5fd6;
+  --tile-violet: #7340d4;
+  --tile-orange: #e8650f;
+  --tile-green: #2f8a3b;
+  --tile-amber: #b9770e;
+  --site-bg: #fbfaf7;
+  --text-faded: rgba(31, 30, 29, 0.45);
+  --hairline: rgba(93, 88, 76, 0.14);
+  --band-bg: #1b1a18;
+  --band-text: #f2f0ec;
+  --band-text-secondary: #a39e98;
+  --band-tint: #f3f1ec;
+  --stage-shadow: 0 24px 64px rgba(31, 30, 29, 0.14);
+  --menu-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  --overlay: rgba(0, 0, 0, 0.3);
+  --bg-card: #ffffff;
+  --border-card: #e2e0dc;
+  --orange: #e8650f;
+  background: var(--bg-page);
+}
+.sc.is-app-light .sc-window,
+.sc.is-app-light .sc-app {
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+.sc.is-app-light .cockpit {
+  --ps-card: #f3f2ee;
+  --ps-card-border: #d9d6cf;
+  --ps-stroke: #d2cec7;
+  --ps-pill-border: #cfcbc3;
+  --ps-pill-hover: #eae8e2;
+}
+.sc.is-app-light .cockpit-frame-shadow {
+  filter: drop-shadow(0 12px 32px rgba(0, 0, 0, 0.08));
+}
+
+/* The brand page header stays put while the page scrolls under it. */
+.sc-v2 .scv2-bp .sc-brand-header {
+  position: relative;
+  z-index: 6;
+  background: var(--bg-page);
+  transform: translate3d(0, var(--sc-scroll-y, 0px), 0);
+  transition: var(--sc-scroll-t, none);
+}
+
+.sc.is-app-light .cockpit {
+  --ps-card: #f3f2ee;
+  --ps-card-border: #d9d6cf;
+  --ps-stroke: #d2cec7;
+  --ps-pill: transparent;
+  --ps-pill-border: #cfcbc3;
+  --ps-pill-hover: #eae8e2;
+  --ps-text: #1f1e1d;
+  --ps-text-2: #6b6763;
+  --ps-muted: #8e8a85;
+  --ps-pop: #ffffff;
+  --ps-pop-border: #e2e0dc;
+  --ps-track: #e6e4df;
+  --ps-seg-on: #ffffff;
+  --ps-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+  --ps-pop-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  --ps-action-border: #cfcbc3;
+  --ps-tile: #ebe9e4;
+  --ps-idle-fill: #e4e2dc;
+  --ps-idle-text: #8e8a85;
+  --ps-render-fill: #1f1e1d;
+  --ps-render-text: #fafaf9;
+  --ps-strip: #e8e6e1;
+  --ps-strip-hover: #dedcd6;
+  --ps-flap: #ecebe7;
+  --ps-flap-hover: #e3e1db;
+  --ps-preview-shadow: 0 24px 64px rgba(0, 0, 0, 0.18);
+  --ps-stack-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}

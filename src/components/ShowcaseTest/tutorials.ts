@@ -60,29 +60,18 @@ export type Tutorial = {
   motion?: { src: string; seconds: number; phoneOnly?: boolean }
 }
 
-import { FULLWALK_1, FULLWALK_2, FULLWALK_CAPTIONS } from "./stories/fullwalk";
+import { FULLWALK_1, FULLWALK_CAPTIONS } from "./stories/fullwalk";
 
 const LIST: Tutorial[] = [
   {
     id: "full-walkthrough-1",
     category: "Getting started",
-    title: "The whole app in one minute (terse, dark cards)",
+    title: "The whole app in one minute",
     summary: "Browse, the cockpit, Brands & Campaigns, Render, your Library and Home, in one smooth take. Shortest wording.",
     tags: ["walkthrough", "overview", "full tour", "getting started"],
     stories: { desktop: FULLWALK_1, phone: HOMETOUR_PHONE },
     captions: FULLWALK_CAPTIONS,
     look: "a",
-    test: true,
-  },
-  {
-    id: "full-walkthrough-2",
-    category: "Getting started",
-    title: "The whole app in one minute (fuller, light cards)",
-    summary: "Browse, the cockpit, Brands & Campaigns, Render, your Library and Home, in one smooth take. Fuller sentences.",
-    tags: ["walkthrough", "overview", "full tour", "getting started"],
-    stories: { desktop: FULLWALK_2, phone: HOMETOUR_PHONE },
-    captions: FULLWALK_CAPTIONS,
-    look: "b",
     test: true,
   },
   {

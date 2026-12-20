@@ -125,7 +125,10 @@ export function AccountMenu({ state }: { state: SceneState }) {
       <span className="sc-menu-row">
         <Moon size={16} />
         <span className="sc-menu-label">Appearance</span>
-        <Segmented options={['Light', 'Dark']} value={1} />
+        <span className="sc-segmented" data-sc="sc-menu-appearance">
+          <span className={state.light ? 'is-on' : undefined} data-sc="sc-menu-light">Light</span>
+          <span className={state.light ? undefined : 'is-on'}>Dark</span>
+        </span>
       </span>
       <div className="sc-menu-plan">
         <p>{ACCOUNT.plan.name} Plan</p>

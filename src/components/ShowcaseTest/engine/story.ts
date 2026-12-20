@@ -76,6 +76,8 @@ export type SceneState = {
   ptab: ProfileTab
   /** Profile menu (desktop) or workspace menu (phone) is open. */
   menu: boolean
+  /** The app drawn in light mode (Appearance → Light). */
+  light: boolean
   modal: 'tokens' | 'workspace' | 'phoneapp' | null
   /** Phone Home install card: 0 card shown · 1 How sheet open · 2 card gone (opened from the Home Screen). */
   install: 0 | 1 | 2
@@ -612,6 +614,7 @@ export const INITIAL: SceneState = {
   hover: null,
   brand: false,
   pills: 0,
+  light: false,
   pop: null,
   note: '',
   improve: 0,
