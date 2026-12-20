@@ -71,6 +71,7 @@ const LIST: Tutorial[] = [
     tags: ["walkthrough", "overview", "full tour", "getting started"],
     stories: { desktop: FULLWALK_1, phone: HOMETOUR_PHONE },
     captions: FULLWALK_CAPTIONS,
+    closer: "Pick a template, add your brand, render. Your first ads are free.",
     look: "a",
     test: true,
   },

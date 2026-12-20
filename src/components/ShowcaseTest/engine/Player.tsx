@@ -377,8 +377,14 @@ function BookendCard({ state, bookend, touch }: { state: SceneState; bookend: Bo
         <div className="scv2-bookend-card" key="outro">
           <img src="/brand/icons/icon-color.svg" alt="" className="scv2-bookend-logo" />
           <p className="scv2-bookend-name">AdRender</p>
-          <p className="scv2-bookend-title is-quote">&ldquo;{bookend.quote?.text ?? 'Keep calm and Render on.'}&rdquo;</p>
-          <p className="scv2-bookend-by">— {bookend.quote?.by ?? 'Zen Marketer'}</p>
+          {bookend.quote && bookend.quote.by === '' ? (
+            <p className="scv2-bookend-title is-quote">{bookend.quote.text}</p>
+          ) : (
+            <>
+              <p className="scv2-bookend-title is-quote">&ldquo;{bookend.quote?.text ?? 'Keep calm and Render on.'}&rdquo;</p>
+              <p className="scv2-bookend-by">— {bookend.quote?.by ?? 'Zen Marketer'}</p>
+            </>
+          )}
           <p className="scv2-bookend-line">{bookend.closer ?? 'Make your first ads free. No credit card needed.'}</p>
           <span className="scv2-bookend-link">{bookend.link}</span>
         </div>
