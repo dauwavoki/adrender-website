@@ -3270,3 +3270,65 @@
 .sc-v2 .scv2-home-block.is-phone .scv2-home-steps { grid-template-columns: 1fr; gap: 8px; }
 .sc-v2 .scv2-home-block.is-phone .scv2-home-step { padding: 14px 16px; }
 .sc-v2 .sc-section-heading { width: fit-content; padding-right: 10px; }
+
+/* ── Clean look for the full walkthrough: no darkened background, plain info cards with a colourful stroke ── */
+.is-look-a .sc-spotlight,
+.is-look-b .sc-spotlight {
+  border-radius: 12px;
+  box-shadow:
+    0 0 0 3px #a78bfa,
+    0 0 26px 2px rgba(167, 139, 250, 0.45);
+}
+.is-look-a .sc-tag,
+.is-look-b .sc-tag {
+  animation: none;
+}
+.is-look-a .sc-tag-text,
+.is-look-b .sc-tag-text {
+  border: 2px solid transparent;
+  text-shadow: none;
+  font-weight: 600;
+  animation: scv2-card-in 320ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes scv2-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.is-look-a .sc-tag-text {
+  border-radius: 16px;
+  padding: 16px 22px;
+  font-size: 26px;
+  line-height: 34px;
+  letter-spacing: -0.015em;
+  color: #f6f6f8;
+  background:
+    linear-gradient(#16161b, #16161b) padding-box,
+    linear-gradient(135deg, #7b4fd4, #d6409f 55%, #ff8a3d) border-box;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5);
+}
+.is-look-a .sc-tag::after {
+  background: #16161b;
+  box-shadow: 2px -2px 0 0 #d6409f;
+}
+.is-look-b .sc-tag-text {
+  border-radius: 14px;
+  padding: 12px 17px;
+  font-size: 19px;
+  line-height: 26px;
+  letter-spacing: -0.01em;
+  color: #121216;
+  background:
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(135deg, #7b4fd4, #d6409f 55%, #ff8a3d) border-box;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+}
+.is-look-b .sc-tag::after {
+  background: #ffffff;
+  box-shadow: 2px -2px 0 0 #d6409f;
+}

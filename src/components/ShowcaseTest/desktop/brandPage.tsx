@@ -88,7 +88,8 @@ export function bpProducts(state: SceneState): Product[] {
   if (bp.added) list.push({ id: 'nw', name: 'New product', copies: 0, fresh: true })
   if (bp.load >= 3) DOC_NEW.forEach((item) => list.push({ ...item, copies: 15 }))
   if (bp.scan >= 4) BRAND.products.forEach((item) => list.push({ id: item.id, name: item.name, src: item.src, copies: item.copies + (item.id === 'p1' && bp.load >= 3 ? 5 : 0) }))
-  return list.map((item) => ({ ...item, name: bp.names[item.id] ?? item.name, copies: item.copies + (bp.more20.includes(item.id) ? 60 : 0) }))
+  const ordered = bp.last ? [...list.filter((item) => item.id !== bp.last), ...list.filter((item) => item.id === bp.last)] : list
+  return ordered.map((item) => ({ ...item, name: bp.names[item.id] ?? item.name, copies: item.copies + (bp.more20.includes(item.id) ? 60 : 0) }))
 }
 
 export function bpTitle(state: SceneState) {

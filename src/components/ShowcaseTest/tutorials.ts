@@ -46,6 +46,8 @@ export type Tutorial = {
   link?: string
   /** Line on the closing card. */
   closer?: string
+  /** Clean info-card look (no darkened background): a = dark card, b = light card. */
+  look?: 'a' | 'b'
   /** Only on the admin test page (/tutorials-test) until it moves to /tutorials. */
   test?: boolean
   /** Also gets its own page at /tutorials/<id> (needs `stories` and text: learn, steps or captions). Read by scripts/site-urls.mjs too. */
@@ -58,27 +60,29 @@ export type Tutorial = {
   motion?: { src: string; seconds: number; phoneOnly?: boolean }
 }
 
-import { FULLWALK_A, FULLWALK_B, FULLWALK_A_CAPTIONS, FULLWALK_B_CAPTIONS } from "./stories/fullwalk";
+import { FULLWALK_1, FULLWALK_2, FULLWALK_CAPTIONS } from "./stories/fullwalk";
 
 const LIST: Tutorial[] = [
   {
-    id: "full-walkthrough-a",
+    id: "full-walkthrough-1",
     category: "Getting started",
-    title: "The whole app in one minute (version A)",
-    summary: "Browse, the cockpit, Saved Templates, your Ads Library, Brands & Campaigns and Home. A quick look at what AdRender does.",
+    title: "The whole app in one minute (terse, dark cards)",
+    summary: "Browse, the cockpit, Brands & Campaigns, Render, your Library and Home, in one smooth take. Shortest wording.",
     tags: ["walkthrough", "overview", "full tour", "getting started"],
-    stories: { desktop: FULLWALK_A, phone: HOMETOUR_PHONE },
-    captions: FULLWALK_A_CAPTIONS,
+    stories: { desktop: FULLWALK_1, phone: HOMETOUR_PHONE },
+    captions: FULLWALK_CAPTIONS,
+    look: "a",
     test: true,
   },
   {
-    id: "full-walkthrough-b",
+    id: "full-walkthrough-2",
     category: "Getting started",
-    title: "The whole app in one minute (version B)",
-    summary: "Set up your brand first, then watch every step use it: Browse, the cockpit, Saved Templates, your Ads Library and Home.",
+    title: "The whole app in one minute (fuller, light cards)",
+    summary: "Browse, the cockpit, Brands & Campaigns, Render, your Library and Home, in one smooth take. Fuller sentences.",
     tags: ["walkthrough", "overview", "full tour", "getting started"],
-    stories: { desktop: FULLWALK_B, phone: HOMETOUR_PHONE },
-    captions: FULLWALK_B_CAPTIONS,
+    stories: { desktop: FULLWALK_2, phone: HOMETOUR_PHONE },
+    captions: FULLWALK_CAPTIONS,
+    look: "b",
     test: true,
   },
   {

@@ -341,6 +341,8 @@ export type BpState = {
   rendering: string | null
   more20: string[]
   assets: number
+  /** Product id shown last on the page (the full walkthrough ends on the runners). */
+  last: string | null
   /** Products that got a photo with the Add tile. */
   pics: string[]
   toast: { text: string; busy: boolean; key: number } | null
@@ -370,6 +372,7 @@ export const INITIAL_BP: BpState = {
   rendering: null,
   more20: [],
   assets: 0,
+  last: null,
   pics: [],
   toast: null,
 }

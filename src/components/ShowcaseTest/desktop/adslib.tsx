@@ -24,10 +24,11 @@ import {
   X,
 } from '@phosphor-icons/react'
 import type { SceneState } from '../engine/story'
-import { BRAND } from '../showcaseData'
+import { BRAND, VIDEO_RESULTS } from '../showcaseData'
 import { cx } from '../../site/cx'
 import { useRef } from 'react'
 import { CardTools, CardUse, Density, glowFor, HeaderSelBar, PageNav, ResetView, useFlip } from './chrome'
+import { Clip } from './screens'
 
 /** Finished ads shown in the My Ads Library tutorial. */
 export type LibAd = {
@@ -44,6 +45,8 @@ export type LibAd = {
   res: '1K' | '2K' | '4K'
   tier: 'Standard' | 'Pro'
   date: string
+  /** Video ads: the clip that plays on the card. */
+  video?: string
 }
 
 const SRC = ['ad-04', 'ad-06', 'ad-02', 'ad-05', 'ad-01', 'ad-03', 'ad-07', 'ad-08']
@@ -84,7 +87,23 @@ export const LIB_ADS: LibAd[] = SRC.map((file, index) => {
 
 /** The 2K copy the Enlarge tutorial makes: the first ad, one size up, waiting in Ready. */
 const ENLARGED: LibAd = { ...LIB_ADS[0], id: 'a9', res: '2K', ready: true, coll: 0, date: 'Nov 30, 2026' }
-const adsOf = (state: SceneState): LibAd[] => (state.x.done ? [ENLARGED, ...LIB_ADS] : LIB_ADS)
+/** The two Clone video ads from the full walkthrough: YourBrand's Ultra Light Runner, one per picked video template. */
+export const VIDEO_LIB: LibAd[] = VIDEO_RESULTS.map((item, index) => ({
+  id: item.id,
+  src: item.src,
+  video: item.video,
+  ratio: '4:5',
+  product: BRAND.products[0].name,
+  copy: index === 0 ? 'Run Hard. Look Sharp.' : 'Retro Style, Modern Speed.',
+  coll: 0,
+  ready: false,
+  kw: `${BRAND.products[0].name} ${BRAND.name}`.toLowerCase(),
+  res: '1K',
+  tier: 'Standard',
+  date: 'Dec 20, 2026',
+}))
+
+const adsOf = (state: SceneState): LibAd[] => (state.mode === 'video' ? VIDEO_LIB : state.x.done ? [ENLARGED, ...LIB_ADS] : LIB_ADS)
 
 export const LIB_COLLECTIONS = ['Spring launch', 'Retargeting']
 
@@ -135,7 +154,7 @@ function AdCard({ ad, state, phone }: { ad: LibAd; state: SceneState; phone: boo
   return (
     <div className={cx('sc-sv-card scv2-sv-card', on && 'is-picked', hover && 'is-hover')} style={{ ['--glow' as string]: glowFor(ad.id) }} data-sc={`sc-lb-card-${ad.id}`} data-flip={ad.id}>
       <div className="sc-sv-media" data-sc={`sc-lb-media-${ad.id}`}>
-        <img src={ad.src} alt="" className="sc-cover" />
+        <Clip src={ad.src} video={ad.video} play warm />
         {staged ? <span className="scv2-staged">Staged</span> : null}
         <CardTools prefix="sc-lb" id={ad.id} on={on} show={phone || hover || on || lt.sel.length > 0} />
         <CardUse sc={`sc-lb-use-${ad.id}`} plus={state.templates.image > 0} show={hover || phone} share />
@@ -340,7 +359,7 @@ export function AdsLibScreen({ state, phone = false }: { state: SceneState; phon
                 <span className="cockpit-page-title-name">{lt.coll === 0 ? 'My Ads Library' : folder}</span>
               ) : (
                 <>
-                  <span className="cockpit-page-title-name">My Image Ads Library</span>
+                  <span className="cockpit-page-title-name">{state.mode === 'video' ? 'My Video Ads Library' : 'My Image Ads Library'}</span>
                   <span className="scv2-title-slash">/</span>
                   <span className="scv2-title-folder">{folder}</span>
                 </>

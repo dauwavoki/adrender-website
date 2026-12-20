@@ -185,6 +185,7 @@ export function TutorialPlayer({
       upscale
       controls
       ariaLabel={label}
+      className={tutorial.look ? `is-look-${tutorial.look}` : undefined}
     />
   );
 }
