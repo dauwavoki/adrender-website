@@ -135,4 +135,5 @@ Note: the Solo founder token ($0.055) is below the $0.06 worst-case cost, so a f
 - A full-width row in AppSumo's colours (deep green, yellow button, "AppSumo | Radar" wordmark as text, not their logo file) at the very bottom of the pricing section, under the plans, founder seats and token buys. Because it lives in `Pricing.tsx` it shows on the home page and every `/lp/` page.
 - Whole row links to Mark's AppSumo partner link (`href` in `src/data/appsumo.ts`), new tab, `rel="noopener"`. Buyers new to AppSumo who come through that link count at the partner rate.
 - Turn it off with `show: false` in `src/data/appsumo.ts` when the deal ends.
-- While the deal is listed, AppSumo's lowest-price rule bars lifetime or one-time offers elsewhere. Founder seats are a one-year prepay, not lifetime; check with AppSumo before adding any lifetime or one-time offer to the site.
+- Copy (Dec 20, 2026, approved by Mark): heading "AdRender lifetime deal on AppSumo", line "Lifetime access from $49, paid once. Three license tiers to pick from.", button "Get lifetime access".
+- AppSumo OK'd the founder seats offer running alongside the deal (by email, Dec 2026).

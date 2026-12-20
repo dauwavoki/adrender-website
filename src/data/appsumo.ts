@@ -7,7 +7,7 @@ export const appsumo = {
   show: true,
   href: 'https://appsumo.com/pl/1MpUtixiae9/',
   program: 'Radar',
-  title: 'AdRender is on AppSumo',
-  body: 'Get AdRender from $49, paid once. Three license tiers to pick from.',
-  cta: 'See the deal',
+  title: 'AdRender lifetime deal on AppSumo',
+  body: 'Lifetime access from $49, paid once. Three license tiers to pick from.',
+  cta: 'Get lifetime access',
 } as const
