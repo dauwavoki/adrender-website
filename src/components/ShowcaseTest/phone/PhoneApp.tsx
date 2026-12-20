@@ -38,6 +38,7 @@ import {
   X,
   Check,
   Star,
+  PiggyBank,
 } from '@phosphor-icons/react'
 import type { LibState, SceneState } from '../engine/story'
 import { VIDEO_PRICE, balanceFor } from '../engine/layout'
@@ -209,7 +210,7 @@ function quote(state: SceneState) {
 function summary(state: SceneState) {
   const { ads } = quote(state)
   if (state.x.skill === 'upscale') return `Standard · ${UP_RES[state.x.res]} · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
-  if (state.mode === 'video') return `Standard · 720p · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
+  if (state.mode === 'video') return `Standard · 1080p · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
   const size = state.sizes === 0 ? 'Size' : state.sizes === 1 ? '4:5' : '2 sizes'
   return `Standard · 1K · ${size} · ${ads} ${ads === 1 ? 'ad' : 'ads'}`
 }
@@ -518,6 +519,49 @@ function SettingsSheet({ state }: { state: SceneState }) {
               <small>{UP_PRICE[index]} {UP_PRICE[index] === 1 ? 'token' : 'tokens'}</small>
             </span>
           ))}
+        </div>
+        <span className="sc-btn is-primary sc-ph-done" data-sc="sc-psettings-done">
+          Done
+        </span>
+      </div>
+    )
+  }
+  if (state.mode === 'video') {
+    return (
+      <div className="cockpit sc-ph-sheet sc-ph-small scv2-ph-vset">
+        <span className="sc-ph-grabber" />
+        <p className="sc-ph-sheet-title">Settings</p>
+        <div className="scv2-set-seg is-three" data-sc="sc-set-mode">
+          <span><Lightning size={15} /> Flash</span>
+          <span className="is-on"><Star size={15} /> Prime</span>
+          <span><PiggyBank size={15} /> Saver</span>
+        </div>
+        <div className="scv2-set-seg is-two sc-mt" data-sc="sc-set-quality">
+          <span className="is-on">Standard <b className="scv2-score">9/10</b></span>
+          <span>Pro <b className="scv2-score">10/10</b></span>
+        </div>
+        <p className="scv2-set-label">Resolution · Kling 4.0</p>
+        <div className="scv2-set-seg">
+          {(
+            [
+              ['480p', '5/s'],
+              ['720p', '8/s'],
+              ['1080p', '13/s'],
+              ['4K', '22/s'],
+            ] as const
+          ).map(([name, rate]) => (
+            <span key={name} className={cx(name === '1080p' && 'is-on')}>
+              {name}
+              <small>{rate}</small>
+            </span>
+          ))}
+        </div>
+        <div className="scv2-set-audio">
+          <span>Size: Auto output size</span>
+          <span className="scv2-set-audio-r">
+            Render audio
+            <i className="scv2-toggle is-on" />
+          </span>
         </div>
         <span className="sc-btn is-primary sc-ph-done" data-sc="sc-psettings-done">
           Done
@@ -903,7 +947,7 @@ export function PhoneApp({ state }: { state: SceneState }) {
       {state.x.pk ? <PickerPanel state={state} phone /> : null}
       {state.sheet === 'brand' ? <BrandSheet /> : null}
       {state.sheet === 'settings' ? <SettingsSheet state={state} /> : null}
-      {state.x.pmenu ? <PhoneProfileMenu /> : null}
+      {state.x.pmenu ? <PhoneProfileMenu light={state.light} /> : null}
       <PhoneSupport state={state} />
       <NewCollectionDialog state={state} />
       <Toast state={state} />

@@ -145,13 +145,23 @@ export function PhoneSupport({ state }: { state: SceneState }) {
 }
 
 /** Phone: Profile in the bottom bar opens this list. Help chat is the way into Support. */
-export function PhoneProfileMenu() {
+export function PhoneProfileMenu({ light = false }: { light?: boolean }) {
   const rows = ['Home', 'Brands & Campaigns', 'Help chat', 'Profile & account', 'Plans & billing', 'Appearance', 'Workspaces', 'Create workspace', 'Sign out']
   return (
     <div className="scv2-pmenu sc-rise-in" data-sc="sc-pmenu">
       {rows.map((row) => (
-        <span key={row} className={cx('scv2-pmenu-row', row === 'Help chat' && 'is-help')} data-sc={row === 'Help chat' ? 'sc-pmenu-help' : undefined}>
+        <span
+          key={row}
+          className={cx('scv2-pmenu-row', row === 'Help chat' && 'is-help', row === 'Appearance' && 'is-appearance')}
+          data-sc={row === 'Help chat' ? 'sc-pmenu-help' : row === 'Home' ? 'sc-pmenu-home' : row === 'Appearance' ? 'sc-pmenu-appearance' : undefined}
+        >
           {row}
+          {row === 'Appearance' ? (
+            <span className="sc-segmented scv2-pmenu-seg">
+              <span className={light ? 'is-on' : undefined} data-sc="sc-pmenu-light">Light</span>
+              <span className={light ? undefined : 'is-on'}>Dark</span>
+            </span>
+          ) : null}
         </span>
       ))}
     </div>

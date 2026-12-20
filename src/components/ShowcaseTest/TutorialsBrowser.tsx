@@ -170,7 +170,7 @@ export function TutorialPlayer({
         upscale
         controls
         ariaLabel={label}
-        className="is-phone"
+        className={tutorial.look ? `is-phone is-look-${tutorial.look}` : "is-phone"}
       />
     );
   }

@@ -61,6 +61,7 @@ export type Tutorial = {
 }
 
 import { FULLWALK_1, FULLWALK_CAPTIONS } from "./stories/fullwalk";
+import { FULLWALK_PHONE } from "./stories/fullwalkPhone";
 import { CAPTIONS } from "./showcaseData";
 
 const LIST: Tutorial[] = [
@@ -91,7 +92,7 @@ const LIST: Tutorial[] = [
     title: "Quick Walkthrough",
     summary: "Browse, the cockpit, Brands & Campaigns, Render, your Library and Home, in one smooth take.",
     tags: ["walkthrough", "overview", "full tour", "getting started"],
-    stories: { desktop: FULLWALK_1, phone: HOMETOUR_PHONE },
+    stories: { desktop: FULLWALK_1, phone: FULLWALK_PHONE },
     captions: FULLWALK_CAPTIONS,
     closer: "Pick a template, add your brand, render. Your first ads are free.",
     look: "a",

@@ -3508,3 +3508,16 @@
   --ps-preview-shadow: 0 24px 64px rgba(0, 0, 0, 0.18);
   --ps-stack-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
 }
+
+/* Phone Quick Walkthrough: the profile menu's Appearance row, and smaller clean cards on the phone */
+.sc-v2 .scv2-pmenu-row.is-appearance { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.sc-v2 .scv2-pmenu-seg { flex: none; }
+.scv2-ph-vset .scv2-set-seg { font-size: 12px; }
+.scv2-ph-vset .scv2-set-seg small { font-size: 10px; }
+.is-look-a.is-phone .sc-tag-text {
+  font-size: 18px;
+  line-height: 24px;
+  padding: 12px 16px;
+  border-radius: 14px;
+}
+.sc.is-app-light .scv2-pmenu { background: #fff; color: #1f1e1d; border-color: #e2e0dc; }

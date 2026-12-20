@@ -3,9 +3,8 @@ import { DESKTOP_APP, PHONE_APP, usePhoneWidth, useWarmStills } from './engine/h
 import type { SceneState } from './engine/story'
 import { DesktopApp } from './desktop/DesktopApp'
 import { PhoneApp } from './phone/PhoneApp'
-import { INTRO_PHONE } from './stories/intro'
 import { FULLWALK_1, FULLWALK_CAPTIONS } from './stories/fullwalk'
-import { CAPTIONS } from './showcaseData'
+import { FULLWALK_PHONE } from './stories/fullwalkPhone'
 import '../Showcase/Showcase.css'
 import './v2.css'
 
@@ -17,7 +16,7 @@ const LABEL =
 
 /**
  * Homepage hero: the Quick Walkthrough on desktop (same story as the /tutorials Quick Walkthrough),
- * the intro walkthrough on phones (the Quick Walkthrough has no phone version yet). No controls.
+ * its phone version on phones. No controls.
  */
 export function HomeShowcase() {
   const phone = usePhoneWidth()
@@ -27,13 +26,13 @@ export function HomeShowcase() {
       {phone ? (
         <Player
           key="phone"
-          story={INTRO_PHONE}
+          story={FULLWALK_PHONE}
           app={PHONE_APP}
           renderApp={phoneApp}
-          captions={CAPTIONS}
+          captions={FULLWALK_CAPTIONS}
           touch
           ariaLabel={LABEL}
-          className="is-phone"
+          className="is-phone is-look-a"
         />
       ) : (
         <Player
