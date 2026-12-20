@@ -27,7 +27,8 @@ const W = {
   save: 'Save: keeps the template in a collection.',
   track: 'Track: collects this brand’s new ads.',
   use: 'Use: starts your ad from this template. Add as many as you like.',
-  cockpit: 'The cockpit. Your templates land here.',
+  cockpit: 'Templates land in the cockpit.',
+  render: 'Render dozens of ads from different templates, all at once.',
   brands: 'Brands & Campaigns. Your business lives here.',
   scan: 'Scan your site URL or Shopify store URL, or upload docs and images. AdRender loads your ad copies word for word, or writes new ones in your brand voice. Product images, ad copies and assets (characters, props) live here.',
   pickBrand: 'Pick the brand you just made.',
@@ -128,7 +129,7 @@ function walk(s: Script) {
   s.after(0.4, { focus: 'sc-set-mode' })
   s.after(0, tag('sc-set-mode', 'right', T.settings))
   s.after(readTime(T.settings) + 0.8, { tag: null, focus: null })
-  glide('sc-render', 900)
+  point('sc-render', 'top', T.render, 900)
   press({ pop: null, busy: true })
   s.after(0.5, (st) => ({ busy: false, ...setLib('video', { rendering: 2, ready: 0, seen: false })(st) }))
   s.after(0.4, { focus: 'sc-flap-library' })
