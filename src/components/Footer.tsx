@@ -112,6 +112,9 @@ export function Footer() {
             <a href="https://smollaunch.com" target="_blank" rel="noopener noreferrer">
               <img src="https://smollaunch.com/badges/featured.svg" alt="AdRender — Featured on Smol Launch" width={250} height={60} />
             </a>
+            <a href="https://saasaffiliate.net/" target="_blank" rel="noopener noreferrer">
+              <img src="https://saasaffiliate.net/badges/badge-transparent.svg" alt="Featured on SaaSAffiliate.net" width={200} height={54} />
+            </a>
           </div>
         </div>
       </footer>
