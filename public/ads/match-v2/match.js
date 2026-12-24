@@ -5,17 +5,19 @@ const PINK = '#FF3D77', ROSE = '#FFD3DF', BERRY = '#4A1048', LIME = '#D4FF3A', S
 const CX = W / 2;
 
 // scene starts
-const S = { single: 0, dates: 2.5, one: 7.15, match: 9.2, chat: 12.0, born: 15.2, family: 18.5, end: 21.4 };
-const TOTAL = 25;
+const S = { single: 0, dates: 4.15, one: 13.2, match: 15.32, chat: 17.65, born: 21.45, family: 27.05, end: 30.15 };
+const TOTAL = 33.6;
+// the voice: [from, to in the recorded take, when it plays here]
+const VO = { rate: 1.1, cuts: [[1.28, 2.92, 0.1], [3.88, 5.2, 1.7], [5.44, 6.573, 2.95], [7.12, 9.0, 4.25], [9.6, 10.48, 6.05], [10.8, 11.48, 6.87], [11.84, 14.2, 7.55], [14.48, 15.88, 10.0], [16.16, 16.827, 11.62], [16.853, 18.0, 12.28], [18.224, 19.24, 13.3], [19.773, 20.44, 14.35], [20.72, 21.76, 15.72], [22.213, 23.48, 17.85], [23.6, 26.12, 19.2], [26.48, 27.8, 21.6], [28.0, 29.16, 22.9], [29.36, 30.4, 24.0], [30.72, 32.8, 25.05], [33.04, 35.24, 27.2], [35.52, 36.4, 30.45], [36.56, 38.08, 31.35]] };
 // the swipes: [card, in, swipe starts, swipe ends]
-const DATES = [['blur', 2.45, 4.02, 4.32], ['wall', 4.2, 5.02, 5.3], ['caps', 5.2, 5.95, 6.2], ['beige', 6.1, 6.35, 6.52], ['lorem', 6.42, 6.64, 6.8], ['logo', 6.7, 6.9, 7.06]];
-const YES = 8.88;
+const DATES = [['blur', 4.1, 6.98, 7.26], ['wall', 7.16, 9.72, 9.98], ['caps', 9.9, 11.3, 11.55], ['beige', 11.45, 11.72, 11.88], ['lorem', 11.78, 12.0, 12.16], ['logo', 12.06, 12.95, 13.12]];
+const YES = 15.0;
 
 // ---------- the bad dates, drawn once ----------
 const PW = 820, PH = 830, AD_ = {};
 function build() {
   const mk = fn => { const c = document.createElement('canvas'); c.width = PW; c.height = PH; fn(c.getContext('2d')); return c; };
-  AD_.blur = mk(x => { const s = document.createElement('canvas'); s.width = 21; s.height = 21; const y = s.getContext('2d'); y.filter = 'saturate(.55) brightness(1.05)'; drawCover(y, IMG.a6, 0, 0, 21, 21); x.imageSmoothingEnabled = false; x.drawImage(s, 0, 0, PW, PH); });
+  AD_.blur = mk(x => { const s = document.createElement('canvas'); s.width = 34; s.height = 34; const y = s.getContext('2d'); y.filter = 'saturate(.55) brightness(1.05)'; drawCover(y, IMG.a6, 0, 0, 34, 34); const m = document.createElement('canvas'); m.width = m.height = 150; const z = m.getContext('2d'); z.imageSmoothingQuality = 'high'; z.drawImage(s, 0, 0, 150, 150); x.imageSmoothingQuality = 'high'; x.drawImage(m, 0, 0, PW, PH); });
   AD_.wall = mk(x => {
     x.fillStyle = '#FDFDF8'; x.fillRect(0, 0, PW, PH); x.fillStyle = '#1C1C1C'; x.font = '800 47px Inter'; x.fillText('INTRODUCING OUR ALL NEW', 34, 74); x.fillText('AND IMPROVED RANGE OF', 34, 126);
     const w = 'premium quality products designed with you in mind using only the finest materials sourced from trusted partners across many regions which is why we are proud to announce that our award hopeful team has worked tirelessly around the clock to bring you features such as comfort and also durability and also value while keeping the same service you have come to expect since we first opened our doors please read on to learn more about our journey our values our process and our other products terms apply see below for the full list of terms'.split(' ');
@@ -62,15 +64,15 @@ function s1(t) {
   at(CX + hx, 330, { s: k }, () => { text('Your brand', 0, -40, 158, { c: WHITE, w: 800, ls: -0.05 }); });
   // "is single." with a full stop that drops
   at(CX, 470, { s: k }, () => text('is single.', 0, 0, 178, { c: INK, f: 'Newsreader', it: true, w: 500, ls: -0.035 }));
-  const drop = tw(t, 2.12, 2.5, 0, 1, IN), y = 1165 + Math.sin(t * 2.2) * 8;
+  const drop = tw(t, 3.78, 4.15, 0, 1, IN), y = 1165 + Math.sin(t * 2.2) * 8;
   at(CX, y + drop * 1500, { r: -0.035 + Math.sin(t * 1.7) * 0.012 + drop * 0.25, s: 0.93 + 0.05 * spring(t + 0.2, 2, 6) }, () => {
     profile(() => brandPhoto(t), 'YourBrand', '3', ['Great shoes. Loves long runs.', 'Not one good ad.'], { tick: true, shade: '#9E1244' });
     // "looking for" slaps on
-    const p = spring(t - 0.75, 2.4, 7); if (p > 0) at(150, 590, { s: p, r: 0.05 + (1 - p) * 0.5 }, () => pill('Looking for: an ad that works', 45, LIME, INK, { shade: INK, w: 800 }));
+    const p = spring(t - 1.1, 2.4, 7); if (p > 0) at(150, 590, { s: p, r: 0.05 + (1 - p) * 0.5 }, () => pill('Looking for: an ad that works', 45, LIME, INK, { shade: INK, w: 800 }));
   });
   // one lonely heart breaks
-  const b = spring(t - 1.25, 2.4, 7), cr = knock(t - 1.6, 4, 5);
-  if (b > 0) at(905, 640, { s: b * 1.35, r: 0.16 }, () => { const sp = 14 * OUT(prog(t, 1.55, 1.75)); [[-1, 0], [1, 1]].forEach(([d]) => { g.save(); g.beginPath(); const z = [[0, -80], [12, -34], [-12, -6], [10, 18], [0, 70]]; g.moveTo(d * 130, -80); z.forEach(p => g.lineTo(p[0], p[1])); g.lineTo(d * 130, 70); g.closePath(); g.translate(d * sp, 0); g.rotate(d * (sp * 0.012 + cr * 0.05)); g.clip(); heart(0, 0, 172, WHITE); heart(0, 0, 140, RED); g.restore(); }); });
+  const b = spring(t - 2.55, 2.4, 7), cr = knock(t - 3.3, 4, 5);
+  if (b > 0) at(905, 640, { s: b * 1.35, r: 0.16 }, () => { const sp = 14 * OUT(prog(t, 3.25, 3.45)); [[-1, 0], [1, 1]].forEach(([d]) => { g.save(); g.beginPath(); const z = [[0, -80], [12, -34], [-12, -6], [10, 18], [0, 70]]; g.moveTo(d * 130, -80); z.forEach(p => g.lineTo(p[0], p[1])); g.lineTo(d * 130, 70); g.closePath(); g.translate(d * sp, 0); g.rotate(d * (sp * 0.012 + cr * 0.05)); g.clip(); heart(0, 0, 172, WHITE); heart(0, 0, 140, RED); g.restore(); }); });
 }
 
 // ---------- 2: the dates ----------
@@ -80,7 +82,7 @@ const INFO = {
   caps: ['SALE', '99', ['I ONLY TALK', 'LIKE THIS.']],
   beige: ['Beige', '', ['I like things.']], lorem: ['Lorem', '2000', ['Ipsum.']], logo: ['Big Logo', '', ['Can you make me bigger?']],
 };
-const CAP = [[3.42, 'Not you.'], [4.35, 'Not you.'], [5.35, 'Definitely not you.'], [6.2, 'Nope.'], [6.5, 'Nope.'], [6.78, 'Nope.']];
+const CAP = [[6.87, 'Not you.'], [7.6, 'Still talking.'], [10.05, 'So loud.'], [11.62, 'Nope.'], [11.91, 'Nope.'], [12.85, 'Bless you, no.']];
 function topbar(c = INK, bg = WHITE) {
   at(118, 172, {}, () => { circle(0, 0, 54); fill(bg); sprite(IMG.shield, 0, 3, 62); });
   text('YourBrand', 192, 188, 46, { a: 'left', w: 700, c });
@@ -89,7 +91,7 @@ function s2(t) {
   g.fillStyle = ROSE; g.fillRect(0, 0, W, H); heartField('#FFC3D3', t, 18, 30);
   topbar();
   let c = -1; CAP.forEach((q, i) => { if (t >= q[0]) c = i; });
-  if (t < CAP[0][0]) pop('First, some dates.', CX, 385, 116, t, 2.42, { w: 800, ls: -0.05, st: 0.05 });
+  if (t < CAP[0][0]) pop('First, some dates.', CX, 385, 116, t, S.dates - 0.08, { w: 800, ls: -0.05, st: 0.05 });
   else if (c >= 0) { const [a, s] = CAP[c]; pop(s, CX, 390, fit(s, 176, 950, { w: 800, ls: -0.05 }), t, a, { w: 800, ls: -0.05, st: 0.05, c: c > 2 ? RED : INK }); }
   // deck, back to front
   for (let i = DATES.length - 1; i >= 0; i--) {
@@ -104,7 +106,7 @@ function s2(t) {
   }
   // hand drags the first three, then flicks
   DATES.forEach(([, a, s0, s1], i) => {
-    const from = i ? Math.max(a + 0.08, DATES[i - 1][3] - 0.02) : a + 0.25; if (t < from || t > s1 + 0.06) return;
+    const from = i ? Math.max(a + 0.08, DATES[i - 1][3] - 0.02, s0 - 0.9) : s0 - 1.2; if (t < from || t > s1 + 0.06) return;
     const come = OUT(prog(t, from, Math.max(from + 0.1, s0 - 0.3))), pull = tw(t, s0 - 0.22, s0, 0, 1, OUT), d = IO(prog(t, s0, s1));
     hand(lerp(900, 770, come) - pull * 46 - d * 860, lerp(1700, 1465, come) + d * 40, prog(t, s0 - 0.26, s0 - 0.2) * (1 - d), -0.34 - d * 0.2);
   });
@@ -119,16 +121,16 @@ function winner(t, o = {}) {
 function s3(t) {
   const lt = t - S.one; g.fillStyle = BERRY; g.fillRect(0, 0, W, H); rays(CX, 1080, 18, 1700, lt * 0.16, '#5E1860');
   topbar(WHITE);
-  if (t < S.one + 0.75) pop('Oh.', CX, 395, 190, t, S.one + 0.12, { c: WHITE, w: 800, ls: -0.05 }); else pop('Hello, you.', CX, 395, 190, t, S.one + 0.75, { c: LIME, f: 'Newsreader', it: true, w: 500, ls: -0.035, st: 0.1 });
-  const sw = IO(prog(t, YES, YES + 0.42)), pull = tw(t, YES - 0.25, YES, 0, 1, OUT), k = spring(lt, 1.9, 5.5), beat = 1 + 0.022 * (pulse(t, 8.15, 0.16) + pulse(t, 8.38, 0.16));
+  if (t < S.one + 1.15) pop('Oh.', CX, 395, 190, t, S.one + 0.5, { c: WHITE, w: 800, ls: -0.05 }); else pop('Hello, you.', CX, 395, 190, t, S.one + 1.15, { c: LIME, f: 'Newsreader', it: true, w: 500, ls: -0.035, st: 0.1 });
+  const sw = IO(prog(t, YES, YES + 0.42)), pull = tw(t, YES - 0.25, YES, 0, 1, OUT), k = spring(lt, 1.9, 5.5), beat = 1 + 0.022 * (pulse(t, YES - 0.73, 0.16) + pulse(t, YES - 0.5, 0.16));
   at(CX + pull * 50 + sw * 1300, 1110 + (1 - k) * 500 + sw * 60, { s: lerp(0.8, 1, k) * beat, r: Math.sin(lt * 1.8) * 0.014 + pull * 0.05 + sw * 0.4 }, () => {
     winner(t, { shade: '#240424' });
-    const q = OUT(prog(lt, 0.7, 1.35)); if (q > 0 && q < 1) { g.save(); rr(-CW / 2 + 20, -CH / 2 + 20, PW, PH, 40); g.clip(); g.translate(lerp(-900, 900, q), 0); g.rotate(0.35); g.fillStyle = 'rgba(255,255,255,.55)'; g.fillRect(-60, -900, 70, 1800); g.fillRect(40, -900, 24, 1800); g.restore(); }
+    const q = OUT(prog(lt, 1.0, 1.6)); if (q > 0 && q < 1) { g.save(); rr(-CW / 2 + 20, -CH / 2 + 20, PW, PH, 40); g.clip(); g.translate(lerp(-900, 900, q), 0); g.rotate(0.35); g.fillStyle = 'rgba(255,255,255,.55)'; g.fillRect(-60, -900, 70, 1800); g.fillRect(40, -900, 24, 1800); g.restore(); }
     stamp('YES', GREEN, prog(t, YES - 0.17, YES - 0.03), -200, -330, -0.2);
   });
   [[96, 560, 60, 0.3], [985, 530, 74, 0.5], [84, 1700, 54, 0.75], [980, 1690, 66, 0.95]].forEach(([x, y, s, a], i) => { const q = spring(lt - a, 2.6, 6); if (q > 0) star(x, y + Math.sin(t * 2 + i) * 14, s * q * (1 + 0.18 * Math.sin(t * 5 + i * 2)), i % 2 ? LIME : WHITE, t * 0.5 + i); });
   burst(t, YES - 0.1, 22, CX + 250, 1000, 1500, 0.9, (i, x, y, r, s) => heart(x, y, (50 + hash(i) * 70) * s, [PINK, WHITE, LIME][i % 3], r * 0.3), 500, 4);
-  if (t > 8.38) { const come = OUT(prog(t, 8.38, YES - 0.28)); hand(lerp(560, 420, come) + pull * 50 + sw * 800, lerp(2050, 1400, come), prog(t, YES - 0.3, YES - 0.24), -0.32 + sw * 0.25); }
+  if (t > YES - 0.5) { const come = OUT(prog(t, YES - 0.5, YES - 0.28)); hand(lerp(560, 420, come) + pull * 50 + sw * 800, lerp(2050, 1400, come), prog(t, YES - 0.3, YES - 0.24), -0.32 + sw * 0.25); }
 }
 
 // ---------- 4: it's a match ----------
@@ -156,7 +158,7 @@ function s4(t) {
 }
 
 // ---------- 5: the chat ----------
-const MSG = [[0.35, 'them', 'Love your shoes.'], [1.0, 'you', 'Love your layout.'], [1.65, 'them', 'Want to make some ads?']];
+const MSG = [[0.35, 'them', 'Love your shoes.'], [1.2, 'you', 'Love your layout.'], [2.0, 'them', 'Want to make some ads?']];
 function s5(t) {
   const lt = t - S.chat; g.fillStyle = CREAM; g.fillRect(0, 0, W, H);
   // header: both faces
@@ -171,11 +173,11 @@ function s5(t) {
     if (k > 0) at(ax, yy + h, { s: k, r: (1 - k) * (me ? 0.2 : -0.2) }, () => { g.beginPath(); g.roundRect(me ? -w : 0, -h, w, h, me ? [78, 78, 18, 78] : [78, 78, 78, 18]); fill(me ? LILAC : WHITE); text(s, (me ? -w : 0) + 58, -h / 2 + 27, z, { a: 'left', w: 600, c: me ? WHITE : INK }); });
   });
   // the reply is the Render button
-  const TAP = 2.72, k = spring(lt - 2.02, 2, 6), press = pulse(lt, TAP, 0.2);
+  const TAP = 3.2, k = spring(lt - 2.5, 2, 6), press = pulse(lt, TAP, 0.2);
   if (k > 0) at(CX, 1500, { s: k * (1 + 0.03 * Math.sin(lt * 9) * (lt < TAP ? 1 : 0)) * (1 - 0.08 * press) }, () => { const w = 700, h = 210; rr(-w / 2 + 12, -h / 2 + 16, w, h, 105); fill(INK); rr(-w / 2, -h / 2, w, h, 105); fill(PINK); const tw_ = measure('Render', 104, { w: 800 }); bolt(-tw_ / 2 - 18, 0, 104, WHITE); text('Render', 52, 36, 104, { w: 800, c: WHITE }); });
   // hearts float up from the last message
-  for (let i = 0; i < 7; i++) { const s0 = lt - 1.75 - i * 0.12; if (s0 > 0 && s0 < 1.3) heart(700 + hash(i) * 260 + Math.sin(s0 * 6 + i) * 24, 1180 - s0 * 620, (44 + hash(i + 3) * 46) * BACK(clamp01(s0 / 0.2)) * (1 - prog(s0, 1.05, 1.3)), i % 2 ? PINK : RED, Math.sin(s0 * 5 + i) * 0.3); }
-  if (lt > 2.2) { const m = OUT(prog(lt, 2.2, TAP)); hand(lerp(900, 700, m), lerp(2200, 1535, m), press); }
+  for (let i = 0; i < 7; i++) { const s0 = lt - 2.1 - i * 0.12; if (s0 > 0 && s0 < 1.3) heart(700 + hash(i) * 260 + Math.sin(s0 * 6 + i) * 24, 1180 - s0 * 620, (44 + hash(i + 3) * 46) * BACK(clamp01(s0 / 0.2)) * (1 - prog(s0, 1.05, 1.3)), i % 2 ? PINK : RED, Math.sin(s0 * 5 + i) * 0.3); }
+  if (lt > 2.68) { const m = OUT(prog(lt, 2.68, TAP)); hand(lerp(900, 700, m), lerp(2200, 1535, m), press); }
   // hard round wipe out of the press
   const r = IO(prog(lt, TAP + 0.12, TAP + 0.48)); if (r > 0) { circle(700, 1535, r * 1900); fill(SKY); }
 }
@@ -193,10 +195,10 @@ function callout(s, x, y, tx, ty, t, a, bg, c, bend = 60) {
 function s6(t) {
   const lt = t - S.born; g.fillStyle = SKY; g.fillRect(0, 0, W, H);
   // title one: nine months, crossed out
-  const SW = 1.12;
+  const SW = 2.45;
   if (lt < SW) {
-    pop('Nine months', CX, 880, 168, t, S.born - 0.12, { w: 800, ls: -0.05 }); pop('later', CX, 1060, 190, t, S.born + 0.04, { f: 'Newsreader', it: true, w: 500, ls: -0.035 });
-    const q = MOVE(prog(lt, 0.56, 0.72)), q2 = MOVE(prog(lt, 0.7, 0.84)); if (q > 0) { g.beginPath(); g.moveTo(50, 838); g.lineTo(50 + 980 * q, 816); stroke(RED, 30); } if (q2 > 0) { g.beginPath(); g.moveTo(320, 1022); g.lineTo(320 + 440 * q2, 1006); stroke(RED, 30); }
+    pop('Nine months', CX, 880, 168, t, S.born - 0.12, { w: 800, ls: -0.05 }); pop('later', CX, 1060, 190, t, S.born + 0.62, { f: 'Newsreader', it: true, w: 500, ls: -0.035 });
+    const q = MOVE(prog(lt, 1.72, 1.88)), q2 = MOVE(prog(lt, 1.86, 2.0)); if (q > 0) { g.beginPath(); g.moveTo(50, 838); g.lineTo(50 + 980 * q, 816); stroke(RED, 30); } if (q2 > 0) { g.beginPath(); g.moveTo(320, 1022); g.lineTo(320 + 440 * q2, 1006); stroke(RED, 30); }
     return;
   }
   rays(CX, 1090, 16, 1700, lt * 0.12, '#BFDBFF');
@@ -209,8 +211,8 @@ function s6(t) {
   g.beginPath(); g.ellipse(CX + 10, by + 14, 390 * fall, 34 * fall, 0, 0, TAU_); fill('#9CC3F3');
   at(CX, by - (1 - fall) * 1600, { sx: 1 + sq, sy: 1 - sq, r: Math.sin(lt * 2) * 0.012 }, () => { g.save(); g.translate(0, -h / 2); card(IMG.out, w, h, 34, INK, 16, 14); g.restore(); });
   burst(t, S.born + a + 0.32, 26, CX, by, 1700, 1.2, (i, x, y, r, s) => i % 2 ? heart(x, y, (40 + hash(i) * 50) * s, [PINK, LILAC, WHITE][i % 3], r * .3) : star(x, y, 40 * s, LIME, r), 1500, 5, Math.PI, -Math.PI / 2);
-  callout('Its layout.', 290, 690, 548, 905, t, S.born + SW + 0.95, LILAC, WHITE, 90);
-  callout('Your shoes.', 300, 1680, 470, 1330, t, S.born + SW + 1.35, LIME, INK, -40);
+  callout('Its layout.', 290, 690, 548, 905, t, S.born + SW + 1.3, LILAC, WHITE, 90);
+  callout('Your shoes.', 300, 1680, 470, 1330, t, S.born + SW + 2.35, LIME, INK, -40);
 }
 
 // ---------- 7: the family ----------
@@ -232,7 +234,7 @@ function s7(t) {
   });
   g.restore();
   // words sit on solid labels so they always read
-  const k1 = spring(lt - 0.75, 2.2, 7), k2 = spring(lt - 1.65, 2.2, 7);
+  const k1 = spring(lt - 1.08, 2.2, 7), k2 = spring(lt - 2.15, 2.2, 7);
   if (k1 > 0) at(CX, 330, { s: k1, r: -0.03 }, () => pill('Hundreds of ads.', 108, INK, WHITE, { w: 800, sq: true, pad: 0.9 }));
   if (k2 > 0) at(CX, 1590, { s: k2, r: 0.03 }, () => { const s = 'They grow up so fast.', o = { f: 'Newsreader', it: true, w: 500, ls: -0.03 }; const w = measure(s, 100, o) + 90; rr(-w / 2, -92, w, 184, 36); fill(PINK); text(s, 0, 30, 100, { ...o, c: WHITE }); });
 }

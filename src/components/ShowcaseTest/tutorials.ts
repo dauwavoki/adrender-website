@@ -254,13 +254,13 @@ const LIST: Tutorial[] = [
     title: 'Ad: It\'s a match (phone) 5.6',
     summary: 'Fun ad, phone only: your brand is single, goes on some bad dates (Blurry, Wall of Text, SALE), then matches with a winning ad. Under 10 minutes later, it is an ad.',
     tags: ['ad', 'fun', 'swipe', 'match', 'phone', 'social'],
-    motion: { src: '/ads/match-v2', seconds: 25, phoneOnly: true },
+    motion: { src: '/ads/match-v2', seconds: 33.6, phoneOnly: true },
     ad: true,
     test: true,
     learn: [
       'The bad dates are drawn ads with their own dating profiles; the winning ad is the real shoe template with a tag over its logo.',
       'The two chat, press Render, and the newborn ad has your shoes and its layout. Then the family: hundreds of ads.',
-      'Sound effects only, no music: press the speaker button on the player.',
+      'Voiced by your brand\'s best friend, who has opinions about every date. Sound effects, no music.',
     ],
   },
   {
@@ -284,13 +284,13 @@ const LIST: Tutorial[] = [
     title: 'Ad: Today\'s recipe, a fresh ad 5.6',
     summary: 'Fun ad, phone only, cooking show: slice 1 ad that already works, add your brand to taste, drop in 1 fresh product, mix, press Render, and out comes a cake made of ads.',
     tags: ['ad', 'fun', 'cooking', 'recipe', 'phone', 'social'],
-    motion: { src: '/ads/recipe-v2', seconds: 24.1, phoneOnly: true },
+    motion: { src: '/ads/recipe-v2', seconds: 34.6, phoneOnly: true },
     ad: true,
     test: true,
     learn: [
       'A drawn chef opens and closes the show; every step is a recipe line at the top of the screen.',
       'The whisked brand colours turn into the oven window, and the dough bakes into YourBrand ads square by square.',
-      'Sound effects only, no music: press the speaker button on the player.',
+      'Voiced by a TV chef who takes ads very seriously. Sound effects, no music.',
     ],
   },
   {
@@ -314,13 +314,13 @@ const LIST: Tutorial[] = [
     title: 'Ad: Your ad forecast 5.6',
     summary: 'Fun ad, phone only, TV weather report: a shop on day 43 of an ad drought, a hurricane of winning ads meets your brand, a week of ads ahead, then a downpour and a live report from the storm.',
     tags: ['ad', 'fun', 'weather', 'forecast', 'phone', 'social'],
-    motion: { src: '/ads/forecast-v2', seconds: 22.8, phoneOnly: true },
+    motion: { src: '/ads/forecast-v2', seconds: 36.4, phoneOnly: true },
     ad: true,
     test: true,
     learn: [
       'The shop is the hero: windows for eyes, a door for a mouth, a red carpet for a tongue.',
       'The hurricane is full of real ad photos in other colors until it meets your brand, then every card turns into yours.',
-      'Sound effects only, no music: press the speaker button on the player.',
+      'Voiced by a news anchor who stays calm until the storm arrives. Sound effects, no music.',
     ],
   },
   {

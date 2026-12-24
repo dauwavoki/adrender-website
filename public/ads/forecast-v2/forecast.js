@@ -1,11 +1,13 @@
 // Ad forecast: a weather report for a shop that has run out of ads. Phone only, 1080x1920.
 // drought -> the satellite picture -> winning ads meet your brand -> the week ahead -> the downpour -> live from the storm -> end card.
-const { g, W, H, WHITE, IMG, TAU, clamp01, lerp, prog, drawCover, OUT, MOVE, IO, IN, BACK, spring, knock, tw, keys, hash, pulse, rr, circle, fill, stroke, poly, at, card, sprite, star, bolt, rays, burst, ring, measure, fit, text, pop, rise, pill, clip, endCard } = TOON;
+const { g, W, H, WHITE, IMG, TAU, clamp01, lerp, prog, drawCover, OUT, MOVE, IO, IN, BACK, spring, knock, tw, keys, hash, pulse, rr, circle, fill, stroke, poly, at, card, sprite, star, bolt, rays, burst, ring, measure, fit, text, pop, rise, pill, clip, talk, endCard } = TOON;
 const INK = '#131638', NAVY = '#1B2A8C', DEEP = '#101A5E', BLUE = '#2F6BFF', SKY = '#8FD3FF', SEA = '#2D63E8', LAND = '#5BD08A', SUN = '#FFD02E', HOT = '#FF7A2B', RED = '#F0364B', CREAM = '#FFF6E3', SKIN = '#C47A4E', HAIR = '#2A1636', SUIT = '#FF4D8D';
 const CX = W / 2;
-const S = { dry: 0, sat: 2.95, front: 6.35, week: 9.35, pour: 12.35, live: 16.2, end: 19.0 };
-const TOTAL = 22.8;
-const HIT = 8.05, FIRST = 12.95, POUR = 13.75, SMACK = 17.35;
+const S = { dry: 0, sat: 5.15, front: 10.5, week: 15.4, pour: 22.1, live: 26.85, end: 33.1 };
+const TOTAL = 36.4;
+const HIT = 13.15, FIRST = 22.3, POUR = 24.0, SMACK = 30.33;
+// the voice: [from, to in the recorded take, when it plays here]
+const VO = { rate: 1.08, cuts: [[0.08, 0.96, 0.1], [1.04, 3.72, 1.0], [3.92, 5.627, 3.55], [6.38, 7.56, 5.3], [7.76, 10.08, 6.5], [10.28, 12.08, 8.75], [12.16, 14.88, 10.6], [14.96, 17.12, 13.35], [17.92, 19.36, 15.6], [19.6, 21.12, 17.0], [21.4, 23.04, 18.5], [23.08, 24.6, 20.1], [24.64, 25.213, 21.5], [25.808, 26.587, 22.85], [27.12, 28.64, 24.05], [28.88, 29.92, 25.55], [30.0, 33.6, 27.0], [33.64, 34.44, 30.33], [34.72, 36.64, 31.35], [36.72, 37.76, 33.35], [37.84, 38.88, 34.4]] };
 const line = (pts, c, w) => { g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); stroke(c, w); };
 const oval = (x, y, a, b, r = 0) => { g.beginPath(); g.ellipse(x, y, Math.max(0, a), Math.max(0, b), r, 0, TAU); };
 const inked = (c, w = 11) => { fill(c); stroke(INK, w); };
@@ -83,7 +85,7 @@ function cloud(x, y, s, c, edge = true) { const P = [[-120, 20, 74], [-50, -34, 
 // ---------- 1: ad drought ----------
 const CRACK = [[[80, 1330], [230, 1400], [200, 1500], [360, 1590], [320, 1760], [420, 1930]], [[1000, 1340], [850, 1420], [900, 1530], [760, 1620], [820, 1780], [730, 1930]], [[230, 1400], [420, 1380], [520, 1440]], [[850, 1420], [690, 1400], [600, 1450], [520, 1440], [560, 1580], [360, 1590]], [[560, 1580], [760, 1620]], [[560, 1580], [600, 1760], [520, 1930]], [[320, 1760], [100, 1800], [0, 1760]], [[820, 1780], [980, 1760], [1080, 1810]], [[200, 1500], [0, 1560]], [[900, 1530], [1080, 1570]]];
 function s1(t) {
-  g.save(); const z = 1 + .05 * OUT(prog(t, 0, 2.6)); g.translate(CX, 1250); g.scale(z, z); g.translate(-CX, -1250);
+  g.save(); const z = 1 + .07 * IO(prog(t, 0, 5)); g.translate(CX, 1250); g.scale(z, z); g.translate(-CX, -1250);
   g.fillStyle = HOT; g.fillRect(-60, -60, W + 120, H + 120); rays(800, 760, 22, 2000, t * .1, '#FF8B3D');
   // a sun that is enjoying this
   at(800, 760, { s: 1 + Math.sin(t * 5) * .015 }, () => { star(0, 0, 330, INK, t * .25, 14, .78); star(0, 0, 312, '#FFB01F', t * .25, 14, .77); circle(0, 0, 216); inked(SUN, 13);
@@ -93,11 +95,11 @@ function s1(t) {
   // cactus that has given up
   at(150, 1330, { s: .95, r: .03 * Math.sin(t * 2) }, () => { const p = [[[0, 0], [0, -230]], [[0, -110], [-78, -110], [-78, -40]], [[0, -150], [74, -150], [74, -92]]]; p.forEach(q => line(q, INK, 86)); p.forEach(q => line(q, '#3E9C5B', 62)); });
   // the shop, melting a little
-  at(560, 1500, { s: 1.16 }, () => shop(t, { mood: -1, look: [Math.sin(t * 1.4) * .7, -.2], sq: .035 + Math.sin(t * 9) * .012 }));
+  at(560, 1500, { s: 1.16 }, () => shop(t, { mood: -1, look: [Math.sin(t * 1.4) * .7, -.2], sq: .035 + Math.sin(t * 9) * .012 + .16 * pulse(t, 3.75, 1.1) }));
   for (let i = 0; i < 3; i++) { const q = (t * .8 + i / 3) % 1, x = 560 + [-262, 262, 236][i], y = 1160 + q * 210; at(x, y, { s: BACK(clamp01(q * 5)) * (1 - prog(q, .85, 1)) }, () => { g.beginPath(); g.moveTo(0, -36); g.bezierCurveTo(34, 6, 26, 34, 0, 34); g.bezierCurveTo(-26, 34, -34, 6, 0, -36); inked('#7FD4FF', 8); }); }
   // tumbleweed
-  const k = prog(t, .35, 2.6), tx = lerp(-150, 1240, k), ty = 1690 - Math.abs(Math.sin(k * Math.PI * 4)) * 130; oval(tx, 1756, 92 - (1690 - ty) * .25, 16); fill('rgba(120,60,20,.35)');
-  at(tx, ty, { r: k * 13 }, () => { circle(0, 0, 80); stroke(INK, 17); for (let i = 0; i < 7; i++) { oval(0, 0, 80, 22 + i * 7, i * .5); stroke(i % 2 ? '#8A4B1E' : '#A8642C', 9); } });
+  const k = prog(t, .35, 4.9), tx = lerp(-150, 1240, k), ty = 1690 - Math.abs(Math.sin(k * Math.PI * 7)) * 130; oval(tx, 1756, 92 - (1690 - ty) * .25, 16); fill('rgba(120,60,20,.35)');
+  at(tx, ty, { r: k * 18 }, () => { circle(0, 0, 80); stroke(INK, 17); for (let i = 0; i < 7; i++) { oval(0, 0, 80, 22 + i * 7, i * .5); stroke(i % 2 ? '#8A4B1E' : '#A8642C', 9); } });
   g.restore();
   text('Ad drought.', CX, 326, 178 * (1 + .05 * Math.exp(-t * 6)), { w: 900, c: WHITE, ls: -.055, sh: [9, 11, INK] });
   // days without an ad tick up
@@ -121,21 +123,21 @@ function storm(x, y, t, R, k, mix = 0, n = 18) {
 }
 function pin(x, y, t, k) { if (k <= 0) return; at(x, y, { s: k }, () => { for (let i = 0; i < 2; i++) ring(0, 0, (t * .8 + i * .5) % 1, 20, 130, WHITE, 16); circle(0, 0, 26); inked(RED, 10); g.translate(0, -34); rr(-150, -112, 300, 92, 22); inked(WHITE, 10); poly([[-22, -24], [22, -24], [0, 6]]); fill(WHITE); text('Your shop', 0, -50, 54, { w: 800, c: INK }); }); }
 function s2(t) {
-  const lt = t - S.sat, drift = IO(prog(lt, .2, 3.2)); mapBg(t);
+  const lt = t - S.sat, drift = IO(prog(lt, .2, 4.9)); mapBg(t);
   g.fillStyle = 'rgba(255,255,255,.16)'; g.beginPath(); g.moveTo(CX, 960); g.arc(CX, 960, 1500, t * 1.5, t * 1.5 + .5); g.closePath(); g.fill();
-  storm(lerp(-60, 330, drift), lerp(1240, 900, drift), t, 400, OUT(prog(lt, -.1, .7)) * 1.0);
-  pin(830, 1010, t, spring(lt - .45, 2.3, 7));
+  storm(lerp(-60, 330, drift), lerp(1240, 960, drift), t, 400, OUT(prog(lt, -.1, .7)) * 1.0);
+  pin(830, 1010, t, spring(lt - .45, 2.3, 7) * (1 + .35 * pulse(lt, 4.45, .5)));
   // the forecaster slides in and points at it
   const inn = spring(lt - .15, 1.7, 7), pt = spring(lt - .75, 2.2, 6), bob = Math.sin(t * 7) * 6;
-  at(800 + (1 - inn) * 700, 1440, { s: .92 }, () => { g.save(); g.translate(0, bob * .5); arm(-190, 400, lerp(-300, -400, pt), lerp(520, 150, pt) + bob, [-90, 80], SUIT, 1); anchor(t, { look: [-.9 + .9 * prog(lt, 1.8, 1.9), -.2], mouth: .35 + .5 * Math.abs(Math.sin(t * 9.5)), brow: 1, tilt: Math.sin(t * 2.6) * .04 }); g.restore(); });
+  at(800 + (1 - inn) * 700, 1440, { s: .92 }, () => { g.save(); g.translate(0, bob * .5); arm(-190, 400, lerp(-300, -400, pt), lerp(520, 150, pt) + bob, [-90, 80], SUIT, 1); anchor(t, { look: [-.9 + .9 * (prog(lt, 1.3, 1.4) - prog(lt, 3.4, 3.5)), -.2], mouth: talk(VO, t) || .18, brow: 1, tilt: Math.sin(t * 2.6) * .04 }); g.restore(); });
   const T1 = S.sat + .2; pop('Something', CX, 260, 150, t, T1, { w: 900, c: WHITE, sh: [8, 10, INK], ls: -.05 }); pop('big is coming.', CX, 400, 150, t, T1 + .14, { w: 900, c: SUN, sh: [8, 10, INK], ls: -.05 });
-  const k = spring(lt - 1.35, 2.3, 6.5); if (k > 0) at(300, 1330, { s: k, r: -.05 + (1 - k) * .4 }, () => pill('100M+ real ads', 60, WHITE, INK, { shade: INK, w: 800 }));
+  const k = spring(lt - 1.5, 2.3, 6.5); if (k > 0) at(300, 1330, { s: k, r: -.05 + (1 - k) * .4 }, () => pill('100M+ real ads', 60, WHITE, INK, { shade: INK, w: 800 }));
   ticker(t);
 }
 
 // ---------- 3: winning ads meet your brand ----------
 function s3(t) {
-  const lt = t - S.front, meet = IN(prog(t, S.front + .75, HIT)), h = t - HIT, q = h > 0 ? knock(h, 9, 6) * 24 : 0; g.save(); g.translate(q, q * .5);
+  const lt = t - S.front, meet = IN(prog(t, S.front + 1.2, HIT)), h = t - HIT, q = h > 0 ? knock(h, 9, 6) * 24 : 0; g.save(); g.translate(q, q * .5);
   mapBg(t); if (h > 0) { g.fillStyle = DEEP; g.fillRect(-100, -100, W + 200, H + 200); rays(CX, 1080, 20, 1900, h * .25, NAVY); }
   const y1 = lerp(780, 1080, meet), y2 = lerp(1500, 1080, meet), x1 = lerp(330, CX, meet), x2 = lerp(760, CX, meet);
   if (h <= 0) {
@@ -145,20 +147,21 @@ function s3(t) {
   }
   const sp = h > 0 ? 1 + .1 * spring(h, 2, 5) : 1; storm(x1, y1, t + (h > 0 ? h * 1.6 : 0), h > 0 ? 470 : 340, h > 0 ? sp : .92, h > 0 ? OUT(prog(h, 0, .6)) : 0, h > 0 ? 21 : 18);
   if (h > 0) { at(CX, 1080, { s: spring(h, 2.2, 6) }, () => { circle(0, 0, 120); inked(WHITE, 13); sprite(IMG.shield, 0, 6, 150); }); ring(CX, 1080, prog(h, 0, .6), 80, 1000, SUN, 70);
-    [[-1, 250, 620], [1, 880, 560], [1, 900, 1560], [-1, 190, 1600]].forEach(([d, x, y], i) => { const k = spring(h - .02 - i * .07, 3, 7) * (h < .95 + i * .1 ? 1 : 0); if (k > 0) at(x, y, { s: k, r: d * .25 }, () => { bolt(8, 10, 330, INK); bolt(0, 0, 300, SUN); }); }); }
+    [[-1, 250, 620], [1, 880, 560], [1, 900, 1560], [-1, 190, 1600]].forEach(([d, x, y], i) => { const k = spring(h - .02 - i * .07, 3, 7) * (h < .5 + i * .06 || h > 1.12 ? 1 : 0); if (k > 0) at(x, y, { s: k, r: d * .25 }, () => { bolt(8, 10, 330, INK); bolt(0, 0, 300, SUN); }); }); }
   g.restore();
-  if (h < 0) { const y0 = 250; pop('Winning ads', CX, y0, 140, t, S.front + .05, { w: 900, c: WHITE, sh: [8, 10, INK], ls: -.05 }); pop('meet your brand.', CX, y0 + 134, 128, t, S.front + .5, { w: 900, c: SUN, sh: [8, 10, INK], ls: -.05 }); }
-  else { pop('Severe', CX, 250, 160, t, HIT + .04, { w: 900, c: WHITE, sh: [8, 10, INK], ls: -.05 }); pop('ad warning.', CX, 395, 160, t, HIT + .14, { w: 900, c: SUN, sh: [8, 10, INK], ls: -.05 }); }
+  if (h < 0) { const y0 = 250; pop('Winning ads', CX, y0, 140, t, S.front + .45, { w: 900, c: WHITE, sh: [8, 10, INK], ls: -.05 }); pop('meet your brand.', CX, y0 + 134, 128, t, S.front + 1.25, { w: 900, c: SUN, sh: [8, 10, INK], ls: -.05 }); }
+  else { pop('Severe', CX, 250, 160, t, HIT + 1.1, { w: 900, c: WHITE, sh: [8, 10, INK], ls: -.05 }); pop('ad warning.', CX, 395, 160, t, HIT + 1.3, { w: 900, c: SUN, sh: [8, 10, INK], ls: -.05 }); }
   ticker(t);
 }
 
 // ---------- 4: the week ahead ----------
+const FLIP = [15.6, 17.0, 18.5, 19.35, 19.6, 20.1, 20.35];   // each day turns over as it is said
 const DAYS = [['Mon', 'Ads'], ['Tue', 'More ads'], ['Wed', 'Video ads'], ['Thu', 'Ads all day'], ['Fri', 'Still ads'], ['Sat', 'So many ads'], ['Sun', 'Sunny, with ads']];
 function s4(t) {
   const lt = t - S.week; g.fillStyle = NAVY; g.fillRect(0, 0, W, H); for (let i = 0; i < 9; i++) { g.save(); g.translate(0, i * 260 - 200); g.rotate(-.18); g.fillStyle = '#22339E'; g.fillRect(-200, (lt * 40) % 260, 1600, 110); g.restore(); }
   pop('Your week ahead', CX, 290, fit('Your week ahead', 150, 960, { w: 900, ls: -.05 }), t, S.week + .02, { w: 900, c: WHITE, sh: [8, 10, INK], ls: -.05 });
   DAYS.forEach(([d, s], i) => {
-    const y = 460 + i * 178, k = lt - .15 - i * .13; if (k <= 0) return; const fl = spring(k, 1.9, 7), sunny = i === 6;   // each row flips up like a departure board
+    const y = 460 + i * 178, k = t - FLIP[i]; if (k <= 0) { const q = MOVE(prog(lt, .05 + i * .05, .4 + i * .05)); rr(-60 + (1 - q) * -1100 + 120, y - 6, 960, 156, 30); fill('#16227A'); return; } const fl = spring(k, 1.9, 7), sunny = i === 6;   // each row flips up like a departure board
     at(CX, y + 70, { sy: fl }, () => {
       rr(-480 + 9, -76 + 11, 960, 156, 30); fill(INK); rr(-480, -76, 960, 156, 30); inked(sunny ? SUN : i % 2 ? '#EAF2FF' : WHITE, 10);
       text(d, -440, 26, 74, { a: 'left', w: 900, c: sunny ? INK : BLUE }); 
@@ -166,7 +169,7 @@ function s4(t) {
       text(s, -60, 25, fit(s, 72, 500, { w: 700 }), { a: 'left', w: 700, c: INK });
     });
   });
-  const k = spring(lt - 1.45, 2.4, 6); if (k > 0) at(830, 460, { s: k, r: .16 + (1 - k) * -1 }, () => { star(8, 10, 190, INK, 0, 16, .84); star(0, 0, 188, RED, 0, 16, .84); text('100%', 0, 6, 104, { w: 900, c: WHITE }); text('chance of ads', 0, 58, 39, { w: 700, c: WHITE, ls: -.02 }); });
+  const k = spring(t - 21.5, 2.4, 6); if (k > 0) at(900, 600, { s: k * .92, r: .16 + (1 - k) * -1 }, () => { star(8, 10, 190, INK, 0, 16, .84); star(0, 0, 188, RED, 0, 16, .84); text('100%', 0, 6, 104, { w: 900, c: WHITE }); text('chance of ads', 0, 58, 39, { w: 700, c: WHITE, ls: -.02 }); });
 }
 
 // ---------- 5: the downpour ----------
@@ -202,9 +205,9 @@ function s5(t) {
   // splashes along the ground
   if (p > .5) for (let i = 0; i < 9; i++) { const q = ((t * 2.2 + hash(i)) % 1), x = hash(i * 4 + Math.floor(t * 2.2 + hash(i))) * W; line([[x - 26 - q * 26, 1720 - q * 40], [x - 14, 1740]], WHITE, 10 * (1 - q)); line([[x + 26 + q * 26, 1720 - q * 40], [x + 14, 1740]], WHITE, 10 * (1 - q)); }
   g.restore();
-  if (f > .4 && p < 0) pop('Oh.', CX, 700, 200, t, FIRST + .42, { w: 900, c: WHITE, sh: [9, 11, INK], ls: -.05 });
-  if (p > .15) { const k = spring(p - .15, 2.2, 6.5); at(CX, 290, { s: k, r: -.025 }, () => { const o = { w: 900, ls: -.05 }, w = measure('Hundreds of ads.', 112, o) + 80; rr(-w / 2 + 10, -106 + 12, w, 176, 34); fill(INK); rr(-w / 2, -106, w, 176, 34); inked(SUN, 11); text('Hundreds of ads.', 0, 20, 112, { ...o, c: INK }); }); }
-  if (p > .95) { const k = spring(p - .95, 2.2, 6.5); at(CX, 1722, { s: k, r: .02 }, () => pill('In under 10 minutes.', 74, WHITE, INK, { w: 800, line: INK, lw: 10, shade: INK })); }
+  if (f > .4 && p < 0) pop('Is that a drop?', CX, 640, 134, t, 22.83, { w: 900, c: WHITE, sh: [9, 11, INK], ls: -.05 });
+  if (p > 1.5) { const k = spring(p - 1.5, 2.2, 6.5); at(CX, 290, { s: k, r: -.025 }, () => { const o = { w: 900, ls: -.05 }, w = measure('Hundreds of ads.', 112, o) + 80; rr(-w / 2 + 10, -106 + 12, w, 176, 34); fill(INK); rr(-w / 2, -106, w, 176, 34); inked(SUN, 11); text('Hundreds of ads.', 0, 20, 112, { ...o, c: INK }); }); }
+  if (p > 2.0) { const k = spring(p - 2.0, 2.2, 6.5); at(CX, 1722, { s: k, r: .02 }, () => pill('In under 10 minutes.', 74, WHITE, INK, { w: 800, line: INK, lw: 10, shade: INK })); }
 }
 
 // ---------- 6: live from the storm ----------
@@ -219,16 +222,16 @@ function s6(t) {
   const inn = spring(lt + .1, 1.7, 7), rec = sm > 0 ? knock(sm, 2.6, 5) : 0;
   at(470 - rec * 60, 1090 + (1 - inn) * 900, { s: 1.12, r: lean - rec * .16 }, () => {
     const flap = Math.sin(t * 19) * 26; g.beginPath(); g.moveTo(-230, 420); g.quadraticCurveTo(-420, 470 + flap, -520, 560 - flap); g.lineTo(-470, 720 + flap); g.quadraticCurveTo(-380, 700, -270, 720); g.closePath(); inked(SUN, 12);
-    anchor(t, { coat: true, wind: gust, squint: true, mouth: sm > 0 ? .3 : .5 + .5 * Math.abs(Math.sin(t * 11)), brow: .4 });
+    anchor(t, { coat: true, wind: gust, squint: true, mouth: sm > 0 ? .3 : .25 + talk(VO, t) * .9, brow: .4 });
     // the ad that lands on the face
     if (sm > -.3) { const k = IN(prog(sm, -.3, 0)), w = 330, pe = sm > 0 ? knock(sm, 5, 5) * .05 : 0; at(lerp(1100, 6, k), lerp(-560, 6, k), { r: lerp(2.6, -.1, k) + pe, s: sm > 0 ? 1 + .12 * Math.exp(-sm * 9) : 1.1 }, () => card(IMG.out, w, w * 1.243, 22, INK, 10, 10)); }
     arm(230, 420, 176, 330, [150, 60], SUN); mic(150, 214, -.22);
-    if (sm > .55) { const k = spring(sm - .55, 2.4, 6); at(-268, 300 + (1 - k) * 520, { s: 1.15, r: -.1 }, () => { line([[0, 70], [-20, 330]], INK, 124); line([[0, 70], [-20, 330]], SUN, 100); rr(-62, 44, 124, 40, 16); inked(WHITE, 10); line([[-8, -10], [-14, -104]], INK, 66); rr(-66, -34, 132, 96, 38); inked(SKIN, 11); line([[-8, -10], [-14, -104]], SKIN, 44); [-6, 20].forEach(y => line([[18, y], [60, y]], INK, 8)); }); }
+    if (sm > 1.0) { const k = spring(sm - 1.0, 2.4, 6); at(-268, 300 + (1 - k) * 520, { s: 1.15, r: -.1 }, () => { line([[0, 70], [-20, 330]], INK, 124); line([[0, 70], [-20, 330]], SUN, 100); rr(-62, 44, 124, 40, 16); inked(WHITE, 10); line([[-8, -10], [-14, -104]], INK, 66); rr(-66, -34, 132, 96, 38); inked(SKIN, 11); line([[-8, -10], [-14, -104]], SKIN, 44); [-6, 20].forEach(y => line([[18, y], [60, y]], INK, 8)); }); }
   });
   if (sm > 0) { for (let i = 0; i < 8; i++) { const a = i / 8 * TAU + .3, k = OUT(prog(sm, 0, .25)), k2 = prog(sm, .12, .32); if (k2 < 1) line([[440 + Math.cos(a) * lerp(260, 470, k2), 1090 + Math.sin(a) * lerp(300, 510, k2)], [440 + Math.cos(a) * lerp(260, 500, k), 1090 + Math.sin(a) * lerp(300, 540, k)]], WHITE, 22 * (1 - k2)); } }
   fly(4, false, 60);
   if (sm < .5) { pop('It’s really', CX, 300, 150, t, S.live + .1, { w: 900, c: WHITE, sh: [8, 10, INK], ls: -.05 }); pop('coming down.', CX, 445, 150, t, S.live + .26, { w: 900, c: SUN, sh: [8, 10, INK], ls: -.05 }); }
-  else pop('Back to you.', CX, 380, 170, t, SMACK + .5, { w: 900, c: WHITE, sh: [9, 11, INK], ls: -.05 });
+  else if (sm > 1.0) pop('Very good ad.', CX, 380, 140, t, SMACK + 1.02, { w: 900, c: WHITE, sh: [9, 11, INK], ls: -.05 });
   lower(t, S.live + .3, 'Live', 'Outside your shop'); ticker(t);
 }
 

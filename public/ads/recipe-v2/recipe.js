@@ -1,12 +1,14 @@
 // Today's recipe: a tiny cooking show that bakes winning ads. Phone only, 1080x1920.
 // the dish -> 1 ad that already works, sliced -> your brand, to taste -> 1 product, fresh -> mix -> render -> the cake -> chef's kiss -> end card.
-const { g, W, H, WHITE, IMG, TAU, clamp01, lerp, prog, drawCover, OUT, MOVE, IO, IN, BACK, spring, knock, tw, keys, hash, pulse, rr, circle, fill, stroke, poly, at, card, sprite, star, bolt, rays, burst, ring, measure, fit, text, pop, pill, hand, clip, endCard, fan } = TOON;
+const { g, W, H, WHITE, IMG, TAU, clamp01, lerp, prog, drawCover, OUT, MOVE, IO, IN, BACK, spring, knock, tw, keys, hash, pulse, rr, circle, fill, stroke, poly, at, card, sprite, star, bolt, rays, burst, ring, measure, fit, text, pop, pill, hand, clip, talk, endCard, fan } = TOON;
 const INK = '#2B130D', BUTTER = '#FFC83A', BUTTER2 = '#FFBB1F', TOMATO = '#EB4428', TEAL = '#0F7F7C', TEAL2 = '#0B6E6C', CREAM = '#FFF3DC', DOUGH = '#FFE3A6', MINT = '#BDEBD6', PINK = '#FF9DB0', SKIN = '#F6B88F';
 const BLUE = '#3F7DF5', VIOLET = '#8E58F0', ORANGE = '#FF7F2E';
 const CX = W / 2;
-const S = { dish: 0, slice: 2.9, brand: 5.75, product: 8.0, mix: 9.95, oven: 11.75, cake: 15.35, kiss: 18.55, end: 20.45 };
-const TOTAL = 24.1;
-const LIFT = 0.85, CHOPS = [4.0, 4.24, 4.48, 4.72], PLOP = 8.95, PRESS = 12.75, DING = 14.72, KISS = 19.2;
+const S = { dish: 0, slice: 3.45, brand: 9.65, product: 12.65, mix: 19.0, oven: 20.8, cake: 25.35, kiss: 29.0, end: 31.15 };
+const TOTAL = 34.6;
+const LIFT = 1.35, CHOPS = [7.25, 8.05, 8.9, 9.1], PLOP = 17.95, PRESS = 21.65, DING = 24.6, KISS = 29.8;
+// the voice: [from, to in the recorded take, when it plays here]
+const VO = { rate: 1.06, cuts: [[0.08, 1.24, 0.1], [1.92, 3.88, 1.45], [4.64, 7.4, 3.55], [7.68, 8.96, 6.3], [9.04, 9.76, 7.6], [9.92, 10.4, 8.4], [11.176, 12.72, 9.75], [13.2, 14.44, 11.35], [14.912, 17.2, 12.75], [17.52, 18.72, 15.05], [18.8, 20.0, 16.3], [20.08, 20.64, 18.35], [21.28, 22.16, 19.1], [22.592, 25.12, 20.85], [25.189, 26.24, 23.35], [26.76, 28.72, 24.75], [28.96, 29.88, 26.75], [30.08, 31.12, 27.75], [31.504, 32.72, 29.1], [33.336, 34.0, 31.4], [34.24, 35.76, 32.25]] };
 const T = { f: 'Titan', w: 400 };
 
 // ---------- pieces ----------
@@ -74,7 +76,7 @@ function s1(t) {
   tiles(TEAL, TEAL2); const up = t - LIFT;
   if (up > 0) rays(CX, 1290, 18, 1700, t * 0.16, '#15918D');
   // chef looks at us, then down at the dish
-  const lk = OUT(prog(t, LIFT - 0.25, LIFT)); at(CX, 990, { s: 1 }, () => chef(t, { look: [0, lk], brow: up > 0 ? 1 - 0.3 * prog(up, .4, .8) : 0.1, mouth: up > 0 ? 1 : 0.45, tilt: Math.sin(t * 2) * 0.025, twitch: up > 0 ? knock(up, 4, 4) : 0 }));
+  const lk = OUT(prog(t, LIFT - 0.25, LIFT)); at(CX, 990, { s: 1 }, () => chef(t, { look: [0, lk], brow: up > 0 ? 1 - 0.3 * prog(up, .4, .8) : 0.1, mouth: up > 0 && up < .5 ? 1 : talk(VO, t) || 0.35, tilt: Math.sin(t * 2) * 0.025, twitch: up > 0 ? knock(up, 4, 4) : 0 }));
   g.fillStyle = TOMATO; g.fillRect(0, 1766, W, 210); g.fillStyle = INK; g.fillRect(0, 1756, W, 13); for (let i = 0; i < 9; i++) { g.fillStyle = CREAM; g.fillRect(i * 135 - 40, 1810, 68, 160); }
   // the ad stands up as the lid goes
   const k = up > 0 ? spring(up - 0.02, 2.1, 6) : 0, aw = 458, ah = aw * 869 / 700;
@@ -89,7 +91,7 @@ function s1(t) {
   // title
   const o = { f: 'Dafoe', w: 400, c: BUTTER, sc: INK, sw: 24, sh: [9, 12, INK] };
   at(CX, 270, { r: -0.05, s: 1 + 0.04 * Math.exp(-t * 6) }, () => text('Today’s recipe', 0, 0, 196, o));
-  pop('A winning ad.', CX, 424, 118, t, LIFT + 0.12, { ...T, c: WHITE, sc: INK, sw: 22, st: 0.09 });
+  pop('A winning ad.', CX, 424, 118, t, 2.4, { ...T, c: WHITE, sc: INK, sw: 22, st: 0.09 });
 }
 
 // ---------- 2: one ad that already works ----------
@@ -113,8 +115,8 @@ function s2(t) {
     at(x, y, { r: ro + sweep * (i - 2) * 0.12 }, () => { g.fillStyle = INK; g.fillRect(-hw / 2 + 12, -390 + 14, hw, 780); strip(i, hw, 780); });
   }
   // knife: comes in, four chops, leaves
-  if (lt > 0.55 && t < 5.35) {
-    const inn = OUT(prog(lt, 0.55, 0.95)), out = IN(prog(t, 4.95, 5.3)); let up = 1; CHOPS.forEach(c => { up = Math.min(up, t < c ? IN(clamp01((c - t) / 0.12)) : t < c + 0.03 ? 0 : OUT(clamp01((t - c - 0.03) / 0.1))); });
+  if (t > CHOPS[0] - 1.25 && t < CHOPS[3] + .5) {
+    const inn = OUT(prog(t, CHOPS[0] - 1.25, CHOPS[0] - .8)), out = IN(prog(t, CHOPS[3] + .1, CHOPS[3] + .42)); let up = 1; CHOPS.forEach(c => { up = Math.min(up, t < c ? IN(clamp01((c - t) / 0.12)) : t < c + 0.03 ? 0 : OUT(clamp01((t - c - 0.03) / 0.1))); });
     const xi = keys(t, [[CHOPS[0], 0], [CHOPS[1] - .02, 1, IO], [CHOPS[2] - .02, 2, IO], [CHOPS[3] - .02, 3, IO]]);
     knife(CX - 390 + SW * (1 + xi) - 8 + xi * 6, 1330 + (1 - inn) * 1300 + out * 1500, up);
   }
@@ -140,13 +142,13 @@ function bowl(t, mixing) {
   SPR.forEach((p, i) => { const land = p.t + 0.34; if (t > land) { const k = spring(t - land, 3, 9); put(p.a, p.r, () => { g.rotate(p.s); g.scale(k, k); bit(i); }); } });
   g.restore();
 }
-const SPR = Array.from({ length: 46 }, (_, i) => ({ t: S.brand + 0.62 + i * 0.026, a: hash(i * 3.1) * TAU, r: 60 + Math.sqrt(hash(i * 5.7)) * 300, s: hash(i * 9.2) * 6 }));
+const SPR = Array.from({ length: 46 }, (_, i) => ({ t: S.brand + (i < 16 ? 0.62 + i * 0.045 : 1.8 + (i - 16) * 0.028), a: hash(i * 3.1) * TAU, r: 60 + Math.sqrt(hash(i * 5.7)) * 300, s: hash(i * 9.2) * 6 }));
 function bit(i) { const v = i % 4; if (v === 0) sprite(IMG.shield, 0, 0, 74); else if (v === 1) { circle(0, 0, 22); inked('#1F3A7A', 7); } else if (v === 2) { rr(-34, -12, 68, 24, 12); inked('#D6303B', 7); } else { star(0, 0, 38, INK, 0, 5, .5); star(0, 0, 27, '#FFF9EA', 0, 5, .5); } }
 function kitchen() { g.fillStyle = MINT; g.fillRect(0, 0, W, H); for (let y = 0; y < 11; y++) for (let x = 0; x < 7; x++) { circle(x * 180 + (y % 2 ? 90 : 0), y * 190 + 30, 20); fill('#A2DEC5'); } }
 function s3(t) {
   const lt = t - S.brand; kitchen(); const drop = 1 - spring(lt + 0.08, 1.9, 7); g.save(); g.translate(0, drop * 300); bowl(t); g.restore();
   // the shaker: upside down, shaking
-  const inn = spring(lt - 0.2, 2, 7), out = IN(prog(t, S.product - 0.35, S.product)), sh = lt > 0.5 && lt < 1.85 ? Math.sin(t * 38) : 0, sx = 760 + (1 - inn) * 700 + out * 700, sy = 800 + sh * 26;
+  const inn = spring(lt - 0.2, 2, 7), out = IN(prog(t, S.product - 0.35, S.product)), sh = lt > 0.5 && lt < 1.35 ? Math.sin(t * 38) : lt > 1.68 && lt < 2.66 ? 1.7 * Math.sin(t * 44) : 0, sx = 760 + (1 - inn) * 700 + out * 700, sy = 800 + sh * 26;
   SPR.forEach((p, i) => { const q = prog(t, p.t, p.t + 0.34); if (q > 0 && q < 1) { const tx = CX + Math.cos(p.a) * p.r, ty = BY + Math.sin(p.a) * p.r; at(lerp(600, tx, q), lerp(900, ty, q * q * .7 + q * .3), { s: lerp(1.5, 1, q), r: p.s + q * 5 }, () => bit(i)); } });
   at(sx, sy, { r: -2.35 + sh * 0.05, s: 1.12 }, () => { g.save(); g.translate(-18, -10); poly([[-120, 230], [-90, -110], [90, -110], [120, 230]]); fill(INK); stroke(INK, 20); g.restore(); g.beginPath(); g.moveTo(-92, -110); g.bezierCurveTo(-92, -220, 92, -220, 92, -110); g.closePath(); inked('#C9D3DA', 12); [[-40, -152], [0, -168], [40, -152]].forEach(p => { circle(p[0], p[1], 9); fill(INK); });
     g.beginPath(); g.moveTo(-94, -108); g.lineTo(94, -108); g.lineTo(124, 220); g.quadraticCurveTo(0, 252, -124, 220); g.closePath(); inked(CREAM, 12); g.save(); g.translate(0, 62); g.rotate(Math.PI); sprite(IMG.shield, 0, 0, 142); g.restore(); });
@@ -160,8 +162,13 @@ function splats(t, t0) {   // dough on the lens
 function s4(t) {
   const hit = t - PLOP, q = knock(hit, 9, 8) * 18; g.save(); g.translate(q * .4, q); kitchen(); bowl(t);
   // the shoe is tossed in, spins, and lands
-  const k = prog(t, S.product + 0.25, PLOP);
-  if (hit < 0) at(lerp(1300, CX, k), lerp(1500, BY, k) - Math.sin(k * Math.PI) * 760, { s: lerp(0.9, 0.86, k) + Math.sin(k * Math.PI) * 0.5, r: (1 - k) * -7.2 - 0.12 }, () => { g.save(); g.translate(20, 26); g.globalCompositeOperation = 'source-over'; g.restore(); sprite(IMG.shoe, 0, 0, 640); });
+  // the shoe comes down on a string, gently, gently, and then the string snaps
+  const inn = OUT(prog(t, S.product + .25, S.product + .95)), low = IO(prog(t, 15.0, PLOP - .35)), SNAP = PLOP - .24, fall = IN(prog(t, SNAP, PLOP)), sw = Math.sin(t * 2.6) * .07 * (1 - low * .5);
+  if (hit < 0) {
+    const y = lerp(lerp(-300, 700, inn), 930, low), y2 = lerp(y, BY, fall), x = CX + Math.sin(t * 2.6) * 26 * (1 - low * .6); oval(CX, BY + 60, 170 + 130 * low, 48 + 34 * low); fill('rgba(43,19,13,.3)');
+    if (t < SNAP) line([[CX, -40], [x, y - 128]], INK, 20), line([[CX, -40], [x, y - 128]], CREAM, 8); else { const u = t - SNAP; g.beginPath(); g.moveTo(CX, -40); g.quadraticCurveTo(CX + 90 * Math.sin(u * 40), 300 - u * 900, CX + 30, y - 140 - u * 2400); stroke(INK, 20); stroke(CREAM, 8); }
+    at(x, y2, { s: lerp(1.12, .92, fall), r: -0.12 + sw + fall * .25 }, () => sprite(IMG.shoe, 0, 0, 640));
+  }
   else {
     const sq = knock(hit, 3, 6) * .14; // crown of dough
     ring(CX, BY, prog(hit, 0, .5), 160, 430, WHITE, 46);
@@ -213,8 +220,9 @@ function s6(t) {
   // the whisked colours squeeze down into the oven window
   const w2 = OUT(prog(lt, 0, .46)), w3 = IN(prog(lt, .46, .74)); if (w3 < 1) { const a = lerp(1300, WW, w2) * (1 - w3), b = lerp(1300, WH, w2) * (1 - w3), q = Math.min(a, b) * lerp(1, .21, w2); rr(CX - a, OY - b, a * 2, b * 2, q); g.save(); g.clip(); g.translate(CX, OY); spiral(lerp(1700, 440, w2), 6, 14 + lt * 9, 1); g.restore(); rr(CX - a, OY - b, a * 2, b * 2, q); stroke(INK, 13); }
   if (done > 0) burst(t, DING, 26, CX, 520, 1500, 1, (i, x, y, r, s) => star(x, y, 52 * s, [WHITE, TOMATO, TEAL][i % 3], r), 900, 2, 2.6, -Math.PI / 2);
-  if (t < PRESS + 1.0) { if (lt > .35) pop('Press Render', CX, 380, 128, t, S.oven + .4, { ...T, c: TOMATO, sc: INK, sw: 0, sh: [7, 8, INK] }); }
-  else if (done < 0) { pop('Under 10 minutes', CX, 380, fit('Under 10 minutes', 128, 980, T), t, PRESS + 1.0, { ...T, c: INK }); }
+  if (t < PRESS + .32) { if (lt > .35) pop('Press Render', CX, 380, 128, t, S.oven + .4, { ...T, c: TOMATO, sc: INK, sw: 0, sh: [7, 8, INK] }); }
+  else if (done < 0 && t > 23.3) pop('Don’t open the door', CX, 380, fit('Don’t open the door', 128, 980, T), t, 23.32, { ...T, c: TOMATO, sh: [7, 8, INK] });
+  else if (done < 0) { pop('Under 10 minutes', CX, 380, fit('Under 10 minutes', 128, 980, T), t, PRESS + .32, { ...T, c: INK }); }
   else pop('Ding', CX, 390, 210, t, DING, { ...T, c: WHITE, sc: INK, sw: 30, sh: [10, 12, INK] });
   if (lt > .45 && t < PRESS + .8) { const m = OUT(prog(t, S.oven + .45, PRESS)), o = IN(prog(t, PRESS + .3, PRESS + .75)); hand(lerp(1000, 720, m) + o * 300, lerp(2200, 1580, m) + o * 900, press); }
 }
@@ -242,9 +250,9 @@ function s7(t) {
   let y = base; TIER.forEach((q, i) => { const k = lt + .1 - i * .27; if (k > 0) { const f = IN(prog(k, 0, .22)), l = k - .22, sq = l > 0 ? knock(l, 3, 7) * .13 : -.08; g.save(); g.translate(0, y - (1 - f) * 1700); g.scale(1 + sq * .6, 1 - sq); g.translate(0, -y); tier(q, i, y, t); g.restore(); if (l > 0 && l < .5) burst(t, t - l, 10, 0, y, 900, .5, (j, x, yy, r, s) => { circle(x, yy, 22 * s); fill(q.d); }, 900, i, 2.8, -Math.PI / 2); } y -= q.h; });
   const k = spring(lt - 1.35, 2.2, 6); if (k > 0) { at(0, y - 8, { s: k, r: (1 - k) * .8 + Math.sin(lt * 4) * .04 }, () => { line([[0, 0], [0, -70]], INK, 22); line([[0, 0], [0, -70]], BUTTER, 9); sprite(IMG.shield, 0, -138, 150); }); }
   g.restore();
-  burst(t, S.cake + 1.5, 46, CX, 560, 1700, 1.9, (i, x, y, r, s) => { g.save(); g.translate(x, y); g.rotate(r * 2); g.scale(s, s * Math.cos(r * 3)); rr(-20, -11, 40, 22, 6); fill([BUTTER, PINK, WHITE, TOMATO, BLUE][i % 5]); g.restore(); }, 900, 21);
-  pop('Makes hundreds', CX, 236, 112, t, S.cake + .5, { ...T, c: BUTTER, sc: INK, sw: 24, sh: [8, 10, INK] });
-  pop('of ads', CX, 366, 122, t, S.cake + .72, { ...T, c: WHITE, sc: INK, sw: 24, sh: [8, 10, INK] });
+  burst(t, S.cake + 2.42, 46, CX, 560, 1700, 1.9, (i, x, y, r, s) => { g.save(); g.translate(x, y); g.rotate(r * 2); g.scale(s, s * Math.cos(r * 3)); rr(-20, -11, 40, 22, 6); fill([BUTTER, PINK, WHITE, TOMATO, BLUE][i % 5]); g.restore(); }, 900, 21);
+  pop('One recipe.', CX, 236, 112, t, S.cake + 1.4, { ...T, c: BUTTER, sc: INK, sw: 24, sh: [8, 10, INK] });
+  pop('Hundreds of ads.', CX, 366, fit('Hundreds of ads.', 122, 960, T), t, S.cake + 2.4, { ...T, c: WHITE, sc: INK, sw: 24, sh: [8, 10, INK] });
 }
 
 // ---------- 8: chef's kiss ----------

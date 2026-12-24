@@ -146,6 +146,9 @@ window.TOON = (function () {
     g.drawImage(im, (f % 9) * fw, Math.floor(f / 9) * fh, fw, fh, -fw * s / 2, -fh * s / 2, fw * s, fh * s); g.restore();
   }
 
+  // how far a mouth is open while the voice speaks. VO.cuts: [from, to (seconds in the recorded take), when it plays in the ad]
+  function talk(vo, t) { for (const [a, b, at] of vo.cuts) if (t >= at && t < at + (b - a) / vo.rate) return 0.3 + 0.7 * Math.abs(Math.sin(t * 13)) * (0.65 + 0.35 * Math.sin(t * 5.3)); return 0; }
+
   // ---------- end card ----------
   // o: t (seconds into the card), line (tagline), c text colour, accent, sub colour, y shift, shade (button shadow)
   function endCard(o) {
@@ -187,5 +190,5 @@ window.TOON = (function () {
       return window.ready;
     });
   }
-  return { A, g, W, H, TAU, INK, WHITE, CREAM, IMG, clamp01, lerp, prog, drawCover, OUT, MOVE, IO, IN, BACK, spring, knock, tw, keys, hash, pulse, rr, circle, fill, stroke, poly, at, card, sprite, heart, star, bolt, rays, burst, ring, measure, fit, text, pop, rise, pill, hand, dithered, clip, endCard, fan, TPLS, start };
+  return { A, g, W, H, TAU, INK, WHITE, CREAM, IMG, clamp01, lerp, prog, drawCover, OUT, MOVE, IO, IN, BACK, spring, knock, tw, keys, hash, pulse, rr, circle, fill, stroke, poly, at, card, sprite, heart, star, bolt, rays, burst, ring, measure, fit, text, pop, rise, pill, hand, dithered, clip, talk, endCard, fan, TPLS, start };
 })();
