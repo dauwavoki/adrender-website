@@ -6,9 +6,9 @@ const BLUE = '#3F7DF5', VIOLET = '#8E58F0', ORANGE = '#FF7F2E';
 const CX = W / 2;
 const S = { dish: 0, slice: 3.45, brand: 9.65, product: 12.65, mix: 19.0, oven: 20.8, cake: 25.35, kiss: 29.0, end: 31.15 };
 const TOTAL = 34.6;
-const LIFT = 1.35, CHOPS = [7.25, 8.05, 8.9, 9.1], PLOP = 17.95, PRESS = 21.65, DING = 24.6, KISS = 29.8;
+const LIFT = 1.35, CHOPS = [7.4, 8.1, 8.98, 9.14], PLOP = 17.75, PRESS = 21.65, DING = 24.6, KISS = 29.75;
 // the voice: [from, to in the recorded take, when it plays here]
-const VO = { rate: 1.06, cuts: [[0.08, 1.24, 0.1], [1.92, 3.88, 1.45], [4.64, 7.4, 3.55], [7.68, 8.96, 6.3], [9.04, 9.76, 7.6], [9.92, 10.4, 8.4], [11.176, 12.72, 9.75], [13.2, 14.44, 11.35], [14.912, 17.2, 12.75], [17.52, 18.72, 15.05], [18.8, 20.0, 16.3], [20.08, 20.64, 18.35], [21.28, 22.16, 19.1], [22.592, 25.12, 20.85], [25.189, 26.24, 23.35], [26.76, 28.72, 24.75], [28.96, 29.88, 26.75], [30.08, 31.12, 27.75], [31.504, 32.72, 29.1], [33.336, 34.0, 31.4], [34.24, 35.76, 32.25]] };
+const VO = { rate: 1.06, cuts: [[0.08, 1.31, 0.1], [1.77, 3.93, 1.42], [4.54, 7.25, 3.55], [7.61, 8.72, 6.3], [8.97, 9.38, 7.65], [9.64, 10.44, 8.2], [10.98, 12.75, 9.75], [13.07, 14.22, 11.5], [14.72, 17.03, 12.75], [17.45, 18.31, 15.05], [18.73, 19.4, 16.3], [20.0, 20.68, 18.3], [21.21, 21.97, 19.1], [22.42, 24.79, 20.85], [25.11, 26.16, 23.35], [26.66, 28.58, 24.75], [28.8, 29.75, 26.75], [29.92, 31.16, 27.72], [31.45, 32.72, 29.1], [33.12, 33.88, 31.4], [34.11, 35.53, 32.25]] };
 const T = { f: 'Titan', w: 400 };
 
 // ---------- pieces ----------
@@ -142,13 +142,13 @@ function bowl(t, mixing) {
   SPR.forEach((p, i) => { const land = p.t + 0.34; if (t > land) { const k = spring(t - land, 3, 9); put(p.a, p.r, () => { g.rotate(p.s); g.scale(k, k); bit(i); }); } });
   g.restore();
 }
-const SPR = Array.from({ length: 46 }, (_, i) => ({ t: S.brand + (i < 16 ? 0.62 + i * 0.045 : 1.8 + (i - 16) * 0.028), a: hash(i * 3.1) * TAU, r: 60 + Math.sqrt(hash(i * 5.7)) * 300, s: hash(i * 9.2) * 6 }));
+const SPR = Array.from({ length: 46 }, (_, i) => ({ t: S.brand + (i < 16 ? 0.62 + i * 0.045 : 1.92 + (i - 16) * 0.028), a: hash(i * 3.1) * TAU, r: 60 + Math.sqrt(hash(i * 5.7)) * 300, s: hash(i * 9.2) * 6 }));
 function bit(i) { const v = i % 4; if (v === 0) sprite(IMG.shield, 0, 0, 74); else if (v === 1) { circle(0, 0, 22); inked('#1F3A7A', 7); } else if (v === 2) { rr(-34, -12, 68, 24, 12); inked('#D6303B', 7); } else { star(0, 0, 38, INK, 0, 5, .5); star(0, 0, 27, '#FFF9EA', 0, 5, .5); } }
 function kitchen() { g.fillStyle = MINT; g.fillRect(0, 0, W, H); for (let y = 0; y < 11; y++) for (let x = 0; x < 7; x++) { circle(x * 180 + (y % 2 ? 90 : 0), y * 190 + 30, 20); fill('#A2DEC5'); } }
 function s3(t) {
   const lt = t - S.brand; kitchen(); const drop = 1 - spring(lt + 0.08, 1.9, 7); g.save(); g.translate(0, drop * 300); bowl(t); g.restore();
   // the shaker: upside down, shaking
-  const inn = spring(lt - 0.2, 2, 7), out = IN(prog(t, S.product - 0.35, S.product)), sh = lt > 0.5 && lt < 1.35 ? Math.sin(t * 38) : lt > 1.68 && lt < 2.66 ? 1.7 * Math.sin(t * 44) : 0, sx = 760 + (1 - inn) * 700 + out * 700, sy = 800 + sh * 26;
+  const inn = spring(lt - 0.2, 2, 7), out = IN(prog(t, S.product - 0.35, S.product)), sh = lt > 0.5 && lt < 1.35 ? Math.sin(t * 38) : lt > 1.8 && lt < 2.78 ? 1.7 * Math.sin(t * 44) : 0, sx = 760 + (1 - inn) * 700 + out * 700, sy = 800 + sh * 26;
   SPR.forEach((p, i) => { const q = prog(t, p.t, p.t + 0.34); if (q > 0 && q < 1) { const tx = CX + Math.cos(p.a) * p.r, ty = BY + Math.sin(p.a) * p.r; at(lerp(600, tx, q), lerp(900, ty, q * q * .7 + q * .3), { s: lerp(1.5, 1, q), r: p.s + q * 5 }, () => bit(i)); } });
   at(sx, sy, { r: -2.35 + sh * 0.05, s: 1.12 }, () => { g.save(); g.translate(-18, -10); poly([[-120, 230], [-90, -110], [90, -110], [120, 230]]); fill(INK); stroke(INK, 20); g.restore(); g.beginPath(); g.moveTo(-92, -110); g.bezierCurveTo(-92, -220, 92, -220, 92, -110); g.closePath(); inked('#C9D3DA', 12); [[-40, -152], [0, -168], [40, -152]].forEach(p => { circle(p[0], p[1], 9); fill(INK); });
     g.beginPath(); g.moveTo(-94, -108); g.lineTo(94, -108); g.lineTo(124, 220); g.quadraticCurveTo(0, 252, -124, 220); g.closePath(); inked(CREAM, 12); g.save(); g.translate(0, 62); g.rotate(Math.PI); sprite(IMG.shield, 0, 0, 142); g.restore(); });

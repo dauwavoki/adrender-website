@@ -93,7 +93,7 @@ def match():
     for i, (k, a, b, c) in enumerate(D):
         fast = i > 2; put(b - .15, nope(), .62 if fast else .8, .15); put(b, whoosh(max(.18, c - b), 700, 3600), .55, -.4); put(b + .1, pop(330 + 40 * i), .45)
         if i < 3: put(b - .26, click(), .25, .3)
-    for t in (6.87, 7.6, 10.05): put(t, pop(400, .14), .5); put(t + .07, pop(520), .4)
+    for t in (6.98, 7.72, 10.05): put(t, pop(400, .14), .5); put(t + .07, pop(520), .4)
     for i in range(9): put(10.02 + i * .1, bell(1200 + 300 * (i % 2), .1, ((1, 1, .04), (2, .5, .02))), .13)
     o = S['one']; put(o - .02, whoosh(.5, 300, 2200), .5); put(o + .12, thud(70), .6); put(o + .45, sparkle(1.1, 16), .45, 0, .45); put(o + 1.15, bell(1175, 1.6), .3, 0, .4); put(o + 1.2, bell(1480, 1.6), .22, 0, .4)
     put(Y - .75, heartbeat(), .8); put(Y - .27, click(), .3, -.2); put(Y - .15, slap(), .7, -.2); put(Y - .1, bell(1568, .9), .35); put(Y, whoosh(.42, 600, 3400), .55, .5)
@@ -125,8 +125,8 @@ def recipe():
     put(C[3] + .1, whoosh(.32, 2600, 500), .3); b = S['brand']; put(b - .42, paper(.34), .8); put(b - .38, whoosh(.36, 700, 2800), .35)
     for i in range(5): put(b + .0 + i * .05, splat(), .28, -.3 + i * .15)
     put(b + .15, pop(380, .16), .5); put(b + .25, whoosh(.3), .25, .4)
-    for i in range(22): put(b + (.52 + i * .083 if i < 10 else 1.7 + (i - 10) * .078), shake(), (.8 if i % 2 else .55) * (1 if i < 10 else 1.25), .25)
-    for i in range(40): put(b + (.96 + i * .045 if i < 12 else 2.1 + (i - 12) * .028), pop(700 + rng.integers(0, 9) * 90, .05), .12, rng.uniform(-.5, .5))
+    for i in range(22): put(b + (.52 + i * .083 if i < 10 else 1.82 + (i - 10) * .078), shake(), (.8 if i % 2 else .55) * (1 if i < 10 else 1.25), .25)
+    for i in range(40): put(b + (.96 + i * .045 if i < 12 else 2.22 + (i - 12) * .028), pop(700 + rng.integers(0, 9) * 90, .05), .12, rng.uniform(-.5, .5))
     p = S['product']; put(p + .12, pop(380, .16), .5); put(p + .28, whoosh(.5, 2200, 500), .4)
     for i in range(7): put(p + .95 + i * .62, bp(noise(.22), 500, 1300) * np.sin(np.pi * tt(.22) / .22) * (.5 + .5 * np.sin(2 * np.pi * 31 * tt(.22))), .22)   # the string creaks
     put(P - .24, bell(1700, .2, ((1, 1, .03), (1.6, .7, .02))), .5); put(P - .24, slap(), .5); put(P - .2, whoosh(.2, 2600, 700), .5); put(P, plop(), 1.15, 0, .25)
@@ -168,7 +168,7 @@ def forecast():
     for i in range(3): put(w + .02 + i * .07, pop(400 + 80 * i), .3)
     R = [float(x) for x in re.search(r'FLIP = \[([^\]]+)\]', SRC).group(1).split(',')]
     for i, t in enumerate(R): put(t, flip(), 1.0, -.3 + i * .1); put(t + .07, pop(330 + 55 * i), .32, -.3 + i * .1)
-    put(21.5, slap(), .9, .4); put(21.51, bell(1568, 1.0), .3, .4, .3)
+    put(21.72, slap(), .9, .4); put(21.73, bell(1568, 1.0), .3, .4, .3)
     p = S['pour']; put(p - .2, whoosh(.3), .4); put(p + .1, lp(noise(1.6), 170) * np.sin(np.pi * tt(1.6) / 1.6) * 3.4, .5); put(F, whoosh(.33, 3200, 700), .45); put(F + .33, slap(), .9); put(F + .33, boing(210, .6), .6); put(F + .53, pop(460), .45)
     put(P, thunder(), .95, 0, .3); put(P + 1.5, pop(420, .16), .5); put(P + .27, whoosh(.24, 400, 2600), .5); put(P + .4, slap(), .6); L = S['live']; patter(P + .3, L - .05, 14, 42, .5)
     put(P + 2.0, pop(560), .5)
