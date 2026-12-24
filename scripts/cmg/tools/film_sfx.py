@@ -67,5 +67,35 @@ def tired():
     for t in (.6, 1.5, 4.4): put(e + t, gull(), .5, rng.uniform(-.7, .7), .4)
     q = num('SHE'); put(q - .75, whoosh(.45), .4); put(q, boing(120, .6), .5, .4); put(q + .36, thud(70, .4), .8); end_card(S['end'])
 
+def cricket(d):   # one cricket, chirping in threes
+    x = tt(d); return np.sin(2 * np.pi * 4300 * x) * (np.sin(2 * np.pi * 27 * x) > 0) * ((x % .92) < .32) * np.minimum(1, x / .2) * np.minimum(1, (d - x) / .15) * .12
+def night(a, b, v=1): d = b - a; put(a, cricket(d), v, -.6, .3); put(a + .37, cricket(d - .37)[::-1] * .7, v, .6, .4); put(a, wind(d, 200, 420) * .3, v)
+def snore(): x = tt(1.0); return bp(noise(1.0), 180, 900) * (.35 + .65 * (np.sin(2 * np.pi * 31 * x) > 0)) * np.sin(np.pi * x) ** 2 * .9
+def hoof(v=1): return lp(thud(58 + 26 * rng.random(), .16), 900) * v
+
+def founder():
+    night(0, S['close']); night(S['close'], S['wait'], .55); put(0, beep(1650), .5, -.5); put(.16, beep(1650), .5, -.5); put(num('OWNER') - .02, whoosh(.3, 500, 2400), .3)
+    put(S['leaves'] - .06, rattle(.6), .5, .4); put(S['leaves'], bird(1150), .4, .6, .5); put(words('soli')[0] - .1, rattle(.4), .35, -.5)
+    f = words('ninth')[2]
+    for i in range(9): put(S['close'] + .1 + i * (f - S['close'] - .08) / 9, click(), .75, .2)
+    put(f, bell(988, .8), .3, .2); put(S['desk'], scribble(.9), .2, .4); put(words('tue')[1], thud(80), .5)
+    w = S['watch']; put(w, whoosh(.65, 2400, 300), .5); put(w + .66, click(), .9)
+    for k in ('LEFT', 'RIGHT'): a, b = nums(k); put(a - .12, click(), .9); put(a, whoosh(b - a, 260, 700), .3); put(b, click(), .9); put(b + .04, pop(700), .35)
+    put(S['wait'], hum(S['win'] - S['wait'], 72), .7); put(words('wait')[1], thud(62, .4), .7); put(19.55, whoosh(.35), .35)
+    v = S['win']; put(v, wind(S['joy'] - v, 300, 900), .4); put(v + .02, rattle(.7), .7)
+    for i in range(6): put(v + .1 + i * .11, hoof(), .5 - .05 * i, -.5 + i * .1)
+    put(v + .7, bird(2700), .5, .6, .4); put(words('win')[2] + .15, bell(784, 1.4), .3, 0, .4)
+    for t in (words('logo')[1], words('prod')[1]): put(t - .15, whoosh(.25), .4); put(t, pop(520, .16), .8); put(t + .01, slap(), .4)
+    n = num('NEW'); put(n - .3, whoosh(.32, 400, 4200), .6); put(n, sparkle(1.1, 20), .7, 0, .5); put(n, boom(), .5); put(n, bell(1318, 1.4), .35, 0, .4); put(S['joy'], cheer(1.2), .35)
+    a, h, e = S['listen'], S['herd'], S['dawn']; put(a, wind(h - a + .3, 260, 700), .45); put(a + .25, bird(2300), .3, .7, .5)
+    d = e - a - .5; x = tt(d); put(a + .5, lp(noise(d), 130) * 3.2 * np.minimum(1, (x / 1.6) ** 2) * np.minimum(1, (d - x) / .5), .55)
+    t = h - .35
+    while t < e - .15:
+        g = min(1, (t - h + .4) / 1.2) * min(1, (e - t) / .6); slow = 1 if t < h + 4.3 else 1.7
+        put(t, hoof(), .55 * g, rng.uniform(-.8, .8), .15); t += rng.uniform(.018, .05) * slow
+    for i in range(5): put(h + .3 + i * 1.1, boing(95 + 30 * rng.random(), .55), .3, rng.uniform(-.7, .7), .4)   # they moo a little
+    put(e, wind(S['end'] - e, 260, 520), .25); put(e + .1, bird(2600), .5, -.6, .5); put(e + 1.4, bird(3000), .4, .6, .5); put(e + 2.9, bird(2500), .35, -.2, .5)
+    put(e - .02, beep(1650), .4, -.5); s = S['sleep']; put(s + 1.35, snore(), .6, .1, .2); end_card(S['end']); night(S['end'] + .1, TOTAL - .1, .5)
+
 globals()[name]()
 exec(tail)

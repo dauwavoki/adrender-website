@@ -234,6 +234,21 @@ const LIST: Tutorial[] = [
     ],
   },
   {
+    id: 'ad-founder',
+    category: 'Getting started',
+    title: 'Ad: The founder, a nature film (phone) 5.6',
+    summary: 'Fun ad, phone only: a small business owner filmed like a rare animal at 2 a.m. She moves the logo left, and back to the right. Then a winning ad walks in, the herd follows, and she finally sleeps.',
+    tags: ['ad', 'fun', 'nature documentary', 'founder', 'phone', 'social'],
+    motion: { src: '/ads/founder', seconds: 45.2, phoneOnly: true },
+    ad: true,
+    test: true,
+    learn: [
+      'Nine realistic photos made for this ad. Nobody in them is a real person.',
+      'The herd is made of real YourBrand ads, with horns and four legs.',
+      'One narrator, crickets, hooves and birds. An orchestra comes next.',
+    ],
+  },
+  {
     id: 'ad-tired',
     category: 'Getting started',
     title: 'Ad: Give your old ad a rest (phone) 5.6',
