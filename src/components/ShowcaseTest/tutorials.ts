@@ -234,6 +234,21 @@ const LIST: Tutorial[] = [
     ],
   },
   {
+    id: 'ad-ballad',
+    category: 'Getting started',
+    title: 'Ad: It\'s not you, it\'s your ad (phone) 5.6',
+    summary: 'Fun ad, phone only: an 80s power ballad sung to an ad that is not working. Three likes, and two were his mom. Then he takes a winner and makes it his.',
+    tags: ['ad', 'fun', 'song', 'power ballad', '80s', 'phone', 'social'],
+    motion: { src: '/ads/ballad', seconds: 39.6, phoneOnly: true },
+    ad: true,
+    test: true,
+    learn: [
+      'A whole song, written for AdRender. Turn the sound on.',
+      'Every word lights up in neon as it is sung.',
+      'The old ad and the hundreds are real YourBrand ads.',
+    ],
+  },
+  {
     id: 'ad-founder',
     category: 'Getting started',
     title: 'Ad: The founder, a nature film (phone) 5.6',

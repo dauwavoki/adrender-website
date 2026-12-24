@@ -26,22 +26,28 @@ def pills(t0, t1, r):
     t = t0
     while t < t1: put(t, (paper(.07) if rng.random() < .5 else slap() * .5 if rng.random() < .6 else pop(320 + 300 * rng.random(), .07)), .2 + .25 * rng.random(), rng.uniform(-.9, .9), .2); t += rng.uniform(.4, 1.6) / r
 
+def tom(f): x = tt(.7); return sweep(f * (1 + .7 * np.exp(-x * 22))) * ad(x, .002, .17) * 1.1 + bp(noise(.7), 300, 2600) * ad(x, .001, .05) * .9
+def pad(d, notes):   # a warm synth chord that rings out
+    x = tt(d); v = sum(np.sin(2 * np.pi * f * q * k * x + k) / k ** 1.3 for f in notes for q in (.9965, 1, 1.0038) for k in range(1, 7)); return lp(v, 2600) * np.minimum(1, x / .03) * np.exp(-x / 2.6) * np.minimum(1, (d - x) / .8) * .07
+
 def ballad():
-    put(.05, clang(240, .5), .5); put(.1, thud(70), .7); put(.12, hum(S['headline'] - .1, 60), .5)
+    put(.03, clang(240, .5), .3); put(.06, thud(70), .5); put(.12, hum(S['headline'] - .1, 60), .5)
     for k in ('headline', 'heart', 'left', 'apart', 'likes'): put(S[k] - .1, whoosh(.3), .28)
     h = S['heart']
-    for i in range(3): put(h + .02 + i * .92, heartbeat(), .5)
-    put(S['left'], rain(S['likes'] - S['left']), .8); w = words('left'); put(w[3], click(), .5); put(w[-1] + .33, click(), .5)
+    for i in range(3): put(h + .02 + i * .92, heartbeat(), .26)
+    put(S['left'], rain(S['likes'] - S['left']), .45); w = words('left'); put(w[3], click(), .5); put(w[-1] + .33, click(), .5)
     b = words('apart')[-1]; put(b, glass(), 1.0, 0, .4); put(b, thunder(), .8, 0, .3)
     for i, t in enumerate(words('likes')[1:4]): put(t, blip(), .8, -.3 + .3 * i); put(t, pop(420 + 120 * i, .14), .6)
     m = words('mom')
     for i, t in enumerate((m[0] - .13, m[1] - .13, m[4] + .1)): put(t, blip(i < 2), .8); put(t, slap(), .3)
+    f0 = S['fill']; n = (S['ad1'] - f0) / 8   # the drum fill, down the toms
+    for i, (q, h) in enumerate(((0, 190), (1, 190), (2, 160), (3, 160), (4, 130), (5, 130), (6, 100), (6.5, 100), (7, 84), (7.5, 84))): put(f0 + q * n, tom(h), .75 + .03 * i, -.5 + .1 * i, .35)
     for k in ('ad1', 'ad2'):
         t = words(k)[0]; put(t, boom(), .8); put(t, sparkle(.9), .35, 0, .4); put(t, cheer(2.6), .5)
     f = words('winner')[4]; put(f - .05, whoosh(.6, 300, 4200), .6); put(f + .28, sparkle(.9, 16), .5, 0, .4)
     s = S['hundreds']; pills(s, S['under'] - .1, 13); put(s, whoosh(1.2, 200, 1800), .5); put(S['under'], cheer(3.0), .6)
     for i in range(18): put(S['under'] + i / 7, beep(1500), .22)
-    e = S['end']; put(e, boom(), .7); put(e, cheer(TOTAL - e - .1), .55); put(e + 2.5, click(), 1.0); put(e + 2.6, bell(1568, 1.4), .3, 0, .35)
+    e = S['end']; put(e, boom(), .7); put(e, cheer(TOTAL - e - .1), .55); put(e - .02, tom(84), .9, 0, .4); put(e, pad(TOTAL - e - .05, (65.4, 130.8, 196, 261.6, 329.6, 392, 523.3)), 1.9, 0, .4); put(e + .02, sparkle(1.4, 22), .35, 0, .5); put(e + 3.5, click(), 1.0); put(e + 3.6, bell(1568, 1.0), .3, 0, .35)
 
 def tired():
     put(0, hum(S['same'], 58), .5)
