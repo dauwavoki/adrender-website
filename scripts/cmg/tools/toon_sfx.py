@@ -111,10 +111,10 @@ def match():
     b = S['born']; put(b - .08, thud(74), .6); put(b + .62, pop(420, .16), .5); put(b + 1.72, marker(.18), .7, -.1); put(b + 1.86, marker(.16), .7, .1); L = b + num('SW')
     for i in range(4): put(L + .1 + i * .08, boing(260 + 60 * i, .3), .16, (-.7, .7, .8, -.8)[i]); put(L + .02 + i * .05, pop(460 + 50 * i), .25)
     put(L + .12, whoosh(.34, 3000, 500), .45); put(L + .44, boom(.8), .8); put(L + .46, sparkle(.9, 16), .55, 0, .4); put(L + .5, bell(1047, 1.4), .3, 0, .35); put(L + .56, bell(1319, 1.4), .26, 0, .35); put(L + .62, bell(1568, 1.4), .24, 0, .35)
-    put(L + 1.3, slap(), .5, -.4); put(L + 2.35, slap(), .5, -.3)
+    put(L + 1.6, slap(), .5, -.4); put(L + 2.6, slap(), .5, -.3)
     f = S['family']; put(f, thud(84), .5); put(f + .2, whoosh(1.6, 300, 1700), .35)
     for i in range(46): put(f + .15 + 1.9 * (i / 46) ** .8, pop(330 + rng.integers(0, 10) * 55, .09), .24, rng.uniform(-.9, .9))
-    put(f + 1.08, slap(), .6); put(f + 2.15, slap(), .5); put(f + 2.2, sparkle(.7), .35, 0, .4); end_card(S['end'])
+    put(f + 1.08, slap(), .6); put(f + 2.15, slap(), .5); put(f + 3.66, slap(), .5); put(f + 3.7, sparkle(.7), .35, 0, .4); end_card(S['end'])
 
 def recipe():
     P, PR, DG, K = num('PLOP'), num('PRESS'), num('DING'), num('KISS'); C = [float(x) for x in re.search(r'CHOPS = \[([^\]]+)\]', SRC).group(1).split(',')]; L = num('LIFT')
@@ -138,7 +138,7 @@ def recipe():
     put(PR + .04, click(), 1.1, .2); put(PR + .06, thud(95), .5); d = DG - PR - .1; x = tt(d); put(PR + .1, (np.sin(2 * np.pi * 98 * x) + .5 * np.sin(2 * np.pi * 196 * x) + lp(noise(d), 260) * 1.2) * np.minimum(1, x / .2) * np.minimum(1, (d - x) / .1) * .1, 1)
     t = PR + .2
     while t < DG - .03: put(t, bell(2300, .05, ((1, 1, .012), (1.7, .6, .008))), .42, .1); t += max(.05, .17 - .06 * (t - PR))
-    for t in (PR + .32, 23.32):
+    for t in (PR + .1, PR + .36, 23.32):
       for i in range(3): put(t + i * .07, pop(420 + 80 * i), .32)
     for i in range(18): put(PR + .32 + i * .045, bell(1500 + 120 * (i * 5 % 11), .06, ((1, 1, .02),)), .12, rng.uniform(-.5, .5))
     put(DG, bell(2093, 2.0, ((1, 1, .7), (2.01, .6, .4), (2.99, .35, .25), (5.2, .12, .1))), 1.0, 0, .35); put(DG, boing(170, .5), .35); put(DG + .02, thud(70), .6)

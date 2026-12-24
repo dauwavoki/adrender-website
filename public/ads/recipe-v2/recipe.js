@@ -210,8 +210,9 @@ function s6(t) {
   if (hot) { rays(CX, OY + 260, 12, 900, Math.sin(t * 2) * .1, '#FFB25F'); for (let i = 0; i < 10; i++) { const fx = CX - 340 + i * 75, fh = 130 + Math.sin(t * 13 + i * 2) * 34, b = OY + WH; g.beginPath(); g.moveTo(fx - 50, b); g.quadraticCurveTo(fx - 36, b - fh * .6, fx, b - fh); g.quadraticCurveTo(fx + 36, b - fh * .6, fx + 50, b); g.closePath(); fill(i % 2 ? '#FFD23F' : '#FF6A1A'); } }
   for (let i = 0; i < 9; i++) line([[CX - 300 + i * 75, OY + 212], [CX - 300 + i * 75, OY + 240]], '#8E99A1', 9); line([[0, OY + 212], [W, OY + 212]], INK, 24); line([[0, OY + 212], [W, OY + 212]], '#C9D3DA', 10);
   const bake = prog(t, PRESS + .3, DING - .1), puff = keys(t, [[S.oven, .72], [PRESS, .72], [PRESS + .9, .9, IO], [DING - .5, 1, IO], [DING, 1.0], [DING + .15, 1.12, OUT], [DING + .4, 1.05]]) + (hot && done < 0 ? Math.sin(t * 15) * .012 : 0);
-  [-1, 1].forEach(d => at(CX + d * 296, OY + 200, { s: puff * .8, r: d * .03 }, () => { g.translate(0, -186); dough(d < 0 ? 'a4' : 'a8', bake, 300); }));
-  at(CX, OY + 204, { s: puff }, () => { g.translate(0, -186); dough('out', bake, 300); });
+  // a full batch on every shelf: this is where hundreds come from
+  [-112, 50, 212].forEach((sy, r) => { if (r < 2) { line([[0, OY + sy], [W, OY + sy]], INK, 20); line([[0, OY + sy], [W, OY + sy]], '#C9D3DA', 8); }
+    for (let i = 0; i < 7; i++) { const n = r * 7 + i; at(CX - 279 + i * 93, OY + sy - 10, { s: puff * .285, r: (hash(n) - .5) * .07 }, () => { g.translate(0, -186); dough(n === 10 ? 'out' : 'a' + (1 + n * 5 % 13), clamp01(bake * 1.12 - hash(n * 3.7) * .12), 300); }); } });
   g.restore();
   g.save(); rr(CX - WW, OY - WH, WW * 2, WH * 2, 54); g.clip(); g.translate(CX - 190, OY); g.rotate(.5); g.fillStyle = 'rgba(255,255,255,.28)'; g.fillRect(-34, -600, 46, 1200); g.fillRect(34, -600, 16, 1200); g.restore();
   // render button
@@ -220,9 +221,9 @@ function s6(t) {
   // the whisked colours squeeze down into the oven window
   const w2 = OUT(prog(lt, 0, .46)), w3 = IN(prog(lt, .46, .74)); if (w3 < 1) { const a = lerp(1300, WW, w2) * (1 - w3), b = lerp(1300, WH, w2) * (1 - w3), q = Math.min(a, b) * lerp(1, .21, w2); rr(CX - a, OY - b, a * 2, b * 2, q); g.save(); g.clip(); g.translate(CX, OY); spiral(lerp(1700, 440, w2), 6, 14 + lt * 9, 1); g.restore(); rr(CX - a, OY - b, a * 2, b * 2, q); stroke(INK, 13); }
   if (done > 0) burst(t, DING, 26, CX, 520, 1500, 1, (i, x, y, r, s) => star(x, y, 52 * s, [WHITE, TOMATO, TEAL][i % 3], r), 900, 2, 2.6, -Math.PI / 2);
-  if (t < PRESS + .32) { if (lt > .35) pop('Press Render', CX, 380, 128, t, S.oven + .4, { ...T, c: TOMATO, sc: INK, sw: 0, sh: [7, 8, INK] }); }
+  if (t < PRESS + .1) { if (lt > .35) pop('Press Render', CX, 380, 128, t, S.oven + .4, { ...T, c: TOMATO, sc: INK, sw: 0, sh: [7, 8, INK] }); }
   else if (done < 0 && t > 23.3) pop('Don’t open the door', CX, 380, fit('Don’t open the door', 128, 980, T), t, 23.32, { ...T, c: TOMATO, sh: [7, 8, INK] });
-  else if (done < 0) { pop('Under 10 minutes', CX, 380, fit('Under 10 minutes', 128, 980, T), t, PRESS + .32, { ...T, c: INK }); }
+  else if (done < 0) { pop('Hundreds of ads', CX, 292, fit('Hundreds of ads', 120, 960, T), t, PRESS + .1, { ...T, c: TOMATO, sh: [7, 8, INK] }); pop('in under 10 minutes', CX, 410, fit('in under 10 minutes', 104, 960, T), t, PRESS + .36, { ...T, c: INK }); }
   else pop('Ding', CX, 390, 210, t, DING, { ...T, c: WHITE, sc: INK, sw: 30, sh: [10, 12, INK] });
   if (lt > .45 && t < PRESS + .8) { const m = OUT(prog(t, S.oven + .45, PRESS)), o = IN(prog(t, PRESS + .3, PRESS + .75)); hand(lerp(1000, 720, m) + o * 300, lerp(2200, 1580, m) + o * 900, press); }
 }

@@ -252,9 +252,9 @@ const LIST: Tutorial[] = [
     id: 'ad-match-v2',
     category: 'Getting started',
     title: 'Ad: It\'s a match (phone) 5.6',
-    summary: 'Fun ad, phone only: your brand is single, goes on some bad dates (Blurry, Wall of Text, SALE), then matches with a winning ad. Under 10 minutes later, it is an ad.',
+    summary: 'Fun ad, phone only: your brand is single, goes on some bad dates (Blurry, Wall of Text, SALE), then matches with a winning ad. Seconds later, it is an ad, and soon there are hundreds.',
     tags: ['ad', 'fun', 'swipe', 'match', 'phone', 'social'],
-    motion: { src: '/ads/match-v2', seconds: 33.6, phoneOnly: true },
+    motion: { src: '/ads/match-v2', seconds: 36.7, phoneOnly: true },
     ad: true,
     test: true,
     learn: [

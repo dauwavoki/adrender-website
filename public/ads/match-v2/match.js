@@ -5,10 +5,10 @@ const PINK = '#FF3D77', ROSE = '#FFD3DF', BERRY = '#4A1048', LIME = '#D4FF3A', S
 const CX = W / 2;
 
 // scene starts
-const S = { single: 0, dates: 4.15, one: 13.2, match: 15.32, chat: 17.65, born: 21.45, family: 27.05, end: 30.15 };
-const TOTAL = 33.6;
+const S = { single: 0, dates: 4.15, one: 13.2, match: 15.32, chat: 17.65, born: 21.45, family: 27.85, end: 33.2 };
+const TOTAL = 36.65;
 // the voice: [from, to in the recorded take, when it plays here]
-const VO = { rate: 1.1, cuts: [[1.3, 2.76, 0.1], [3.88, 5.06, 1.7], [5.38, 6.56, 2.9], [7.08, 9.07, 4.25], [9.59, 10.35, 6.2], [10.71, 11.33, 6.98], [11.8, 14.05, 7.66], [14.46, 15.72, 10.0], [16.06, 16.73, 11.62], [16.8, 17.83, 12.27], [18.2, 19.03, 13.3], [19.44, 20.22, 14.3, 1.6], [20.68, 21.65, 15.7], [21.92, 23.25, 17.8], [23.59, 25.95, 19.2], [26.31, 27.68, 21.6], [27.85, 30.28, 22.85], [30.56, 32.67, 25.12], [32.99, 35.09, 27.2], [35.44, 36.2, 30.45], [36.37, 37.92, 31.35]] };
+const VO = { rate: 1.1, cuts: [[1.3, 2.76, 0.1], [3.88, 5.06, 1.7], [5.38, 6.56, 2.9], [7.08, 9.07, 4.25], [9.59, 10.35, 6.2], [10.71, 11.33, 6.98], [11.8, 14.05, 7.66], [14.46, 15.72, 10.0], [16.06, 16.73, 11.62], [16.8, 17.83, 12.27], [18.2, 19.03, 13.3], [19.44, 20.22, 14.3, 1.6], [20.68, 21.65, 15.7], [21.92, 23.25, 17.8], [23.59, 25.95, 19.2], [40.18, 41.79, 21.55], [42.07, 43.53, 23.06], [43.85, 44.83, 24.5], [45.29, 46.17, 25.5], [46.39, 47.76, 26.4], [48.16, 50.27, 27.95], [51.2, 52.74, 29.97], [53.11, 54.78, 31.5], [35.44, 36.2, 33.5], [36.37, 37.92, 34.4]] };
 // the swipes: [card, in, swipe starts, swipe ends]
 const DATES = [['blur', 4.1, 7.1, 7.38], ['wall', 7.28, 9.72, 9.98], ['caps', 9.9, 11.3, 11.55], ['beige', 11.45, 11.72, 11.88], ['lorem', 11.78, 12.0, 12.16], ['logo', 12.06, 12.95, 13.12]];
 const YES = 15.0;
@@ -182,8 +182,9 @@ function s5(t) {
   const r = IO(prog(lt, TAP + 0.12, TAP + 0.48)); if (r > 0) { circle(700, 1535, r * 1900); fill(SKY); }
 }
 
-// ---------- 6: under ten minutes later, it's an ad ----------
+// ---------- 6: seconds later, it's an ad ----------
 function balloon(x, y, c, t, i, s = 1) {
+  if (s < 0.05) return;
   const b = Math.sin(t * 1.6 + i) * 16; g.beginPath(); g.moveTo(x + b, y + 130 * s); g.bezierCurveTo(x - 30, y + 330, x + 40, y + 460, x, y + 700); stroke('rgba(23,16,31,.55)', 5);
   at(x + b, y, { s, r: Math.sin(t * 1.3 + i) * 0.06 }, () => { poly([[0, 118], [-20, 150], [20, 150]]); fill(c); g.beginPath(); g.ellipse(0, 0, 104, 126, 0, 0, TAU_); fill(c); g.beginPath(); g.ellipse(-38, -50, 17, 32, 0.5, 0, TAU_); fill('rgba(255,255,255,.75)'); });
 }
@@ -195,7 +196,7 @@ function callout(s, x, y, tx, ty, t, a, bg, c, bend = 60) {
 function s6(t) {
   const lt = t - S.born; g.fillStyle = SKY; g.fillRect(0, 0, W, H);
   // title one: nine months, crossed out
-  const SW = 2.45;
+  const SW = 2.95;
   if (lt < SW) {
     pop('Nine months', CX, 880, 168, t, S.born - 0.12, { w: 800, ls: -0.05 }); pop('later', CX, 1060, 190, t, S.born + 0.62, { f: 'Newsreader', it: true, w: 500, ls: -0.035 });
     const q = MOVE(prog(lt, 1.72, 1.88)), q2 = MOVE(prog(lt, 1.86, 2.0)); if (q > 0) { g.beginPath(); g.moveTo(50, 838); g.lineTo(50 + 980 * q, 816); stroke(RED, 30); } if (q2 > 0) { g.beginPath(); g.moveTo(320, 1022); g.lineTo(320 + 440 * q2, 1006); stroke(RED, 30); }
@@ -203,16 +204,16 @@ function s6(t) {
   }
   rays(CX, 1090, 16, 1700, lt * 0.12, '#BFDBFF');
   balloon(130, 640, PINK, t, 0, spring(lt - SW - 0.1, 1.8, 6)); balloon(955, 610, LILAC, t, 2, spring(lt - SW - 0.2, 1.8, 6)); balloon(1010, 850, LIME, t, 4, 0.8 * spring(lt - SW - 0.3, 1.8, 6)); balloon(66, 890, '#FFB02E', t, 5, 0.8 * spring(lt - SW - 0.35, 1.8, 6));
-  pop('Under 10 minutes later', CX, 262, 88, t, S.born + SW - 0.06, { w: 800, ls: -0.045, st: 0.04 });
-  pop('It’s an ad.', CX, 430, 190, t, S.born + SW + 0.35, { f: 'Newsreader', it: true, w: 500, ls: -0.04, c: PINK, st: 0.1 });
+  pop('Seconds later.', CX, 268, 128, t, S.born + SW + 0.08, { w: 800, ls: -0.045, st: 0.06 });
+  pop('It’s an ad.', CX, 450, 190, t, S.born + SW + 0.8, { f: 'Newsreader', it: true, w: 500, ls: -0.04, c: PINK, st: 0.1 });
   // the newborn drops in and lands with a squash
   const a = SW + 0.12, fall = IN(prog(lt, a, a + 0.32)), land = lt - a - 0.32, sq = land > 0 ? knock(land, 3.2, 6) * 0.16 : -0.06 * prog(lt, a, a + 0.3);
   const w = 700, h = w * 869 / 700, by = 1520;
   g.beginPath(); g.ellipse(CX + 10, by + 14, 390 * fall, 34 * fall, 0, 0, TAU_); fill('#9CC3F3');
   at(CX, by - (1 - fall) * 1600, { sx: 1 + sq, sy: 1 - sq, r: Math.sin(lt * 2) * 0.012 }, () => { g.save(); g.translate(0, -h / 2); card(IMG.out, w, h, 34, INK, 16, 14); g.restore(); });
   burst(t, S.born + a + 0.32, 26, CX, by, 1700, 1.2, (i, x, y, r, s) => i % 2 ? heart(x, y, (40 + hash(i) * 50) * s, [PINK, LILAC, WHITE][i % 3], r * .3) : star(x, y, 40 * s, LIME, r), 1500, 5, Math.PI, -Math.PI / 2);
-  callout('Its layout.', 290, 690, 548, 905, t, S.born + SW + 1.3, LILAC, WHITE, 90);
-  callout('Your shoes.', 300, 1680, 470, 1330, t, S.born + SW + 2.35, LIME, INK, -40);
+  callout('Its layout.', 290, 690, 548, 905, t, S.born + SW + 1.6, LILAC, WHITE, 90);
+  callout('Your shoes.', 300, 1680, 470, 1330, t, S.born + SW + 2.6, LIME, INK, -40);
 }
 
 // ---------- 7: the family ----------
@@ -220,7 +221,7 @@ const GRID = (() => { const L = []; for (let r = -7; r <= 7; r++) for (let c = -
 function s7(t) {
   const lt = t - S.family; g.fillStyle = LIME; g.fillRect(0, 0, W, H);
   // camera pulls back from the first ad until the wall fills the frame
-  const z = keys(lt, [[0, 1.0], [0.25, 0.96], [2.0, 0.3, IO], [3.2, 0.265, OUT]]), cw = 700, ch = 869, gx = 60, gy = 60, drift = lt * 26;
+  const z = keys(lt, [[0, 1.0], [0.25, 0.96], [2.0, 0.3, IO], [5.35, 0.225]]), cw = 700, ch = 869, gx = 60, gy = 60, drift = lt * 26;
   g.save(); g.translate(CX, 1085); g.scale(z, z); g.rotate(-0.045 * IO(prog(lt, 0.2, 1.8)));
   GRID.forEach(([c, r, d], n) => {
     const col = ((c % 2) + 2) % 2, x = c * (cw + gx), y = r * (ch + gy) + (n ? (col ? -1 : 1) * drift + (col ? 300 * IO(prog(lt, 0.1, 0.9)) : 0) : drift);
@@ -234,8 +235,9 @@ function s7(t) {
   });
   g.restore();
   // words sit on solid labels so they always read
-  const k1 = spring(lt - 1.08, 2.2, 7), k2 = spring(lt - 2.15, 2.2, 7);
+  const k1 = spring(lt - 1.08, 2.2, 7), k3 = spring(lt - 2.15, 2.2, 7), k2 = spring(lt - 3.66, 2.2, 7);
   if (k1 > 0) at(CX, 330, { s: k1, r: -0.03 }, () => pill('Hundreds of ads.', 108, INK, WHITE, { w: 800, sq: true, pad: 0.9 }));
+  if (k3 > 0) at(CX, 510, { s: k3, r: 0.02 }, () => pill('In under 10 minutes.', 74, WHITE, INK, { w: 800, sq: true, pad: 0.9 }));
   if (k2 > 0) at(CX, 1590, { s: k2, r: 0.03 }, () => { const s = 'They grow up so fast.', o = { f: 'Newsreader', it: true, w: 500, ls: -0.03 }; const w = measure(s, 100, o) + 90; rr(-w / 2, -92, w, 184, 36); fill(PINK); text(s, 0, 30, 100, { ...o, c: WHITE }); });
 }
 function s8(t) {
