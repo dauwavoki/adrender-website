@@ -39,6 +39,9 @@ const VO = [["noir-det", 0.12, 1.45, 0.5], ["noir-det", 1.64, 3.41, 2.09], ["noi
 // when each voice is talking
 const TALK = {"noir-det": [[0.5, 1.74], [2.09, 3.75], [4.5, 6.38], [7.08, 8.21], [8.36, 11.32], [11.77, 13.89], [14.19, 15.37], [15.49, 16.57], [16.69, 17.6], [18.2, 19.85], [22.69, 24.18], [24.93, 26.49], [32.89, 33.78], [34.03, 34.9], [36.05, 37.45], [37.8, 39.0], [44.0, 46.17]], "noir-ad": [[20.05, 22.34]], "noir-she": [[27.14, 28.61], [28.73, 29.86], [29.98, 31.15], [31.45, 32.69], [39.8, 41.84], [41.99, 43.5], [46.92, 47.9], [48.1, 49.34]]};
 //END
+// the jazz: [take, from, to, when it plays, gain, fade in, fade out]. The walking bass under it is played in code (cast_sfx.py)
+const MUSIC = [["noir-jazz", 0, 17.4, 0.35, 1, 0.01, 0.5], ["noir-jazz", 10.41, 18.83, 24.46, 1, 0.02, 0.4], ["noir-jazz", 20.85, 29.98, 35.91, 1, 0.02, 0.6], ["noir-jazz", 0, 4.6, 46.57, 1, 0.01, 1.2]];
+const MUSIC_LEVEL = -20, DUCK = 4;
 const FX_LEVEL = 0.55;   // how loud the sound effects are under the voices (film_mix.py)
 const DET = TALK['noir-det'], SHE = TALK['noir-she'], CROOK = TALK['noir-ad'];
 const title = (list, t, y, size, o = {}) => { const s = { ...T1, ...o }; g.save(); g.translate(CX, y); g.rotate(o.tilt ?? -0.045); g.translate(-CX, -y); said(list, CX + 8, y + 10, size, t, { ...s, styles: null, c: o.sh || 'rgba(0,0,0,.75)' }); said(list, CX, y, size, t, s); g.restore(); };

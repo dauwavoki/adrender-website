@@ -243,7 +243,7 @@ const LIST: Tutorial[] = [
     ad: true,
     test: true,
     learn: [
-      'Three voices, rain and a walking bass. Turn the sound on.',
+      'Three voices, rain and slow jazz. Turn the sound on.',
       'Black and white until the winning ad arrives in colour.',
       'The suspects and the lit windows are real YourBrand ads.',
     ],

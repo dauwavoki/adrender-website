@@ -28,14 +28,14 @@ def flashbulb(): x = tt(.9); return hp(noise(.9), 1500) * ad(x, .0005, .035) * 1
 
 def noir():
     d0 = S['door']; put(0, rain(S['lineup']), .75); put(.1, thunder(), .7, .3, .4); put(S['scene'], rain(S['crowd'] - S['scene']) * .5, .3)
-    # a walking bass and brushes under the detective, 92 beats a minute, until the colour comes in
-    q = 60 / 92; line = [38, 41, 45, 48, 50, 48, 45, 41, 43, 46, 50, 53, 45, 49, 52, 49]; t, i = .35, 0; mute = lambda t: S['room'] - .1 < t < S['pal'] + 1.2 or w0('one') - .2 < t < S['well']
-    while t < S['end'] - .2:
-        if not mute(t):
-            put(t, bass(line[i % 16]), .8, -.1, .1); put(t + (q * .5 if i % 2 else 0), brush(.24), .7, .25)
+    # a walking bass and brushes, 92 beats a minute, in D minor like the ElevenLabs jazz track in MUSIC (noir.js); each stretch starts on one of its chords
+    q = 60 / 92; line = [38, 41, 45, 48, 50, 48, 45, 41]
+    for a, z in ((.35, S['room'] - .1), (S['door'], w0('one') - .2), (S['well'], S['end'] - .2)):
+        t, i = a, 0
+        while t < z:
+            put(t, bass(line[i % 8]), .8, -.1, .1); put(t + (q * .5 if i % 2 else 0), brush(.24), .7, .25)
             if i % 2: put(t, hat(), .25, .3)
-            if i % 8 == 6: put(t + q * .66, vibes(line[(i + 2) % 16] + 36), .12, .4, .5)
-        t += q; i += 1
+            t += q; i += 1
     s = S['scene']; put(s, flashbulb(), .8, -.3); put(s + .85, flashbulb(), .6, .4)
     for k in range(3): put(s + .15 + k * .12, slap(), .4, [-.4, .5, .3][k])
     c = S['crowd']; t = c + .1
