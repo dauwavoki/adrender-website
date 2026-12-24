@@ -2,7 +2,7 @@
 
 Source for the generated motion ads in `public/ads/`. Not shipped with the site. The full map (pages, rules, Mac folders) is the Project doc "AdRender - CMG START HERE (Ads and Tutorials Map)".
 
-Hand-written ads (`trailer`, `trailer-refs`, `sell`, `bf-*`, `affiliate-pitch`, `partners-pitch`, `match`, `recipe`, `forecast`) have no build step: edit `public/ads/<name>/*.js` directly.
+Hand-written ads (`trailer`, `trailer-refs`, `sell`, `bf-*`, `affiliate-pitch`, `partners-pitch`, `match`, `recipe`, `forecast`, `match-v2`, `recipe-v2`, `forecast-v2`) have no build step: edit `public/ads/<name>/*.js` directly.
 
 ## Generated ads
 Run from the repo root. Each script rewrites the ad's page (`index.html` + script) in `public/ads/<slug>/`.
@@ -18,6 +18,7 @@ Run from the repo root. Each script rewrites the ad's page (`index.html` + scrip
 
 ## Sound (sound effects synthesized in Python, no music)
 - Fun ads (`match`, `recipe`, `forecast`, hand-written, sharing `public/ads/lib/fun.js`): `python3 scripts/cmg/tools/fun_sfx.py <match|recipe|forecast> public/ads/audio/<slug>-sfx.mp3` (needs numpy + scipy; event times are written in the script).
+- Fun ads, second set (`match-v2`, `recipe-v2`, `forecast-v2`, phone only, hand-written, sharing `public/ads/lib/toon.js`): `python3 scripts/cmg/tools/toon_sfx.py <match|recipe|forecast> public/ads/audio/<name>-v2-sfx.mp3` (needs numpy + scipy; scene times are read from the ad's script).
 - UGC ads: `python3 scripts/cmg/tools/sfx4.py out.wav public/ads/<slug>/ugc.js` (reads the timings from the built script), then mix with the voice MP3 (ffmpeg line in the Project doc). `ugc-drive` adds `tools/intro_sfx.py`.
 - Story ads: `python3 scripts/cmg/story/cover_sfx.py <mia|leo|kai> public/ads/audio/story-<name>.mp3` (timings from `story/tl.json`, written by `make_cover.py`).
 
