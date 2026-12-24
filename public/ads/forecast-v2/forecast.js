@@ -1,6 +1,6 @@
 // Ad forecast: a weather report for a shop that has run out of ads. Phone only, 1080x1920.
 // drought -> the satellite picture -> winning ads meet your brand -> the week ahead -> the downpour -> live from the storm -> end card.
-const { g, W, H, WHITE, IMG, TAU, clamp01, lerp, prog, drawCover, OUT, MOVE, IO, IN, BACK, spring, knock, tw, keys, hash, pulse, rr, circle, fill, stroke, poly, at, card, sprite, star, bolt, rays, burst, ring, measure, fit, text, pop, rise, pill, dithered, clip, endCard, TPLS } = TOON;
+const { g, W, H, WHITE, IMG, TAU, clamp01, lerp, prog, drawCover, OUT, MOVE, IO, IN, BACK, spring, knock, tw, keys, hash, pulse, rr, circle, fill, stroke, poly, at, card, sprite, star, bolt, rays, burst, ring, measure, fit, text, pop, rise, pill, clip, endCard } = TOON;
 const INK = '#131638', NAVY = '#1B2A8C', DEEP = '#101A5E', BLUE = '#2F6BFF', SKY = '#8FD3FF', SEA = '#2D63E8', LAND = '#5BD08A', SUN = '#FFD02E', HOT = '#FF7A2B', RED = '#F0364B', CREAM = '#FFF6E3', SKIN = '#C47A4E', HAIR = '#2A1636', SUIT = '#FF4D8D';
 const CX = W / 2;
 const S = { dry: 0, sat: 2.95, front: 6.35, week: 9.35, pour: 12.35, live: 16.2, end: 19.0 };
@@ -9,8 +9,7 @@ const HIT = 8.05, FIRST = 12.95, POUR = 13.75, SMACK = 17.35;
 const line = (pts, c, w) => { g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); stroke(c, w); };
 const oval = (x, y, a, b, r = 0) => { g.beginPath(); g.ellipse(x, y, Math.max(0, a), Math.max(0, b), r, 0, TAU); };
 const inked = (c, w = 11) => { fill(c); stroke(INK, w); };
-const DT = [];
-function build() { for (let i = 1; i <= 13; i++) DT.push(dithered(IMG['t' + i], '#FFFFFF', i % 3 ? '#3B2BB8' : '#0F56C9', 'f' + i, 200, 250, 5)); }
+const STORM = {}; for (let i = 1; i <= 13; i++) STORM['w' + i] = `/ads/assets/storm/w-${String(i).padStart(2, '0')}.webp`;   // winning ads in other colours, until they meet yours
 
 // ---------- the shop: windows for eyes, a door for a mouth, a red carpet for a tongue. 0,0 is the doorstep ----------
 function shop(t, o = {}) {
@@ -113,11 +112,11 @@ function mapBg(t) {
   g.beginPath(); g.ellipse(230, 1620, 120, 70, .3, 0, TAU); inked(LAND, 11); g.beginPath(); g.ellipse(120, 560, 74, 50, -.4, 0, TAU); inked(LAND, 11);
   [[760, 620], [960, 760], [900, 1180], [1010, 1420], [860, 1700]].forEach(([x, y], i) => { poly([[x - 50, y + 36], [x, y - 40], [x + 50, y + 36]]); inked(i % 2 ? '#3DB171' : '#48BE7B', 9); });
 }
-// a hurricane made of ads. mix 0 = other brands' winning ads as pixels, 1 = yours
-function storm(x, y, t, R, k, mix = 0, n = 36) {
+// a hurricane made of ads. mix 0 = winning ads in other colours, 1 = yours
+function storm(x, y, t, R, k, mix = 0, n = 18) {
   g.save(); g.translate(x, y); g.scale(k, k); const rot = -t * 1.25, arms = m => Array.from({ length: m }, (_, i) => { const q = i / m, r = 60 + Math.pow(q, .85) * R, a = (i % 3) * TAU / 3 + r * .0072 + rot; return [Math.cos(a) * r, Math.sin(a) * r * .94, a, lerp(.5, 1.12, q), i]; });
-  const P = arms(66); P.forEach(p => { circle(p[0], p[1], 92 * p[3] + 11); fill(INK); }); P.forEach(p => { circle(p[0], p[1], 92 * p[3]); fill(p[4] % 3 ? '#EAF2FF' : '#CFE0FF'); });
-  arms(n).forEach(([px, py, a, s, i]) => at(px, py, { r: a + Math.PI / 2 + .12 * Math.sin(i * 5), s: s * .66 }, () => { rr(-90, -110, 180, 220, 18); fill(INK); rr(-82, -102, 164, 204, 14); fill(WHITE); drawCover(g, hash(i * 3.3) < mix * 1.02 ? IMG['a' + (1 + i * 5 % 13)] : DT[i % 13], -76, -96, 152, 192, 10); }));
+  const P = arms(66); P.forEach(p => { circle(p[0], p[1], 126 * p[3] + 11); fill(INK); }); P.forEach(p => { circle(p[0], p[1], 126 * p[3]); fill(p[4] % 3 ? '#EAF2FF' : '#CFE0FF'); });
+  arms(n).forEach(([px, py, a, s, i]) => at(px, py, { r: .2 * Math.sin(i * 5 + t * 1.6), s: s * 1.3 }, () => { rr(-90, -110, 180, 220, 18); fill(INK); rr(-82, -102, 164, 204, 14); fill(WHITE); drawCover(g, hash(i * 3.3) < mix * 1.02 ? IMG['a' + (1 + i * 5 % 13)] : IMG['w' + (1 + i * 5 % 13)], -76, -96, 152, 192, 10); }));
   circle(0, 0, 40); inked(SEA, 11); g.restore();
 }
 function pin(x, y, t, k) { if (k <= 0) return; at(x, y, { s: k }, () => { for (let i = 0; i < 2; i++) ring(0, 0, (t * .8 + i * .5) % 1, 20, 130, WHITE, 16); circle(0, 0, 26); inked(RED, 10); g.translate(0, -34); rr(-150, -112, 300, 92, 22); inked(WHITE, 10); poly([[-22, -24], [22, -24], [0, 6]]); fill(WHITE); text('Your shop', 0, -50, 54, { w: 800, c: INK }); }); }
@@ -144,7 +143,7 @@ function s3(t) {
     const k = spring(lt - .15, 2, 7); at(x2, y2, { s: k }, () => { for (let i = 3; i >= 0; i--) { const r = 150 + i * 62 + Math.sin(t * 3 + i) * 7; g.beginPath(); for (let a = 0; a <= 40; a++) { const an = a / 40 * TAU, rr_ = r * (1 + .05 * Math.sin(an * 3 + i + t)); g.lineTo(Math.cos(an) * rr_, Math.sin(an) * rr_ * .92); } g.closePath(); stroke(INK, 19); stroke(i % 2 ? WHITE : '#FFE27A', 9); } circle(0, 0, 134); inked(WHITE, 12); sprite(IMG.shield, 0, 6, 168); });
     at(x2 + 205, y2 + 150, { s: spring(lt - .4, 2.2, 7), r: .12 }, () => sprite(IMG.shoe, 0, 0, 330));
   }
-  const sp = h > 0 ? 1 + .1 * spring(h, 2, 5) : 1; storm(x1, y1, t + (h > 0 ? h * 1.6 : 0), h > 0 ? 520 : 330, h > 0 ? sp : .92, h > 0 ? OUT(prog(h, 0, .6)) : 0, h > 0 ? 45 : 33);
+  const sp = h > 0 ? 1 + .1 * spring(h, 2, 5) : 1; storm(x1, y1, t + (h > 0 ? h * 1.6 : 0), h > 0 ? 470 : 340, h > 0 ? sp : .92, h > 0 ? OUT(prog(h, 0, .6)) : 0, h > 0 ? 21 : 18);
   if (h > 0) { at(CX, 1080, { s: spring(h, 2.2, 6) }, () => { circle(0, 0, 120); inked(WHITE, 13); sprite(IMG.shield, 0, 6, 150); }); ring(CX, 1080, prog(h, 0, .6), 80, 1000, SUN, 70);
     [[-1, 250, 620], [1, 880, 560], [1, 900, 1560], [-1, 190, 1600]].forEach(([d, x, y], i) => { const k = spring(h - .02 - i * .07, 3, 7) * (h < .95 + i * .1 ? 1 : 0); if (k > 0) at(x, y, { s: k, r: d * .25 }, () => { bolt(8, 10, 330, INK); bolt(0, 0, 300, SUN); }); }); }
   g.restore();
@@ -249,4 +248,4 @@ function render(t) {
   const push = (cut, c, d = .24, dir = 1) => { const k = IO(prog(t, cut - d, cut)); if (k > 0 && t < cut) { const w = W * k; g.fillStyle = INK; dir > 0 ? g.fillRect(W - w - 16, 0, w + 16, H) : g.fillRect(0, 0, w + 16, H); g.fillStyle = c; dir > 0 ? g.fillRect(W - w, 0, w, H) : g.fillRect(0, 0, w, H); } };
   push(S.sat, SEA); push(S.week, NAVY); push(S.pour, HOT, .22, -1); push(S.live, '#2B45C9', .2); push(S.end, SKY, .26, -1);
 }
-TOON.start(TOTAL, render, TPLS, build);
+TOON.start(TOTAL, render, STORM);

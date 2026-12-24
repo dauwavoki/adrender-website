@@ -221,7 +221,7 @@ function s6(t) {
 function dough(id, k, w) {   // a flat lump of dough that bakes into an ad
   const h = w * 1.243, r = lerp(90, 22, k); rr(-w / 2 + 10, -h / 2 + 12, w, h, r); fill(INK); rr(-w / 2, -h / 2, w, h, r); inked(k < .35 ? DOUGH : '#F2B45C', 10);
   if (k <= .35) { for (let i = 0; i < 9; i++) { circle((hash(i) - .5) * w * .7, (hash(i + 5) - .5) * h * .75, 9 + hash(i + 2) * 8); fill('#F0C878'); } }
-  const q = prog(k, .35, .95); if (q > 0) { g.save(); rr(-w / 2, -h / 2, w, h, r); g.clip(); const cell = 30, cols = Math.ceil(w / cell), rows = Math.ceil(h / cell); g.beginPath(); for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) if (q >= 1 || TOON.A.dissolve(q, (i + .5) / cols, (j + .5) / rows, i, j, [.3, 1], .5)) g.rect(-w / 2 + i * cell, -h / 2 + j * cell, cell + .5, cell + .5); g.clip(); drawCover(g, IMG[id], -w / 2, -h / 2, w, h); g.restore(); }
+  const q = prog(k, .3, .95); if (q > 0) { g.save(); rr(-w / 2, -h / 2, w, h, r); g.clip(); const y = h / 2 - q * (h + 60) + 20; g.beginPath(); g.moveTo(-w, h); g.lineTo(-w, y); for (let i = 0; i <= 12; i++) g.lineTo(-w / 2 + i / 12 * w, y + Math.sin(i * 1.3 + q * 26) * 16 * (1 - q)); g.lineTo(w, y); g.lineTo(w, h); g.closePath(); g.save(); g.clip(); drawCover(g, IMG[id], -w / 2, -h / 2, w, h); g.restore(); if (q < 1) { g.beginPath(); for (let i = 0; i <= 12; i++) g.lineTo(-w / 2 + i / 12 * w, y + Math.sin(i * 1.3 + q * 26) * 16 * (1 - q)); stroke(WHITE, 12); } g.restore(); }
 }
 
 // ---------- 7: the cake ----------

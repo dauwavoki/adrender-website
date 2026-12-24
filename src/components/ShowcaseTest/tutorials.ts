@@ -319,7 +319,7 @@ const LIST: Tutorial[] = [
     test: true,
     learn: [
       'The shop is the hero: windows for eyes, a door for a mouth, a red carpet for a tongue.',
-      'Other brands\' ads stay pixel dither in the hurricane until it meets your brand, then every card turns into yours.',
+      'The hurricane is full of real ad photos in other colors until it meets your brand, then every card turns into yours.',
       'Sound effects only, no music: press the speaker button on the player.',
     ],
   },
