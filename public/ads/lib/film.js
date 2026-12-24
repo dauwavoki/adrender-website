@@ -30,7 +30,7 @@ window.FILM = (function () {
     const lines = [[]]; list.forEach(w => w[0] === '/' ? lines.push([]) : lines[lines.length - 1].push(w));
     lines.forEach((ln, k) => {
       const st = o.styles?.[k] ? { ...o, ...o.styles[k] } : o, z = fit(ln.map(w => w[0]).join(' '), st.size || size, o.max || 940, st);
-      const sp = measure('a a', z, st) - measure('aa', z, st), ws = ln.map(w => measure(w[0], z, st)), tot = ws.reduce((a, b) => a + b, 0) + sp * (ln.length - 1);
+      const sp = (measure('a a', z, st) - measure('aa', z, st)) * (o.sp ?? 1), ws = ln.map(w => measure(w[0], z, st)), tot = ws.reduce((a, b) => a + b, 0) + sp * (ln.length - 1);
       let cx = o.a === 'left' ? x : x - tot / 2; const yy = y + k * size * (o.lh ?? 1.08);
       ln.forEach((w, i) => { const q = o.cut ? (t >= w[1] ? 1 : 0) : spring(t - w[1] + 0.05, 2.6, 12); if (q > 0) at(cx + ws[i] / 2, yy, { s: q }, () => text(w[0], 0, 0, z, { ...st, a: 'center' })); cx += ws[i] + sp; });
     });

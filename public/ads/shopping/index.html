@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AdRender: There has got to be a better way</title><meta name="robots" content="noindex"></head>
+<body><canvas id="c"></canvas>
+<script>window.AUDIO_SRC = "/ads/audio/shopping.mp3";
+// phone only: always draw the tall frame
+if (new URLSearchParams(location.search).get('view') !== 'phone') { const u = new URL(location.href); u.searchParams.set('view', 'phone'); history.replaceState(null, '', u); }</script>
+<script src="/ads/lib/core.js"></script>
+<script src="/ads/lib/toon.js"></script>
+<script src="/ads/lib/film.js"></script>
+<script src="/ads/lib/cast.js"></script>
+<script src="/ads/shopping/shopping.js"></script>
+</body></html>

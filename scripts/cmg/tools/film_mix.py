@@ -2,6 +2,7 @@
 # Usage, from the repo root: python3 scripts/cmg/tools/film_mix.py <name> <folder with the ElevenLabs takes>
 # Reads VO and MUSIC from public/ads/<name>/<name>.js and writes public/ads/audio/<name>.mp3.
 #   VO    = [[take, from, to, plays at, gain?], ...]      take = file name without .mp3; RATE speeds the voices up
+#   FX_LEVEL (0.8 if it is not there) sets how loud the sound effects are
 #   MUSIC = [[take, from, to, plays at, gain?, fade in?, fade out?], ...]
 import json, os, re, subprocess, sys
 
@@ -16,6 +17,7 @@ VO, MU = table('VO'), table('MUSIC')
 rate = float((re.search(r'\bRATE = ([\d.]+)', SRC) or [0, 1])[1])
 duck = float((re.search(r'\bDUCK = ([\d.]+)', SRC) or [0, 5])[1])
 level = float((re.search(r'\bMUSIC_LEVEL = (-[\d.]+)', SRC) or [0, -19])[1])
+fx = float((re.search(r'\bFX_LEVEL = ([\d.]+)', SRC) or [0, .8])[1])
 files = sorted({r[0] for r in VO + MU}); idx = {f: i + 1 for i, f in enumerate(files)}
 cmd = ['ffmpeg', '-y', '-v', 'error', '-i', f'{ROOT}/public/ads/audio/{name}-sfx.mp3']
 for f in files: cmd += ['-i', f'{takes}/{f}.mp3']
@@ -31,7 +33,7 @@ if VO:
     for i, r in enumerate(VO): cut(r, f'v{i}', .012, .03, f'highpass=f=70,atempo={rate},', rate)
     bus([f'v{i}' for i in range(len(VO))], 'vo', 'acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=1.6,loudnorm=I=-16:TP=-2:LRA=9')
     if not MU: F.append(f'anullsrc=r=48000:cl=stereo,atrim=0:{TOTAL}[mus]')
-    F += ['[vo]asplit=3[v][k1][k2]', f'[mus][k1]sidechaincompress=threshold=0.03:ratio={duck}:attack=30:release=420[mu]', '[0:a]volume=0.8[fx];[fx][k2]sidechaincompress=threshold=0.05:ratio=3:attack=12:release=260[sf]', '[v][mu][sf]amix=inputs=3:normalize=0:duration=longest[x]']
+    F += ['[vo]asplit=3[v][k1][k2]', f'[mus][k1]sidechaincompress=threshold=0.03:ratio={duck}:attack=30:release=420[mu]', f'[0:a]volume={fx}[fx];[fx][k2]sidechaincompress=threshold=0.05:ratio=3:attack=12:release=260[sf]', '[v][mu][sf]amix=inputs=3:normalize=0:duration=longest[x]']
 else: F.append('[0:a]volume=0.7[sf];[mus][sf]amix=inputs=2:normalize=0:duration=longest[x]')
 F.append(f'[x]alimiter=limit=0.9,loudnorm=I=-15:TP=-1.5:LRA=12,aresample=48000,asetpts=N/SR/TB,apad=whole_dur={TOTAL + .05}[o]')
 out = f'{ROOT}/public/ads/audio/{name}.mp3'
