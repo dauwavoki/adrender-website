@@ -236,7 +236,7 @@ const LIST: Tutorial[] = [
   {
     id: 'ad-tired',
     category: 'Getting started',
-    title: 'Ad: Give your old ad a rest (phone)',
+    title: 'Ad: Give your old ad a rest (phone) 5.6',
     summary: 'Fun ad, phone only: an ad that has run since March lies on a therapist\'s couch. The prescription is one winning ad, your brand and a few seconds. Repeat as needed, and the old ad retires to the beach.',
     tags: ['ad', 'fun', 'ad fatigue', 'therapist', 'phone', 'social'],
     motion: { src: '/ads/tired', seconds: 47.3, phoneOnly: true },
