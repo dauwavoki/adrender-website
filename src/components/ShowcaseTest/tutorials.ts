@@ -236,7 +236,7 @@ const LIST: Tutorial[] = [
   {
     id: 'ad-match',
     category: 'Getting started',
-    title: 'Ad: It\'s a match (phone)',
+    title: 'Ad: It\'s a match (phone) 5.5',
     summary: 'Fun ad, phone only: swipe through ad templates like a dating app, match with one that already works, press Render on the first date, then hundreds of ads.',
     tags: ['ad', 'fun', 'swipe', 'match', 'phone', 'social'],
     motion: { src: '/ads/match', seconds: 17.4, phoneOnly: true },
@@ -251,7 +251,7 @@ const LIST: Tutorial[] = [
   {
     id: 'ad-recipe',
     category: 'Getting started',
-    title: 'Ad: Today\'s recipe, a fresh ad',
+    title: 'Ad: Today\'s recipe, a fresh ad 5.5',
     summary: 'Fun ad, cooking show: a template that already works, your logo, product photo and colours go into the pot, press Render, ding, your ad comes out. Serves hundreds.',
     tags: ['ad', 'fun', 'cooking', 'recipe', 'promo', 'social'],
     motion: { src: '/ads/recipe', seconds: 19.8 },
@@ -266,7 +266,7 @@ const LIST: Tutorial[] = [
   {
     id: 'ad-forecast',
     category: 'Getting started',
-    title: 'Ad: Your ad forecast',
+    title: 'Ad: Your ad forecast 5.5',
     summary: 'Fun ad, TV weather report: Monday a cloud of winning ads moves in, Tuesday press Render and a YourBrand front sweeps the map, Wednesday heavy ad showers, then ads all week.',
     tags: ['ad', 'fun', 'weather', 'forecast', 'promo', 'social'],
     motion: { src: '/ads/forecast', seconds: 18.8 },
