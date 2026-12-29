@@ -94,6 +94,32 @@ When reviews and customer photos come in, a third set of ads speaks to the peopl
 - **Use real numbers only**, such as a star rating you can show on the product page.
 - **Show customers' photos or clips** if they gave you permission.
 
+## Two launch ads made from real ads
+
+Each set shows a real ad from AdRender's catalogue, our own product, and the launch ad they became. The products belong to an example label we set up with our own logo.
+
+### First wave: the announcement
+
+```pair
+id: WOM-1
+template: /ad-packs/fashion/templates/wom-1.webp | Two women in long wool and leather coats leaning together on a tan background, with a tall thin headline and a date
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-1.webp | Two women in the cobalt gown leaning together, "Sartorial Elevation, new season collection now live" across the middle
+```
+
+A name, one small line and nothing to buy yet. The template had a date in the small line. For a teaser, put your launch date there.
+
+### Launch day: meet the product
+
+```pair
+id: BAG-2
+template: /ad-packs/fashion/templates/bag-2.webp | Person in pink trousers and a striped shirt carrying a cream tote past a painted wall, collection headline
+product: /ad-packs/fashion/products/bag-orange-corner.webp | Orange handbag, at an angle
+output: /ad-packs/fashion/ads/bag-2.webp | Someone carrying the orange handbag past a painted wall, "Meet the Origami Bag" across the middle
+```
+
+The name of the product is the headline, and the bag is the strongest color in the picture. For launch day, add your price to the small line.
+
 ## Make each wave in AdRender
 
 1. **Bring the product in.** In Brands & Campaigns, enter your your-store.myshopify.com address, press Connect Shopify Store and approve read access to products. Your catalog syncs into that brand, so the new product comes in from the store, and AdRender writes ad copy for each product. This works on every plan, including Free.

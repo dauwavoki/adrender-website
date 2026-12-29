@@ -126,6 +126,32 @@ The ad should open the bundle's own product page, with the same photo, price and
 - **Too many items in one image.** If the set has more than five or six pieces, group small items or show the count instead of every piece.
 - **Running bundle ads to a single-item page.** Send them to the bundle product.
 
+## Two bundle ads made from real ads
+
+Each set shows a real ad from AdRender's catalogue, our own product, and the bundle ad they became. The leggings belong to an example label we set up with our own logo.
+
+### The offer on top, the price below
+
+```pair
+id: ACT-5
+template: /ad-packs/fashion/templates/act-5.webp | Smiling woman in bright blue leggings taking a phone from the pocket, with a one-plus-one offer and three icons
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+output: /ad-packs/fashion/ads/act-5.webp | A smiling woman in the striped set with a one-plus-one offer, three facts and the price
+```
+
+The offer opens the ad and the price for both closes it. In between are three short facts. That order works for any two-for-one.
+
+### The bundle you can count
+
+```pair
+id: ACT-6
+template: /ad-packs/fashion/templates/act-6.webp | Side view of a woman in navy leggings on pink, with a one-plus-one offer, two folded pairs and four small icons
+product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
+output: /ad-packs/fashion/ads/act-6.webp | A woman in the striped set seen from behind, "Made for every step", a one-plus-one offer and four icons
+```
+
+Two folded pairs sit behind the words, so people see what they get before they read it. Four small icons answer the questions about the product.
+
 ## Make bundle ads in AdRender
 
 1. **Set up your brand.** In Brands & Campaigns, connect your Shopify store on any plan, including Free, or press Add and Scan your website. Each product gets hooks, headlines and calls to action, each with a performance score and a safety check.

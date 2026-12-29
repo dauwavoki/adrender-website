@@ -82,6 +82,44 @@ Make a few versions with different angles: the offer alone, the offer on your be
 - **Google Shopping product images.** Google Merchant Center bans overlays such as prices, calls to action and promotional words on product images, and disapproves products until the image is fixed. Keep sale badges out of your feed photos and put the offer in your image and video ads.
 - **Make the landing page match.** If the ad says 30 percent off, the discount must apply when the shopper arrives.
 
+## Three sale ads made from real ads
+
+On the left is a real ad from AdRender's catalogue, in the middle is our own product, and on the right is the finished sale ad. The products belong to an example label we set up with our own logo.
+
+### The price is the headline
+
+```pair
+id: WOM-2
+template: /ad-packs/fashion/templates/wom-2.webp | Studio shot of a woman in a blue sweater with the sale price in very large type and the old price below
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-2.webp | The cobalt gown on gray with $149 in very large type and "instead of $450" below
+```
+
+One item and one price. The sale price is the largest thing on the ad and the old price sits right under it, so nobody has to do the math.
+
+### The sale with a name
+
+```pair
+id: STR-3
+template: /ad-packs/fashion/templates/str-3.webp | Man in black training kit running on a coastal path, shot from below against a dark blue sky, with sale text above him
+product: /ad-packs/fashion/products/tee-front.webp | Washed black oversized tee, front
+output: /ad-packs/fashion/ads/str-3.webp | A man mid-run in the tee, shot from below, with "Labor Day sale, 40% off" in the sky above him
+```
+
+The sale line sits in the sky and never touches the product. Next season you change the name and the number, and the ad is done.
+
+### One offer for the whole range
+
+```pair
+id: BAG-5
+template: /ad-packs/fashion/templates/bag-5.webp | Four squares mixing a model and bags on white plinths, sale label in the center
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in violet
+output: /ad-packs/fashion/ads/bag-5.webp | Four squares with the handbag in orange and violet, on people and on plinths, sale label in the center
+```
+
+Two bags, on people and on plinths, with one label in the center. Use this kind when the discount covers more than one product.
+
 ## Make sale ads in AdRender
 
 1. **Set up your brand.** In Brands & Campaigns press Add, type your website and press Scan, or enter your store address and press Connect Shopify Store. Shopify sync works on every plan, including Free.
