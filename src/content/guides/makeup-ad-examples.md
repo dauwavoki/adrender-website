@@ -1,192 +1,176 @@
 ---
-title: "Makeup ad examples: 5 ad ideas you can copy for your shop"
-description: "Five makeup ad ideas to copy: shade swatches, an all-day wear check, one product used three ways, a makeup bag flat lay and a quick tutorial video."
+title: "Makeup ad examples: 6 templates turned into 12 ads"
+description: "Six makeup ad layouts from a catalogue of 100M+ real ads, beside the finished ads they became for one brand: swatches, smears, looks, shade grids and kits."
 category: Ad packs
 slug: makeup-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
-order: 23
+order: 18
 steps:
-  - name: "Connect your store"
-    text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors, voice and products come in."
-  - name: "Start one campaign per product or shade range"
-    text: "Make a campaign for one product, like a lip oil, so every hook and headline stays on that product."
-  - name: "Pick makeup templates"
-    text: "Search Templates for terms like \"swatch\", \"lip oil\" or \"makeup tutorial\", filter by platform, and press Use."
-  - name: "Upload real swatches and render"
-    text: "In the Cockpit, press + to upload your real swatch and wear photos, pick sizes and variations, and press Render."
-  - name: "Clone the tutorial video and check shades"
-    text: "Clone a short tutorial video for your product, add your own music, and check that every shade, price and claim matches the real product."
+  - name: "Connect your brand"
+    text: "Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your lip, eye and face products as well."
+  - name: "Pick the ads you like"
+    text: "In Browse Templates, search 100M+ real ads for \"lipstick swatches\" or \"makeup set offer\" and press Use on each one you want. Up to 50 templates fit in one batch."
+  - name: "Choose the product and sizes"
+    text: "Pick your brand and your lipstick, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt."
+  - name: "Render, check, download"
+    text: "The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta, TikTok or Pinterest."
 faq:
-  - q: "What makes a good makeup ad?"
-    a: "Show the real color on real skin, in more than one skin tone, and show it being applied. Makeup shoppers buy a shade and a finish, so accurate color matters more than anything else. A quick tutorial or swatch row usually beats a styled bottle shot."
-  - q: "Can I use AI-rendered models to show my makeup shades?"
-    a: "Use your own swatch and wear photos for anything that shows the color or finish on skin, and use renders for layout, backgrounds and product shots. A rendered face can show a shade that is a little off, and a shopper who buys the wrong shade returns it. Check every render against the real product before it runs."
-  - q: "Can I say my foundation lasts 16 hours?"
-    a: "Only if you have tested it. The FTC expects a reasonable basis for objective claims like wear time before an ad runs, and at least the level of proof you state. If you have no test, describe the finish instead."
-  - q: "Which makeup ad should I test first?"
-    a: "Start with the shade swatch row and the 15-second tutorial video. One answers which shade to pick, the other shows how easy it is to apply. Test them against each other on a cold audience."
+  - q: "Will the shade in the ad match my product?"
+    a: "Give AdRender a daylight swatch photo for each shade, then compare every render with the real thing on a good screen. If a shade is off, render it again."
+  - q: "How do I make an ad for every shade?"
+    a: "Save each shade as a product, keep one template in the cockpit and render through them. You get a matching set."
+  - q: "Can I use AI faces in makeup ads?"
+    a: "You can, but the result has to be one your product can give. Check your platform's rules on AI labels too, because some placements ask for one."
+  - q: "What should I test first?"
+    a: "The smear against the finished look. One sells color and the other sells the person wearing it."
 related:
-  - /guides/beauty-ad-pack
   - /guides/skincare-ad-examples
-  - /guides/lash-and-brow-ad-examples
-  - /guides/beauty-tool-ad-examples
-  - /guides/product-demo-video-ads
-  - /guides/tiktok-video-ad
+  - /guides/haircare-ad-examples
+  - /guides/fragrance-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Makeup ads work when they show the real color on real skin in several skin tones, show how the product goes on, and say how it wears, with no filter doing the work the product should. This pack gives you five makeup ad ideas to copy: a shade swatch row, an all-day wear check, one product used three ways, a makeup bag flat lay and a 15-second tutorial video, plus the sizes to render and the rules to check first.**
+**Fourteen shades means fourteen ads, and then fourteen more for the next launch. Makeup is where bulk ads pay off first. Here are six layouts from real makeup ads, with the versions one brand got from them.**
 
-This pack is part of the [beauty ad pack](/guides/beauty-ad-pack).
+Store Leads counted 33,842 Shopify stores in Make-Up & Cosmetics in March 2026.
 
-## What makeup shoppers need to see in an ad
+## The brand we used
 
-- **The true shade on skin like theirs.** Color is the main reason people return makeup. Show swatches on light, medium and deep skin tones, in daylight.
-- **The finish.** Matte, satin, dewy or glossy. One close-up tells shoppers more than any adjective.
-- **How easy it is to apply.** Fingers or brush, one swipe or three. A short demo removes the fear of "I can't do that".
-- **How it wears.** Does it transfer, crease or fade by lunch? Show it at different times of day, with real photos.
-- **Shade range and price.** "14 shades, $36" is a buying fact. Put it on the ad.
-- **What it sits well with.** Sensitive eyes, contact lenses, oily lids. Only mention what you can back up.
+One lipstick in four shades from our example beauty brand. We added a swatch photo of each shade in daylight, because color is the one thing you cannot let drift.
 
-## The ad pack
-
-### 1. The shade swatch row
-
-```visual
-id: BEAU-23-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Three forearms side by side in light, medium and deep skin tones, each with four stripes of lip oil swatched in daylight, the bottles lined up below each arm with shade names on small labels, plain warm white background
-text on ad: "12 shades. Swatched on real skin." and small text "Tinted lip oil, $18"
-template: a swatch comparison makeup ad from Templates (search "swatch")
-save as: /ad-packs/beauty/makeup-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: Lipstick
+product: Four shades
+product: Daylight swatches
 ```
 
-**Hook:** "12 shades. Swatched on real skin."
+## Six makeup ads, before and after
 
-**Primary text:** Our tinted lip oil comes in 12 shades, from sheer nude to deep berry. Find yours in the swatches, $18 each. Use your own swatch photos for this one, uploaded with +, so the colors are exact.
+### 1. The swatch row
 
-**Why it works:** It answers the first question, "which shade is mine", right in the feed. Showing several skin tones also tells more people the product is for them.
-
-**Best for:** Cold audiences on Feed, Pinterest and Instagram.
-
-### 2. The all-day wear check
-
-```visual
-id: BEAU-23-02
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Card 1, a close-up of a face with fresh foundation at a desk by a window; card 2, the same face at midday after lunch, a coffee cup in frame; card 3, the same face in evening light on a walk home; real unretouched photos of the same person, same framing, uploaded with +
-text on ad: Card 1 "9 a.m.", card 2 "1 p.m.", card 3 "6 p.m." and a small line on card 3 "Satin foundation, 14 shades, $36"
-template: a timeline or wear-test carousel from Templates (search "wear test")
-save as: /ad-packs/beauty/makeup-ad-examples-02.jpg
+```pair
+id: MAK-1
+find: lipstick swatches skin tones
+template: Shades swiped on forearms in several skin tones
+output: The brand's shades swiped on several skin tones
 ```
 
-**Hook:** "Same face, 9 a.m. to 6 p.m."
+The same shades on light, medium and deep skin, in daylight. It is the first thing a buyer looks for. Hold the render next to your real swatches before it goes out.
 
-**Primary text:** One layer at 9 a.m., checked at lunch and on the way home. Satin foundation in 14 shades, $36. Real photos, no filter.
+### 2. The product smear
 
-**Why it works:** It shows wear instead of claiming it. Use real, unfiltered photos of a real wearer, and only write "no filter" if that is true.
-
-**Best for:** Warm audiences and retargeting on Feed and Instagram.
-
-### 3. One product, three ways
-
-```visual
-id: BEAU-23-03
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A split layout with three vertical panels, the same cream tint used on lips, cheeks and eyelids, each panel a close crop of one area on the same model, the small pot centered at the bottom on a blush pink background
-text on ad: "Lips. Cheeks. Eyes. One pot." and small text "Cream tint, $22"
-template: a multi-use or "3 ways" beauty ad from Templates (search "3 ways to use")
-save as: /ad-packs/beauty/makeup-ad-examples-03.jpg
+```pair
+id: MAK-2
+find: lipstick smear texture
+template: A crushed or smeared product with the pack beside it
+output: The brand's lipstick beside a smear of its color
 ```
 
-**Hook:** "Lips. Cheeks. Eyes. One pot."
+Broken, crushed, smeared. It shows color and finish at once, and it looks good at any size. One shade per ad works best.
 
-**Primary text:** One cream tint, three places. Dab it on lips, blend it on cheeks, sweep it on lids. $22, and it fits in a pocket.
+### 3. The finished look
 
-**Why it works:** Multi-use products sell on value, and three panels show the value in one look. It also gives a reason to buy for people who own plenty of lipstick already.
-
-**Best for:** Cold audiences on Feed, Stories and Pinterest.
-
-### 4. The makeup bag flat lay
-
-```visual
-id: BEAU-23-04
-format: Static image ad
-size: Square 1080 x 1080 (1:1)
-shows: Top-down flat lay of an open canvas makeup bag on a light linen surface, the brand's lip oil, cream tint, mascara and a small brush spilling out, a pair of sunglasses and a phone at the edge for scale, soft even daylight
-text on ad: "Everything in my bag, $68" and small price tags next to each product
-template: a flat lay or "what's in my bag" beauty ad from Templates (search "what's in my bag")
-save as: /ad-packs/beauty/makeup-ad-examples-04.jpg
+```pair
+id: MAK-3
+find: red lipstick look
+template: A close portrait with one product standing out
+output: A portrait wearing the brand's shade
 ```
 
-**Hook:** "Everything in my bag, $68."
+One face, one strong feature. Keep everything else on the face quiet so nobody wonders which product is yours.
 
-**Primary text:** Lip oil, cream tint, mascara and a brush. The four things that go everywhere, $68 together or from $16 each.
+### 4. The shade grid
 
-**Why it works:** A flat lay sells a set without feeling like a sale. Price tags on each item let people pick one or take the bundle.
-
-**Best for:** Warm audiences on Feed and Instagram, and gift seasons. Pair it with a real review in the caption: "[a real customer review, word for word]". Use a real review with the customer's permission.
-
-### 5. The 15-second tutorial
-
-```visual
-id: BEAU-23-05
-format: Video ad (15 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-2s hook text over a bare-lipped close-up in a bathroom mirror; 2-6s the lip oil wand swiped across the lower lip, then the upper lip; 6-10s lips pressed together, then a close-up of the glossy finish in window light; 10-13s quick cut of the same shade on two other people with different skin tones; 13-15s the bottle held up next to the face with price and "12 shades" end card
-text on ad: Hook "Lip oil in 3 swipes", end card "12 shades, $18"
-template: a quick makeup tutorial or application video from Templates (search "lip tutorial")
-save as: /ad-packs/beauty/makeup-ad-examples-05.mp4
+```pair
+id: MAK-4
+find: foundation shade range
+template: Every shade in a neat grid of tiles or bottles
+output: All of the brand's shades in a grid
 ```
 
-**Hook:** "Lip oil in 3 swipes."
+All of them, in order, with names. It says there is one for you without saying it. Save it for a launch or a new shade drop.
 
-**Primary text:** Three swipes and you're out the door. Sheer color, glossy finish, 12 shades at $18.
+### 5. The bag flat lay
 
-**Why it works:** Short tutorials look like creator posts and prove the product is easy. The cut to other skin tones widens who sees themselves in it.
+```pair
+id: MAK-5
+find: makeup bag essentials
+template: A makeup bag open with a few products around it
+output: The brand's product among everyday makeup
+```
 
-**Best for:** Cold audiences on Reels, TikTok and Stories. Add your own music, since cloned videos don't keep the reference ad's track.
+What is in the bag, laid out on a table. Your product is one of five things and the only one in focus. It feels like a friend's bag.
 
-## Sizes to render
+### 6. The kit and the price
 
-| Ad | Format | Sizes to render |
-|---|---|---|
-| 1. Shade swatch row | Static image | Portrait, Story/Reel, Square |
-| 2. All-day wear check | Carousel (3 cards) | Square, Portrait |
-| 3. One product, three ways | Static image | Portrait, Story/Reel |
-| 4. Makeup bag flat lay | Static image | Square, Portrait |
-| 5. 15-second tutorial | Video (15 seconds) | Story/Reel, Portrait |
+```pair
+id: MAK-6
+find: makeup set offer
+template: Two or three products grouped with a set price
+output: The brand's kit with one price
+```
 
-## Rules to check before you run makeup ads
+Lip, liner, gloss, one price. It is an easy first order for someone who is not sure which to pick.
 
-Checked December 2026. This is general information, not legal advice.
+## The same six as Stories
 
-- **Don't let edits or renders oversell the product.** The UK's ad regulator, the ASA, says visual claims should not exaggerate what a cosmetic can do, advises against filters on photos or videos directly relevant to the product, and says lash inserts should only replace damaged or missing lashes. Its guidance adds that a disclaimer does not fix a misleading image. If you advertise in the UK, follow it, and it is a good rule everywhere, including for AI renders of makeup on skin.
-- **Prove objective claims.** The FTC's substantiation policy says you need a reasonable basis for claims before the ad runs, and at least the level of proof you state, like "tests prove" or "doctors recommend". That covers wear time, "transfer-proof" and "won't crease". See our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
-- **SPF makes it a sunscreen.** The FDA says any product claiming Broad Spectrum SPF protection, including makeup, is regulated as a sunscreen drug, and sunscreens can't be called "waterproof", "sweatproof" or "sunblock".
-- **Reviews must be real.** The FTC's rule on consumer reviews, in effect since October 21, 2024, bans fake or false reviews and testimonials. Its Q&A says a review featured in an ad becomes a testimonial, and that showing non-representative reviews can still be deceptive.
+```adset
+ad: The swatch row, Story size (MAK-1S)
+ad: The product smear, Story size (MAK-2S)
+ad: The finished look, Story size (MAK-3S)
+ad: The shade grid, Story size (MAK-4S)
+ad: The bag flat lay, Story size (MAK-5S)
+ad: The kit and the price, Story size (MAK-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
 
-## Make this pack in AdRender
+## Make a batch like this for your own brand
 
-1. In Brands & Campaigns, connect your Shopify store (works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice, audience and products come in.
-2. Start a campaign for one product, like the lip oil. Its hooks, headlines and calls to action come with a performance score and a safety check against AdRender's banned-words list plus words likely to be banned by Meta.
-3. Open Templates and search "swatch", "3 ways to use" or "lip tutorial". Filter by platform, pick image or video, and press Use.
-4. In the Cockpit, pick your brand and product. Press + to upload your own swatch photos and real wear photos, so shades come out true. A note is optional, and "Improve prompt" expands a short one.
-5. In Settings, pick sizes such as Portrait (1080 x 1350), Story/Reel (1080 x 1920) and Square (1080 x 1080), set variations and press Render. The token cost shows before you render.
-6. For the tutorial, use Clone to remake the template video for your brand, or Playground to make one from your prompt. Add your own music. Download PNG, JPG or MP4, check every shade, price and claim against the real product, then upload the ads to Meta, TikTok or Pinterest and set up your campaigns there.
+1. **Connect your brand.** Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your lip, eye and face products as well.
+2. **Pick the ads you like.** In Browse Templates, search 100M+ real ads for "lipstick swatches" or "makeup set offer" and press Use on each one you want. Up to 50 templates fit in one batch.
+3. **Choose the product and sizes.** Pick your brand and your lipstick, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt.
+4. **Render, check, download.** The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta, TikTok or Pinterest.
 
-## What it costs in AdRender
+Want more? Add variations. Six templates, two sizes and five variations is 60 ads from the same press of the button.
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+## What to search for in the catalogue
 
-## Next step
+| Search | What comes up | Good for |
+| --- | --- | --- |
+| lip gloss close up | Macro shine shots | Glosses and oils |
+| foundation shade match | Grids and skin tones | Base products |
+| 5 minute makeup | Short step layouts | Beginners |
+| eyeshadow palette | Top-down color shots | Palettes |
 
-Render the shade swatch row, the one product, three ways ad and the 15-second tutorial first. Test the two image ads against each other on a cold audience and run the tutorial on Reels and TikTok. If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-makeup-ad-examples)
+## What makeup shoppers check first
+
+Put these in your note or your brand document, and they can go straight into the ad.
+
+- **The real shade.** On skin like theirs, in daylight.
+- **The finish.** Matte, satin, dewy or gloss.
+- **How it goes on.** One swipe or three.
+- **Range and price.** "14 shades, $22" is a complete ad.
+
+## Check before you launch
+
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
+
+- **No help from the render.** The UK's ad regulator treats filters and lash inserts that exaggerate a result as misleading. It is a good rule for AI images anywhere.
+- **Wear time.** "24 hours" and "transfer-proof" need tests.
+- **SPF.** Makeup that claims it is regulated as a sunscreen.
+
+## Video works the same way
+
+Videos are made the same way. Switch the cockpit to Video, pick a video ad from the catalogue, choose the same brand and product, and press Render. The new video keeps the template's shape and length.
+
+## What it costs
+
+An image ad starts at 1 token, so the 12 ads on a page like this one fit inside the 12 tokens the Free plan gives you every month. No card and no watermark. Solo is $19 a month for 150 tokens, and Growth is $49 for 400.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-makeup-ad-examples)

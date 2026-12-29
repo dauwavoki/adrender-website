@@ -1,196 +1,176 @@
 ---
-title: "Coffee ad examples: 5 ad ideas to copy for your coffee brand"
-description: "Five coffee ad ideas to copy: price per cup, roast cards, freshness, subscriptions and a pour-over video, with hooks, captions, sizes and rules to check."
+title: "Coffee ad examples: 6 templates turned into 12 ads"
+description: "Six coffee ad layouts from a catalogue of 100M+ real ads, beside the finished ads they became for one roaster: price per cup, tasting notes, pours and offers."
 category: Ad packs
 slug: coffee-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
-order: 32
+order: 16
 steps:
-  - name: "Bring your coffee brand in"
-    text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors, voice and coffees come in."
-  - name: "Make one campaign per angle"
-    text: "Set up a campaign for one coffee, offer or season, such as the subscription, so its hooks and headlines stay on that angle."
-  - name: "Pick real coffee ads as templates"
-    text: "In Templates, search terms like \"coffee bag\" or \"pour over\", filter image or video, and press Use on the ones that fit."
-  - name: "Render the image ads"
-    text: "In the Cockpit, pick brand and product, add your own bag photos with +, choose Portrait and Story/Reel sizes, check the token cost and press Render."
-  - name: "Make the video and check every render"
-    text: "Use Clone or Playground for the pour-over video, add your own music, then check product, price and claims before you upload."
+  - name: "Bring your brand in"
+    text: "Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your bags, pods and brewing gear whenever you like."
+  - name: "Fill the cockpit with templates"
+    text: "Search the catalogue for \"coffee bag ad\", open the ones that catch your eye and press Use. Add another search such as \"coffee subscription offer\". You can load up to 50 at a time."
+  - name: "Set the batch"
+    text: "Choose your coffee and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads."
+  - name: "Press Render"
+    text: "You see the token cost first. Finished ads land in your library. Check each one against the real coffee, download, and upload to Meta, TikTok or Google."
 faq:
-  - q: "What makes a good coffee ad?"
-    a: "A clear look at the coffee, the roast and flavor notes, and a reason to switch from what the shopper drinks now, such as price per cup or freshness. Show the bag and the cup in the same frame so people connect your brand with the drink."
-  - q: "Should coffee ads show the price?"
-    a: "Often, yes. Coffee is a repeat buy, so a price per cup next to the bag price helps people compare with a cafe order. Show how you worked it out, such as grams per cup, so the number is honest."
-  - q: "Can I say my coffee is made in the USA?"
-    a: "Be careful. The FTC's Made in USA guidance says an unqualified claim needs all or virtually all of the product, ingredients included, to be made in the US. If your beans are grown abroad, name the step you do here, such as where you roast."
-  - q: "Can I say coffee helps with weight loss or energy?"
-    a: "Avoid health promises you can't back up. The FTC says ad claims need a reasonable basis, and most health claims need competent and reliable scientific evidence. Talk about taste, freshness and price instead."
+  - q: "What should a coffee ad say?"
+    a: "One thing. A price per cup, three tasting notes, a roast date or an offer. The six layouts here each carry one of those, so you can test which one your buyers care about."
+  - q: "How many ads does a small roaster need?"
+    a: "A handful that you change often. Six layouts in two sizes covers a month, and a new roast is a product swap, not a new project."
+  - q: "Can I use the same ads for every roast?"
+    a: "Use the same templates. Change the product, and the bag, notes and colors change with it. Your range stays consistent."
+  - q: "Do coffee ads work on TikTok?"
+    a: "Pouring, grinding and blooming are made for video. Start with the images here, see which idea wins, then use a video ad template for that one."
 related:
-  - /guides/food-and-drink-ad-pack
-  - /guides/tea-ad-examples
-  - /guides/snack-ad-examples
-  - /guides/food-subscription-box-ad-examples
-  - /guides/ugc-style-video-ads
-  - /guides/customer-review-ads
+  - /guides/supplement-ad-examples
+  - /guides/kitchenware-ad-examples
+  - /guides/home-decor-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Coffee ads work when they let the shopper almost taste the cup: the roast, the flavor notes, how fresh it is and what each cup costs compared with a cafe order. This pack gives you five coffee ad ideas to copy, with a placeholder for each visual, a sample hook and caption, the sizes to render and the rules to check before you run them.** Swap in your own beans, prices and photos.
+**You roast on Monday and sell all week, so there is no spare day for making ads. These six coffee layouts came out of a catalogue of real ads and went into one roaster's brand in a single batch.**
 
-This pack is part of the [food and drink ad pack](/guides/food-and-drink-ad-pack).
+Coffee & Tea is a busy shelf: 44,843 Shopify stores in November 2026, by Store Leads' count.
 
-## What coffee shoppers need to see in an ad
+## The brand we used
 
-- **Roast and flavor.** "Medium roast, notes of cocoa and cherry" tells a buyer more than "premium beans". People pick coffee by taste, so lead with it.
-- **Will it work with my brewer.** Whole bean or ground, and which grind for drip, espresso, French press or pour-over. A wrong grind is a common reason people don't reorder.
-- **Freshness.** A roast date, a roast-to-order promise or a sealed valve bag answers the worry that online coffee sits on a shelf for months.
-- **Price per cup.** Shoppers compare your $16 bag with a $5 latte, not with other bags. Do the math for them.
-- **Where it comes from.** Origin, farm or co-op, and any certification you actually hold.
-- **An easy repeat.** If you sell a subscription, show that people can skip, pause or cancel.
+One bag of medium roast from our example coffee brand. We uploaded the brand document too, so the tasting notes and the roaster's own phrases ended up in the headlines.
 
-## The ad pack
-
-### 1. The price-per-cup math
-
-```visual
-id: FOOD-32-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A kraft coffee bag standing on a light wood kitchen counter in morning window light, a full white mug beside it, a paper takeaway cup slightly out of focus behind, bag label clearly readable
-text on ad: "$16 a bag. About $0.73 a cup." and small line "12 oz bag, 15 g per cup, about 22 cups"
-template: a price comparison food or drink ad from Templates (search "price per cup")
-save as: /ad-packs/food/coffee-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: Coffee bag
+product: Beans
+product: Brand document
 ```
 
-**Hook:** "Your morning latte, for about 73 cents."
+## Six coffee ads, before and after
 
-**Primary text:** Our Morning Ridge medium roast is $16 for a 12 oz bag. At 15 g per cup that is about 22 cups, or roughly $0.73 each. Grind it fresh at home and keep the change.
+### 1. The price per cup
 
-**Why it works:** It turns a bag price into the number people compare in their heads. The small print shows the math, so the claim stays honest.
-
-**Best for:** Cold audiences on Feed and Reels, and Pinterest.
-
-### 2. The roast-card carousel
-
-```visual
-id: FOOD-32-02
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Three cards, each with one bag of coffee on a solid color background matched to the roast (pale tan for light, warm caramel for medium, deep brown for dark), a small pile of beans in front and two or three flavor icons (citrus slice, cocoa square, toasted nut)
-text on ad: Card 1 "Light: lemon, honey, jasmine"; Card 2 "Medium: cocoa, cherry, caramel"; Card 3 "Dark: chocolate, smoke, molasses"
-template: a multi-product carousel from Templates (search "coffee roast")
-save as: /ad-packs/food/coffee-ad-examples-02.jpg
+```pair
+id: COF-1
+find: coffee price per cup
+template: A bag or mug with a cost-per-cup figure in large type
+output: The brand's bag with its price per cup
 ```
 
-**Hook:** "Find your roast in three swipes."
+$16 a bag, about 24 cups, 67 cents each. People compare you with the cafe on the corner, so give them the number. Work it out from your own brew ratio.
 
-**Primary text:** Not sure which coffee is yours? Light is bright and fruity, medium is smooth and chocolatey, dark is bold and roasty. Every bag is $16, or try all three in our $42 sampler.
+### 2. The tasting notes
 
-**Why it works:** Choosing is the hardest part of buying coffee online. One roast per card makes the choice simple and gives each flavor its own picture.
-
-**Best for:** Cold and warm audiences on Feed. Use the sampler line for people who visited but didn't buy.
-
-### 3. The roast-date close-up
-
-```visual
-id: FOOD-32-03
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Tight close-up of the back of a coffee bag showing a handwritten or stamped roast date and the one-way valve, a few glossy beans spilling from the open top, soft side light, dark slate background
-text on ad: "Roasted to order. Shipped within 48 hours." (use only if true for your shop)
-template: a product detail close-up ad from Templates (search "coffee bag close up")
-save as: /ad-packs/food/coffee-ad-examples-03.jpg
+```pair
+id: COF-2
+find: coffee tasting notes
+template: A bag surrounded by the things it tastes of
+output: The brand's bag with cocoa, cherry and nuts around it
 ```
 
-**Hook:** "Check the date on your coffee bag."
+Cocoa, cherry, toasted nuts, laid out around the bag. You cannot send a smell through a phone, and this is the closest thing. Three notes are enough.
 
-**Primary text:** Supermarket coffee can sit for months. We roast your Morning Ridge beans after you order and ship them within 48 hours, so the date on the bag is this week.
+### 3. The pour
 
-**Why it works:** It names a doubt people already have and answers it with something they can see on the bag. Change the timing to match what you really do.
-
-**Best for:** Warm audiences and retargeting on Feed and Stories.
-
-### 4. The skip-anytime subscription
-
-```visual
-id: FOOD-32-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A mailer box open on a doorstep mat with a coffee bag inside and a printed card, a phone in the corner of the frame showing a simple subscription screen with Skip and Pause buttons, bright daylight
-text on ad: "Fresh beans every 2 or 4 weeks. Skip or pause anytime." and "$14.40 a bag on subscription"
-template: a subscription box ad from Templates (search "coffee subscription")
-save as: /ad-packs/food/coffee-ad-examples-04.jpg
+```pair
+id: COF-3
+find: pour over coffee
+template: Coffee being poured, steam, the bag slightly behind
+output: A pour with the brand's bag in the background
 ```
 
-**Hook:** "Never run out of coffee again."
+Steam, a stream of coffee, the bag a little out of focus. It stops people at seven in the morning. It is also the first one to turn into a video.
 
-**Primary text:** Pick your roast and how often: every 2 or 4 weeks. Subscribers pay $14.40 a bag instead of $16, and you can skip, pause or cancel from your account. Add a line from [a real customer review, word for word] if you have one, used with the customer's permission.
+### 4. The fresh roast stamp
 
-**Why it works:** Running out is a real annoyance, and the skip and pause buttons answer the fear of being locked in. Only promise the options your subscription app actually offers.
-
-**Best for:** Retargeting past buyers on Feed and Stories.
-
-### 5. The pour-over ritual video
-
-```visual
-id: FOOD-32-05
-format: Video ad (15 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-2s close-up of beans pouring into a hand grinder, hook text on screen; 2-6s gooseneck kettle blooms the grounds in a pour-over cone, steam in morning light; 6-10s coffee drips into a glass carafe, then pours into a mug; 10-13s hands lift the mug, bag visible on counter; 13-15s bag front with price and offer text
-text on ad: "Cafe coffee, kitchen price" at 0s; "Morning Ridge medium roast, $16" and "Try the 3-roast sampler" at 13s
-template: a coffee brewing video ad from Templates (search "pour over coffee")
-save as: /ad-packs/food/coffee-ad-examples-05.mp4
+```pair
+id: COF-4
+find: roasted to order coffee
+template: A bag with a roast date or roasted-to-order line
+output: The brand's bag with its roast date line
 ```
 
-**Hook:** "Cafe coffee, kitchen price."
+The roast date is the thing supermarkets cannot match. Put it on the ad as a stamp or a label. If you roast to order, say on which day.
 
-**Primary text:** Five quiet minutes, one great cup. Our Morning Ridge medium roast tastes of cocoa and cherry, and a 12 oz bag makes about 22 cups.
+### 5. The subscription
 
-**Why it works:** Brewing shots are calm and close, which suits Reels and Stories, and the bag shows up at the end so viewers remember the brand. Add your own music, since Clone and Playground renders don't keep the reference ad's track.
+```pair
+id: COF-5
+find: coffee subscription offer
+template: A bag or box with a saving and short terms
+output: The brand's bag with its subscription offer
+```
 
-**Best for:** Cold audiences on Reels, Stories and TikTok.
+The saving, how often it comes, and that people can skip. Coffee runs out on a schedule, so this may be the most useful ad you own.
 
-## Sizes to render
+### 6. The brew guide
 
-| Ad | Format | Sizes to render |
+```pair
+id: COF-6
+find: how to brew coffee
+template: A simple step layout with a grinder, brewer and cup
+output: The brand's coffee in a three-step brew guide
+```
+
+Grind, pour, wait. Three small pictures with the bag at the end. It helps before it sells, and it answers the whole-bean or ground question.
+
+## The same six as Stories
+
+```adset
+ad: The price per cup, Story size (COF-1S)
+ad: The tasting notes, Story size (COF-2S)
+ad: The pour, Story size (COF-3S)
+ad: The fresh roast stamp, Story size (COF-4S)
+ad: The subscription, Story size (COF-5S)
+ad: The brew guide, Story size (COF-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
+
+## Make a batch like this for your own store
+
+1. **Bring your brand in.** Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your bags, pods and brewing gear whenever you like.
+2. **Fill the cockpit with templates.** Search the catalogue for "coffee bag ad", open the ones that catch your eye and press Use. Add another search such as "coffee subscription offer". You can load up to 50 at a time.
+3. **Set the batch.** Choose your coffee and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads.
+4. **Press Render.** You see the token cost first. Finished ads land in your library. Check each one against the real coffee, download, and upload to Meta, TikTok or Google.
+
+Next time the brand is already there. A new product means changing one field and pressing Render again.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. Price per cup | Static image | Portrait, Story/Reel |
-| 2. Roast cards | Carousel (3 cards) | Square |
-| 3. Roast date | Static image | Portrait, Story/Reel |
-| 4. Subscription | Static image | Portrait, Story/Reel, Square |
-| 5. Pour-over ritual | Video (15 seconds) | Story/Reel, Portrait |
+| espresso crema | Macro shots of the cup | Dark roasts |
+| iced coffee summer | Ice, glass and daylight | Warm months |
+| coffee gift box | Boxed sets and ribbons | Holidays |
+| single origin coffee | Farm, map and origin cards | Higher prices |
 
-## Rules to check before you run coffee ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-Checked December 2026. This is general information, not legal advice.
+## What coffee shoppers check first
 
-- **"Made in USA" with imported beans.** The FTC's guidance on its Made in USA standard says an unqualified claim needs all or virtually all of the product made in the US, with all or virtually all ingredients made and sourced in the US. It allows claims that clearly refer to one process. If your beans are grown abroad, say what you do here, for example "Roasted in Ohio from Colombian beans", instead of "Made in USA".
-- **"Organic" needs certification.** The USDA says a product claiming to be organic probably needs to be certified, and a product labeled "Organic" must have at least 95 percent organic ingredients (not counting salt and water). Very small producers selling under $5,000 of organic products a year don't need certification but may not use the USDA organic seal.
-- **Health claims need proof.** The FTC handles most claims in food ads and says advertisers need a reasonable basis for claims, with competent and reliable scientific evidence for most health claims. Skip "burns fat" or "boosts metabolism". If you do sell a weight loss coffee, Meta's Health and Wellness policy says ads for weight loss products must target people 18 and older.
-- **Certification seals.** Show a fair trade, organic or other seal only if you hold that certification for the coffee in the ad.
+Put these in your note or your brand document, and they can go straight into the ad.
 
-For more on claims, see our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
+- **Roast and flavor.** Three words people know.
+- **Whole bean or ground.** And for which brewer.
+- **Freshness.** A date beats an adjective.
+- **Skipping.** Say how easy it is to pause a subscription.
 
-## Make this pack in AdRender
+## Check before you launch
 
-1. In Brands & Campaigns, connect your Shopify store (this works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice, audience and coffees come in, and each product gets hooks, headlines and calls to action with a performance score and a safety check.
-2. Make one campaign per angle, such as "3-roast sampler" or "subscription", so the copy for each stays on that offer.
-3. Open Templates and search real running ads with terms like "coffee bag", "pour over" or "coffee subscription". AdRender's library holds more than 100 million of them. Filter by image or video and press Use.
-4. In the Cockpit, pick your brand and the coffee. A short note like "show the roast date" is optional, and Improve prompt expands it. Press + to upload your own bag and bean photos.
-5. In Settings, pick sizes such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920), set the number of variations, check the token cost and press Render.
-6. For the pour-over video, use Clone to remake a template video for your brand, or Playground to make one from your prompt. Add your own music, download PNG, JPG or MP4, check product, price and every claim, then upload to Meta, TikTok, Pinterest or wherever you advertise.
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-## What it costs in AdRender
+- **Made in USA.** Beans grown abroad rule out the unqualified claim. "Roasted in Ohio from Colombian beans" is fine if it is true.
+- **Organic.** The word needs certification for most sellers.
+- **Health and weight.** Leave out fat burning and metabolism. Taste is a better argument.
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+## Video works the same way
 
-## Next step
+Everything here applies to video too. Browse Templates has video ads next to the image ads. Press Use on one, keep your brand and product, and render. You add your own music afterwards.
 
-Render the price-per-cup ad, the roast-card carousel and the pour-over video first, and test them against each other with the same budget and audience. Keep the winner and try the roast-date ad on people who visited your store.
+## What it costs
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+The Free plan has 12 tokens a month with no card, and an image ad starts at 1 token. That is one batch like this, free. After that, Solo is $19 a month for 150 tokens and Growth is $49 for 400. No plan adds a watermark.
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-coffee-ad-examples)
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-coffee-ad-examples)

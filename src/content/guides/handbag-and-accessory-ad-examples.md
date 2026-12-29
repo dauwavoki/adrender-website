@@ -1,194 +1,173 @@
 ---
-title: "Handbag and accessory ad examples: 5 ad ideas to copy for your store"
-description: "Five handbag and accessory ad ideas with hooks, captions and sizes: a what-fits flat lay, a ways-to-wear carousel, a material close-up, a set and a video."
+title: "Handbag and accessory ad examples: 6 templates turned into 12 ads"
+description: "Six real handbag and accessory ads used as templates, next to the finished ads they became for one brand: street style, collection launches, sales and gifts."
 category: Ad packs
 slug: handbag-and-accessory-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
 order: 9
 steps:
-  - name: "Add your store as a brand"
-    text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors, voice and bags come in."
-  - name: "Make one campaign per bag or set"
-    text: "Set up a campaign for one bag, one matching set or one gift season so every hook and headline stays on that angle."
-  - name: "Pick real bag ads as templates"
-    text: "Search Templates for terms like what's in my bag, crossbody bag or leather details, filter by platform and press Use on the ad you want to follow."
-  - name: "Upload your photos and set sizes"
-    text: "Press + to add your own flat lay, on-body and detail photos, then pick Portrait and Story/Reel in Settings and check the token cost before you press Render."
-  - name: "Check every render and download"
-    text: "Check the bag, color, size, price and material words on each ad, then download PNG, JPG or MP4 and upload them to your ad account."
+  - name: "Connect your brand"
+    text: "Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your bags, wallets and belts as well."
+  - name: "Pick the ads you like"
+    text: "In Browse Templates, search 100M+ real ads for \"leather tote bag\" or \"crossbody bag outfit\" and press Use on each one you want. Up to 50 templates fit in one batch."
+  - name: "Choose the product and sizes"
+    text: "Pick your brand and your bag, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt."
+  - name: "Render, check, download"
+    text: "The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta or Pinterest."
 faq:
-  - q: "What makes a good handbag ad?"
-    a: "Show what fits inside, how it looks on the body and the material up close. Shoppers cannot hold the bag, so size, carry options and build quality are what the ad has to prove. Add the price on the image so people who click are ready to buy."
-  - q: "Can I say my bag is a dupe of a designer bag?"
-    a: "Avoid it. Meta's Advertising Standards do not allow ads that promote counterfeits, knockoffs or replicas, or that copy another company's name, logo or distinctive features to imitate a genuine product. Sell your bag on its own design, size and price instead."
-  - q: "How should I describe vegan or faux leather in ads?"
-    a: "Say what the material is. The FTC's leather guides say non-leather material that looks like leather should be disclosed, with examples such as \"imitation leather\" or \"vinyl\". Naming the actual material, such as polyurethane, next to \"vegan leather\" is the clearest choice."
-  - q: "Should I sell accessories as a set in ads?"
-    a: "A matching bag, wallet and card holder set gives shoppers an easy gift and a reason to spend more. Show the set price next to the separate prices so the saving is clear, and make sure the set exists as one product or bundle on your store."
+  - q: "Do I need outfit photos of my bag?"
+    a: "They help, but you can start with product photos. The template brings the person and the setting. Check the strap length and hardware against the real bag."
+  - q: "Can I advertise belts and wallets the same way?"
+    a: "Yes. The sale, close-up and gift layouts all work for small accessories. Change the product and render again."
+  - q: "How do I show size?"
+    a: "Put something familiar next to it. The contents layout is the clearest, and a worn shot is second best."
+  - q: "Is it fine to copy another brand's ad layout?"
+    a: "Layouts are shared across the whole industry. Logos, names, photos and signature designs are not, so AdRender replaces them with yours."
 related:
   - /guides/fashion-ad-pack
   - /guides/jewelry-ad-examples
-  - /guides/shoe-ad-examples
   - /guides/womens-clothing-ad-examples
-  - /guides/bundle-ads-for-shopify
-  - /guides/lifestyle-vs-studio-product-shots
+  - /guides/shoe-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Handbag and accessory ads work when they prove what a photo on a white background cannot: how much fits inside, how it looks when worn, and how well it is made. Show the bag packed, on the body and up close, put the price on the image, and sell your own design rather than borrowing a designer's name. This pack gives you 5 ready-to-copy ads: a what-fits flat lay, a ways-to-wear carousel, a material close-up, a matching set ad and a what's-in-my-bag video, each with a hook, a sample caption and sizes to render.**
+**A bag ad has one job: make the bag look good on someone who is not a model on a white page. Here are six real ads that do it, and the six we rendered from them for one brand.**
 
-This pack is part of the [fashion ad pack](/guides/fashion-ad-pack).
+This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## What handbag and accessory shoppers need to see in an ad
+## The brand we used
 
-- **What fits.** "Medium" means nothing online. A phone, wallet, water bottle or 13 inch laptop next to or inside the bag gives a real sense of size.
-- **How it is carried.** Crossbody, shoulder, top handle or clutch? A detachable strap doubles the uses, and shoppers want to see each one.
-- **The material and the hardware.** Stitching, edges, zips and clasps show quality. The words "leather", "vegan leather" and "faux leather" each mean something to shoppers, so be exact.
-- **Daily use.** Will it scuff, sag or fit in a work tote? Price per wear matters for a bag that costs more than $100.
-- **Gift fit.** Wallets, card holders and small bags are common gifts. Buyers want a price band and a box.
-- **That it is yours.** People are wary of copies. An original design, a founder or workshop story and a clear brand name build trust.
+One leather tote from our example label, with photos of the front, the strap, the clasp and the inside. Hardware is where a rendered bag goes wrong first, so those close-ups earn their place.
 
-## The ad pack
-
-### 1. What fits inside
-
-```visual
-id: FASH-09-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Top-down flat lay on a warm beige linen surface: a tan crossbody bag open in the center, around it a phone, a slim wallet, keys, sunglasses in a case, a lip balm and a small water bottle, all laid in a neat grid, soft daylight
-text on ad: "Fits more than it looks" with a small tag "Holds a 6.7 inch phone and a 500 ml bottle, $128"
-template: a flat lay "what fits inside" bag ad from Templates (search "what fits in my bag")
-save as: /ad-packs/fashion/handbag-and-accessory-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: Tote, front
+product: Strap and clasp
+product: Inside
 ```
 
-**Hook:** "Fits more than it looks"
+## Six handbag and accessory ads, before and after
 
-**Primary text:** Phone, wallet, keys, sunglasses and a water bottle, all in one small crossbody. $128, free returns for 30 days.
+### 1. The street style launch
 
-**Why it works:** Everyday objects work as a ruler, so the shopper knows the size without reading dimensions. Only list items that really fit, and test them first.
-
-**Best for:** Cold audiences in Feed, Instagram Explore and Pinterest.
-
-### 2. Three ways to wear it
-
-```visual
-id: FASH-09-02
-format: Carousel ad (3 cards)
-size: Portrait 1080 x 1350 (4:5)
-shows: Same bag on the same person in all three cards, outdoor city light, cropped from shoulders to knees: card 1 worn crossbody over a denim jacket; card 2 on the shoulder with a work blazer; card 3 strap removed and held as a clutch with an evening dress
-text on ad: Card 1 "Crossbody"; card 2 "Shoulder"; card 3 "Clutch. One bag, $128."
-template: a "ways to wear" fashion carousel from Templates (search "ways to wear bag")
-save as: /ad-packs/fashion/handbag-and-accessory-ad-examples-02.jpg
+```pair
+id: BAG-1
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/70db375e-3923-4ee1-9f0f-73f27ad4e2de/0.jpg | Person in pink trousers and a striped shirt carrying a cream tote past a painted wall, collection headline
+output: Someone carrying the brand's tote in the street
 ```
 
-**Hook:** "One bag. Three ways to carry it."
+The face is out of frame, so the bag and the outfit carry it. Color in the wall, color in the trousers, and a cream bag that stands out against both. Good for introducing a new range.
 
-**Primary text:** Detachable strap, three looks. Wear it crossbody on weekends, on the shoulder for work and as a clutch at night. $128.
+### 2. The worn close-up
 
-**Why it works:** Each swipe adds a use, so the price feels spread across three bags. See [Facebook carousel ads](/guides/facebook-carousel-ad) for card specs.
-
-**Best for:** Cold and warm audiences in Feed and TikTok photo carousels.
-
-### 3. The material close-up
-
-```visual
-id: FASH-09-03
-format: Static image ad
-size: Square 1080 x 1080 (1:1)
-shows: Macro shot of the bag's corner and clasp on a dark walnut table, raking side light that shows the grain, the stitched edge and the brushed brass clasp, three thin callout lines to each part
-text on ad: "Full-grain leather" / "Hand-painted edges" / "Solid brass hardware" as callouts, headline "Look closer"
-template: a product detail macro ad with callouts from Templates (search "leather details")
-save as: /ad-packs/fashion/handbag-and-accessory-ad-examples-03.jpg
+```pair
+id: BAG-2
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/89c2d122-e7fe-45df-994c-263d7b165e33/0.jpg | Woman in a straw hat and navy sweatshirt with a tan pouch bag worn across her chest
+output: The brand's small bag worn crossbody
 ```
 
-**Hook:** "Look closer"
+Worn across the body, at chest height, close to the camera. You can see how big it is and how it hangs. Same headline as the street shot, which is how you build two ads from one line of copy.
 
-**Primary text:** Full-grain leather, hand-painted edges and solid brass hardware. Made to soften with age, not fall apart. $128.
+### 3. The simple sale
 
-**Why it works:** Close-ups show craft that a full-bag shot hides. Every callout must be true for that exact bag. If it is a non-leather material, name it, for example "polyurethane (vegan leather)", and see the rules below. For when to use studio versus lifestyle shots, see [lifestyle vs studio product shots](/guides/lifestyle-vs-studio-product-shots).
-
-**Best for:** Warm audiences who compare before buying, Feed and Pinterest.
-
-### 4. The matching set
-
-```visual
-id: FASH-09-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: The bag, a matching zip wallet and a card holder in the same tan color, arranged in an open gift box with tissue paper on a cream background, soft studio light, a small ribbon on the lid beside the box
-text on ad: "The set, $168" with smaller text "Bag $128 + wallet $42 + card holder $28 when bought apart" and "Gift box included"
-template: a bundle or gift set static ad from Templates (search "gift set bag wallet")
-save as: /ad-packs/fashion/handbag-and-accessory-ad-examples-04.jpg
+```pair
+id: BAG-3
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/69bb6855-3ccb-4efa-a0f6-d75bdb1600f2/0.jpg | Hand holding a small green croc-effect bag against a white pleated dress and tan wall, one-line offer
+output: A hand holding the brand's bag with a one-line offer
 ```
 
-**Hook:** "The set, $168"
+One hand, one bag, one line of text. The dress is white so the green jumps out. It works for any small bag, and the text can be an offer, a price or just the name.
 
-**Primary text:** Bag, wallet and card holder in matching leather, in a gift box. $168 for the set, $30 less than buying them apart.
+### 4. The four-square sale
 
-**Why it works:** The separate prices make the saving obvious, and the box makes it a ready gift. Set it up as one bundle in your store so the ad and checkout match. More in [bundle ads for Shopify](/guides/bundle-ads-for-shopify) and [gift ads for Shopify](/guides/gift-ads-for-shopify).
-
-**Best for:** Warm audiences and retargeting in gift seasons, Feed and Stories.
-
-### 5. What's in my bag
-
-```visual
-id: FASH-09-05
-format: Video ad (20 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-3s hook text, a woman sets the closed bag on a cafe table, close shot of hands; 3-10s she takes items out one by one (phone, wallet, keys, sunglasses, water bottle), quick cuts; 10-14s she puts them all back and zips it shut, nothing bulging; 14-17s she clips the strap on and walks out the door, bag crossbody; 17-20s end card with the bag, price and "Free returns"
-text on ad: "What fits in a bag this small?" at the start, a running count "1, 2, 3, 4, 5" as items come out, "$128. Free returns." on the end card
-template: a "what's in my bag" creator style video from Templates (search "whats in my bag")
-save as: /ad-packs/fashion/handbag-and-accessory-ad-examples-05.mp4
+```pair
+id: BAG-4
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/9c439ed5-95fa-4abf-9bba-03bae8fffdb6/0.jpg | Four squares mixing a model and bags on white plinths, sale label in the center
+output: Two of the brand's bags, on a person and on a plinth
 ```
 
-**Hook:** "What fits in a bag this small?"
+Two bags, each shown on a person and on a plinth, with the offer in the middle. It is a mini catalogue. Use it when the sale covers the whole range.
 
-**Primary text:** Five everyday things, one small crossbody, still zips flat. $128 with free returns.
+### 5. What fits inside
 
-**Why it works:** "What's in my bag" is a familiar creator format, so it feels like content, and the count keeps people watching to the end. Add your own music, since Clone and Playground renders do not keep the reference ad's track. More in [UGC-style video ads](/guides/ugc-style-video-ads).
+```pair
+id: BAG-5
+find: what fits in my bag
+template: A bag laid flat with its contents arranged in rows around it
+output: The brand's tote with a laptop, bottle, wallet and keys
+```
 
-**Best for:** Cold audiences in Reels, Stories and TikTok.
+Lay out the laptop, bottle, wallet and keys next to the bag. "Medium" means nothing online, and this answers it at a glance.
 
-## Sizes to render
+### 6. The small gift
 
-| Ad | Format | Sizes to render |
+```pair
+id: BAG-6
+find: leather wallet gift
+template: A wallet or card holder in an open gift box with a price
+output: The brand's card holder boxed with its price
+```
+
+Wallets, belts and card holders sell as gifts. Show the box, state the price, and you have the ad people click in December and before Father's Day.
+
+## The same six as Stories
+
+```adset
+ad: The street style launch, Story size (BAG-1S)
+ad: The worn close-up, Story size (BAG-2S)
+ad: The simple sale, Story size (BAG-3S)
+ad: The four-square sale, Story size (BAG-4S)
+ad: What fits inside, Story size (BAG-5S)
+ad: The small gift, Story size (BAG-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
+
+## Make a batch like this for your own brand
+
+1. **Connect your brand.** Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your bags, wallets and belts as well.
+2. **Pick the ads you like.** In Browse Templates, search 100M+ real ads for "leather tote bag" or "crossbody bag outfit" and press Use on each one you want. Up to 50 templates fit in one batch.
+3. **Choose the product and sizes.** Pick your brand and your bag, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt.
+4. **Render, check, download.** The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta or Pinterest.
+
+Want more? Add variations. Six templates, two sizes and five variations is 60 ads from the same press of the button.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. What fits inside | Static image | Portrait 1080 x 1350, Square 1080 x 1080 |
-| 2. Three ways to wear it | Carousel (3 cards) | Portrait 1080 x 1350 |
-| 3. Material close-up | Static image | Square 1080 x 1080, Portrait 1080 x 1350 |
-| 4. Matching set | Static image | Portrait 1080 x 1350, Story/Reel 1080 x 1920 |
-| 5. What's in my bag | Video, 20 seconds | Story/Reel 1080 x 1920, Portrait 1080 x 1350 |
+| what fits in my bag | Contents laid out | Size questions |
+| crossbody bag outfit | Worn shots, face cropped | Everyday bags |
+| leather stitching close up | Edges, zips and clasps | Higher prices |
+| wallet gift | Boxed small leather goods | Gift seasons |
 
-## Rules to check before you run handbag and accessory ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-Checked December 2026. These are summaries, not legal advice.
+## What handbag and accessory shoppers check first
 
-- **Leather and imitation leather.** The FTC's Guides for Select Leather and Imitation Leather Products (16 CFR Part 24) cover handbags, wallets, card cases and belts sold on their own. An unqualified "leather" should mean leather in all substantial parts. Material that looks like leather but is not should be disclosed, with words such as "imitation leather", "vinyl" or "plastic". Bonded leather should not be called just "leather", and its leather and non-leather percentages should be disclosed.
-- **Counterfeits and copies.** Meta's Advertising Standards on third-party intellectual property do not allow ads that promote counterfeits, knockoffs or replicas, that copy another company's name, logo or distinctive features to imitate a genuine product, or that are likely to confuse people about who makes the goods. Leave designer names and "dupe" claims out of your ads.
-- **Made in USA.** The FTC says an unqualified "Made in USA" claim, online and on social media too, means all or virtually all of the product is made in the US. If the leather or hardware is imported, qualify the claim.
-- **"Waterproof", "scratch resistant" and similar.** Part 24 also covers misuse of words like these. Only use them if the material has been tested for it. See [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
+Put these in your note or your brand document, and they can go straight into the ad.
 
-## Make this pack in AdRender
+- **What fits.** A phone, a bottle or a 13 inch laptop beside it.
+- **How it is carried.** Show the strap options you include.
+- **The material.** Leather, vegan leather and faux leather are different promises.
+- **Gift price.** Small pieces need the price on the ad.
 
-1. In Brands & Campaigns, connect your Shopify store (works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice, audience and products come in, and each bag gets hooks, headlines and calls to action with a performance score and a safety check.
-2. Make one campaign per bag, set or gift season, so the copy stays on that angle.
-3. In Templates, search the library of 100M+ real running ads for "what fits in my bag", "ways to wear bag" or "whats in my bag", filter by platform and press Use. On paid plans, Track a few bag brands you admire and AdRender saves their new ads into a folder.
-4. In the Cockpit, pick your brand and the bag. A note is optional; "Improve prompt" expands a short note like "tan crossbody, flat lay, everyday items". Press + to upload your own flat lay and detail photos.
-5. In Settings, pick sizes such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920), set the number of variations, check the token cost and press Render. For the video, use Clone on a template video or Playground with your own prompt.
-6. Check the bag, color, size claims, price and material words on every render, then download PNG, JPG or MP4 and upload the ads to Meta, TikTok, Pinterest or wherever you advertise.
+## Check before you launch
 
-## What it costs in AdRender
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+- **Leather.** FTC guides cover bags, wallets and belts. Plain "leather" means leather in all the main parts. Bonded leather needs its percentages.
+- **Copies.** Meta bans ads for replicas and for goods that imitate another brand's name or features. Leave "dupe" out.
+- **Water and scratch claims.** Only with a test behind them.
 
-## Next step
+## Video works the same way
 
-Render "What fits inside", the three-ways carousel and the what's-in-my-bag video first, and test them against each other with the same audience and budget. Keep the matching set ad for gift seasons and retargeting.
+Videos are made the same way. Switch the cockpit to Video, pick a video ad from the catalogue, choose the same brand and product, and press Render. The new video keeps the template's shape and length.
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+## What it costs
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-handbag-and-accessory-ad-examples)
+An image ad starts at 1 token, so the 12 ads on a page like this one fit inside the 12 tokens the Free plan gives you every month. No card and no watermark. Solo is $19 a month for 150 tokens, and Growth is $49 for 400.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-handbag-and-accessory-ad-examples)

@@ -1,192 +1,176 @@
 ---
-title: "Home decor ad examples: 5 ad ideas to copy for your store"
-description: "Five home decor ad ideas for vases, pillows, mirrors and shelf decor, with hooks, sample captions, sizes to render, rules to check and visuals to copy."
+title: "Home decor ad examples: 6 templates turned into 12 ads"
+description: "Six home decor ad layouts from a catalogue of 100M+ real ads, beside the finished ads they became for one brand: styled shelves, true sizes, sets and colors."
 category: Ad packs
 slug: home-decor-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
-order: 12
+order: 15
 steps:
-  - name: "Bring your store in"
-    text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your decor products, colors and voice come in."
-  - name: "Make a campaign for one decor line"
-    text: "Set up one campaign per product or collection, such as a ceramic vase set, so every hook and headline stays on that product."
-  - name: "Pick styled decor templates"
-    text: "In Templates, search real running ads with terms like \"shelf styling\" or \"throw pillow\" and press Use on the ones that fit your look."
-  - name: "Render the image ads"
-    text: "In Cockpit, pick the product, upload your own photos with + if you have them, choose Portrait and Story/Reel sizes and press Render."
-  - name: "Make the makeover video"
-    text: "Use Clone on a room makeover video template, then add your own music, because Clone renders do not keep the reference ad's music."
+  - name: "Connect your brand"
+    text: "Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your vases, mirrors and textiles as well."
+  - name: "Pick the ads you like"
+    text: "In Browse Templates, search 100M+ real ads for \"shelf styling decor\" or \"ceramic vase\" and press Use on each one you want. Up to 50 templates fit in one batch."
+  - name: "Choose the product and sizes"
+    text: "Pick your brand and your vase, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt."
+  - name: "Render, check, download"
+    text: "The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Pinterest or Meta."
 faq:
-  - q: "What makes a good home decor ad?"
-    a: "It shows the piece styled in a real space and makes its size obvious. Decor shoppers buy for a look, so they need to see how the item sits on a shelf, a sofa or a wall. A price on the ad and a close look at the material answer the next questions."
-  - q: "Should I show one decor item or a styled scene?"
-    a: "Start with a styled scene for cold audiences, because it sells the look. Then show the single item up close in a carousel card or a retargeting ad, for people who already know the scene and want the details."
-  - q: "How do I show the real size of decor in an ad?"
-    a: "Put the item in a hand, next to a book or a mug, or add the height and width as text on the image. Size surprises are a common reason decor gets returned, so say it plainly."
-  - q: "How do I keep colors accurate in decor ads?"
-    a: "Shoot in daylight, check the render against the real product, and use the same photo on the product page. If a color looks different on screens, name it in the caption, such as warm white or sage green."
+  - q: "How do I advertise a large decor catalogue?"
+    a: "Keep two or three templates in the cockpit and run your products through them. Each product gets a matching set of ads, and your feed looks like one brand."
+  - q: "Can AdRender put my piece in a room?"
+    a: "Yes. Choose a template with a room, add your product photo and render. Check the scale against something of known size, such as a book or a door handle."
+  - q: "Which platform suits decor ads?"
+    a: "Pinterest and Instagram are good places to start, because people go there to plan rooms. Render the tall sizes for both."
+  - q: "How often should I change decor ads?"
+    a: "When the clicks slow down or the season turns. Swapping the setting is a new render from the same template, so a refresh is a short job."
 related:
-  - /guides/home-and-garden-ad-pack
   - /guides/furniture-ad-examples
-  - /guides/wall-art-ad-examples
-  - /guides/lighting-ad-examples
-  - /guides/lifestyle-vs-studio-product-shots
-  - /guides/facebook-carousel-ad
+  - /guides/bedding-and-bath-ad-examples
+  - /guides/kitchenware-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Home decor ads work when the shopper can picture the piece in their own home: styled in a real space, at a size they can judge, in colors that match what arrives. This pack gives you five decor ad ideas, from a styled shelf to a 15-second corner makeover, each with a hook, a sample caption, the sizes to render and a placeholder for the visual.** This pack is part of the [home and garden ad pack](/guides/home-and-garden-ad-pack).
+**Nobody needs a vase. They want the shelf in the picture. Decor ads sell a small scene, and you will need a lot of them because your catalogue is wide and every room is different. Here are six, made from six real ads.**
 
-## What home decor shoppers need to see in an ad
+Home & Interior Decor had 54,535 Shopify stores in August 2026, according to Store Leads.
 
-- **How it looks styled.** Most people are not sure how to style a vase or a pillow. Showing it on a real shelf or sofa does that work for them.
-- **The real size.** A vase that looks tall in a close-up may be 6 inches. Put it next to a hand, a book or a mug, or print the height on the ad.
-- **True color.** Sage, terracotta and warm white look different on every screen. Daylight photos and a named color in the caption cut surprise returns.
-- **What it goes with.** Decor is bought to match a room. Show it in two or three styles so more people see their own home in it.
-- **Price for the set.** Decor often sells in sets of two or three. Say what is included and the total price.
-- **Arrival condition.** Ceramic and glass break. If you pack well or replace breakages, say so in the caption.
+## The brand we used
 
-## The ad pack
+One ceramic vase from our example home brand, the same brand as our furniture page. We added a photo of the vase next to a hand, so its real size carried over into the ads.
+
+```brandkit
+logo: Logo
+product: Vase
+product: Vase beside a hand
+product: Glaze close-up
+```
+
+## Six home decor ads, before and after
 
 ### 1. The styled shelf
 
-```visual
-id: HOME-12-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A set of three matte ceramic vases in sand, clay and cream on a light oak floating shelf, two stacked linen books and a small trailing plant beside them, soft daylight from the right, plain warm white wall, shelf in the middle third of the frame
-text on ad: "The shelf, finished" and a small price tag "$48 for the set of 3"
-template: a styled shelf decor ad from Templates (search "shelf styling")
-save as: /ad-packs/home/home-decor-ad-examples-01.jpg
+```pair
+id: DEC-1
+find: shelf styling decor
+template: A shelf or console with several objects, one of them the product
+output: The brand's vase on a styled shelf
 ```
 
-**Hook:** "The shelf, finished"
+Books, a frame, a branch, your vase. Most people do not know how to style a shelf, so the ad does it for them, and your piece is the part they can buy.
 
-**Primary text:** Three matte ceramic vases in sand, clay and cream. Group them, split them, add a stem or leave them bare. $48 for the set of three.
+### 2. The size in hand
 
-**Why it works:** It sells the finished look, which is what most decor buyers want, and the set price answers the first question.
-
-**Best for:** Cold audiences on Feed and Pinterest.
-
-### 2. The size in your hand
-
-```visual
-id: HOME-12-02
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A woman's hand holding the tallest ceramic vase against a plain linen backdrop, a thin measuring line beside it with the height marked, natural daylight, vase fills the center of the frame
-text on ad: "9.5 in tall" next to the measuring line and "Sized for shelves, not floors" at the top
-template: a product-in-hand ad from Templates (search "vase in hand")
-save as: /ad-packs/home/home-decor-ad-examples-02.jpg
+```pair
+id: DEC-2
+find: ceramic vase in hand
+template: A hand holding or touching the piece, height noted
+output: The brand's vase held in a hand with its height
 ```
 
-**Hook:** "Sized for shelves, not floors"
+A hand settles it. Add the height in inches and nobody gets a surprise in the post. Fewer returns is a fair reason to make an ad.
 
-**Primary text:** The tallest vase is 9.5 inches, the smallest is 5. Made to fit a bookshelf, a mantel or a side table without taking it over.
+### 3. The color row
 
-**Why it works:** It answers the size question before the shopper has to dig for it, which cuts the "smaller than I thought" returns.
-
-**Best for:** Warm audiences and retargeting on Feed and Stories.
-
-### 3. Three ways to style it
-
-```visual
-id: HOME-12-03
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Card 1 the same textured boucle pillow cover in cream on a grey sofa in a minimal living room; card 2 on a rattan chair in a bright boho corner with plants; card 3 on a dark green velvet sofa in a moody room with a brass lamp; same pillow in each, same framing, warm light
-text on ad: Card 1 "Minimal", card 2 "Boho", card 3 "Moody", and "$34" on card 1
-template: a multi-style carousel decor ad from Templates (search "throw pillow")
-save as: /ad-packs/home/home-decor-ad-examples-03.jpg
+```pair
+id: DEC-3
+find: home decor color options
+template: The same object in several colors on one line
+output: The brand's vase in its glaze colors
 ```
 
-**Hook:** "One pillow, three rooms"
+Same shape, different glazes, evenly spaced. Name each color underneath. It is a calm ad that works well on Pinterest.
 
-**Primary text:** Our cream boucle cover works on a grey sofa, a rattan chair or dark velvet. 20 x 20 inches, hidden zip, $34. Swipe to find your room.
+### 4. The set price
 
-**Why it works:** Each card lets a different shopper see their own style, so one ad reaches more people than a single scene.
-
-**Best for:** Cold audiences on Feed. See the [Facebook carousel ad guide](/guides/facebook-carousel-ad) for card setup.
-
-### 4. The real customer shelf
-
-```visual
-id: HOME-12-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A customer's own photo of the vase set on their mantel, shared with permission, slightly imperfect home lighting, with a clean white review card overlaid in the lower third showing five stars and the review text
-text on ad: "[a real customer review, word for word]" and the customer's first name and initial
-template: a customer photo review ad from Templates (search "customer review home decor")
-save as: /ad-packs/home/home-decor-ad-examples-04.jpg
+```pair
+id: DEC-4
+find: decor set of 3
+template: Two or three pieces grouped with a single price
+output: The brand's set of three with one price
 ```
 
-**Hook:** "[a real customer review, word for word]"
+Three pieces, one price, and what is included. Decor sells in groups, and a set looks finished on its own.
 
-**Primary text:** Real homes, real shelves. This is how one customer styled the sand, clay and cream set. $48 for all three.
+### 5. The corner, before and after
 
-Use a real review with the customer's permission, and their own photo only if they agreed to it in writing. Never write a review yourself.
-
-**Why it works:** A real home looks like the buyer's home, which makes the product feel easier to live with than a styled studio set.
-
-**Best for:** Warm audiences and retargeting on Feed and Instagram.
-
-### 5. The 15-second corner makeover
-
-```visual
-id: HOME-12-05
-format: Video ad (15 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-2s an empty side table in a plain living room corner, hook text on screen; 2-6s hands place a round mirror on the wall and a ceramic vase on the table; 6-10s a throw pillow lands on the nearby chair and a small plant goes on the table; 10-13s slow push-in on the finished corner in warm afternoon light; 13-15s end card with logo and "Shop the corner"
-text on ad: "Plain corner to cozy in 15 seconds" at the start and "Shop the corner" at the end
-template: a room makeover video from Templates (search "corner makeover")
-save as: /ad-packs/home/home-decor-ad-examples-05.mp4
+```pair
+id: DEC-5
+find: room corner makeover
+template: A plain corner next to the same corner styled
+output: An empty corner beside one styled with the brand's pieces
 ```
 
-**Hook:** "Plain corner to cozy in 15 seconds"
+The same corner twice, once bare and once done. It is honest because the only thing that changed is what you sell.
 
-**Primary text:** A mirror, a vase, a pillow and a plant. Everything in this corner is in the shop, from $18.
+### 6. The new collection
 
-**Why it works:** The change holds attention, and every item gets screen time, so the ad can send people to a full collection.
+```pair
+id: DEC-6
+find: new home collection
+template: A bold single-color scene with a collection name
+output: The brand's new pieces with the collection name
+```
 
-**Best for:** Cold audiences on Reels, Stories and TikTok.
+One color everywhere: wall, table, pieces. The collection name sits in the middle. Use it when you launch, then break the collection up into single-product ads.
 
-## Sizes to render
+## The same six as Stories
 
-| Ad | Format | Sizes to render |
+```adset
+ad: The styled shelf, Story size (DEC-1S)
+ad: The size in hand, Story size (DEC-2S)
+ad: The color row, Story size (DEC-3S)
+ad: The set price, Story size (DEC-4S)
+ad: The corner, before and after, Story size (DEC-5S)
+ad: The new collection, Story size (DEC-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
+
+## Make a batch like this for your own brand
+
+1. **Connect your brand.** Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your vases, mirrors and textiles as well.
+2. **Pick the ads you like.** In Browse Templates, search 100M+ real ads for "shelf styling decor" or "ceramic vase" and press Use on each one you want. Up to 50 templates fit in one batch.
+3. **Choose the product and sizes.** Pick your brand and your vase, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt.
+4. **Render, check, download.** The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Pinterest or Meta.
+
+Want more? Add variations. Six templates, two sizes and five variations is 60 ads from the same press of the button.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. The styled shelf | Static | Portrait, Story/Reel, Square |
-| 2. The size in your hand | Static | Portrait, Story/Reel |
-| 3. Three ways to style it | Carousel | Square |
-| 4. The real customer shelf | Static | Portrait, Square |
-| 5. The corner makeover | Video | Story/Reel, Portrait |
+| shelf styling | Grouped objects in daylight | Small decor |
+| throw pillow sofa | Sofa close-ups with texture | Textiles |
+| round mirror hallway | Narrow rooms and light | Mirrors |
+| neutral home collection | One-color scenes | Launches |
 
-## Rules to check before you run home decor ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-- **Made in USA.** The FTC says an unqualified "Made in USA" claim needs the product to be "all or virtually all" made in the US, and this covers social and online ads, not only labels. If your vases are only finished or packed here, do not say Made in USA. Checked December 2026.
-- **Eco words.** The FTC's Green Guides say broad claims like "eco-friendly" are hard, if not impossible, to back up. If a vase is made from recycled glass, say that, and keep the proof. Checked December 2026.
-- **Textile decor.** The FTC's textile labeling guide lists the household textiles it covers, and says mail order and internet advertising for covered products must disclose the country of origin. Check whether your pillow covers and throws are on that list before you write fiber or origin claims. Checked December 2026.
-- **Sale prices.** Under the FTC's Guides Against Deceptive Pricing, a "was" price must be a real price you offered for a reasonably substantial period. Checked December 2026.
+## What home decor shoppers check first
 
-## Make this pack in AdRender
+Put these in your note or your brand document, and they can go straight into the ad.
 
-1. In Brands & Campaigns, connect your Shopify store (this works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice and products come in, and each product gets hooks, headlines and calls to action with a performance score and a safety check.
-2. Make a campaign for one product or collection, such as "Ceramic vase set", so the copy stays on that product.
-3. Open Templates, search real running ads by keyword, niche and platform, such as "shelf styling", "throw pillow" or "corner makeover", and press Use.
-4. In Cockpit, pick your brand and product. A note is optional; try "oak shelf, morning light" and press Improve prompt to expand it. Press + to upload your own photos, such as a real customer shelf you have permission to use.
-5. In Settings, pick Portrait (1080 x 1350), Story/Reel (1080 x 1920) or Square (1080 x 1080), set the number of variations and press Render. The token cost shows before you render.
-6. For the makeover video, use Clone to remake a template video for your brand, then add your own music. Download PNG, JPG or MP4, check the product, price and every claim on each render, and upload the ads to Meta, Pinterest, TikTok or wherever you advertise.
+- **How to style it.** Show it in a finished corner.
+- **True size.** A hand, a book or a number.
+- **True color.** Daylight, and a named color.
+- **What is in the box.** One, two or three pieces.
 
-## What it costs in AdRender
+## Check before you launch
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-## Next step
+- **Made in USA.** The claim covers all or virtually all of the product. Finishing it here is not enough.
+- **Eco words.** "Eco-friendly" is hard to back up. "Made from recycled glass" is a fact you can show.
+- **Textiles.** The FTC lists household textiles that need a country of origin in online ads. Check yours.
 
-Render the styled shelf, the size in your hand and the corner makeover video first. Run the two statics against each other on a cold audience, and the video on Reels, then keep the one that brings the cheapest clicks to your product page.
+## Video works the same way
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+Videos are made the same way. Switch the cockpit to Video, pick a video ad from the catalogue, choose the same brand and product, and press Render. The new video keeps the template's shape and length.
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-home-decor-ad-examples)
+## What it costs
+
+An image ad starts at 1 token, so the 12 ads on a page like this one fit inside the 12 tokens the Free plan gives you every month. No card and no watermark. Solo is $19 a month for 150 tokens, and Growth is $49 for 400.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-home-decor-ad-examples)

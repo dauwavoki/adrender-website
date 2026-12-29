@@ -1,192 +1,176 @@
 ---
-title: "Haircare ad examples: 5 ad ideas to copy for your brand"
-description: "Five haircare ad ideas to copy: a hair type matcher, an ingredient spotlight, bundle math, a shower shelf review and a wash-day video, plus claim rules."
+title: "Haircare ad examples: 6 templates turned into 12 ads"
+description: "Six haircare ad layouts from a catalogue of 100M+ real ads, beside the finished ads they became for one brand: hair types, ingredients, bundles and shine."
 category: Ad packs
 slug: haircare-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
-order: 24
+order: 13
 steps:
-  - name: "Connect your store"
-    text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors, voice and products come in."
-  - name: "Start one campaign per hair type or bundle"
-    text: "Make a campaign for one product, hair type or bundle, so its hooks and headlines stay on that angle."
-  - name: "Pick haircare templates"
-    text: "Search Templates for terms like \"shampoo\", \"hair oil\" or \"wash day\", filter by platform, and press Use."
-  - name: "Render the image ads"
-    text: "In the Cockpit, pick your brand and product, upload your own bottle and hair photos with +, choose sizes and variations, and press Render."
-  - name: "Clone the wash-day video and check claims"
-    text: "Clone a wash-day routine video for your product, add your own music, and check product, price and claims on every render."
+  - name: "Bring your brand in"
+    text: "Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your shampoos, oils and masks whenever you like."
+  - name: "Fill the cockpit with templates"
+    text: "Search the catalogue for \"curly hair shampoo ad\", open the ones that catch your eye and press Use. Add another search such as \"hair oil\". You can load up to 50 at a time."
+  - name: "Set the batch"
+    text: "Choose your hair oil and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads."
+  - name: "Press Render"
+    text: "You see the token cost first. Finished ads land in your library. Check each one against the real hair oil, download, and upload to Meta or TikTok."
 faq:
-  - q: "What makes a good haircare ad?"
-    a: "Say which hair type the product is for in the first line, show the product in use, and explain what is in it in plain words. Haircare buyers have learned that most products are not made for their hair, so a clear hair type match is the strongest hook you have."
-  - q: "Can I say my shampoo stops hair loss?"
-    a: "Not unless it is an approved drug. The FDA lists claims to restore hair growth as an example of a drug claim, and it says antidandruff shampoo is both a cosmetic and a drug. Keep cosmetic haircare ads on cleansing, softness, shine and styling."
-  - q: "Should I use before-and-after hair photos?"
-    a: "This pack leaves them out. If you use one, make it a real, unedited photo of the same hair in the same light, with the customer's permission. The UK's ASA treats before-and-after images as objective claims and warns against heavy use of hair extensions in haircare ads."
-  - q: "Which haircare ad should I test first?"
-    a: "Start with the hair type matcher and the wash-day video. The matcher filters in the right buyers on cold audiences, and the video shows the routine and the finish. Add the bundle ad for retargeting once you have traffic."
+  - q: "How do I advertise one product to different hair types?"
+    a: "Keep the template and change two things: the model described in your note and the hair type in the headline. That is one render per hair type, not one shoot."
+  - q: "What makes a haircare ad look fake?"
+    a: "Impossible shine and hair that does not move. Pick templates shot in normal light and reject renders that look like a wig."
+  - q: "Should I show the bottle or the hair?"
+    a: "Test both. The bottle helps people recognize it in a store or a search, and the hair shows why they would want it."
+  - q: "Can I say it reduces breakage?"
+    a: "Only with testing behind it. The FTC wants a reasonable basis for any factual claim before the ad runs."
 related:
-  - /guides/beauty-ad-pack
   - /guides/skincare-ad-examples
-  - /guides/mens-grooming-ad-examples
-  - /guides/beauty-tool-ad-examples
-  - /guides/bundle-ads-for-shopify
-  - /guides/problem-solution-ads
+  - /guides/makeup-ad-examples
+  - /guides/fragrance-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Haircare ads work when the first line names the hair type, the visuals show the product in a real routine, and the claims stay on what a cosmetic can do, like cleansing, softening and shine. This pack gives you five haircare ad ideas to copy: a hair type matcher, an ingredient spotlight, a bundle price ad, a real review on a shower shelf and a wash-day video, plus the sizes to render and the rules to check first.**
+**If your ad does not say whose hair it is for, most people assume it is not for theirs. That is why haircare brands need several ads instead of one. Here are six layouts, all rendered for the same brand.**
 
-This pack is part of the [beauty ad pack](/guides/beauty-ad-pack).
+There are 59,661 Shopify stores in Hair Care, by Store Leads' count in December 2026.
 
-## What haircare shoppers need to see in an ad
+## The brand we used
 
-- **Their hair type.** Straight, wavy, curly or coily, fine or thick, color-treated or not. If the ad doesn't say, most people assume it isn't for them.
-- **What it leaves out.** Sulfate-free, silicone-free or no added fragrance matter to many buyers. Say it only if the whole formula fits.
-- **How it feels after.** Soft, light, not greasy, holds curls. Show the finish in motion, not just a still bottle.
-- **How long a bottle lasts.** A $26 hair oil that lasts three months of wash days is a different buy from one that runs out in three weeks.
-- **Where it goes in the routine.** Before or after conditioner, on wet or dry hair, rinse out or leave in.
-- **Safe for color or heat.** People with dyed hair or a daily flat iron want to know before they buy. Only claim what you have tested.
+One shampoo and one hair oil from our example beauty brand. It is the same brand as our skincare page, so the setup was already done. We only chose two different products.
 
-## The ad pack
-
-### 1. The hair type matcher
-
-```visual
-id: BEAU-24-01
-format: Carousel ad (3 cards)
-size: Portrait 1080 x 1350 (4:5)
-shows: Card 1, wavy shoulder-length hair from behind in soft daylight with the light shampoo bottle beside it; card 2, defined curls on a smiling person with the curl cream jar; card 3, coily hair in a puff with the rich conditioner bottle; same warm beige background and lighting on all three
-text on ad: Card 1 "Wavy? Start here.", card 2 "Curly? This one.", card 3 "Coily? Try this." and a small price on each card "$18", "$22", "$24"
-template: a "which one is for you" product matcher carousel from Templates (search "hair type")
-save as: /ad-packs/beauty/haircare-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: Shampoo
+product: Hair oil
+product: Bottle close-up
 ```
 
-**Hook:** "Find the one made for your hair."
+## Six haircare ads, before and after
 
-**Primary text:** Wavy, curly or coily, each formula is made for one hair type. Swipe to find yours. From $18.
+### 1. The hair type headline
 
-**Why it works:** It turns "is this for me" into a quick yes, and it sends each hair type to the right product page. It also works as a gentle quiz without needing one.
-
-**Best for:** Cold audiences on Feed, Instagram and Pinterest.
-
-### 2. The ingredient spotlight
-
-```visual
-id: BEAU-24-02
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A single amber glass hair oil bottle on a wet slate surface, one drop falling from the dropper, a few argan nuts and a sprig of rosemary beside it, side light catching the oil, dark green background
-text on ad: "Argan oil and rosemary. Nothing heavy." and small text "Hair oil, 50 ml, $26"
-template: an ingredient-focused hair oil ad from Templates (search "hair oil")
-save as: /ad-packs/beauty/haircare-ad-examples-02.jpg
+```pair
+id: HAI-1
+find: curly hair shampoo ad
+template: A bottle or a head of hair with the hair type as the headline
+output: The brand's shampoo with one hair type named
 ```
 
-**Hook:** "Argan oil and rosemary. Nothing heavy."
+Fine, thick, curly, coily, colored. Say it in the biggest type on the ad. Then render the same layout once for each hair type you serve, with a different model each time.
 
-**Primary text:** A few drops on damp ends for softness and shine without the greasy feel. 50 ml for $26, about three months of wash days.
+### 2. The ingredient still life
 
-**Why it works:** One clear ingredient story is easier to remember than a long list. Showing the oil's texture tells people it won't weigh hair down.
-
-**Best for:** Cold and warm audiences on Feed and Pinterest. Keep the claims to softness and shine, not growth.
-
-### 3. The bundle math
-
-```visual
-id: BEAU-24-03
-format: Static image ad
-size: Square 1080 x 1080 (1:1)
-shows: Shampoo, conditioner and hair mask lined up on a clean white bathroom counter, a folded towel and a wooden comb beside them, a simple price breakdown in a box on the right side
-text on ad: "Shampoo $22 + Conditioner $22 + Mask $20 = $64" with "$54 as a set" in larger type
-template: a bundle or "price breakdown" product ad from Templates (search "bundle")
-save as: /ad-packs/beauty/haircare-ad-examples-03.jpg
+```pair
+id: HAI-2
+find: rosemary hair oil
+template: A bottle surrounded by its main ingredient
+output: The brand's oil with its main ingredient around it
 ```
 
-**Hook:** "The full wash-day set, $10 off."
+The bottle, and the plant or oil that is in it. It explains the product without a word. Keep it to one ingredient, or it turns into a salad.
 
-**Primary text:** Shampoo, conditioner and mask, $64 on their own or $54 as a set. Everything for wash day in one box.
+### 3. The set and the saving
 
-**Why it works:** Simple math on the ad shows the saving without a pushy sale message. It also moves buyers from one product to three. See our guide to [bundle ads for Shopify](/guides/bundle-ads-for-shopify).
-
-**Best for:** Retargeting on Feed and Stories, and people who bought one product before.
-
-### 4. The shower shelf review
-
-```visual
-id: BEAU-24-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A bright tiled shower shelf with the shampoo and conditioner bottles wet with water drops, steam in soft focus, a real customer review overlaid in a white rounded box across the top third, star row matching the real average rating
-text on ad: "[a real customer review, word for word]" with the reviewer's first name, hair type and "Verified buyer"
-template: a review overlay or testimonial product ad from Templates (search "shampoo review")
-save as: /ad-packs/beauty/haircare-ad-examples-04.jpg
+```pair
+id: HAI-3
+find: shampoo and conditioner set
+template: Two or three bottles together with the set price and saving
+output: The brand's set with its price
 ```
 
-**Hook:** The first line of a real review, word for word. Use a real review with the customer's permission.
+Two bottles, one price, the difference in small type. Hair products run out together, so the set is an easy yes.
 
-**Primary text:** "[a real customer review, word for word]" Our sulfate-free shampoo and conditioner are $44 for the pair.
+### 4. The finish shot
 
-**Why it works:** A buyer naming their own hair type does the matching for you. The shower setting makes the product feel like part of a real routine.
-
-**Best for:** Retargeting on Feed and Stories. Pick a review that reflects what most buyers say.
-
-### 5. The wash-day video
-
-```visual
-id: BEAU-24-05
-format: Video ad (25 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-3s hook text over wet curly hair under a shower stream; 3-9s shampoo lathered at the roots, then rinsed; 9-15s conditioner worked through with fingers and a wide-tooth comb; 15-21s a few drops of hair oil pressed into damp ends, then a towel scrunch; 21-25s dry curls bouncing as the person turns to camera, products lined up with price end card
-text on ad: Hook "My wash day, start to finish", step labels "Shampoo", "Condition", "Oil", end card "The wash-day set, $54"
-template: a wash-day or haircare routine UGC video from Templates (search "wash day routine")
-save as: /ad-packs/beauty/haircare-ad-examples-05.mp4
+```pair
+id: HAI-4
+find: shiny hair ad
+template: Hair in motion or falling over a shoulder, product small in the corner
+output: Healthy-looking hair with the brand's product in the corner
 ```
 
-**Hook:** "My wash day, start to finish."
+The hair is the hero, and the bottle is small. Choose a finish your product can really give, and keep the shine believable.
 
-**Primary text:** Shampoo, condition, a few drops of oil. That's wash day. The full set is $54.
+### 5. The shower shelf
 
-**Why it works:** Wash-day videos are a native format on Reels and TikTok, and they show the routine and the finish in one watch. Use real hair for the final result shot, not a heavily edited one.
+```pair
+id: HAI-5
+find: shower shelf shampoo
+template: Bottles on a wet shelf or tile with water drops
+output: The brand's bottles on a shower shelf
+```
 
-**Best for:** Cold audiences on Reels, TikTok and Stories. Add your own music, since cloned videos don't keep the reference ad's track.
+Wet tiles, water drops, your bottle where it will actually live. It is relaxed enough to pass for a customer's own photo.
 
-## Sizes to render
+### 6. The wash-day steps
 
-| Ad | Format | Sizes to render |
-|---|---|---|
-| 1. Hair type matcher | Carousel (3 cards) | Portrait, Square |
-| 2. Ingredient spotlight | Static image | Portrait, Story/Reel |
-| 3. Bundle math | Static image | Square, Portrait |
-| 4. Shower shelf review | Static image | Portrait, Story/Reel |
-| 5. Wash-day video | Video (25 seconds) | Story/Reel, Portrait |
+```pair
+id: HAI-6
+find: curly hair routine steps
+template: Three or four small photos with numbered steps
+output: The brand's products in a short wash-day routine
+```
 
-## Rules to check before you run haircare ads
+Numbered steps in a strip. It tells people when to use the oil and how much. Routine ads get saved, and saved ads get seen twice.
 
-Checked December 2026. This is general information, not legal advice.
+## The same six as Stories
 
-- **Cosmetic or drug.** The FDA says a product's classification depends on its intended use, shown by claims in labeling, advertising and online. It lists claims to "restore hair growth" as an example of a drug claim, and says antidandruff shampoo is both a cosmetic (it cleanses hair) and a drug. Keep cosmetic haircare ads on cleansing, softness, shine and styling.
-- **Don't imply the viewer has a condition.** Meta's Advertising Standards say ads must not assert or imply personal attributes, including physical health and medical conditions. "Losing your hair?" or "Is your scalp flaky?" can read that way. Talk about the product and the hair type instead.
-- **Keep visuals honest.** The UK's ASA says excessive use of hair extensions to boost volume in haircare ads is a problem, treats before-and-after images as objective claims like written ones, and says a disclaimer does not fix a misleading image. Follow it if you advertise in the UK, and use it as a good rule for AI renders anywhere.
-- **Prove what you claim.** The FTC's substantiation policy says you need a reasonable basis for objective claims, like "50% less frizz" or "color-safe", before the ad runs. See our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
+```adset
+ad: The hair type headline, Story size (HAI-1S)
+ad: The ingredient still life, Story size (HAI-2S)
+ad: The set and the saving, Story size (HAI-3S)
+ad: The finish shot, Story size (HAI-4S)
+ad: The shower shelf, Story size (HAI-5S)
+ad: The wash-day steps, Story size (HAI-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
 
-## Make this pack in AdRender
+## Make a batch like this for your own store
 
-1. In Brands & Campaigns, connect your Shopify store (works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice, audience and products come in.
-2. Start a campaign for one product, hair type or bundle, like "Curl cream" or "Wash-day set". Hooks, headlines and calls to action come with a performance score and a safety check against AdRender's banned-words list plus words likely to be banned by Meta.
-3. Open Templates and search "hair type", "hair oil", "bundle" or "wash day routine". Filter by platform, pick image or video, and press Use.
-4. In the Cockpit, pick your brand and product. Press + to upload your own bottle photos and real hair photos. A note is optional, and "Improve prompt" expands a short one.
-5. In Settings, pick sizes such as Portrait (1080 x 1350), Story/Reel (1080 x 1920) and Square (1080 x 1080), set variations and press Render. The token cost shows before you render.
-6. For the wash-day video, use Clone to remake the template video for your brand, or Playground to make one from your prompt. Videos follow the reference's length, up to 45 seconds on Pro quality in Saver mode. Add your own music. Download PNG, JPG or MP4, check product, price and every claim, then upload the ads to Meta, TikTok or Pinterest and set up your campaigns there.
+1. **Bring your brand in.** Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your shampoos, oils and masks whenever you like.
+2. **Fill the cockpit with templates.** Search the catalogue for "curly hair shampoo ad", open the ones that catch your eye and press Use. Add another search such as "hair oil". You can load up to 50 at a time.
+3. **Set the batch.** Choose your hair oil and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads.
+4. **Press Render.** You see the token cost first. Finished ads land in your library. Check each one against the real hair oil, download, and upload to Meta or TikTok.
 
-## What it costs in AdRender
+Next time the brand is already there. A new product means changing one field and pressing Render again.
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+## What to search for in the catalogue
 
-## Next step
+| Search | What comes up | Good for |
+| --- | --- | --- |
+| frizz free hair | Motion and finish shots | Styling products |
+| sulfate free shampoo | Short free-from lists | Careful label readers |
+| hair oil dropper | Macro drops and shine | Oils and serums |
+| wash day routine | Step-by-step strips | Curly and coily hair |
 
-Render the hair type matcher, the ingredient spotlight and the wash-day video first. Test the matcher against the spotlight on a cold audience, and run the video on Reels and TikTok. If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-haircare-ad-examples)
+## What haircare shoppers check first
+
+Put these in your note or your brand document, and they can go straight into the ad.
+
+- **Their hair type.** In the first line.
+- **What is left out.** Sulfates, silicones or fragrance, if true for the whole formula.
+- **How long a bottle lasts.** In washes or months.
+- **When to use it.** Wet or dry, rinse out or leave in.
+
+## Check before you launch
+
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
+
+- **Growth and dandruff.** The FDA treats "restores hair growth" as a drug claim, and dandruff shampoo is a drug as well as a cosmetic.
+- **The viewer's problem.** "Losing your hair?" points at a personal condition, which Meta does not allow.
+- **Honest hair.** Do not render volume or length your product cannot give.
+
+## Video works the same way
+
+Everything here applies to video too. Browse Templates has video ads next to the image ads. Press Use on one, keep your brand and product, and render. You add your own music afterwards.
+
+## What it costs
+
+The Free plan has 12 tokens a month with no card, and an image ad starts at 1 token. That is one batch like this, free. After that, Solo is $19 a month for 150 tokens and Growth is $49 for 400. No plan adds a watermark.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-haircare-ad-examples)

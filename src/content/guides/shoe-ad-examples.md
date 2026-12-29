@@ -1,196 +1,171 @@
 ---
-title: "Shoe ad examples: 5 ad ideas to copy for your footwear store"
-description: "Five shoe ad ideas with hooks, captions and sizes: a mid-step lifestyle shot, a fit card, an outfit carousel, a material close-up and a wear-test video."
+title: "Shoe ad examples: 6 templates turned into 12 ads"
+description: "Six real shoe ads used as templates, next to the finished ads they became for one brand: hero close-ups, comfort problems, restocks, prices and big headlines."
 category: Ad packs
 slug: shoe-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
 order: 7
 steps:
-  - name: "Add your store as a brand"
-    text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors, voice and shoes come in."
-  - name: "Make one campaign per shoe"
-    text: "Set up a campaign for one style, drop or sale so every hook and headline stays on that shoe."
-  - name: "Pick real shoe ads as templates"
-    text: "Search Templates for terms like sneaker, shoe fit or shoe review, filter by platform and press Use on the ad you want to follow."
-  - name: "Upload on-foot photos and set sizes"
-    text: "Press + to add your own on-foot and detail photos, then pick Portrait and Story/Reel in Settings and check the token cost before you press Render."
-  - name: "Check every render and download"
-    text: "Check the shoe, colorway, sizes, price and material words on each ad, then download PNG, JPG or MP4 and upload them to your ad account."
+  - name: "Bring your brand in"
+    text: "Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your sneakers, boots and sandals whenever you like."
+  - name: "Fill the cockpit with templates"
+    text: "Search the catalogue for \"running shoe\", open the ones that catch your eye and press Use. Add another search such as \"comfortable work shoes\". You can load up to 50 at a time."
+  - name: "Set the batch"
+    text: "Choose your shoe and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads."
+  - name: "Press Render"
+    text: "You see the token cost first. Finished ads land in your library. Check each one against the real shoe, download, and upload to Meta, TikTok or Google."
 faq:
-  - q: "What should a shoe ad show?"
-    a: "Show the shoe on a foot, moving, so shoppers can judge shape and comfort, then show the sole and the material up close. Add the size range and your return or exchange policy, because fit is the one thing shoppers cannot check without trying them on."
-  - q: "How do I handle sizing questions in shoe ads?"
-    a: "Put the fit answer on the ad itself, such as \"Runs true to size\" or \"Order a half size up\", plus the size range and whether wide widths exist. Only say it if your returns data or reviews back it up, and repeat it on the product page."
-  - q: "Can I call my shoes \"leather\" if only the upper is leather?"
-    a: "Be specific. The FTC's leather guides say an unqualified \"leather\" should mean leather in all substantial parts, and non-leather material that looks like leather should be disclosed. \"Leather upper, rubber sole\" is clearer and safer than \"leather shoes\"."
-  - q: "Are video ads worth it for shoes?"
-    a: "Often, yes. A short clip of the shoe flexing, walking and being laced shows comfort and build in a way a still image cannot. Start with one 15 to 20 second video and test it against your best static ad."
+  - q: "What angle sells shoes best?"
+    a: "It depends on the doubt you are answering. On-foot shots show style, the sole shows quality, and a hand flexing the shoe shows comfort. Use one template for each and compare the results."
+  - q: "Can I make one ad per colorway?"
+    a: "Yes. Keep the same template, switch the product and render. Ten colors is ten products in the same layout."
+  - q: "Do I need lifestyle photos?"
+    a: "No. Clean product photos from a few angles are enough for AdRender to place the shoe in the template's scene. Check the logo and laces on every render."
+  - q: "How do I choose between six ads?"
+    a: "Run them with the same audience and budget for a few days, keep the two people click and buy from, then make variations of those."
 related:
   - /guides/fashion-ad-pack
   - /guides/activewear-ad-examples
   - /guides/streetwear-ad-examples
-  - /guides/handbag-and-accessory-ad-examples
-  - /guides/product-demo-video-ads
-  - /guides/customer-review-ads
+  - /guides/mens-clothing-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Shoe ads work when they answer two questions fast: will these fit, and will they feel good after a full day? Show the shoe on a foot and in motion, show the sole and the material up close, and put the size range and exchange policy where people can see it. This pack gives you 5 ready-to-copy shoe ads: a mid-step lifestyle shot, a fit card, an outfit carousel, a material close-up and a wear-test video, each with a hook, a sample caption and sizes to render.**
+**Six real shoe ads, one brand, one render. On the left of each pair is an ad from AdRender's catalogue. On the right is the same layout with our example brand's sneaker in it.**
 
-This pack is part of the [fashion ad pack](/guides/fashion-ad-pack).
+This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## What shoe shoppers need to see in an ad
+## The brand we used
 
-- **Fit, in plain numbers.** Does it run true to size, small or large? Is there a wide width? What sizes exist? Online shoe shoppers cannot try them on, so this is the first doubt.
-- **The shoe on a foot.** A side-on product shot hides the shape. A shot on a foot, from the angle people see in a mirror, shows how it really looks.
-- **Comfort over time.** Shoppers think in hours and steps, not foam names. "Eight hours on my feet" means more than a list of sole layers.
-- **The sole and the build.** Grip, thickness and stitching show quality. A flip of the shoe to show the outsole answers "will this last?".
-- **What it goes with.** Many people buy one pair to wear with several outfits. Show that range and the price per wear gets easy.
-- **Exchanges.** Free size exchanges remove most of the risk. If you offer them, say so on the ad.
+One running shoe from our example label, shot from the side, the front, the back and underneath. The sole photo matters more than you would think, because two of these layouts show it.
 
-## The ad pack
-
-### 1. The mid-step street shot
-
-```visual
-id: FASH-07-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Low-angle shot of a white leather sneaker on a foot mid-stride on a city sidewalk in late afternoon light, cuffed jeans, slight motion in the background, shoe sharp and filling the lower half of the frame
-text on ad: "Walks all day. Looks it doesn't." with a small tag "$110, sizes 5 to 13"
-template: a lifestyle sneaker ad shot from low on the street (search "sneaker street")
-save as: /ad-packs/fashion/shoe-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: Shoe, side
+product: Shoe, front
+product: Sole
 ```
 
-**Hook:** "Walks all day. Looks it doesn't."
+## Six shoe ads, before and after
 
-**Primary text:** A clean white sneaker with a cushioned insole for long days in the city. $110, sizes 5 to 13, free size exchanges.
+### 1. The two-word slogan
 
-**Why it works:** The low angle shows the shape the way people see their own feet, and the tag answers price and size before the click.
-
-**Best for:** Cold audiences in Feed, Instagram Explore and Pinterest.
-
-### 2. The fit card
-
-```visual
-id: FASH-07-02
-format: Static image ad
-size: Square 1080 x 1080 (1:1)
-shows: The shoe from above on a plain light background next to a simple size strip (5 to 13, half sizes marked), a small icon for wide width, and a short customer review panel on the right side
-text on ad: "Runs true to size. Wide fit in every size." and the review panel "[a real customer review about fit, word for word]"
-template: a size guide or fit explainer static ad from Templates (search "shoe size guide")
-save as: /ad-packs/fashion/shoe-ad-examples-02.jpg
+```pair
+id: SHO-1
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/c293851e-6dad-41b1-985d-1df172f0f813/0.jpg | Low shot of a lifter's legs in training shoes with a two-word slogan across the middle
+output: The brand's shoe on foot in a gym with its slogan
 ```
 
-**Hook:** "Runs true to size. Wide fit in every size."
+The camera is at ankle height, so the shoe is close and the person is anonymous. Two words in the middle, a product name on one side and a promise on the other.
 
-**Primary text:** Half sizes 5 to 13, regular and wide. Not sure? Order your usual size and exchange it for free.
+### 2. The hero close-up
 
-**Why it works:** It removes the number one doubt in the ad itself. Only claim "true to size" if your reviews and returns back it up. For the review, use a real review with the customer's permission.
-
-**Best for:** Warm audiences and retargeting after a product view, Feed and Stories.
-
-### 3. One pair, three outfits
-
-```visual
-id: FASH-07-03
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Same sneaker in all three cards, waist-down shots in natural light: card 1 with suit trousers on office steps; card 2 with shorts at a weekend market; card 3 with a midi dress on a cafe terrace
-text on ad: Card 1 "Monday"; card 2 "Saturday"; card 3 "Date night, $110 for all three"
-template: a "one item, many outfits" carousel from Templates (search "outfit carousel")
-save as: /ad-packs/fashion/shoe-ad-examples-03.jpg
+```pair
+id: SHO-2
+template: https://adrender.b-cdn.net/shared-templates/hqhNZhLqFiMO5bL1In15/0.jpg | Close-up of navy sneakers on concrete with white socks, brand top left and shoe name bottom left
+output: The brand's sneaker close up with its name in the corner
 ```
 
-**Hook:** "One pair. Every plan this week."
+Just the pair, on the ground, being worn. The logo and the name sit in opposite corners. It is the ad to make for each new color, and changing the color is a product swap.
 
-**Primary text:** Dress it up or down. One $110 sneaker that works with suits, shorts and dresses.
+### 3. The restock
 
-**Why it works:** It shows value without a discount. The shopper sees three uses, so the price feels spread out.
-
-**Best for:** Cold and warm audiences, Feed and TikTok photo carousels. See [Facebook carousel ads](/guides/facebook-carousel-ad) for card specs.
-
-### 4. The material close-up
-
-```visual
-id: FASH-07-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Macro detail of the shoe: grain of the leather upper, stitching along the toe, the side of the rubber cupsole; the shoe tilted to show the outsole tread in the bottom third, warm studio light on a dark grey surface, three thin callout lines pointing to each part
-text on ad: "Leather upper" / "Stitched rubber sole" / "Replaceable insole" as callouts, headline "Built to be worn, not replaced"
-template: a product detail or feature callout static ad from Templates (search "shoe details")
-save as: /ad-packs/fashion/shoe-ad-examples-04.jpg
+```pair
+id: SHO-3
+template: https://adrender.b-cdn.net/shared-templates/Oc3Dbew9NqvgzmcVHha2/0.png | Orange and purple running shoe on a track inside a thin frame, headline saying it is back
+output: The brand's running shoe on a track with a back-in-stock line
 ```
 
-**Hook:** "Built to be worn, not replaced"
+"It's back" does two jobs: it tells old fans to hurry and tells new people others wanted it. The number of pairs is on the ad, so only use a number that is true.
 
-**Primary text:** Leather upper, stitched rubber sole, insole you can swap out. Made to last more than one season. $110.
+### 4. The problem line
 
-**Why it works:** Close-ups show quality that a full-shoe shot hides. Name each material exactly (see the leather rule below).
-
-**Best for:** Warm audiences who compare before buying, Feed and Pinterest.
-
-### 5. The wear test
-
-```visual
-id: FASH-07-05
-format: Video ad (20 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-3s hook text over a hand pulling the shoe out of the box; 3-7s hands bend the shoe in half to show the flexible sole; 7-12s lacing up and first steps on a wooden floor, close on the heel; 12-17s walking outside on pavement, then up stairs, camera at ankle height; 17-20s end card with the shoe, price and "Free size exchanges"
-text on ad: "We tried to wreck our sneaker" at the start, "Bends without cracking" at 4s, "$110. Free size exchanges." on the end card
-template: a product test or demo video for footwear from Templates (search "sneaker test")
-save as: /ad-packs/fashion/shoe-ad-examples-05.mp4
+```pair
+id: SHO-4
+template: https://adrender.b-cdn.net/shared-templates/U5qTbQgW1HMKK91VkMjU/0.png | Two hands folding back the collar of a gray loafer beside a headline about sore ankles
+output: The brand's shoe being handled, with one problem as the headline
 ```
 
-**Hook:** "We tried to wreck our sneaker"
+The headline names a small daily pain, and the hands show the padding that deals with it. One problem, one feature. Write yours from your reviews: what did people complain about in their last pair?
 
-**Primary text:** Bent it, laced it, walked it all day. Our everyday sneaker is $110 with free size exchanges.
+### 5. The price with attitude
 
-**Why it works:** A test shows comfort and build instead of claiming them, and the opening line creates a reason to keep watching. Add your own music, since Clone and Playground renders do not keep the reference ad's track. More in [product demo video ads](/guides/product-demo-video-ads).
+```pair
+id: SHO-5
+template: https://adrender.b-cdn.net/shared-templates/rFj8Ee4c0RfcQIED61CB/0.jpg | Woman in denim shorts holding white sneakers, price and old price in the corner
+output: Someone holding the brand's pair with its price
+```
 
-**Best for:** Cold audiences in Reels, Stories and TikTok.
+She is carrying the shoes, not wearing them, so you see both at once and the soles too. The price sits in the corner and the headline is pure style.
 
-## Sizes to render
+### 6. The giant word
 
-| Ad | Format | Sizes to render |
+```pair
+id: SHO-6
+template: https://adrender.b-cdn.net/shared-templates/ztcWNWkYZcKv3vYxkcmS/0.jpg | Runner in a low starting pose with one giant blue word behind her and the shoe in front
+output: The brand's shoe in front of one giant word
+```
+
+One word as wide as the ad, with the runner overlapping it and the shoe pushed toward you. It is loud, so it stands out between two quiet photos in Feed.
+
+## The same six as Stories
+
+```adset
+ad: The two-word slogan, Story size (SHO-1S)
+ad: The hero close-up, Story size (SHO-2S)
+ad: The restock, Story size (SHO-3S)
+ad: The problem line, Story size (SHO-4S)
+ad: The price with attitude, Story size (SHO-5S)
+ad: The giant word, Story size (SHO-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
+
+## Make a batch like this for your own store
+
+1. **Bring your brand in.** Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your sneakers, boots and sandals whenever you like.
+2. **Fill the cockpit with templates.** Search the catalogue for "running shoe", open the ones that catch your eye and press Use. Add another search such as "comfortable work shoes". You can load up to 50 at a time.
+3. **Set the batch.** Choose your shoe and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads.
+4. **Press Render.** You see the token cost first. Finished ads land in your library. Check each one against the real shoe, download, and upload to Meta, TikTok or Google.
+
+Next time the brand is already there. A new product means changing one field and pressing Render again.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. Mid-step street shot | Static image | Portrait 1080 x 1350, Story/Reel 1080 x 1920 |
-| 2. Fit card | Static image | Square 1080 x 1080, Portrait 1080 x 1350 |
-| 3. One pair, three outfits | Carousel (3 cards) | Square 1080 x 1080 |
-| 4. Material close-up | Static image | Portrait 1080 x 1350, Story/Reel 1080 x 1920 |
-| 5. Wear test | Video, 20 seconds | Story/Reel 1080 x 1920, Portrait 1080 x 1350 |
+| true to size sneakers | Fit and width answers | Cutting returns |
+| standing all day shoes | Comfort and problem lines | Work shoes |
+| shoe outsole | Flipped shoes and grip shots | Boots and trail |
+| sneaker new color | Single-pair hero shots | Colorway launches |
 
-## Rules to check before you run shoe ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-Checked December 2026. These are summaries, not legal advice.
+## What shoe shoppers check first
 
-- **Leather words.** The FTC's Guides for Select Leather and Imitation Leather Products (16 CFR Part 24) cover footwear. They say an unqualified "leather" should mean leather in all substantial parts, and that material that looks like leather but is not should be disclosed, with words such as "imitation leather" or "vinyl". Bonded or reconstituted leather should not be called just "leather".
-- **"Waterproof" and similar words.** The same Guides have a section on misuse of terms like "waterproof". Only say it if the shoe has been tested for it; otherwise use what you can back up, or leave it out.
-- **Health claims.** Lines like "relieves foot pain" or "fixes plantar fasciitis" are health claims. The FTC's Health Products Compliance Guidance says health claims need competent and reliable scientific evidence, generally human clinical testing. Stick to comfort you can show, such as cushioning and fit.
-- **Made in USA.** The FTC says an unqualified "Made in USA" claim, including online and on social media, means all or virtually all of the product is made in the US. If parts are imported, qualify it or leave it out.
+Put these in your note or your brand document, and they can go straight into the ad.
 
-For more on wording, see [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
+- **How it fits.** True to size, small or large, and whether you do wide.
+- **How it looks on.** At least one on-foot angle.
+- **The sole.** Grip and thickness, from underneath.
+- **Exchanges.** Free size swaps are worth a line on the ad.
 
-## Make this pack in AdRender
+## Check before you launch
 
-1. In Brands & Campaigns, connect your Shopify store (works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice, audience and products come in, and each shoe gets hooks, headlines and calls to action with a performance score and a safety check.
-2. Make one campaign per shoe, drop or sale, so the copy stays on that angle.
-3. In Templates, search the library of 100M+ real running ads for terms like "sneaker street", "shoe size guide" or "sneaker test", filter by platform and press Use.
-4. In the Cockpit, pick your brand and the shoe. A note is optional; "Improve prompt" expands a short note like "white sneaker, city, fit card". Press + to upload your own on-foot and sole photos.
-5. In Settings, pick sizes such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920), set the number of variations, check the token cost and press Render. For the wear test, use Clone on a template video or Playground with your own prompt.
-6. Check the colorway, size range, price and material words on every render, then download PNG, JPG or MP4 and upload the ads to Meta, TikTok, Pinterest or wherever you advertise.
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-## What it costs in AdRender
+- **Leather words.** FTC guides cover footwear. Plain "leather" means leather in all the main parts. Say "faux" or "bonded" when it is.
+- **Health claims.** "Relieves foot pain" needs scientific evidence. "Padded heel" only needs a padded heel.
+- **Waterproof.** Only if it was tested.
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+## Video works the same way
 
-## Next step
+Everything here applies to video too. Browse Templates has video ads next to the image ads. Press Use on one, keep your brand and product, and render. You add your own music afterwards.
 
-Render the mid-step street shot, the fit card and the wear test first, and run them side by side with the same audience and budget. Use the fit card in retargeting even if another ad wins cold traffic, since it answers the fit question people still have after a product view.
+## What it costs
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+The Free plan has 12 tokens a month with no card, and an image ad starts at 1 token. That is one batch like this, free. After that, Solo is $19 a month for 150 tokens and Growth is $49 for 400. No plan adds a watermark.
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-shoe-ad-examples)
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-shoe-ad-examples)

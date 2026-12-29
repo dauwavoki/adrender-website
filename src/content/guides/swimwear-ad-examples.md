@@ -1,194 +1,171 @@
 ---
-title: "Swimwear ad examples: 5 ad ideas to copy for your swim brand"
-description: "Five swimwear ad ideas with hooks, captions and sizes: a size range shot, a fabric card, a mix-and-match carousel, a review ad and a swim-test video."
+title: "Swimwear ad examples: 6 templates turned into 12 ads"
+description: "Six real swimwear ads used as templates, next to the finished ads they became for one brand: best sellers, print collages, sale ads and fit-led one-pieces."
 category: Ad packs
 slug: swimwear-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
 order: 8
 steps:
-  - name: "Add your store as a brand"
-    text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors, voice and swim styles come in."
-  - name: "Make one campaign per style or season"
-    text: "Set up a campaign for one suit, one collection or the summer launch so every hook and headline stays on that angle."
-  - name: "Pick real swimwear ads as templates"
-    text: "Search Templates for terms like swimsuit, bikini sizes or swim try on, filter by platform and press Use on the ad you want to follow."
-  - name: "Upload your photos and set sizes"
-    text: "Press + to add your own model and flat lay photos, then pick Portrait and Story/Reel in Settings and check the token cost before you press Render."
-  - name: "Check every render and download"
-    text: "Check the suit, colors, size range, price, fabric words and that every image keeps a natural, full-body pose, then download PNG, JPG or MP4."
+  - name: "Set up your brand once"
+    text: "A website link is enough. AdRender scans it for your logo, colors, voice and products. Add documents, or your own photos of your one-pieces, bikinis and cover-ups, if you want the ads closer to your style."
+  - name: "Choose real ads as templates"
+    text: "Look through 100M+ ads by keyword, niche or platform. \"one piece swimsuit\" and \"high waisted bikini\" are good first searches. Press Use on everything you would like a version of."
+  - name: "Pick your product and sizes"
+    text: "Select the suit, tick Portrait and Story/Reel, and set how many variations you want of each. Notes are optional."
+  - name: "Render the whole batch"
+    text: "One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Meta or Pinterest."
 faq:
-  - q: "Why do swimwear ads get rejected on Facebook and Instagram?"
-    a: "Meta's Adult Nudity and Sexual Activity policy limits imagery focused on individual body parts such as buttocks or breasts, near nudity and sexually suggestive poses. Swimwear ads that crop tightly on those areas are the usual problem. Use full-body or three-quarter shots in natural poses."
-  - q: "What should a swimwear ad show first?"
-    a: "The suit on a real body, in daylight, with the size range on the image. Shoppers want to know if it will fit their shape and stay put in the water before they care about color names."
-  - q: "Should I show more than one body type in my ads?"
-    a: "If your size range is wide, yes. Showing the same suit on two or three body types answers the \"will this work on me\" question in one image, and it shows you actually stock the sizes."
-  - q: "When should I start running swimwear ads?"
-    a: "Before your shoppers' warm season and holiday travel, not when it is already hot. Plan launch, peak and end-of-season sale ads in advance with a seasonal calendar, and keep a smaller travel campaign running in the off season."
+  - q: "Why do swimwear ads get rejected?"
+    a: "Often it is the framing. Meta does not allow images focused on the chest, hips or rear. Pick templates that show the whole suit, and check every render before you upload it."
+  - q: "Can one template cover all my prints?"
+    a: "Yes. Keep the template, change the product and render. The framed best-seller layout on this page was made for exactly that."
+  - q: "When should I make summer ads?"
+    a: "Before the season. Render the full-price set, the best-seller set and the end-of-season set in one sitting and hold them."
+  - q: "Do I need a beach shoot?"
+    a: "No. Product photos and one or two on-body photos are enough to start. The setting comes from the template."
 related:
   - /guides/fashion-ad-pack
   - /guides/womens-clothing-ad-examples
   - /guides/activewear-ad-examples
-  - /guides/kids-clothing-ad-examples
-  - /guides/seasonal-ad-calendar-for-shopify
-  - /guides/fix-a-rejected-facebook-ad
+  - /guides/handbag-and-accessory-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Swimwear ads work when the shopper can picture the suit on their own body: real shapes, real daylight, the size range on the image and proof it stays put in the water. They also have to pass ad review, so the pictures stay full-body and natural, never cropped on body parts. This pack gives you 5 ready-to-copy swimwear ads: a size range shot, a fabric card, a mix-and-match carousel, a review ad and a swim-test video, each with a hook, a sample caption and sizes to render.**
+**Swimwear has a short season and a lot of prints. That makes it a perfect case for bulk ads. These six templates are real swim ads. Beside each is what AdRender rendered from it for one brand's suit.**
 
-This pack is part of the [fashion ad pack](/guides/fashion-ad-pack).
+This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## What swimwear shoppers need to see in an ad
+## The brand we used
 
-- **Their body type.** Swimwear is the most exposed thing most people buy. A single slim model leaves most shoppers guessing. Show the suit on more than one shape when your sizes allow it.
-- **Support and coverage.** Shoppers want to know about lining, cup support, straps, rise and rear coverage in plain words, such as "full coverage" or "high-waisted".
-- **That it stays put.** Will it slip when they dive or chase the kids into the waves? Showing the suit in the water answers it.
-- **Separate sizing.** Many people wear a different size on top and bottom. If you sell separates, say so loudly.
-- **Fabric and care.** Chlorine, salt and sun wear suits out. Fabric content and a line on how long it holds its shape and color help.
-- **Easy returns.** Hygiene liners and return windows matter. Say what your policy is.
+A one-piece and a bikini in the same print from our example label. We uploaded the print as a flat image too, so it stays the same from ad to ad.
 
-## The ad pack
-
-### 1. One suit, every size
-
-```visual
-id: FASH-08-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Three women of different body types and sizes standing side by side on a sunny beach in the same one-piece swimsuit in the same color, full body, relaxed natural poses, smiling, soft morning light, sea in the background, size label at each person's feet
-text on ad: "One suit. Sizes XS to 3XL." with small labels "S", "L", "2XL" under each person and "$78" in a corner
-template: a size inclusive swimwear ad with several models from Templates (search "swimsuit sizes")
-save as: /ad-packs/fashion/swimwear-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: One-piece
+product: Bikini
+product: Print, flat
 ```
 
-**Hook:** "One suit. Sizes XS to 3XL."
+## Six swimwear ads, before and after
 
-**Primary text:** The same supportive one-piece, cut for every size from XS to 3XL. Fully lined, adjustable straps, $78.
+### 1. The quiet sale
 
-**Why it works:** It answers "will this work on me?" in one look and proves the range is real. Full-body, natural poses also keep it on the safe side of Meta's rules (see below).
-
-**Best for:** Cold audiences in Feed, Reels covers and Pinterest.
-
-### 2. The fabric card
-
-```visual
-id: FASH-08-02
-format: Static image ad
-size: Square 1080 x 1080 (1:1)
-shows: The swimsuit laid flat on wet sand with a little water around it, top-down, bright sun, three thin callout lines pointing to the lining, the straps and the fabric
-text on ad: "Recycled nylon and spandex" / "Fully lined" / "Holds its shape after a summer of chlorine" as callouts, headline "Made for the water, not just photos"
-template: a flat lay product feature callout ad from Templates (search "swimsuit flat lay")
-save as: /ad-packs/fashion/swimwear-ad-examples-02.jpg
+```pair
+id: SWI-1
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/629414d5-0178-461f-a807-3518be492b3b/0.png | Woman with curly hair in a patterned bikini top in warm evening light, End of Season Sale in white
+output: The brand's swim top in evening light with its sale line
 ```
 
-**Hook:** "Made for the water, not just photos"
+Warm light, soft type, and a sale line that does not shout. It keeps an expensive suit looking expensive while it is marked down.
 
-**Primary text:** Recycled nylon and spandex, fully lined, cut to stay put when you swim. $78, free returns with the hygiene liner in place.
+### 2. The best seller frame
 
-**Why it works:** It moves the talk from looks to quality. Only claim chlorine resistance or "holds its shape" if your fabric supplier or your own testing backs it up, and match the fiber names to the label (see the rules below).
-
-**Best for:** Warm audiences who viewed a suit, Feed and Stories.
-
-### 3. The mix-and-match carousel
-
-```visual
-id: FASH-08-03
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Card 1 four bikini tops in a row on a pale blue background; card 2 four bikini bottoms in a row on the same background; card 3 one top and one bottom paired, on a hanger against a sunlit wall
-text on ad: Card 1 "Tops from $38, sizes XS to 2XL"; card 2 "Bottoms from $34, sizes XS to 2XL"; card 3 "Your top size. Your bottom size."
-template: a product grid or mix-and-match carousel from Templates (search "bikini separates")
-save as: /ad-packs/fashion/swimwear-ad-examples-03.jpg
+```pair
+id: SWI-2
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/e42b7694-deef-46b1-a386-b66d378e61c6/0.jpg | Floral bikini on a boat inside a white border, with the same floral print around the edge
+output: The brand's suit framed by its own print
 ```
 
-**Hook:** "Your top size. Your bottom size."
+The border is made from the print on the suit. It ties the ad together and makes every print look like its own campaign. Got eight prints? That is eight ads from one template.
 
-**Primary text:** Every top and bottom is sold separately, so you buy the size you actually wear. Tops from $38, bottoms from $34.
+### 3. The collage
 
-**Why it works:** It solves a real swim problem and shows the range without any body cropping, so it is also an easy ad to get approved.
-
-**Best for:** Cold and warm audiences in Feed and TikTok photo carousels. See [Facebook carousel ads](/guides/facebook-carousel-ad).
-
-### 4. The real review by the pool
-
-```visual
-id: FASH-08-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A customer-style phone photo of a woman sitting on the edge of a pool in the one-piece suit, legs in the water, looking out at the view, full body in frame, warm late afternoon light, five small stars and the review text on a white panel across the bottom third
-text on ad: "[a real customer review, word for word]" with the reviewer's first name, their size and "Verified buyer"
-template: a customer review static ad with a lifestyle photo from Templates (search "swimwear review")
-save as: /ad-packs/fashion/swimwear-ad-examples-04.jpg
+```pair
+id: SWI-3
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/1cae9265-11de-4b53-a723-624ea4ba8090/0.jpg | Four-part layout: model, wide shot, product cut-out and detail, with a sale headline in blue
+output: The brand's suit in four views with one line of copy
 ```
 
-**Hook:** "[a real customer review, word for word]"
+Model, wide shot, cut-out and close-up, all in one image. People see the suit from every side without swiping. It is the most useful layout here for a shopper who is nearly sure.
 
-**Primary text:** Real reviews from real swimmers. Our supportive one-piece, $78, sizes XS to 3XL.
+### 4. The two-shot split
 
-**Why it works:** A buyer naming their size and saying it fits does more than any claim you can write. Use a real review with the customer's permission, and only use their photo if they agreed to it. More in [customer review ads](/guides/customer-review-ads).
-
-**Best for:** Retargeting and warm audiences, Feed and Stories.
-
-### 5. The swim test
-
-```visual
-id: FASH-08-05
-format: Video ad (15 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-2s hook text over a woman in the one-piece walking toward the sea, full body, from behind and to the side; 2-6s she runs into a wave and dives under; 6-10s she comes up, laughing, suit still in place, medium shot from the waist up; 10-13s she swims a few strokes, camera at water level; 13-15s end card with the suit on a hanger, price and size range
-text on ad: "Does it stay put? We tested it." at the start, "Still in place" at 7s, "$78. Sizes XS to 3XL." on the end card
-template: a swimwear try on or in-water video from Templates (search "swimsuit try on")
-save as: /ad-packs/fashion/swimwear-ad-examples-05.mp4
+```pair
+id: SWI-4
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/69f95965-700c-4bf6-aec3-3f2afd8decb2/0.jpg | Woman in a printed one-piece on a boat, with a narrow back view beside it and a button
+output: Front and back of the brand's one-piece side by side
 ```
 
-**Hook:** "Does it stay put? We tested it."
+A wide front view and a thin strip of the back. The back is what people scroll the product page for, so put it in the ad. The button at the bottom gives it a finished look.
 
-**Primary text:** Waves, dives and laps. Our one-piece stays where it should. $78, sizes XS to 3XL.
+### 5. The movement shot
 
-**Why it works:** It shows the one thing a photo cannot: the suit in real water. Keep the shots wide and natural. Add your own music, since Clone and Playground renders do not keep the reference ad's track; see [music for video ads](/guides/music-for-video-ads).
+```pair
+id: SWI-5
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/17e1c7a9-046e-4502-9c3b-967a568207db/0.jpg | Woman laughing with her hair blowing at the beach, print name and 40% off across the middle
+output: The brand's suit in motion with the print name and offer
+```
 
-**Best for:** Cold audiences in Reels, Stories and TikTok, starting before your peak season.
+Hair in the wind, arms up, and nobody posing for the camera. Naming the print instead of the style makes the offer feel specific.
 
-## Sizes to render
+### 6. The fit promise
 
-| Ad | Format | Sizes to render |
+```pair
+id: SWI-6
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/b93df500-9601-434f-a20c-1ce59ece9853/0.jpg | Woman in a plain black one-piece on a beach, headline about tummy control, black button bar
+output: The brand's plain suit with one fit feature as the headline
+```
+
+A plain suit, full body, hands on hips, and a single fit feature as the headline. It is the least flashy ad of the six and answers the biggest worry. Use the words your customers use, such as full coverage or long torso.
+
+## The same six as Stories
+
+```adset
+ad: The quiet sale, Story size (SWI-1S)
+ad: The best seller frame, Story size (SWI-2S)
+ad: The collage, Story size (SWI-3S)
+ad: The two-shot split, Story size (SWI-4S)
+ad: The movement shot, Story size (SWI-5S)
+ad: The fit promise, Story size (SWI-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
+
+## Make a batch like this for your own store
+
+1. **Set up your brand once.** A website link is enough. AdRender scans it for your logo, colors, voice and products. Add documents, or your own photos of your one-pieces, bikinis and cover-ups, if you want the ads closer to your style.
+2. **Choose real ads as templates.** Look through 100M+ ads by keyword, niche or platform. "one piece swimsuit" and "high waisted bikini" are good first searches. Press Use on everything you would like a version of.
+3. **Pick your product and sizes.** Select the suit, tick Portrait and Story/Reel, and set how many variations you want of each. Notes are optional.
+4. **Render the whole batch.** One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Meta or Pinterest.
+
+To make the same set for another product, keep the templates where they are, switch the product and render again.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. One suit, every size | Static image | Portrait 1080 x 1350, Story/Reel 1080 x 1920 |
-| 2. Fabric card | Static image | Square 1080 x 1080, Portrait 1080 x 1350 |
-| 3. Mix-and-match carousel | Carousel (3 cards) | Square 1080 x 1080 |
-| 4. Real review by the pool | Static image | Portrait 1080 x 1350, Story/Reel 1080 x 1920 |
-| 5. Swim test | Video, 15 seconds | Story/Reel 1080 x 1920, Portrait 1080 x 1350 |
+| full coverage swimsuit | Fit-led one-pieces | Support questions |
+| swimwear print collage | Multi-view layouts | New prints |
+| resort wear sale | Soft end-of-season ads | Clearing stock |
+| swimsuit in the water | Action and movement | Proving it stays put |
 
-## Rules to check before you run swimwear ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-Checked December 2026. These are summaries, not legal advice.
+## What swimwear shoppers check first
 
-- **Meta's body imagery rules.** Meta's Advertising Standards on Adult Nudity and Sexual Activity say ads cannot show nudity or near nudity, imagery focused on individual body parts such as the buttocks or breasts, or poses simulating sexual activity. Use full-body or three-quarter shots in everyday poses, and skip close crops on chest, hips or rear. If an ad is rejected, see [how to fix a rejected Facebook ad](/guides/fix-a-rejected-facebook-ad).
-- **Fiber names in ads.** The FTC's guide to the Textile and Wool Acts says that if a written ad, including an online ad, mentions or implies a fiber, it must include the fiber content from the label, without the percentages. A fiber trademark must appear next to its generic name, and "spandex" or "elastane" are both accepted.
-- **Made in USA or imported.** The same FTC guide says online product descriptions for textile products must say whether the item was made in the USA, imported, or both. "Made in USA" without a qualifier means all or virtually all of it is made in the US.
-- **Sun protection, "chlorine-proof" and "recycled".** Lines like "UPF 50+", "chlorine-proof" or "recycled nylon" are claims. Only use them if you have test results or supplier documents to back them up. See [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
+Put these in your note or your brand document, and they can go straight into the ad.
 
-## Make this pack in AdRender
+- **Coverage and support.** Lining, cups, rise and rear coverage in plain words.
+- **Front and back.** Both, always.
+- **Separate sizes.** Say it loudly if tops and bottoms are sold apart.
+- **Returns.** Name the hygiene rule and the window.
 
-1. In Brands & Campaigns, connect your Shopify store (works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice, audience and products come in, and each suit gets hooks, headlines and calls to action with a performance score and a safety check against AdRender's banned-words list and words likely to be banned by Meta.
-2. Make one campaign per suit, collection or season, so the copy stays on that angle.
-3. In Templates, search terms like "swimsuit sizes", "bikini separates" or "swimsuit try on", filter by platform and press Use on the real running ad you want to follow.
-4. In the Cockpit, pick your brand and the suit. A note is optional; "Improve prompt" expands a short note like "one-piece, three body types, beach, full body". Press + to upload your own model and flat lay photos.
-5. In Settings, pick sizes such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920), set the number of variations, check the token cost and press Render. For the swim test, use Clone on a template video or Playground with your own prompt.
-6. Check every render for the right suit, colors, size range, price and fabric words, and that poses stay natural and full-body. Then download PNG, JPG or MP4 and upload to Meta, TikTok, Pinterest or wherever you advertise.
+## Check before you launch
 
-## What it costs in AdRender
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+- **Framing.** Meta bans near nudity and images focused on single body parts. Use full or three-quarter shots in normal poses, and check each render for that.
+- **Sun and chlorine claims.** "UPF 50+" and "chlorine-proof" need test results.
+- **Fiber names.** If the ad names a fiber, the FTC wants the fiber content from the label in it.
 
-## Next step
+## Video works the same way
 
-Render "One suit, every size", the mix-and-match carousel and the swim test first, and test them against each other with the same audience and budget. Then add the review ad for people who viewed a suit but did not buy.
+The steps do not change for video. Choose a video ad as the template instead of an image, and AdRender rebuilds it around your brand and product, in the same shape and length.
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+## What it costs
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-swimwear-ad-examples)
+Image ads start at 1 token each. Free gives you 12 tokens every month without a card, which covers six templates in two sizes. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-swimwear-ad-examples)

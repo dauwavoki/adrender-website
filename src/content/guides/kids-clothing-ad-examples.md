@@ -1,194 +1,171 @@
 ---
-title: "Kids clothing ad examples: 5 ad ideas to copy for your children's store"
-description: "Five kids clothing ad ideas with hooks, captions and sizes: a play-proof shot, a size card, a fabric close-up, a mix-and-match set and a getting-dressed video."
+title: "Kids clothing ad examples: 6 templates turned into 12 ads"
+description: "Six real children's clothing ads used as templates, next to the finished ads they became for one brand: color grids, base layers, family sets and sale ads."
 category: Ad packs
 slug: kids-clothing-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
 order: 10
 steps:
-  - name: "Add your store as a brand"
-    text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors, voice and kids styles come in."
-  - name: "Make one campaign per line or season"
-    text: "Set up a campaign for one product line, back-to-school or a holiday set so every hook and headline stays on that angle."
-  - name: "Pick real kids clothing ads as templates"
-    text: "Search Templates for terms like kids clothes, toddler outfit or kids size guide, filter by platform and press Use on the ad you want to follow."
-  - name: "Upload your photos and set sizes"
-    text: "Press + to add your own product and flat lay photos, then pick Portrait and Story/Reel in Settings and check the token cost before you press Render."
-  - name: "Check every render and download"
-    text: "Check the garment, sizes, price, fabric words and that children look natural and fully dressed, then download PNG, JPG or MP4."
+  - name: "Bring your brand in"
+    text: "Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your sets, pajamas and outerwear whenever you like."
+  - name: "Fill the cockpit with templates"
+    text: "Search the catalogue for \"kids joggers set\", open the ones that catch your eye and press Use. Add another search such as \"baby pajamas\". You can load up to 50 at a time."
+  - name: "Set the batch"
+    text: "Choose your set and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads."
+  - name: "Press Render"
+    text: "You see the token cost first. Finished ads land in your library. Check each one against the real set, download, and upload to Meta or Pinterest."
 faq:
-  - q: "What do parents look for in kids clothing ads?"
-    a: "Comfort, durability, easy washing and fit that lasts. Parents are buying for someone who grows fast and gets messy, so ads that show play, give sizes by age and height and name the fabric answer the real questions. Price per wear matters more than in adult fashion."
-  - q: "Can I show children in my clothing ads?"
-    a: "Yes, but keep it simple: fully dressed children in everyday play, natural poses and ordinary settings. Get written permission from a parent or guardian for any real child you photograph, and check Meta's Advertising Standards on child safety before you launch. Flat lays and hangers work well when you would rather not show faces."
-  - q: "Do I need safety testing to sell kids clothes?"
-    a: "Usually, yes. The CPSC says children's products, meaning products designed or intended primarily for children 12 and younger, that are subject to a safety rule must be third-party tested and certified with a Children's Product Certificate from the manufacturer or importer, and children's products need tracking labels. Check what applies to your items before you advertise them."
-  - q: "How do I show sizing for kids clothes in an ad?"
-    a: "Use ages and heights together, such as \"2T to 8, fits 33 to 50 inches\", because children of the same age differ a lot. Show the size chart on a carousel card or the ad image, and say if pieces run big or have roll cuffs to grow into."
+  - q: "Do I need photos of real children?"
+    a: "No. Flat product photos are enough to start. If you do use a real child's photo, get written permission from a parent or guardian first."
+  - q: "Which kids clothing ad should I make first?"
+    a: "The color grid, if you sell several colors. It works from product photos alone and answers the first question a parent and child argue about."
+  - q: "How do I handle dozens of small products?"
+    a: "Connect your store so the products come in with their photos, keep one template, and render it once per product."
+  - q: "What should the headline say?"
+    a: "A fact a parent can use: machine washable, fits ages 2 to 8, no itchy labels. Save the cute line for the caption."
 related:
   - /guides/fashion-ad-pack
   - /guides/womens-clothing-ad-examples
-  - /guides/swimwear-ad-examples
   - /guides/shoe-ad-examples
-  - /guides/bundle-ads-for-shopify
-  - /guides/seasonal-ad-calendar-for-shopify
+  - /guides/activewear-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Kids clothing ads work when they speak to the parent: show clothes that survive real play, give sizes in ages and heights, name the fabric and make the price per wear easy to see. Keep the children in the photos natural, fully dressed and busy being kids. This pack gives you 5 ready-to-copy ads: a play-proof shot, a size card, a fabric close-up, a mix-and-match set and a getting-dressed video, each with a hook, a sample caption and sizes to render.**
+**Children's stores sell a lot of small things in a lot of colors and sizes, and every one needs an ad. These six real kids clothing ads became six ads for one brand in a single render.**
 
-This pack is part of the [fashion ad pack](/guides/fashion-ad-pack).
+This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## What parents need to see in a kids clothing ad
+## The brand we used
 
-- **That it survives play.** Knees, grass, paint and the playground slide. Parents want proof the seams and knees hold up and the stains wash out.
-- **Fit that lasts.** Children grow fast. Roll cuffs, stretchy waists and roomy cuts that fit for more than a few months are a real selling point.
-- **Soft, safe fabric.** Tag-free necks, flat seams and simple fabrics matter for children who hate itchy clothes. Name the fiber.
-- **Easy mornings.** Elastic waists, wide necks and snaps that small hands can manage mean less fighting at 7:30 am.
-- **Sizes by age and height.** "4T" means different things in different brands. Height ranges remove the guesswork.
-- **Value.** A five-piece set that mixes into many outfits, or a price per wear, helps a parent who buys new sizes every season.
+One jogger set from our example label, photographed flat in three colors. We used flat photos on purpose. You do not need pictures of real children to make these.
 
-## The ad pack
-
-### 1. The play-proof shot
-
-```visual
-id: FASH-10-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A child of about six in a green zip hoodie with no hood drawstrings and navy joggers, running across a backyard lawn toward the camera, laughing, grass stains on one knee, bright overcast daylight, garden fence and trees behind, child fully in frame
-text on ad: "Made for grass stains" with a small tag "Reinforced knees, sizes 2T to 10, $34"
-template: a kids lifestyle play ad from Templates (search "kids clothes outdoor")
-save as: /ad-packs/fashion/kids-clothing-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: Set, color 1
+product: Set, color 2
+product: Set, color 3
 ```
 
-**Hook:** "Made for grass stains"
+## Six kids clothing ads, before and after
 
-**Primary text:** Joggers with reinforced knees and a zip hoodie made for running, climbing and rolling down hills. Sizes 2T to 10, from $34.
+### 1. The detail and the discount
 
-**Why it works:** It shows the life parents actually see, not a stiff studio pose, and the tag answers size and price. Show only garments that meet the drawstring rule below.
-
-**Best for:** Cold audiences of parents in Feed, Instagram Explore and Pinterest.
-
-### 2. The size card
-
-```visual
-id: FASH-10-02
-format: Static image ad
-size: Square 1080 x 1080 (1:1)
-shows: A pair of joggers laid flat on a light wood floor with the cuffs rolled once, next to a simple size chart showing ages 2T to 10 with height ranges, a small arrow showing the cuff rolled down for "extra length", and a parent review panel at the bottom
-text on ad: "Roll the cuff. Get another season." with the chart "2T to 10, fits 33 to 54 inches" and the panel "[a real customer review, word for word]"
-template: a size chart or fit explainer static ad from Templates (search "kids size guide")
-save as: /ad-packs/fashion/kids-clothing-ad-examples-02.jpg
+```pair
+id: KID-1
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/0f167236-5d7a-4f81-9957-9057ffde30c6/0.jpg | Baby in a cream teddy jacket with a pink heart pocket and striped trousers, yellow Up to 50% off
+output: The brand's small jacket close up with its offer
 ```
 
-**Hook:** "Roll the cuff. Get another season."
+The face is cropped, so you look at the buttons, the collar and the heart pocket. Bright yellow type on a pale photo is hard to miss. A good one for end-of-season clearouts.
 
-**Primary text:** Our joggers have a deep cuff you roll down as they grow. Sizes by age and height, so you can pick without guessing. $34.
+### 2. The playground shot
 
-**Why it works:** It answers the two biggest parent doubts, which size and how long will it fit, in one image. Use a real review with the customer's permission, and check the height ranges against your own size chart.
-
-**Best for:** Warm audiences and retargeting after a product view, Feed and Stories.
-
-### 3. The soft fabric close-up
-
-```visual
-id: FASH-10-03
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Close-up of the inside neckline and seams of a kids t-shirt turned inside out on a soft white blanket, a small hand resting on the fabric, warm morning light, callout lines to the printed label and the flat seams
-text on ad: "No itchy tags" / "Flat seams" / "100% cotton" as callouts, headline "Soft enough for the kid who hates clothes"
-template: a fabric or feature close-up static ad from Templates (search "soft cotton kids")
-save as: /ad-packs/fashion/kids-clothing-ad-examples-03.jpg
+```pair
+id: KID-2
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/f54b3211-ef30-450a-ac47-e102d1e8c6a6/0.jpg | Two girls on a swing in sporty outfits with a green highlighted headline
+output: The brand's set outdoors with a highlighted headline
 ```
 
-**Hook:** "Soft enough for the kid who hates clothes"
+Climbing, swinging, blue sky. The clothes look like they can take it, which is what a parent wants to know. Each line of the headline has its own colored block, so it reads on a busy photo.
 
-**Primary text:** Printed labels instead of tags, flat seams and 100% cotton. For children who pull at every scratchy shirt. $18.
+### 3. The color grid
 
-**Why it works:** Sensory comfort is a real worry for many parents, and the close-up proves it. Use the exact fiber content from your label (see the rules below). If you claim "organic", be able to show the certification.
-
-**Best for:** Warm audiences and parents who engage with comfort content, Feed and Pinterest.
-
-### 4. The mix-and-match set
-
-```visual
-id: FASH-10-04
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Card 1 a five-piece set laid flat on a pale background (two tops, two bottoms, one zip hoodie) in matching colors; card 2 three outfit combinations from the set shown as small flat lays side by side; card 3 the set folded and tied with a ribbon next to a gift tag
-text on ad: Card 1 "5 pieces, $64"; card 2 "Makes 12 outfits"; card 3 "Ready to gift. Sizes 2T to 10."
-template: a bundle or set carousel from Templates (search "kids clothing set")
-save as: /ad-packs/fashion/kids-clothing-ad-examples-04.jpg
+```pair
+id: KID-3
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/8c2053a0-e444-4eb1-973f-73ef0cc39329/0.jpg | Eight children in the same hoodie in eight colors in a grid, with color dots and a logo in the last square
+output: The brand's hoodie in every color
 ```
 
-**Hook:** "5 pieces. 12 outfits. $64."
+Same hoodie, eight colors, and the ninth square holds the logo. Parents buy the color their child will agree to wear. If you sell more than three colors, make this first.
 
-**Primary text:** Two tops, two bottoms and a hoodie in colors that all go together. $64 for the set, sizes 2T to 10.
+### 4. The list of facts
 
-**Why it works:** The outfit count turns a set into easy math, and the last card works for gift buyers like grandparents. Make sure 12 combinations really work with the pieces you show. See [bundle ads for Shopify](/guides/bundle-ads-for-shopify).
-
-**Best for:** Cold and warm audiences in Feed and TikTok photo carousels; strong before back-to-school and holidays.
-
-### 5. Mornings, sorted
-
-```visual
-id: FASH-10-05
-format: Video ad (15 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-2s hook text over a parent checking the clock in a sunny kitchen; 2-7s a child of about four pulls on elastic-waist joggers and a wide-neck top by themselves in a bedroom, fully dressed in the shot throughout, normal everyday pace; 7-11s close-up of small hands closing a big snap on the hoodie; 11-13s the child runs out the front door with a backpack; 13-15s end card with the set and price
-text on ad: "What if they got dressed by themselves?" at the start, "Elastic waist. Wide neck. Big snaps." in the middle, "Sizes 2T to 10, from $34" on the end card
-template: a parent life or kids product demo video from Templates (search "toddler getting dressed")
-save as: /ad-packs/fashion/kids-clothing-ad-examples-05.mp4
+```pair
+id: KID-4
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/8d88fb43-db42-4d61-900a-b2d1e82e499e/0.png | Three children in merino base layers on light gray with four short facts over the picture
+output: The brand's base layer or pajamas with four plain facts
 ```
 
-**Hook:** "What if they got dressed by themselves?"
+A headline and four short facts, no sentences. It suits anything bought for a reason: warm, washable, no itchy labels. Take the facts straight from your care label.
 
-**Primary text:** Elastic waists, wide necks and big snaps made for small hands. Fewer battles before school. From $34.
+### 5. The family set
 
-**Why it works:** It sells the parent's real win, an easier morning, instead of the garment alone. Add your own music, since Clone and Playground renders do not keep the reference ad's track. More in [product demo video ads](/guides/product-demo-video-ads).
+```pair
+id: KID-5
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/3cc483d8-f351-41ec-8934-731146abb6cd/0.jpg | A family in matching patterned knits walking through a room, short headline and a button
+output: Matching sets from the brand on a parent and child
+```
 
-**Best for:** Cold audiences of parents in Reels, Stories and TikTok.
+Matching knits, everyone moving, nobody looking at the camera. It sells three or four items at once. Run it from October, then swap the background for spring.
 
-## Sizes to render
+### 6. The coat and the sale tag
 
-| Ad | Format | Sizes to render |
+```pair
+id: KID-6
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/d165a255-6855-4980-baee-e4242f9d73d6/0.jpg | Boy in a black puffer jacket in a field with a large sale tag in the corner
+output: The brand's jacket outdoors with its sale tag
+```
+
+The child fills the frame and the discount lives in one corner like a price tag. The tag can stay in the same place on every product, which makes a whole sale look like one campaign.
+
+## The same six as Stories
+
+```adset
+ad: The detail and the discount, Story size (KID-1S)
+ad: The playground shot, Story size (KID-2S)
+ad: The color grid, Story size (KID-3S)
+ad: The list of facts, Story size (KID-4S)
+ad: The family set, Story size (KID-5S)
+ad: The coat and the sale tag, Story size (KID-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
+
+## Make a batch like this for your own store
+
+1. **Bring your brand in.** Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your sets, pajamas and outerwear whenever you like.
+2. **Fill the cockpit with templates.** Search the catalogue for "kids joggers set", open the ones that catch your eye and press Use. Add another search such as "baby pajamas". You can load up to 50 at a time.
+3. **Set the batch.** Choose your set and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads.
+4. **Press Render.** You see the token cost first. Finished ads land in your library. Check each one against the real set, download, and upload to Meta or Pinterest.
+
+Next time the brand is already there. A new product means changing one field and pressing Render again.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. Play-proof shot | Static image | Portrait 1080 x 1350, Story/Reel 1080 x 1920 |
-| 2. Size card | Static image | Square 1080 x 1080, Portrait 1080 x 1350 |
-| 3. Soft fabric close-up | Static image | Portrait 1080 x 1350, Story/Reel 1080 x 1920 |
-| 4. Mix-and-match set | Carousel (3 cards) | Square 1080 x 1080 |
-| 5. Mornings, sorted | Video, 15 seconds | Story/Reel 1080 x 1920, Portrait 1080 x 1350 |
+| kids hoodie colors | Color grids and dots | Multi-color products |
+| kids pajamas soft | Fabric facts and bedtime scenes | Sensitive skin buyers |
+| back to school outfits | Outfit bundles | August campaigns |
+| matching family sweaters | Group scenes | Holiday season |
 
-## Rules to check before you run kids clothing ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-Checked December 2026. These are summaries, not legal advice.
+## What parents check first
 
-- **Drawstrings.** The CPSC treats hood and neck drawstrings on children's upper outerwear in sizes 2T to 12 as a substantial product hazard. For waist and bottom drawstrings in sizes 2T to 16, they are limited to 3 inches outside the channel when the garment is fully expanded, with no toggles or knots at the ends. Make sure the clothes in your ads meet this.
-- **Testing, certificates and tracking labels.** The CPSC says children's products for ages 12 and under that are subject to a safety rule must be third-party tested by a CPSC-accepted lab and certified with a Children's Product Certificate from the manufacturer or importer. All children's products need tracking labels that show who made them and where and when.
-- **Fiber and origin words.** The FTC's guide to the Textile and Wool Acts says a written ad, including online, that mentions a fiber must include the label's fiber content without percentages, and online descriptions must say whether the item is made in the USA, imported, or both.
-- **Photos of children.** Check Meta's Advertising Standards on child safety before you launch, keep children fully dressed in everyday settings, and get written permission from a parent or guardian for any real child in your ads.
+Put these in your note or your brand document, and they can go straight into the ad.
 
-## Make this pack in AdRender
+- **Will it survive.** Knees, grass and fifty washes.
+- **Will it still fit in spring.** Roll cuffs and stretchy waists.
+- **Is it soft.** Tag-free, flat seams, named fiber.
+- **Size in height.** "4T" is different in every brand.
 
-1. In Brands & Campaigns, connect your Shopify store (works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice, audience and products come in, and each product gets hooks, headlines and calls to action with a performance score and a safety check.
-2. Make one campaign per line, season or set, such as back-to-school, so the copy stays on that angle.
-3. In Templates, search terms like "kids clothes outdoor", "kids size guide" or "kids clothing set", filter by platform and press Use on the real running ad you want to follow.
-4. In the Cockpit, pick your brand and product. A note is optional; "Improve prompt" expands a short note like "joggers, backyard play, grass stains". Press + to upload your own product and flat lay photos.
-5. In Settings, pick sizes such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920), set the number of variations, check the token cost and press Render. For the video, use Clone on a template video or Playground with your own prompt.
-6. Check the garment, size range, price and fabric words on every render, and that children look natural and fully dressed. Then download PNG, JPG or MP4 and upload the ads to Meta, TikTok, Pinterest or wherever you advertise.
+## Check before you launch
 
-## What it costs in AdRender
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+- **Drawstrings.** The CPSC treats hood and neck drawstrings on children's outerwear in sizes 2T to 12 as a hazard. Do not show them.
+- **Testing.** Children's products need third-party testing, a certificate and tracking labels before you sell them.
+- **Children in ads.** Keep them fully dressed in everyday settings, and get a parent's written permission for any real child.
 
-## Next step
+## Video works the same way
 
-Render the play-proof shot, the mix-and-match set and the getting-dressed video first, and test them against each other with the same audience and budget. Then use the size card for people who viewed a product but did not buy.
+Everything here applies to video too. Browse Templates has video ads next to the image ads. Press Use on one, keep your brand and product, and render. You add your own music afterwards.
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+## What it costs
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-kids-clothing-ad-examples)
+The Free plan has 12 tokens a month with no card, and an image ad starts at 1 token. That is one batch like this, free. After that, Solo is $19 a month for 150 tokens and Growth is $49 for 400. No plan adds a watermark.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-kids-clothing-ad-examples)
