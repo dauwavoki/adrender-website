@@ -1,6 +1,6 @@
 ---
 title: "Activewear ad examples: 6 templates turned into 12 ads"
-description: "Six real activewear ads used as templates, next to the finished ads they became for one brand: slogans, matching sets, gym-to-street looks and detail shots."
+description: "Six real activewear ads used as templates, one leggings set, and the finished ads they became for one brand: slogans, winter walks, labeled features and bundles."
 category: Ad packs
 slug: activewear-ad-examples
 date: 2026-12-29
@@ -18,8 +18,8 @@ steps:
   - name: "Render the whole batch"
     text: "One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Meta or TikTok."
 faq:
-  - q: "Why were some activewear ads left out?"
-    a: "Plenty of leggings ads promise weight loss or smoother legs. Meta does not allow health and weight loss ads that try to make people feel bad about their bodies. We chose six layouts that sell the kit instead."
+  - q: "Two of these templates sold weight loss. Can I still use them?"
+    a: "For the layout, yes. Replace the claim. Meta does not allow health and weight loss ads that try to make people feel bad about their bodies. Write your own headline in the note, and use the labels and icons for real features."
   - q: "Can I show my leggings on different body types?"
     a: "Yes. Describe the model in your note or add your own photos as references. Showing two sizes in one batch is a second render, not a second photo shoot."
   - q: "Should activewear ads be video?"
@@ -38,88 +38,98 @@ related:
 
 This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## The brand we used
+## The brand and the product
 
-Leggings, a sports bra and a training tee from our example label. The logo and colors were already there from the first scan, so we only picked the products.
+Black leggings with violet, magenta and orange stripes, and the one-shoulder top that goes with them. The logo and colors were already there from the first setup, so we only added the products: front, side and back.
 
 ```brandkit
-logo: Logo
-product: Leggings
-product: Sports bra
-product: Training tee
+logo: /ad-packs/fashion/logo.webp | The AdRender logo
+colors: #7b4fd4, #d6409f, #d9778f, #e5484d, #f08a3d
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
+product: /ad-packs/fashion/products/leggings-back.webp | Striped leggings, back
+product: /ad-packs/fashion/products/top-front.webp | Matching one-shoulder top, front
 ```
 
-## Six activewear ads, before and after
+## Six activewear ads: template, product, finished ad
 
 ### 1. The slogan over the athlete
 
 ```pair
 id: ACT-1
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/2775f1fb-2dbf-4dd9-9f46-28a8e59d6dbd/0.jpg | Woman in teal training kit walking with a kettlebell, two-word slogan in heavy type across the middle
-output: An athlete in the brand's set with its own slogan
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+product: /ad-packs/fashion/products/top-front.webp | Matching one-shoulder top, front
+output: An athlete in the striped set with a two-word slogan across the middle
 ```
 
 Two huge words across the body, two tiny lines at the sides. The set and the shoes are lit so they stand out from a gray room. Write a slogan that names what the kit is for, not how it makes you feel.
 
-### 2. The matching set
+### 2. The winter walk
 
 ```pair
 id: ACT-2
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/82d6a310-94a4-46e2-8f54-39aafe30b259/0.png | Two women in matching sets, one blue and one plum, with a highlighted product name
-output: The brand's set in two colors with its name highlighted
+template: https://adrender.b-cdn.net/shared-templates/u5pAVkOg2kV4Csu8OLAf/0.jpg | Woman from the chest down in navy leggings, a cream coat and a plaid scarf on a snowy sidewalk, three centered lines of text
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+output: The striped leggings under a winter coat on a snowy street, three short lines of text
 ```
 
-Same set, two colors, name in a highlighter block. It introduces a product line in one look. When a new color lands, swap it in and render again.
+Leggings under a coat, on snow, in sneakers. It sells a habit, walking, and lets the season set the scene. Three short lines sit in the middle and nothing competes with them. Change the weather and it works in May.
 
-### 3. The gym-to-street look
+### 3. The labeled back view
 
 ```pair
 id: ACT-3
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/096c4d80-1e25-48f1-baf6-d4f914e7ef80/0.png | Woman in black leggings and a white tee leaving a gym with a bag, headline Skip the outfit change
-output: The brand's leggings worn outside the gym
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/d3de5d5c-5998-4aa0-99ac-a53ad0330bf9/0.jpg | Two women from behind in black leggings side by side, thin lines pointing to two features, headline above and an offer bar below
+product: /ad-packs/fashion/products/leggings-back.webp | Striped leggings, back
+product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
+output: The striped leggings from behind on two women, with two features labeled
 ```
 
-She is leaving the gym, not training in it. The headline sells the hours after the workout, which is when many people wear leggings anyway. A strong first ad for a cold audience.
+Thin lines point at the exact part each label describes. That is the idea to borrow. The original headline promised to make you look kilos lighter, and that has to go. Point at the waistband and the stripe, and say what they are.
 
-### 4. The men's version
+### 4. The detail inset
 
 ```pair
 id: ACT-4
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/0733a25f-1c4a-4d0d-85a0-c758b93bf664/0.png | Man in a black tee and blue shorts carrying a gym bag, headline Gear for what's next
-output: The brand's training tee and shorts on a man
-```
-
-The same layout as the one above, with a different person, product and line. This is what a template does for you: one idea that worked, turned into a second ad without starting again.
-
-### 5. The detail inset
-
-```pair
-id: ACT-5
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/cdedd909-27ed-4013-8908-d45662222cf7/0.jpg | Black leggings from the waist down with a small rounded photo of the brushed lining
-output: The brand's leggings with a close-up of one detail
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+output: The striped leggings with a small close-up of the waistband
 ```
 
 The big picture shows the shape, and the small one shows the lining. Use the inset for whatever people doubt: the pocket, the waistband or the inside of the fabric.
 
-### 6. The two-pair offer
+### 5. The two-pair offer
+
+```pair
+id: ACT-5
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/25da45ab-85d2-4725-8a63-375be9c0fc0c/0.png | Smiling woman in bright blue leggings taking a phone from the pocket, with a one-plus-one offer and three icons
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+output: A smiling woman in the striped leggings with a bundle offer and three facts
+```
+
+Offer on top, three facts with icons at the bottom, price in a bar. In the original the model is using the pocket, so the picture proves the first fact. Pick three facts your product really has, and show one of them.
+
+### 6. The four icons
 
 ```pair
 id: ACT-6
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/25da45ab-85d2-4725-8a63-375be9c0fc0c/0.png | Smiling woman in bright blue leggings taking a phone from the pocket, with a one-plus-one offer and three icons
-output: The brand's leggings with its bundle and three facts
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/b7b3ad15-ed6a-4fc2-8659-f5b42f37e0b5/0.jpg | Side view of a woman in navy leggings on pink, with a one-plus-one offer, two folded pairs and four small icons
+product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
+output: The striped leggings from the side with the offer and four labeled icons
 ```
 
-Offer on top, three facts with icons at the bottom, price in a bar. The model is putting a phone in the pocket, so the picture proves the first fact. Keep your three facts to things you can show.
+One large side view, an offer, two folded pairs and four icons. It holds a lot and still reads in order. The original opened with a weight loss question, the kind of line that gets ads rejected. Keep the grid and open with the product.
 
 ## The same six as Stories
 
 ```adset
 ad: The slogan over the athlete, Story size (ACT-1S)
-ad: The matching set, Story size (ACT-2S)
-ad: The gym-to-street look, Story size (ACT-3S)
-ad: The men's version, Story size (ACT-4S)
-ad: The detail inset, Story size (ACT-5S)
-ad: The two-pair offer, Story size (ACT-6S)
+ad: The winter walk, Story size (ACT-2S)
+ad: The labeled back view, Story size (ACT-3S)
+ad: The detail inset, Story size (ACT-4S)
+ad: The two-pair offer, Story size (ACT-5S)
+ad: The four icons, Story size (ACT-6S)
 caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
 ```
 
@@ -156,8 +166,8 @@ Put these in your note or your brand document, and they can go straight into the
 
 Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-- **Body focus.** Meta and TikTok both restrict close crops on hips, chest and rear. Keep the whole outfit in frame.
-- **Weight loss.** Promising that leggings slim you or remove cellulite needs real evidence, and Meta bans ads that push a negative self-image. We skipped templates like that on purpose.
+- **Body focus.** Meta and TikTok both restrict close crops on hips, chest and rear. If a template is cropped tight, ask for the whole outfit in your note.
+- **Weight loss.** Promising that leggings slim you or remove cellulite needs real evidence, and Meta bans ads that push a negative self-image. Two templates on this page opened that way, so only their layout is worth keeping.
 - **Fabric claims.** Moisture-wicking and anti-odor need test results behind them.
 
 ## Video works the same way

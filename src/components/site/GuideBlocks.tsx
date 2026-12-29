@@ -1,4 +1,4 @@
-/** The ad pack blocks a guide can hold: the brand, a template next to its finished ad, and a row of ads. Used by guideMarkdown. */
+/** The ad pack blocks a guide can hold: the brand, a template plus a product next to the finished ad, and a row of ads. Used by guideMarkdown. */
 
 type FenceRow = { key: string; value: string }
 
@@ -68,18 +68,19 @@ export function BrandKit({ source }: { source: string }) {
         </div>
       ) : null}
       <figcaption>
-        {name ? `What we connected for ${name}: logo, colors and product photos.` : 'What we connected: logo, colors and product photos.'}
+        {name ? `What we connected for ${name}: logo, colors and product pictures.` : 'What we connected: logo, colors and product pictures.'}
       </figcaption>
     </figure>
   )
 }
 
 /**
- * One ad template next to the ad made from it.
+ * One ad template plus the product, and the ad made from them. `product` may repeat, or be left out.
  *
  *   ```pair
  *   id: WOM-1
  *   template: https://... | What the template looks like
+ *   product: /ad-packs/x/gown.webp | What the product is
  *   output: /ad-packs/x/wom-1.jpg | What the finished ad shows
  *   ```
  *
@@ -89,14 +90,31 @@ export function AdPair({ source }: { source: string }) {
   const rows = fenceRows(source)
   const id = rowValue(rows, 'id')
   const find = rowValue(rows, 'find')
+  const products = rows.filter((row) => row.key === 'product')
   return (
     <figure className="blog-figure ad-pair" data-pair-id={id}>
-      <div className="ad-pair-row">
-        <div>
+      <div className={products.length > 0 ? 'ad-pair-row ad-pair-row--product' : 'ad-pair-row'}>
+        <div className="ad-pair-template">
           <AdTile value={rowValue(rows, 'template')} waiting={find ? `Template to pick. Search: ${find}` : 'Template to pick'} />
           <p>The template</p>
         </div>
-        <div>
+        {products.length > 0 ? (
+          <>
+            <span className="ad-pair-sign" aria-hidden="true">
+              +
+            </span>
+            <div className="ad-pair-product">
+              {products.map((row) => (
+                <AdTile key={row.value} value={row.value} waiting="Product picture goes here" />
+              ))}
+              <p>Our product</p>
+            </div>
+            <span className="ad-pair-sign ad-pair-sign--equals" aria-hidden="true">
+              =
+            </span>
+          </>
+        ) : null}
+        <div className="ad-pair-output">
           <AdTile value={rowValue(rows, 'output')} waiting={`Finished ad goes here${id ? ` (${id})` : ''}`} />
           <p>The finished ad</p>
         </div>

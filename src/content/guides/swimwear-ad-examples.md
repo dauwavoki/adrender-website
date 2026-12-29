@@ -1,6 +1,6 @@
 ---
 title: "Swimwear ad examples: 6 templates turned into 12 ads"
-description: "Six real swimwear ads used as templates, next to the finished ads they became for one brand: best sellers, print collages, sale ads and fit-led one-pieces."
+description: "Six real swimwear ads used as templates, one bikini and one-piece, and the finished ads they became for one brand: best sellers, collages, sales and fit."
 category: Ad packs
 slug: swimwear-ad-examples
 date: 2026-12-29
@@ -34,49 +34,55 @@ related:
   - /lp/shopify-ad-maker
 ---
 
-**Swimwear has a short season and a lot of prints. That makes it a perfect case for bulk ads. These six templates are real swim ads. Beside each is what AdRender rendered from it for one brand's suit.**
+**Swimwear has a short season and a lot of prints. That makes it a perfect case for bulk ads. These six templates are real swim ads. Beside each is what AdRender rendered from it for one brand's print.**
 
 This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## The brand we used
+## The brand and the product
 
-A one-piece and a bikini in the same print from our example label. We uploaded the print as a flat image too, so it stays the same from ad to ad.
+A one-shoulder bikini and a cut-out one-piece from our example label, both in the same wave print of orange, magenta, violet and cream. Each has a front and a back, so the print stays the same from ad to ad.
 
 ```brandkit
-logo: Logo
-product: One-piece
-product: Bikini
-product: Print, flat
+logo: /ad-packs/fashion/logo.webp | The AdRender logo
+colors: #7b4fd4, #d6409f, #d9778f, #e5484d, #f08a3d
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+product: /ad-packs/fashion/products/bikini-back.webp | Wave print bikini, back
+product: /ad-packs/fashion/products/one-piece-front.webp | Wave print one-piece, front
+product: /ad-packs/fashion/products/one-piece-back.webp | Wave print one-piece, back
 ```
 
-## Six swimwear ads, before and after
+## Six swimwear ads: template, product, finished ad
 
-### 1. The quiet sale
+### 1. The best seller frame
 
 ```pair
 id: SWI-1
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/629414d5-0178-461f-a807-3518be492b3b/0.png | Woman with curly hair in a patterned bikini top in warm evening light, End of Season Sale in white
-output: The brand's swim top in evening light with its sale line
-```
-
-Warm light, soft type, and a sale line that does not shout. It keeps an expensive suit looking expensive while it is marked down.
-
-### 2. The best seller frame
-
-```pair
-id: SWI-2
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/e42b7694-deef-46b1-a386-b66d378e61c6/0.jpg | Floral bikini on a boat inside a white border, with the same floral print around the edge
-output: The brand's suit framed by its own print
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+output: The wave print bikini on a boat, framed by its own print
 ```
 
 The border is made from the print on the suit. It ties the ad together and makes every print look like its own campaign. Got eight prints? That is eight ads from one template.
+
+### 2. The small label
+
+```pair
+id: SWI-2
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/1c15eb0f-2648-48ae-b466-087bf59b1c2f/0.jpg | Striped bikini on a tanned torso outdoors, with three centered lines and a small white discount label
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+output: The wave print bikini outdoors with a small white discount label
+```
+
+Three centered lines and one white label, placed in the only quiet part of the photo. The label can stay small because the print already gets the attention. The original is cropped tight, so ask for a wider shot in your note if you plan to run it on Meta.
 
 ### 3. The collage
 
 ```pair
 id: SWI-3
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/1cae9265-11de-4b53-a723-624ea4ba8090/0.jpg | Four-part layout: model, wide shot, product cut-out and detail, with a sale headline in blue
-output: The brand's suit in four views with one line of copy
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+product: /ad-packs/fashion/products/bikini-back.webp | Wave print bikini, back
+output: The wave print bikini in four views with one line of copy
 ```
 
 Model, wide shot, cut-out and close-up, all in one image. People see the suit from every side without swiping. It is the most useful layout here for a shopper who is nearly sure.
@@ -86,7 +92,9 @@ Model, wide shot, cut-out and close-up, all in one image. People see the suit fr
 ```pair
 id: SWI-4
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/69f95965-700c-4bf6-aec3-3f2afd8decb2/0.jpg | Woman in a printed one-piece on a boat, with a narrow back view beside it and a button
-output: Front and back of the brand's one-piece side by side
+product: /ad-packs/fashion/products/one-piece-front.webp | Wave print one-piece, front
+product: /ad-packs/fashion/products/one-piece-back.webp | Wave print one-piece, back
+output: The wave print one-piece from the front, with a narrow back view beside it
 ```
 
 A wide front view and a thin strip of the back. The back is what people scroll the product page for, so put it in the ad. The button at the bottom gives it a finished look.
@@ -96,7 +104,8 @@ A wide front view and a thin strip of the back. The back is what people scroll t
 ```pair
 id: SWI-5
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/17e1c7a9-046e-4502-9c3b-967a568207db/0.jpg | Woman laughing with her hair blowing at the beach, print name and 40% off across the middle
-output: The brand's suit in motion with the print name and offer
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+output: A woman laughing at the beach in the wave print bikini, print name and offer across the middle
 ```
 
 Hair in the wind, arms up, and nobody posing for the camera. Naming the print instead of the style makes the offer feel specific.
@@ -106,16 +115,17 @@ Hair in the wind, arms up, and nobody posing for the camera. Naming the print in
 ```pair
 id: SWI-6
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/b93df500-9601-434f-a20c-1ce59ece9853/0.jpg | Woman in a plain black one-piece on a beach, headline about tummy control, black button bar
-output: The brand's plain suit with one fit feature as the headline
+product: /ad-packs/fashion/products/one-piece-front.webp | Wave print one-piece, front
+output: The wave print one-piece, full length, with one fit feature as the headline
 ```
 
-A plain suit, full body, hands on hips, and a single fit feature as the headline. It is the least flashy ad of the six and answers the biggest worry. Use the words your customers use, such as full coverage or long torso.
+Full body, hands on hips, and a single fit feature as the headline. It is the least flashy ad of the six and answers the biggest worry. Use the words your customers use, such as full coverage or long torso.
 
 ## The same six as Stories
 
 ```adset
-ad: The quiet sale, Story size (SWI-1S)
-ad: The best seller frame, Story size (SWI-2S)
+ad: The best seller frame, Story size (SWI-1S)
+ad: The small label, Story size (SWI-2S)
 ad: The collage, Story size (SWI-3S)
 ad: The two-shot split, Story size (SWI-4S)
 ad: The movement shot, Story size (SWI-5S)
