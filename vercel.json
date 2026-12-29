@@ -115,42 +115,6 @@
       ]
     },
     {
-      "source": "/guides/ai-product-shots",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/bath-and-body-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/beauty-ad-pack",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/beauty-tool-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
       "source": "/guides/bedding-and-bath-ad-examples",
       "headers": [
         {
@@ -169,25 +133,7 @@
       ]
     },
     {
-      "source": "/guides/fragrance-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
       "source": "/guides/furniture-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/haircare-ad-examples",
       "headers": [
         {
           "key": "X-Robots-Tag",
@@ -206,42 +152,6 @@
     },
     {
       "source": "/guides/kitchenware-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/lash-and-brow-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/makeup-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/mens-grooming-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/skincare-ad-examples",
       "headers": [
         {
           "key": "X-Robots-Tag",
