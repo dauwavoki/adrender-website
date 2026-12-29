@@ -16,6 +16,9 @@ Run from the repo root. Each script rewrites the ad's page (`index.html` + scrip
 
 `ugc-reaction` (the first UGC ad) was built before the shared engine; its `public/ads/ugc-reaction/ugc.js` is the source.
 
+## Rendered from space (`orbit`, desktop + phone)
+`scripts/cmg/orbit/src/`: `timeline.js` (every spoken word and event time), `ui.js` (the app on the laptop screen), `scene.js` (three.js: laptop, cabin, planet, lens), `main.js` (camera shots for both views, captions). Build: `bash scripts/cmg/orbit/build.sh` (three.js and esbuild live outside `package.json`, see the note in the script). Sound: `python3 scripts/cmg/orbit/sound.py <voice take> public/ads/audio/orbit.mp3`. App layers in `public/ads/orbit/ui/` were captured from the site's own drawn app.
+
 ## Sound (sound effects synthesized in Python, no music)
 - Fun ads (`match`, `recipe`, `forecast`, hand-written, sharing `public/ads/lib/fun.js`): `python3 scripts/cmg/tools/fun_sfx.py <match|recipe|forecast> public/ads/audio/<slug>-sfx.mp3` (needs numpy + scipy; event times are written in the script).
 - Fun ads, second set (`match-v2`, `recipe-v2`, `forecast-v2`, phone only, hand-written, sharing `public/ads/lib/toon.js`): `python3 scripts/cmg/tools/toon_sfx.py <match|recipe|forecast> public/ads/audio/<name>-v2-sfx.mp3` (needs numpy + scipy; scene times are read from the ad's script). Then the voice: `python3 scripts/cmg/tools/voice_mix.py <match|recipe|forecast> <recorded take.mp3>` cuts the take by the `VO` list in the ad's script and writes `public/ads/audio/<name>-v2.mp3`, which the page plays.

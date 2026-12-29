@@ -234,6 +234,21 @@ const LIST: Tutorial[] = [
     ],
   },
   {
+    id: 'ad-orbit',
+    category: 'Getting started',
+    title: 'Ad: Rendered from space (desktop + phone)',
+    summary: 'UGC style: a creator films her laptop in a spaceship. She picks nine proven templates, switches to Clone, hits Render, and nine on-brand ads land. Then bags, shoes, perfume, and hundreds more.',
+    tags: ['ad', 'ugc', 'space', 'laptop', 'clone', 'voice', 'phone', 'desktop', 'social'],
+    motion: { src: '/ads/orbit', seconds: 39.4 },
+    ad: true,
+    test: true,
+    learn: [
+      'One voice, music and effects. Turn the sound on with the speaker button.',
+      'Two cuts of the same ad: the wide one, and a phone one with closer, shakier zooms.',
+      'The laptop, the cabin and the planet are live 3D. Every template and finished ad is a real pair from the ad packs.',
+    ],
+  },
+  {
     id: 'ad-hold',
     category: 'Getting started',
     title: 'Ad: Please hold for your ad (phone) 5.6',
