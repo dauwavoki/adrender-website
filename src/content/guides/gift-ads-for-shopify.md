@@ -136,32 +136,6 @@ A gift ad that opens the homepage makes the buyer search again. Send a recipient
 - **Gift card ads that look like coupons.** Show the moment of giving, not a code.
 - **A sale ad dressed as a gift ad.** If the discount is the point, follow the [sale and discount ads guide](/guides/sale-and-discount-ads-for-shopify).
 
-## Two gift ads made from real ads
-
-Each set shows a real ad from AdRender's catalogue, our own product, and the gift ad they became. The products belong to an example label we set up with our own logo.
-
-### The gift with an order date
-
-```pair
-id: JEW-3
-template: /ad-packs/fashion/templates/jew-3.webp | Gold bar necklace engraved with a name beside a wrapped gift, order deadline at the top
-product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
-output: /ad-packs/fashion/ads/jew-3.webp | The pendant beside a wrapped gift, "A gift that means everything", order date in a bar at the top
-```
-
-The box and the ribbon say gift before anyone reads a word. The bar at the top gives a reason to order today. Use your real cut-off date, and change it when it passes.
-
-### The family picture
-
-```pair
-id: KID-5
-template: /ad-packs/fashion/templates/kid-5.webp | A family in matching patterned knits walking through a room, short headline and a button
-product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
-output: /ad-packs/fashion/ads/kid-5.webp | A family walking through a room, three children in the dino set, parents in violet and orange
-```
-
-This one shows the moment, not the item. A tree, a few wrapped boxes, and children wearing what you sell. Good for early in the season, when people are still collecting ideas.
-
 ## Make gift ads in AdRender
 
 1. **Connect your store.** In Brands & Campaigns, connect your Shopify store on any plan, including Free, or press Add and Scan your website. Products, logo, colors, voice and audience come in, and each product gets hooks, headlines and calls to action with a performance score and a safety check.

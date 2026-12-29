@@ -137,45 +137,6 @@ As of December 2026:
 - **Use the field for quick tests.** Meta's multiple text options let you test field headlines in one ad. Image lines need a new image each.
 - **Keep the winner as the baseline** and test the next formula against it.
 
-## Three headlines on finished ads
-
-A headline looks different on a picture than in a list. Each set shows a real ad from AdRender's catalogue, our own product, and the ad they became. The products belong to an example label we set up with our own logo.
-
-### Two words, very large
-
-```pair
-id: ACT-1
-template: /ad-packs/fashion/templates/act-1.webp | Woman in teal training kit walking with a kettlebell, two-word slogan in heavy type across the middle
-product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
-product: /ad-packs/fashion/products/top-front.webp | Matching one-shoulder top, front
-output: /ad-packs/fashion/ads/act-1.webp | A woman in the striped set walking with a kettlebell, "Move everything" in heavy type across the middle
-```
-
-"Move everything" says what the kit is for. Two small lines at the sides carry the facts.
-
-### One moment of the day
-
-```pair
-id: SHO-3
-template: /ad-packs/fashion/templates/sho-3.webp | Two hands folding back the collar of a gray loafer beside a headline about sore ankles
-product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
-product: /ad-packs/fashion/products/sneakers-back.webp | The sneakers from the back
-output: /ad-packs/fashion/ads/sho-3.webp | Two hands holding the sneaker beside the headline "The 6pm stride is real"
-```
-
-"The 6pm stride is real" names a time everyone knows. The small text under it explains the padding.
-
-### One promise
-
-```pair
-id: SWI-6
-template: /ad-packs/fashion/templates/swi-6.webp | Woman in a plain black one-piece on a beach, headline about tummy control, black button bar
-product: /ad-packs/fashion/products/one-piece-front.webp | Wave print one-piece, front
-output: /ad-packs/fashion/ads/swi-6.webp | The wave print one-piece on a beach with the words "Stays put" and a black button bar
-```
-
-"Stays put" is two words and answers the biggest worry about a swimsuit. Say it only if your product keeps the promise.
-
 ## Get headlines per product in AdRender
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan, or connect your Shopify store on any plan, including Free. AdRender picks up your voice, audience and products.

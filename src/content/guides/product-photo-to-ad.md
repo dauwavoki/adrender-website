@@ -81,43 +81,6 @@ A layout that places these well is what separates an ad from a product photo. Re
 6. **Add the logo small** and a call to action if the layout calls for one.
 7. **Repeat for each size.** A 9:16 story needs a different arrangement from a 4:5 feed ad, not a stretched copy.
 
-## Three product photos turned into ads
-
-This is the whole idea in one row: a real ad from AdRender's catalogue as the layout, a plain product photo, and the finished ad. The products belong to an example label we set up with our own logo.
-
-### A shoe on white, then a runner
-
-```pair
-id: SHO-6
-template: /ad-packs/fashion/templates/sho-6.webp | Runner in a low starting pose with one giant blue word behind her and the shoe in front
-product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
-output: /ad-packs/fashion/ads/sho-6.webp | A runner in the sneakers in a low starting pose with the word "Unstoppable" as wide as the ad
-```
-
-The photo is a sneaker on a plain background. The runner, the light and the giant word all came with the template.
-
-### A necklace, then a price ad
-
-```pair
-id: JEW-2
-template: /ad-packs/fashion/templates/jew-2.webp | Silver wreath pendant on a chain over wood and old paper in sunlight, a small inset photo, an offer line and a crossed-out price
-product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
-output: /ad-packs/fashion/ads/jew-2.webp | The stone pendant in sunlight on wood and old paper, "Today only", $129 crossed out and $79
-```
-
-Small, shiny products need a sharp photo. The setting, the sunlight and the corner picture were added around it.
-
-### A handbag, then a sale ad
-
-```pair
-id: BAG-4
-template: /ad-packs/fashion/templates/bag-4.webp | Hand holding a small green croc-effect bag against a white pleated dress and tan wall, one-line offer
-product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
-output: /ad-packs/fashion/ads/bag-4.webp | A hand holding the orange handbag against a white dress, "50% off the Origami Collection"
-```
-
-One photo of the bag, and the ad puts it in someone's hand. It also shows how big it is, which the product photo could not.
-
 ## Render it in AdRender
 
 AdRender is built for exactly this job: a photo in, a full ad out. The layout around your photo comes from one of 100M+ real ads that are already running.
