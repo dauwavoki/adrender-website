@@ -1,5 +1,5 @@
 ---
-title: "Shoe ad examples: 6 templates turned into 12 ads"
+title: "Shoe ad examples: 6 real ads remade for one brand"
 description: "Six real shoe ads used as templates, one chunky sneaker, and the finished ads they became for one brand: character shots, comfort problems, prices and big words."
 category: Ad packs
 slug: shoe-ad-examples
@@ -34,7 +34,7 @@ related:
   - /lp/shopify-ad-maker
 ---
 
-**Six real shoe ads, one brand, one render. On the left of each set is an ad from AdRender's catalogue. On the right is the same layout with our example brand's sneaker in it.**
+**Six real shoe ads, one brand, one sneaker. On the left of each set is an ad from AdRender's catalogue. On the right is the same layout with our example brand's sneaker in it.**
 
 This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
@@ -52,47 +52,49 @@ product: /ad-packs/fashion/products/sneakers-back.webp | The sneakers from the b
 
 ## Six shoe ads: template, product, finished ad
 
+How we made them: open the template, pick the product, type the headline and price in the note, press Render. All six are Portrait (4:5), in 2K.
+
 ### 1. The movie poster
 
 ```pair
 id: SHO-1
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/c7212746-e9bc-4a6e-a5a0-2dc3d0b9bd2f/0.png | Woman with long hair in a red outfit standing in blue mist under a large moon, red sneakers on her feet, shoe name at the side
+template: /ad-packs/fashion/templates/sho-1.webp | Woman with long hair in a red outfit standing in blue mist under a large moon, red sneakers on her feet, shoe name at the side
 product: /ad-packs/fashion/products/sneakers-corner.webp | Cream, violet and orange sneakers
-output: A woman in blue mist wearing the violet and orange sneakers
+output: /ad-packs/fashion/ads/sho-1.webp | A man in violet in front of a large moon wearing the sneakers, "Orbit Gear" at the side
 ```
 
-The shoes are small in the frame and you still look at them, because the outfit, the light and the pose all lead there. It is a movie poster for a sneaker. Match the outfit to your shoe and keep the text at the sides.
+The shoes are small in the frame and you still look at them, because the outfit, the light and the pose all lead there. It is a movie poster for a sneaker. Match the outfit to your shoe, as we did, and keep the text at the sides.
 
 ### 2. The person and the product
 
 ```pair
 id: SHO-2
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/b8ea4059-19b3-4963-a6c4-fa9695127015/0.jpg | Two stacked photos: a woman in red sitting on a rock above, and a pair of red sneakers alone on a rock below
+template: /ad-packs/fashion/templates/sho-2.webp | Two stacked photos: a woman in red sitting on a rock above, and a pair of red sneakers alone on a rock below
 product: /ad-packs/fashion/products/sneakers-corner.webp | Cream, violet and orange sneakers
-output: A woman wearing the sneakers on top, and the pair alone on a rock below
+output: /ad-packs/fashion/ads/sho-2.webp | A man wearing the sneakers on a rock above, the pair alone on a rock below, "Step into the future"
 ```
 
 Same place, same light, two photos. The top half shows who wears it, and the bottom half shows what you get. Nobody has to swipe, and the shoe is the last thing they see.
 
-### 3. The problem line
+### 3. The one comfort line
 
 ```pair
 id: SHO-3
-template: https://adrender.b-cdn.net/shared-templates/U5qTbQgW1HMKK91VkMjU/0.png | Two hands folding back the collar of a gray loafer beside a headline about sore ankles
+template: /ad-packs/fashion/templates/sho-3.webp | Two hands folding back the collar of a gray loafer beside a headline about sore ankles
 product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
 product: /ad-packs/fashion/products/sneakers-back.webp | The sneakers from the back
-output: Two hands holding the sneaker, with one problem as the headline
+output: /ad-packs/fashion/ads/sho-3.webp | Two hands holding the sneaker beside the headline "The 6pm stride is real"
 ```
 
-The headline names a small daily pain, and the hands show the padding that deals with it. One problem, one feature. Write yours from your reviews: what did people complain about in their last pair?
+The template names a small daily pain, and the hands show the padding that deals with it. Ours keeps the hands and the padding and talks about the end of a long day. One line, one feature. Write yours from your reviews: what did people complain about in their last pair?
 
 ### 4. The price with attitude
 
 ```pair
 id: SHO-4
-template: https://adrender.b-cdn.net/shared-templates/rFj8Ee4c0RfcQIED61CB/0.jpg | Woman in denim shorts holding white sneakers, price and old price in the corner
+template: /ad-packs/fashion/templates/sho-4.webp | Woman in denim shorts holding white sneakers, price and old price in the corner
 product: /ad-packs/fashion/products/sneakers-corner.webp | Cream, violet and orange sneakers
-output: A woman carrying the sneakers, with the price in the corner
+output: /ad-packs/fashion/ads/sho-4.webp | A woman carrying the sneakers, "strike a pose", $129 with $199 crossed out in the corner
 ```
 
 She is carrying the shoes, not wearing them, so you see both at once and the soles too. The price sits in the corner and the headline is pure style.
@@ -101,35 +103,23 @@ She is carrying the shoes, not wearing them, so you see both at once and the sol
 
 ```pair
 id: SHO-5
-template: https://adrender.b-cdn.net/shared-templates/zO9NMugqzVYqFmO7WWYs/0.jpg | Legs from the knee down in gray running shoes resting on a dark block, logo on the left
+template: /ad-packs/fashion/templates/sho-5.webp | Legs from the knee down in gray running shoes resting on a dark block, logo on the left
 product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
-output: The sneakers on someone's feet against a dark block
+output: /ad-packs/fashion/ads/sho-5.webp | The sneakers on someone's feet, one foot up on a dark block, logo on the left
 ```
 
-One foot up and one foot down, so you get the side and the front in a single photo. The wall, the socks and the shorts are nearly one color, which leaves the shoe as the only detail. Make one for each new color.
+One foot up and one foot down, so you get the side and the front in a single photo. The wall is dark and plain, so the color of the shoe does the talking. Make one for each new color.
 
 ### 6. The giant word
 
 ```pair
 id: SHO-6
-template: https://adrender.b-cdn.net/shared-templates/ztcWNWkYZcKv3vYxkcmS/0.jpg | Runner in a low starting pose with one giant blue word behind her and the shoe in front
+template: /ad-packs/fashion/templates/sho-6.webp | Runner in a low starting pose with one giant blue word behind her and the shoe in front
 product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
-output: A runner in the sneakers in front of one giant word
+output: /ad-packs/fashion/ads/sho-6.webp | A runner in the sneakers in a low starting pose with the word "Unstoppable" as wide as the ad
 ```
 
 One word as wide as the ad, with the runner overlapping it and the shoe pushed toward you. It is loud, so it stands out between two quiet photos in Feed.
-
-## The same six as Stories
-
-```adset
-ad: The movie poster, Story size (SHO-1S)
-ad: The person and the product, Story size (SHO-2S)
-ad: The problem line, Story size (SHO-3S)
-ad: The price with attitude, Story size (SHO-4S)
-ad: The resting feet, Story size (SHO-5S)
-ad: The giant word, Story size (SHO-6S)
-caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
-```
 
 ## Make a batch like this for your own store
 
@@ -174,6 +164,6 @@ Everything here applies to video too. Browse Templates has video ads next to the
 
 ## What it costs
 
-The Free plan has 12 tokens a month with no card, and an image ad starts at 1 token. That is one batch like this, free. After that, Solo is $19 a month for 150 tokens and Growth is $49 for 400. No plan adds a watermark.
+Six ads in 2K, like the ones above, are 12 tokens. In 1K they are 6. The Free plan has 12 tokens a month with no card. After that, Solo is $19 a month for 150 tokens and Growth is $49 for 400. No plan adds a watermark.
 
 [Make your first 12 ads free](https://app.adrender.app/signup?src=guide-shoe-ad-examples)

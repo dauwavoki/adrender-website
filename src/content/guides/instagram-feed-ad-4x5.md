@@ -72,6 +72,33 @@ The trade-off with 4:5 is that some previews and grids show a square crop. Desig
 
 The image carries the hook. The primary text, shown below the image, carries the detail. Meta suggests about 125 characters before the text is cut off with a More link. Put the most important line first, since many people never tap More. The headline, about 40 characters, often appears near the call-to-action button, so make it a short reason to tap.
 
+## Two finished 4:5 feed ads
+
+Both ads on the right are Portrait 4:5. The template next to each one is a real ad from AdRender's catalogue, and the product belongs to an example label we set up with our own logo.
+
+### One row, a lot of white space
+
+```pair
+id: KID-4
+template: /ad-packs/fashion/templates/kid-4.webp | Eight children in a row on white, each in the same hoodie set in a different color, brand name above
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
+output: /ad-packs/fashion/ads/kid-4.webp | Eight kids in a row on white, each in the dino set in a different color
+```
+
+Eight colors in one line across the middle, with the name above and one line below. The empty space makes it stand out in a busy feed.
+
+### Four pictures in one
+
+```pair
+id: SWI-3
+template: /ad-packs/fashion/templates/swi-3.webp | Four-part layout: model, wide shot, product cut-out and detail, with a sale headline in blue
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+product: /ad-packs/fashion/products/bikini-back.webp | Wave print bikini, back
+output: /ad-packs/fashion/ads/swi-3.webp | The wave print bikini in four views with the headline "The Wave, now 60% off"
+```
+
+The tall shape has room for a model, a wide shot, a cut-out and a close-up, plus the offer. People see the product from every side without swiping.
+
 ## Render it in AdRender
 
 AdRender renders the 4:5 feed ad and the other shapes from one setup, starting from a real Instagram ad that is already running. The template library holds 100M+ of them.

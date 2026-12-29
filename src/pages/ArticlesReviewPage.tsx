@@ -67,14 +67,17 @@ function writeSelection(token: string) {
 }
 
 /**
- * Numbered articles first (batch, then order), so the list reads Batch 1 · #1, #2, #3.
+ * Numbered articles first: the newest batch on top, guides before the rest of that batch, then by order,
+ * so the list starts Batch 9 · #1, #2, #3.
  * Articles with no batch yet come after, by title.
  */
 function compareRows(a: Row, b: Row) {
   const aNumbered = a.batch > 0 && a.order > 0
   const bNumbered = b.batch > 0 && b.order > 0
   if (aNumbered !== bNumbered) return aNumbered ? -1 : 1
-  if (aNumbered && bNumbered) return a.batch - b.batch || a.order - b.order
+  if (aNumbered && bNumbered) {
+    return b.batch - a.batch || Number(a.kind !== 'Guide') - Number(b.kind !== 'Guide') || a.order - b.order
+  }
   return a.title.localeCompare(b.title)
 }
 
@@ -184,7 +187,7 @@ export function ArticlesReviewPage() {
     current?.scrollIntoView({ block: 'nearest' })
   }, [selected?.to])
 
-  const batches = [...new Set(ROWS.map((row) => row.batch).filter((batch) => batch > 0))].sort((a, b) => a - b)
+  const batches = [...new Set(ROWS.map((row) => row.batch).filter((batch) => batch > 0))].sort((a, b) => b - a)
   const categories = [...new Set(ROWS.map((row) => row.category))].sort((a, b) => a.localeCompare(b))
 
   function openRow(row: Row, event: MouseEvent<HTMLAnchorElement>) {

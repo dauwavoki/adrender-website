@@ -127,6 +127,43 @@ A study published in the Journal of Marketing, summarized by the American Market
 - **Text in the corners** of a Story or Reel, where buttons and captions cover it.
 - **Using a text-led image for Google Search image assets,** where overlays are disapproved.
 
+## Three amounts of text, side by side
+
+Here is the difference in practice. Each set shows a real ad from AdRender's catalogue, our own product, and the ad they became. The products belong to an example label we set up with our own logo.
+
+### Only a logo
+
+```pair
+id: WOM-4
+template: /ad-packs/fashion/templates/wom-4.webp | Woman in a short fringed dress dancing alone in a dim hotel room, with only a logo at the top
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-4.webp | A woman dancing in the cobalt gown in a dim hotel room, white AdRender logo above her
+```
+
+No headline and no offer. The dress is the message, and the words go in the primary text.
+
+### Four words
+
+```pair
+id: WOM-5
+template: /ad-packs/fashion/templates/wom-5.webp | Woman in a black halter dress against a sand-colored wall with a four-word headline
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-5.webp | The cobalt gown against a sand-colored wall with the headline "Made To Turn Heads"
+```
+
+One short headline on a plain wall. It reads in a second, even on a small phone.
+
+### A lot of text, in order
+
+```pair
+id: ACT-6
+template: /ad-packs/fashion/templates/act-6.webp | Side view of a woman in navy leggings on pink, with a one-plus-one offer, two folded pairs and four small icons
+product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
+output: /ad-packs/fashion/ads/act-6.webp | A woman in the striped set seen from behind, "Made for every step", a one-plus-one offer and four icons
+```
+
+An offer, a headline and four labels. It still works because every piece has its own place and the sizes tell you what to read first.
+
 ## The same job in AdRender
 
 AdRender ads start from real ads that are already running, among 100M+ searchable by niche and platform, so the amount and placement of text on the image comes from a layout that is already working in the feed, not from a guess.
