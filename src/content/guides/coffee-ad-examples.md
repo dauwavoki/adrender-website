@@ -7,7 +7,7 @@ date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
-order: 16
+order: 24
 steps:
   - name: "Bring your brand in"
     text: "Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your bags, pods and brewing gear whenever you like."

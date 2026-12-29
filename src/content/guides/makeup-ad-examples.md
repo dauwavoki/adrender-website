@@ -7,7 +7,7 @@ date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
-order: 18
+order: 13
 steps:
   - name: "Connect your brand"
     text: "Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your lip, eye and face products as well."

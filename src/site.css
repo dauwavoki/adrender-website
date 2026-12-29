@@ -5361,6 +5361,31 @@ html.dark .rv-card:hover {
   width: min(680px, calc(100% - 32px));
 }
 
+/* The reader is narrower than the window, so pictures follow the reader's width, not the window's. */
+.review-article {
+  container: review-article / inline-size;
+}
+
+.review-article .blog-prose .blog-figure {
+  max-width: 100%;
+}
+
+@container review-article (max-width: 560px) {
+  .review-article .blog-prose .ad-pair-row--product {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 0.8fr);
+  }
+
+  .review-article .blog-prose .ad-pair-sign--equals,
+  .review-article .blog-prose .ad-pair-row--product .ad-pair-output {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+
+  .review-article .blog-prose .ad-pair-row--product .ad-pair-output {
+    width: min(100%, 320px);
+  }
+}
+
 @media (min-width: 768px) {
   .review-field select {
     min-height: 36px;

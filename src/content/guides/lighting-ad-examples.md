@@ -7,7 +7,7 @@ date: 2026-12-18
 checked: December 2026
 review: true
 batch: 9
-order: 33
+order: 29
 steps:
   - name: "Bring your lighting store in"
     text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors and lights come in."
