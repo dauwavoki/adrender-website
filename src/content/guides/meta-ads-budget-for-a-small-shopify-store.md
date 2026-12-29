@@ -34,6 +34,7 @@ related:
   - /guides/how-many-ads-per-ad-set
   - /guides/ad-creative-testing-framework
   - /solutions/transparent-pricing
+  - /guides/jewelry-ad-examples
 ---
 
 **Set a small Meta ads budget by working back from two numbers: your break-even cost per purchase, and the roughly 50 optimization events per week that Meta's developer docs say an ad set needs to stabilize. Multiply 50 by the cost of the event you optimize for, and you know whether your budget can feed one ad set, several, or none at full speed.** Most small stores land on one campaign with one ad set and a daily budget they can hold still for a week or more. The figures below are worked examples, not benchmarks: put your own costs in.
@@ -129,6 +130,18 @@ Using the $30 a day store above, about $900 a month in ad spend:
 - The token cost for each batch shows before you press Render, and failed renders return their tokens.
 
 The Free plan has 12 tokens a month with no card, enough to make your first few image ads before you spend anything on Meta.
+
+### What 6 tokens look like
+
+Three ads for one necklace, which belongs to an example brand we set up with our own logo. In 2K they were 2 tokens each, so this set is 6 of the 150 tokens in Solo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/jew-2.webp | The stone pendant in sunlight on wood and old paper, "Today only", $129 crossed out and $79
+ad: /ad-packs/fashion/ads/jew-3.webp | The pendant beside a wrapped gift, "A gift that means everything", order date in a bar at the top
+ad: /ad-packs/fashion/ads/jew-5.webp | The gold chain and stone pendant floating over snow with a gold ribbon and pine branches
+caption: A price for today, a gift with an order date, and a quiet winter picture.
+```
 
 ## Make the ads for your budget in AdRender
 

@@ -25,6 +25,15 @@ The flow is straightforward. Pick a real, currently-running ad from a library of
 
 That last part is the one that used to eat a whole extra day. Video wasn't a resize. It was a second pipeline. It doesn't have to be.
 
+One example: the ad, a jacket from an example brand we set up with our own logo, and the result.
+
+```pair
+id: MEN-4
+template: /ad-packs/fashion/templates/men-4.webp | Man in light denim sitting in a wooden chair on a wood floor, brand name in white
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket, front
+output: /ad-packs/fashion/ads/men-4.webp | A man seated in the varsity jacket, shot from above, with the logo and the brand name in white
+```
+
 **Use it to build a stronger portfolio, not just a faster one**
 
 The other use that doesn't get talked about enough: concepting. Render a set of variations to show a client options *before* you commit hours to a full build. Most revision cycles happen because the client couldn't picture the direction from a written brief. Showing them three real directions — built from ads that are actually running in their category — is a better conversation than describing those directions in Slack.

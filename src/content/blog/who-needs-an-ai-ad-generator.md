@@ -40,3 +40,12 @@ None of these people need a complicated tool that requires prompting and design 
 If you're wondering how a tool this fast works without you learning to prompt — [over 90% of ads made on AdRender never need a prompt at all](/blog/prompting-optional-90-percent-no-prompt). That's the point, not a limitation.
 
 AdRender itself is simple on purpose. Pick a real, currently-running ad or video from a library of 100M+ proven templates. Apply your brand. Get your version — static and video, same setup. [Start free](https://adrender.app/?src=who-actually-needs), no credit card required.
+
+One example, with a bag from an example brand we set up with our own logo:
+
+```pair
+id: BAG-4
+template: /ad-packs/fashion/templates/bag-4.webp | Hand holding a small green croc-effect bag against a white pleated dress and tan wall, one-line offer
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+output: /ad-packs/fashion/ads/bag-4.webp | A hand holding the orange handbag against a white dress, "50% off the Origami Collection"
+```

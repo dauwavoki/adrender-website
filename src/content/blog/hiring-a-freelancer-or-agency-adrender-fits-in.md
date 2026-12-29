@@ -21,6 +21,16 @@ Waiting on that gap is how good accounts go quiet. Paying to close it every time
 
 **2. Brief better.** Pull visual concept options from real, currently-running ads in your niche and show your designer the direction you want instead of describing it in words. "Make it feel premium but still scroll-stopping" is a paragraph. Three live ad structures from your category, with your product already dropped in, is a brief. You'll get fewer revision rounds. They'll spend less time translating.
 
+Three directions for one gown from an example brand we set up with our own logo. It is easier to point at one of these than to describe it.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/wom-1.webp | Two women in the cobalt gown leaning together, "Sartorial Elevation, new season collection now live" across the middle
+ad: /ad-packs/fashion/ads/wom-3.webp | A woman laughing in the cobalt gown and a white fur jacket at night, "The Cobalt Edit" in script
+ad: /ad-packs/fashion/ads/wom-5.webp | The cobalt gown against a sand-colored wall with the headline "Made To Turn Heads"
+caption: A launch, a night out and a plain headline.
+```
+
 **3. Fill the gaps between engagements.** When your freelancer is booked, or your agency retainer doesn't cover an urgent ask — a new Stock Keeping Unit (SKU), a flash sale, a creative that died over the weekend — you're not stuck waiting. Render the volume layer yourself. Bring them back in for the work that actually needs them.
 
 **This isn't about cutting your team out**

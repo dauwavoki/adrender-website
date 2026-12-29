@@ -33,6 +33,7 @@ related:
   - /guides/meta-pixel-on-shopify
   - /guides/tiktok-pixel-on-shopify
   - /lp/shopify-ad-maker
+  - /guides/beauty-ad-pack
 ---
 
 **To set up the Pinterest tag on Shopify, install Pinterest's own app from the Shopify App Store while logged in as the Pinterest account owner, follow its setup screens, and let it add the Pinterest tag and the Conversions API for you. Remove any tag code you pasted in by hand first, then check events with Test events in your Pinterest business account or with the Pinterest Tag Helper.** Once purchases come through, Pinterest can report which ads lead to sales, and the next question is what to show people. AdRender helps with that part: you pick a real ad that is already running, from 100M+ ads you can search by niche and platform, and render it with your brand and product in the Pinterest Pin size.
@@ -118,6 +119,16 @@ Pinterest's troubleshooting page, checked December 2026, covers the common cases
 ## Make Pinterest ads in AdRender
 
 With the tag sending events, Pinterest needs ads that look like useful Pins. The [Pinterest ad guide](/guides/pinterest-ad) covers Pinterest's specs and what works in the feed. To make them:
+
+Three ads that start with an idea people would save. The products belong to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/mak-3.webp | Three color sticks in front of a magenta and gold gift box with roses, figs and yellow flowers, "Give the Gift of Color"
+ad: /ad-packs/beauty/ads/too-6.webp | The quilted bag, closed behind and open in front with an orange lining, on linen next to a scarf and a shirt
+ad: /ad-packs/beauty/ads/too-5.webp | Three numbered shelves with the brush set, the color stick, the bag, the mascara and the serum on lilac
+caption: A gift, a packing idea and a gift list. These were rendered at 4:5. For Pinterest, pick the 2:3 Pin size.
+```
 
 1. **Connect your store.** In Brands & Campaigns, enter your your-store.myshopify.com address, press Connect Shopify Store and approve read access to products. Your catalog syncs on every plan, including Free, and AdRender writes ad copy for each product.
 2. **Find templates.** Open Templates and search 100M+ real running ads by niche and platform. Press Use on the ones that fit your product.

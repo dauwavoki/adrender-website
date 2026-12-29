@@ -56,21 +56,24 @@ function VisualPlaceholder({ source }: { source: string }) {
   )
 }
 
+/** Our own fenced blocks (template + product = ad, ad rows, sizes, brand). Any other code block stays a code block. Guides and blog posts share it. */
+export const adBlockPre: Components['pre'] = ({ node, children }) => {
+  const fence = guideFence(node as unknown as MdNode | undefined)
+  if (!fence) return <pre>{children}</pre>
+  if (fence.name === 'brandkit') return <BrandKit source={fence.source} />
+  if (fence.name === 'pair') return <AdPair source={fence.source} />
+  if (fence.name === 'adset') return <AdSet source={fence.source} />
+  if (fence.name === 'adsizes') return <AdSizes source={fence.source} />
+  return <VisualPlaceholder source={fence.source} />
+}
+
 /**
  * Markdown rendering for guides. Same as blog posts: an image alone on its line becomes a wide figure
  * (`![alt](src "caption")`), tables scroll inside a wrapper. Links into the app get ?src=guide-<slug>.
  */
 export function guideMarkdownComponents(slug: string): Components {
   return {
-    pre: ({ node, children }) => {
-      const fence = guideFence(node as unknown as MdNode | undefined)
-      if (!fence) return <pre>{children}</pre>
-      if (fence.name === 'brandkit') return <BrandKit source={fence.source} />
-      if (fence.name === 'pair') return <AdPair source={fence.source} />
-      if (fence.name === 'adset') return <AdSet source={fence.source} />
-      if (fence.name === 'adsizes') return <AdSizes source={fence.source} />
-      return <VisualPlaceholder source={fence.source} />
-    },
+    pre: adBlockPre,
     p: ({ node, children }) => {
       const kids = node?.children ?? []
       const onlyImage = kids.length === 1 && kids[0].type === 'element' && kids[0].tagName === 'img'

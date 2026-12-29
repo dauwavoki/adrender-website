@@ -37,6 +37,7 @@ related:
   - /guides/google-shopping-ads-from-shopify
   - /guides/music-for-video-ads
   - /solutions/not-ai-slop
+  - /guides/beauty-ad-pack
 ---
 
 **Platforms handle AI in ads in two ways: labels you must add yourself, and labels the platform adds on its own. TikTok requires you to label significantly edited or AI-generated ads, Google Ads offers an AI label setting per asset and requires election advertisers to disclose synthetic content, Meta requires disclosure in political and social issue ads, and all of them may add a label automatically from their own tools or from C2PA data in the file.** Minor edits such as color correction or cropping generally do not need a label. Fully AI-made images, video or audio, and content that shows a real person or event that did not happen, do.
@@ -138,6 +139,16 @@ Two practical points from the C2PA's own FAQ: the metadata can be removed, on pu
 ## Where AdRender fits
 
 AdRender renders image and video ads with AI from real ads that are already running, among 100M+ searchable by niche and platform. Clone remakes a template video for your brand, and Playground makes a new video from a prompt. Treat what AdRender renders as AI-generated or AI-edited content and label it as each platform asks.
+
+All three pictures below were rendered. No person was photographed, and the products belong to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/fra-2.webp | A woman with orange blush holding the perfume on her open hand, "Sunset, bottled"
+ad: /ad-packs/beauty/ads/ski-4.webp | A woman in front of a blue sky with the serum in one hand and the cream in the other, "Morning" and "Night" next to them
+ad: /ad-packs/beauty/ads/gro-4.webp | The trimmer at a man's cheek, very close, orange light ring glowing, "Friday prices before Friday" and $69 on a glass panel
+caption: They look like photos, which is exactly why a label matters.
+```
 
 1. **Render your ads** from a template with your brand and product, in any of 11 ad sizes, with no watermark on any plan.
 2. **Review every render** for claims, people and products. A rendered person is not a customer, and a rendered demo has to match what your product really does.

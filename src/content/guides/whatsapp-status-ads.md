@@ -37,6 +37,7 @@ related:
   - /guides/vertical-video-safe-zones
   - /guides/ad-sizes-cheat-sheet
   - /lp/meta-ads-maker
+  - /guides/fashion-ad-pack
 ---
 
 **WhatsApp Status ads are full-screen 9:16 ads that show between people's Status updates in WhatsApp's Updates tab, never in personal chats. You run them from Meta's ads tools, and as of December 2026 Meta's developer docs say the Status placement only runs alongside Instagram Stories, is available globally except in the EU, the UK, Iran, Cuba, Russia and North Korea, and accepts a single image, a single video or a carousel.** A tap can open a WhatsApp chat with your business or a page on your website. If you already make Story ads, you already have the right shape.
@@ -116,6 +117,17 @@ People open the Updates tab to see what friends and channels posted. An ad that 
 - **Keep video short.** Status can hold long videos, but an ad should make its point in a few seconds.
 - **Use the carousel for range.** Up to 10 cards can show colors, sizes or a short how-to.
 - **Match the chat.** The person who taps lands in a conversation. Have the greeting and quick answers ready, as the [click-to-WhatsApp guide](/guides/click-to-whatsapp-ad) explains.
+
+### Three finished ads in 9:16
+
+The products belong to an example brand we set up with our own logo.
+
+```adset
+ad: /ad-packs/fashion/sizes/story-gown.webp | A woman in the cobalt gown on a sand-colored wall, "Made To Turn Heads" across the middle, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-tee.webp | A man running in the washed black tee under a dark blue sky, "Labor Day sale, 40% off" above him, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-sneaker.webp | A woman in violet in front of a huge moon wearing the sneakers, "Orbit, $129" beside her, full 9:16 height
+caption: One picture and one message each. For a chat, change the line to a question people can answer.
+```
 
 ## Common mistakes
 

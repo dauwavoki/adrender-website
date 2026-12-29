@@ -37,6 +37,7 @@ related:
   - /guides/instagram-carousel-ad
   - /solutions/multi-client-agencies
   - /lp/every-ad-size
+  - /guides/ai-product-shots
 ---
 
 **A LinkedIn carousel ad is 2 to 10 swipeable cards, each a square 1:1 JPG or PNG of at least 1080 x 1080 pixels and up to 10 MB, with a card headline of up to 45 characters and one introductory text of up to 255 characters above them. Carousel ads on LinkedIn are image only, and LinkedIn's own tips suggest starting with 3 to 5 cards.** The format works when the cards add up to something, such as a short story, a set of products or the main points of a report, rather than five unrelated images.
@@ -107,6 +108,19 @@ Some concrete ways to fill the cards:
 - **Before and after.** The messy way on one card, your way on the next.
 
 LinkedIn also suggests reusing content you already have: group pieces that share a theme, or break one large piece into cards.
+
+### One product in depth, on four cards
+
+The serum belongs to an example brand we set up with our own logo. The same order works for a software screen or a machine.
+
+```adsizes
+row: 1
+ad: /ad-packs/beauty/products/serum-floating.webp | The serum bottle floating on orange with drops of serum | Card 1 | 1080x1080
+ad: /ad-packs/beauty/products/serum.webp | Violet and magenta glass serum bottle on white | Card 2 | 1080x1080
+ad: /ad-packs/beauty/products/serum-hand.webp | The serum bottle held up in a hand outdoors in golden light | Card 3 | 1080x1080
+ad: /ad-packs/beauty/products/serum-six.webp | Six views of the serum bottle: front, back, side, corner, top and close-up | Card 4 | 1080x1080
+caption: The striking picture first, then the product, its size, and every side of it.
+```
 
 ## Writing the text
 

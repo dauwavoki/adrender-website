@@ -31,6 +31,16 @@ audio required.
 is, they don't need a 30-second story to buy. They need a clean image, a bold
 headline, a clear offer, and social proof.
 
+Three statics that do exactly that, with products from an example brand we set up with our own logo:
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/ski-2.webp | The violet serum tilted on a slice of grapefruit, "Soaks in fast", "Feels like water", "No sticky finish", and 20% off in a black box
+ad: /ad-packs/fashion/ads/jew-2.webp | The stone pendant in sunlight on wood and old paper, "Today only", $129 crossed out and $79
+ad: /ad-packs/fashion/ads/sho-4.webp | A woman carrying the sneakers, "strike a pose", $129 with $199 crossed out in the corner
+caption: Three benefits and a discount, a price for today, and a price next to the old one.
+```
+
 **Rapid iteration cycle.** Because statics are fast to produce, you can test far
 more angles, copy variations, and visual hooks per week — and find winning
 concepts faster. This is the exact gap AdRender is built to close: render

@@ -34,6 +34,7 @@ related:
   - /guides/creative-diversity-for-meta-andromeda
   - /guides/ads-for-cold-vs-warm-audiences
   - /solutions/creative-fatigue
+  - /guides/shoe-ad-examples
 ---
 
 **Frequency in Meta Ads Manager is the average number of times each person saw your ad, which works out to impressions divided by reach. It always rises with the date range, so read it over a fixed window such as 7 days, for each ad set and ad, next to click rate and cost per result. Meta only offers a hard frequency cap when the performance goal is Reach or ThruPlay; otherwise you lower frequency with a wider audience, a smaller budget or more ads.** A high number is not a problem on its own. It is a problem when results get worse as it climbs.
@@ -149,6 +150,16 @@ For Sales, Leads and Traffic campaigns, you control frequency indirectly:
 ## Where AdRender fits
 
 AdRender does not run campaigns, read your Ads Manager data or set caps. It helps with the part you control most directly: how many different ads the same people see. When an ad set's frequency climbs, new creative is usually the fastest fix.
+
+Here is how different the ads for one product can be. The sneaker belongs to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/sho-1.webp | A man in violet in front of a large moon wearing the sneakers, "Orbit Gear" at the side
+ad: /ad-packs/fashion/ads/sho-3.webp | Two hands holding the sneaker beside the headline "The 6pm stride is real"
+ad: /ad-packs/fashion/ads/sho-6.webp | A runner in the sneakers in a low starting pose with the word "Unstoppable" as wide as the ad
+caption: A moon, a pair of hands and a runner. Same sneaker, three reasons to look again.
+```
 
 1. **Add your brand** by scanning your website, uploading assets or connecting your Shopify store, on every plan including Free.
 2. **Pick new templates** from 100M+ real running ads, searchable by niche and platform. Choose formats you are not already running, so repeat viewers see a genuinely different ad.

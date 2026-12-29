@@ -37,6 +37,7 @@ related:
   - /guides/pinterest-catalog-from-shopify
   - /guides/dynamic-product-ads-for-shopify
   - /solutions/full-catalog-scale
+  - /guides/bath-and-body-ad-examples
 ---
 
 **To sync your Shopify catalog to TikTok, install the TikTok app from the Shopify App Store, connect your TikTok for Business account, Business Center and Ads Manager account, and set up the pixel. TikTok then builds a marketing catalog from your store's primary market, and you can check each product's status under Settings, then Product Catalog, in the TikTok app.** Fix any disapproved products in Shopify, then use the catalog in Catalog Ads that send people to your website. The catalog supplies titles, prices and photos. Short videos that show the product in use are still yours to make, and TikTok lets you add them to the catalog.
@@ -123,6 +124,19 @@ A catalog carousel shows your product photos and prices. That works well for peo
 | Source | Your Shopify product photos | Videos you make for each product |
 | Best for | Retargeting people who browsed | Reaching new people in the feed |
 | Upkeep | Follows the sync | New versions when results drop |
+
+### What an ad adds to the photo
+
+The picture in the middle shows the bottle. The ad adds a person, a question and a price. The body wash belongs to an example brand we set up with our own logo.
+
+```pair
+id: BAT-4
+template: /ad-packs/beauty/templates/bat-4.webp | Wide ad with a woman holding a torn photo of her own face with dull skin, a tube, a question, a price
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+output: /ad-packs/beauty/ads/bat-4.webp | A woman holding the body wash and a torn photo of herself just out of bed, 7:00 am and 7:15 am, $24 crossed out and $18
+```
+
+This is an image, so it also works in a carousel. A video does the same job with movement.
 
 ## Make catalog videos in AdRender
 

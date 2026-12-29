@@ -35,6 +35,7 @@ related:
   - /guides/tiktok-catalog-from-shopify
   - /guides/dynamic-product-ads-for-shopify
   - /lp/shopify-ad-maker
+  - /guides/jewelry-ad-examples
 ---
 
 **To get your Shopify products onto Pinterest, install Pinterest's own app from the Shopify App Store. It connects your product feed, turns your products into product Pins and syncs your collections as product groups. Then check Catalog diagnostics for errors, build product groups, and create a campaign with the Sales objective to run shopping ads.** Syncing is free. Pinterest says it charges only when you buy ads, and that it will not advertise your products until you create ads yourself.
@@ -142,6 +143,15 @@ If a product has both an image and a video, Pinterest says the video is promoted
 AdRender does not manage your catalog, product Pins or product groups. Those come from Shopify through Pinterest's app. Shopping ads show your own product photos from the feed.
 
 Where AdRender helps is everything around the catalog: standard image and video Pins for prospecting, seasonal campaigns, or a single hero product.
+
+The same necklace in both jobs. It belongs to an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/products/necklace.webp | Gold chain necklace with a pendant of violet, magenta and orange stones, on white | Product photo | 1080x1080
+ad: /ad-packs/fashion/sizes/2x3.webp | Two stone pendants on violet with "Crafted For The Bold", in the tall 2:3 Pin shape | Rendered Pin, 2:3 | 1000x1500
+caption: Left: what a shopping ad takes from the catalog. Right: an image Pin made in AdRender.
+```
 
 1. **Connect your store.** In Brands & Campaigns, enter your store address and press Connect Shopify Store. Your catalog syncs on every plan, including Free, and each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 2. **Find templates.** Search 100M+ real ads already running, by niche and platform, and press Use on ones that fit a vertical feed.

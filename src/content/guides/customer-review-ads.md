@@ -33,6 +33,7 @@ related:
   - /guides/write-video-ad-hooks
   - /lp/ugc-creator-scale
   - /lp/shopify-ad-maker
+  - /guides/lash-and-brow-ad-examples
 ---
 
 **To turn customer reviews into ads honestly, use only real reviews, ask the customer before you feature them, quote them word for word, pick reviews that reflect what most buyers experience, and disclose any free product, payment or other connection. Never write, buy or invent a review.** In the US, the FTC's Endorsement Guides and its rule on consumer reviews and testimonials set these rules, and the platforms add their own. This guide is general information, not legal advice.
@@ -81,6 +82,19 @@ A line from a real buyer answers the question a stranger is asking: does this wo
 - **Review stack.** Three short reviews on one image, each about a different benefit.
 - **Screenshot style.** The review as it looks in your store, with the customer's permission and nothing edited.
 - **Video with on-screen quote.** The product in use, with the review as text. If a real customer records a video, that is the strongest version.
+
+### A quote card, from template to finished ad
+
+The template has a customer's name, stars and a quote in the bubble. Our mascara belongs to an example brand we set up with our own logo, so it has no customers yet. We put a plain product line in the bubble instead of making up a review.
+
+```pair
+id: LAS-2
+template: /ad-packs/beauty/templates/las-2.webp | Large white speech bubble with a customer quote above an open mascara on beige
+product: /ad-packs/beauty/products/mascara.webp | Open mascara with a twisted violet and magenta tube and a gold cap
+output: /ad-packs/beauty/ads/las-2.webp | White speech bubble with "One wand. No clumps." above the open mascara on pale violet
+```
+
+With a real review this becomes your quote card: the customer's own words in the bubble, the first name below it, and the product underneath.
 
 ## Common mistakes
 

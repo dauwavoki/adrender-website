@@ -33,6 +33,7 @@ related:
   - /guides/facebook-carousel-ad
   - /lp/meta-ads-maker
   - /lp/instagram-ad-maker
+  - /guides/jewelry-ad-examples
 ---
 
 **Threads ads are image, video or carousel ads that run in the Threads home feed through a normal Meta campaign. Make single images and videos at 4:5 (for example 1080 x 1350) because anything taller is cropped to 4:5, make carousel cards square because Threads crops them to 1:1, and keep images at least 500 pixels wide. Then make sure the Threads feed placement is switched on in the ad set.** There is no separate Threads ad tool. You extend a campaign you already run in Ads Manager, so the work is mostly about making creative that survives Threads' crops and reads well in a text-first feed.
@@ -70,6 +71,18 @@ The crop rules are the part that catches people out.
 - **A 4:5 feed ad** shows in full. If you already make Instagram feed ads at 4:5, those carry over cleanly. The [Instagram feed ad guide](/guides/instagram-feed-ad-4x5) covers that layout.
 - **A wide 1.91:1 image** shows in full but takes up little space on a phone.
 - **Carousel cards** become squares. A 4:5 card loses its top and bottom, so build carousel cards at 1:1 from the start. The [Facebook carousel guide](/guides/facebook-carousel-ad) covers card structures that work.
+
+### The same ad in three shapes
+
+The necklace belongs to an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/9x16.webp | Two stone pendants on violet with "Crafted For The Bold", tall Story size | 9:16 | 1080x1920
+ad: /ad-packs/fashion/sizes/4x5.webp | Two stone pendants on violet with "Crafted For The Bold", portrait | 4:5 | 1080x1350
+ad: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square | 1:1 | 1080x1080
+caption: Threads would show only the middle of the first one. The second shows in full, and the third is the shape for carousel cards.
+```
 
 ## How to set up a Threads ad in Ads Manager
 

@@ -36,6 +36,7 @@ related:
   - /guides/meta-conversions-api-on-shopify
   - /guides/break-even-roas
   - /lp/shopify-ad-maker
+  - /guides/shoe-ad-examples
 ---
 
 **To track Google Ads conversions on Shopify, install the Google & YouTube app (made by Google), connect your Google Ads account, confirm the events it sends, turn on enhanced conversions and accept Google's customer data terms. Then check in Google Ads that the app's purchase action is primary and shows as Active, and remove any old Google Ads code so purchases are not counted twice.** The app replaces the old method of pasting a tag into your theme or checkout, which Shopify's newer checkout no longer supports well.
@@ -112,6 +113,16 @@ If you also run Meta ads, the same double-counting rules apply there. The [Meta 
 ## Where AdRender fits
 
 Conversion tracking tells you which ads sell. It works best when you have several real creative options to compare, and that is the part AdRender speeds up.
+
+Three options worth comparing, all for the same sneaker. It belongs to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/sho-2.webp | A man wearing the sneakers on a rock above, the pair alone on a rock below, "Step into the future"
+ad: /ad-packs/fashion/ads/sho-4.webp | A woman carrying the sneakers, "strike a pose", $129 with $199 crossed out in the corner
+ad: /ad-packs/fashion/ads/sho-5.webp | The sneakers on someone's feet, one foot up on a dark block, logo on the left
+caption: Worn and alone, with a price, and close to the ground.
+```
 
 1. **Connect your store.** In Brands & Campaigns, type your store address and press Connect Shopify Store, or install AdRender from the Shopify App Store. Shopify sync works on every plan, including Free, so your products, images and prices are ready to use.
 2. **Start from ads already running.** Pick templates from 100M+ real ads, searchable by niche and platform, and filter by Google for display and Performance Max layouts.

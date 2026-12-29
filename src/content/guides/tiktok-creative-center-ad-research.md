@@ -33,6 +33,7 @@ related:
   - /solutions/tiktok-ad-maker
   - /guides/tiktok-video-ad
   - /guides/ugc-style-video-ads
+  - /guides/mens-grooming-ad-examples
 ---
 
 **To research TikTok ads, log in to TikTok Creative Center, open Inspiration and then Top Ads, filter by region, industry and campaign objective, sort by a metric such as click-through rate, and open See Analytics on the best ads to find the second where attention peaks.** That tells you which hooks and formats are working on TikTok. To act on it, AdRender starts from templates taken from 100M+ real ads that are already running, which you can search by niche and platform, and remakes the one you pick with your own brand and product, so you do not need a shoot.
@@ -77,6 +78,15 @@ TikTok notes that the ads in Top Ads are authorized by advertisers in TikTok Ads
 ## Turn research into ads in AdRender
 
 Creative Center shows you what works on TikTok. The next job is making your own version without filming every idea.
+
+An image ad shows the idea best on a page. The hook on the left is a question about waiting for a sale. Ours keeps the question and changes the day, the product and the price. The trimmer belongs to an example brand we set up with our own logo.
+
+```pair
+id: GRO-3
+template: /ad-packs/beauty/templates/gro-3.webp | Gold trimmer kit on its stand in dark smoke, a sale headline with a question, crossed-out price, saving, button
+product: /ad-packs/beauty/products/kit.webp | The trimmer in its charging stand with four combs and a nose trimmer head
+output: /ad-packs/beauty/ads/gro-3.webp | The trimmer kit in orange and violet smoke, "Why wait for Friday?", $89 crossed out and $69, save $20
+```
 
 1. **Set up your brand.** In Brands & Campaigns press Add, type your website and press Scan. Your logo, colors, voice, audience and products fill in, with ad copy lines such as hooks and calls to action for each product. Shopify stores can connect on any plan, including Free.
 2. **Find a matching template.** Open Templates, switch to video and search 100M+ real running ads by niche and platform. Pick one with the hook type or format you noted in Top Ads and press Use.

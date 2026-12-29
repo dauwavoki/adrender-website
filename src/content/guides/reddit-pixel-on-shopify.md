@@ -35,6 +35,7 @@ related:
   - /guides/snapchat-pixel-on-shopify
   - /guides/utm-parameters-for-meta-ads
   - /guides/native-style-static-ads
+  - /guides/beauty-ad-pack
 ---
 
 **To set up the Reddit Pixel on Shopify, install Reddit's own Reddit Ads app from the Shopify App Store, sign in with the Reddit Ads account you advertise from, and let the app add the pixel. Reddit's listing describes it as a codeless pixel setup that can also sync your catalog for Dynamic Product Ads. Remove any Reddit Pixel code pasted into your theme first, then confirm in Shopify and in Reddit Ads Manager that each visit, add to cart and purchase is reported once.** The app is free to install; you pay Reddit for the ads.
@@ -118,6 +119,20 @@ Tag every Reddit ad link with UTM parameters too, so you can compare Reddit's re
 ## Make Reddit ads in AdRender
 
 Reddit ads sit inside community threads, so the ones that look like a useful post usually do better than ones that look like a banner. AdRender makes the creative; it does not install pixels, run campaigns or publish ads.
+
+This one could be a photo from somebody's kitchen. The template is a real ad that looks like a phone photo, and the boxes on the right belong to an example brand we set up with our own logo.
+
+```pair
+id: BPK-1
+template: /ad-packs/beauty/templates/bpk-1.webp | Phone photo of a pyramid of colorful boxes on a kitchen counter with plants, two captions like in a Story
+product: /ad-packs/beauty/products/serum.webp | Violet to magenta glass serum bottle with a gold collar and a white dropper
+product: /ad-packs/beauty/products/mist.webp | Orange to coral glass hair mist bottle with a gold spray head
+product: /ad-packs/beauty/products/stick.webp | Magenta color stick in a twisted case with a gold ring
+product: /ad-packs/beauty/products/perfume.webp | Triangle perfume bottle, orange to red, with a gold cap that looks like melting metal
+product: /ad-packs/beauty/products/mascara.webp | Open mascara with a twisted violet and magenta tube and a gold cap
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+output: /ad-packs/beauty/ads/bpk-1.webp | Phone-style photo of a pyramid of colorful AdRender boxes with the products lined up in front, "Full restock. 30% OFF."
+```
 
 1. **Connect your store.** In Brands & Campaigns, enter your your-store.myshopify.com address, press Connect Shopify Store and approve read access to products. Your catalog syncs on every plan, including Free, and AdRender writes ad copy lines for each product.
 2. **Find templates.** Open Templates and search 100M+ real running ads by niche and platform. Plain, native-looking layouts often suit Reddit. The [native-style static ads guide](/guides/native-style-static-ads) covers that look.

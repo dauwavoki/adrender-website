@@ -36,6 +36,7 @@ related:
   - /guides/ad-creative-testing-framework
   - /lp/meta-ads-maker
   - /solutions/no-prompt-engineering
+  - /guides/beauty-ad-pack
 ---
 
 **Facebook ad copy has three parts. Primary text sits above the image and carries the message, the headline sits under the image and names the offer, and the description is an optional short line that supports it. Meta's ads guide suggests 50 to 150 characters of primary text and a headline of about 27 characters for Facebook Feed, so open with the benefit or the offer, put the action in the headline, and never rely on the description.** The image stops the scroll. The copy tells people why to tap.
@@ -91,6 +92,18 @@ The headline sits next to the button, so think of it as the button's label. Name
 - "20% off until Sunday"
 
 Avoid repeating the first line of primary text. Each field should add something.
+
+### When the picture already has a line on it
+
+The line on the image and the headline next to the button should not say the same thing. On these three the picture carries the idea, so the headline field is free for the price or the offer. The products belong to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/hai-2.webp | The hair mist in the middle, "Ultra" on the left and "light." on the right, one short sentence below
+ad: /ad-packs/beauty/ads/fra-2.webp | A woman with orange blush holding the perfume on her open hand, "Sunset, bottled"
+ad: /ad-packs/beauty/ads/mak-2.webp | Three color sticks in magenta, plum and orange with matching swatches below, "One Stick. Cheeks and Lips."
+caption: "Ultra light.", "Sunset, bottled" and "One stick. Cheeks and lips."
+```
 
 ## Five formulas with examples
 

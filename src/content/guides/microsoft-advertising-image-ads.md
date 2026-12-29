@@ -35,6 +35,7 @@ related:
   - /guides/make-ads-in-microsoft-designer
   - /guides/ad-sizes-cheat-sheet
   - /lp/every-ad-size
+  - /guides/jewelry-ad-examples
 ---
 
 **Microsoft Advertising has three main places for image ads: multimedia ads in search, Audience ads on its display and native placements, and Performance Max across the whole network. All three need a landscape 1.91:1 image, so build one at 1200 x 628, and multimedia ads and Performance Max also need a square 1:1 image, so add 1200 x 1200. Use JPEG or PNG under 5 MB, and keep text on the image light.** If you already run Google Ads, Google Import can bring most of this across, but it skips images that miss Microsoft's size rules, so plan to fill gaps.
@@ -71,6 +72,19 @@ General image rules from the same documentation:
 - **Largest size:** 2592 pixels wide and 2048 pixels high, while keeping a supported aspect ratio.
 
 Multimedia ads also need a call to action, which Audience ads do not.
+
+### One ad in three of these shapes
+
+The necklace belongs to an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/300x600.webp | Two stone pendants on violet with "Crafted For The Bold", half page | 1:2 | 300x600
+ad: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square | 1:1 | 1080x1080
+row: 1
+ad: /ad-packs/fashion/sizes/1200x628.webp | Two stone pendants on violet with "Crafted For The Bold", wide feed banner | 1.91:1 | 1200x628
+caption: The two required shapes, square and landscape, and the optional tall one. Each was laid out for its shape.
+```
 
 ## Audience ad image sizes
 

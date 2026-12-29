@@ -35,6 +35,7 @@ related:
   - /guides/google-performance-max-image-assets
   - /guides/resize-one-ad-into-every-size
   - /lp/every-ad-size
+  - /guides/jewelry-ad-examples
 ---
 
 **Google Ads accepts animated banners as GIF image ads or, for approved accounts, HTML5 ads. An animated GIF must be 150 KB or less, slower than 5 frames per second, and stop within 30 seconds, with any loops inside that time. HTML5 ads are uploaded as a ZIP of up to 600 KB and need account-level access that Google grants only to accounts that meet its criteria.** For many stores a responsive display ad built from good static images does the same job with less work, so decide whether you need motion before you build it.
@@ -95,6 +96,21 @@ A display banner is usually seen for a second or two, often at the edge of the e
 Keep the end frame strong enough to work as a static ad on its own, because many people will only ever see that frame. Keep the motion gentle: a slide or a fade between frames reads better than flashing, and it keeps you clear of the strobing rule.
 
 For a GIF, slow frame changes also keep the file small. Every frame adds weight, so a three-frame GIF with flat colors fits under 150 KB far more easily than one with photo backgrounds and many frames.
+
+### An end frame at four sizes
+
+This is a static ad with the product, one line and the logo, laid out again for every shape. The necklace belongs to an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/300x250.webp | Two stone pendants on violet with "Crafted For The Bold", medium rectangle | 300 x 250 | 300x250
+ad: /ad-packs/fashion/sizes/160x600.webp | Two stone pendants on violet with "Crafted For The Bold", skyscraper | 160 x 600 | 160x600
+row: 1
+ad: /ad-packs/fashion/sizes/728x90.webp | Two stone pendants on violet with "Crafted For The Bold", leaderboard | 728 x 90 | 728x90
+row: 1
+ad: /ad-packs/fashion/sizes/320x50.webp | Two stone pendants on violet with "Crafted For The Bold", mobile banner | 320 x 50 | 320x50
+caption: If your last frame looks this complete, the banner still works after the movement stops.
+```
 
 ## How to upload animated banners
 

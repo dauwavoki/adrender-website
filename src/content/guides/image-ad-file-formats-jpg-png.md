@@ -37,6 +37,7 @@ related:
   - /guides/x-image-ad
   - /guides/tiktok-carousel-ad
   - /lp/every-ad-size
+  - /guides/beauty-ad-pack
 ---
 
 **Use JPG for photo-heavy image ads and PNG for ads built from flat colors, logos and sharp text. Every major ad platform accepts both. The limit that usually decides things is file size: Meta allows 30 MB, Pinterest 20 MB, LinkedIn and X 5 MB, but Google's uploaded display ads must be 150 KB or less and TikTok suggests about 100 KB for carousel images.** Export at the platform's recommended dimensions, flatten any transparency, and check text and edges at full size after you compress.
@@ -59,6 +60,18 @@ A few practical rules follow from this:
 - **A graphic ad with a flat background, big type and a logo** is usually sharper and often smaller as PNG.
 - **A screenshot ad,** such as an app screen or a review card, belongs in PNG, because fine text is where JPG compression shows first.
 - **Not sure?** Export both and compare file size and sharpness side by side at 100 percent zoom.
+
+### Which format for which ad
+
+Three finished ads. The products belong to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/fra-3.webp | The perfume in wet sand at sunset, a couple dancing out of focus behind it, "Where Evening Meets the shore", only $49
+ad: /ad-packs/beauty/ads/hai-1.webp | The orange hair mist, very large, spraying to the left on a warm peach background, "A light mist for smooth, glossy hair."
+ad: /ad-packs/beauty/ads/bpk-4.webp | Two white puzzle frames with the body wash and the serum, "Free samples with every order", flat 10% off
+caption: The beach and the soft close-up are photos, so save them as JPG. The last one has flat color, frames and text, so PNG keeps its edges clean.
+```
 
 ## What each platform accepts, as of December 2026
 

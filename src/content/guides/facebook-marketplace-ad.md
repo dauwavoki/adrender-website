@@ -34,6 +34,7 @@ related:
   - /guides/lifestyle-vs-studio-product-shots
   - /guides/write-facebook-ad-copy
   - /lp/meta-ads-maker
+  - /guides/womens-clothing-ad-examples
 ---
 
 **A Facebook Marketplace ad is a regular Meta ad that runs in the Marketplace placement, among the items people browse to buy. Meta's ads guide lists a square 1:1 image or video of at least 1080 x 1080 pixels, 125 characters of primary text and a 40-character headline, and Meta's placement docs say Marketplace must run together with Facebook Feed.** Because people in Marketplace are already shopping, the ads that fit best look like a clear, honest product listing and send people to a page where the price and product match what they saw.
@@ -115,6 +116,19 @@ Marketplace is full of product photos taken by sellers. Your ad should look like
 7. **Send people to the matching product.** A Marketplace click on a specific item that lands on your homepage wastes the interest. Link the exact product page.
 
 The [Facebook ad copy guide](/guides/write-facebook-ad-copy) covers primary text and headlines in more depth.
+
+### One item, a plain background and the price
+
+The template sells a sweater, and ours sells a gown that belongs to an example brand we set up with our own logo. It is still clearly an ad from a brand.
+
+```pair
+id: WOM-2
+template: /ad-packs/fashion/templates/wom-2.webp | Studio shot of a woman in a blue sweater with the sale price in very large type and the old price below
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-2.webp | The cobalt gown on gray with $149 in very large type and "instead of $450" below
+```
+
+This one was rendered at 4:5. For Marketplace, pick the square size.
 
 ## Who Marketplace ads suit
 

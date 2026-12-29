@@ -33,6 +33,7 @@ related:
   - /guides/tiktok-creative-center-ad-research
   - /guides/ad-creative-testing-framework
   - /vs-canva
+  - /guides/mens-grooming-ad-examples
 ---
 
 **A fair comparison ad compares things a buyer can check, such as price, size, ingredients or warranty, states clearly what was compared and when, and has proof for every claim. Compare against a category ("regular razors") unless you have a good reason and solid proof to name a competitor, and never use a competitor's logo, product shots or brand assets.** That keeps you on the right side of the FTC in the US and of Meta's and TikTok's rules on third-party brands. This guide is general information, not legal advice.
@@ -74,6 +75,19 @@ People are already comparing. A buyer looking at your product usually has anothe
 - **Split screen.** Two halves of one image, each showing the product in use. Works well for speed, mess or size.
 - **Cost over time.** "One bottle lasts 3 months vs 4 refills" with a simple total. Only use numbers you can show.
 - **Video side by side.** Both products doing the same task at the same time. TikTok's creative best practices suggest putting the value proposition in the first three seconds, so open on the difference.
+
+### A comparison without a rival
+
+"Sorry old razor" compares with a habit, not with a competitor. The template did the same to hair gel. The trimmer belongs to an example brand we set up with our own logo.
+
+```pair
+id: GRO-2
+template: /ad-packs/beauty/templates/gro-2.webp | Man in teal reaching across a checkered floor toward a giant tub of hair paste, Sorry hair gel in huge type, signed at the bottom
+product: /ad-packs/beauty/products/trimmer.webp | Dark beard trimmer with sharp facets and an orange light ring
+output: /ad-packs/beauty/ads/gro-2.webp | A man in burnt orange reaching across a checkered floor behind a giant trimmer, "Sorry old razor", signed AdRender
+```
+
+It makes no claim about another brand, so there is much less to prove. That makes it a good first comparison ad to test.
 
 ## Common mistakes
 

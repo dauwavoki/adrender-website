@@ -37,6 +37,7 @@ related:
   - /guides/facebook-carousel-ad
   - /guides/ad-sizes-cheat-sheet
   - /lp/every-ad-size
+  - /guides/ai-product-shots
 ---
 
 **An X carousel ad is a promoted post with 2 to 6 swipeable cards, each an image, a video or a mix of both, all in one aspect ratio. Square 1:1 at 800 x 800 pixels or larger works for image and video carousels, 1.91:1 (800 x 418) is also listed for images and 16:9 (800 x 450) for videos, and website headlines can be up to 70 characters.** You can send every card to one website or app, or, with a multi-destination carousel, give each card its own web link and headline.
@@ -114,6 +115,19 @@ A few more that follow from how carousels display:
 - **Write headlines to about 50 characters** so they show in full.
 
 X's carousel page also cites Nielsen Brand Effect studies (US, UK, Japan and Canada, 2015 to 2018) that using three or more ad formats raised campaign awareness by 20 percent and purchase intent by 7 percent compared with one format. That is X's citation of older research, but it is a reason to run a carousel next to your single image and video ads rather than instead of them.
+
+### Four cards that belong together
+
+The products belong to an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/beauty/products/stick.webp | Open magenta color stick with its cap beside it | Card 1 | 1080x1080
+ad: /ad-packs/beauty/products/mascara.webp | Open mascara in a violet and magenta tube | Card 2 | 1080x1080
+ad: /ad-packs/beauty/products/brushes.webp | Five makeup brushes in a gold cup | Card 3 | 1080x1080
+ad: /ad-packs/beauty/products/bag.webp | Quilted violet makeup bag | Card 4 | 1080x1080
+caption: The color, the lashes, the tools, and the bag it all goes in. One visual style on every card.
+```
 
 ## Common mistakes
 

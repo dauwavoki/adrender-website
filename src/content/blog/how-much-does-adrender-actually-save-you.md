@@ -54,6 +54,19 @@ On AdRender's Pro plan, the same $99/mo that produces your static ads also cover
 
 **Hundreds of ads.** Ready to test in minutes, not days.
 
+Six examples, each made from a real ad and a product of an example brand we set up with our own logo:
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/sho-6.webp | A runner in the sneakers in a low starting pose with the word "Unstoppable" as wide as the ad
+ad: /ad-packs/beauty/ads/fra-4.webp | The perfume in gold light on black, "Afterglow" in handwriting under "Back by popular demand"
+ad: /ad-packs/fashion/ads/kid-4.webp | Eight kids in a row on white, each in the dino set in a different color
+ad: /ad-packs/beauty/ads/ski-2.webp | The violet serum tilted on a slice of grapefruit, "Soaks in fast", "Feels like water", "No sticky finish", and 20% off in a black box
+ad: /ad-packs/fashion/ads/bag-4.webp | A hand holding the orange handbag against a white dress, "50% off the Origami Collection"
+ad: /ad-packs/beauty/ads/gro-2.webp | A man in burnt orange reaching across a checkered floor behind a giant trimmer, "Sorry old razor", signed AdRender
+caption: In 2K, these were 2 tokens each.
+```
+
 Static or video — same workflow, same brand, same plan.
 
 No briefing calls. No waiting on revisions. No $150-a-day retainer. Just pick a template, render, and test.

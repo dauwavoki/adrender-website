@@ -36,6 +36,7 @@ related:
   - /guides/write-facebook-ad-copy
   - /guides/facebook-carousel-ad
   - /lp/meta-ads-maker
+  - /guides/skincare-ad-examples
 ---
 
 **A click-to-Messenger ad is a normal Facebook or Instagram ad whose button opens a Messenger chat with your business instead of a website. To run one, pick an objective such as Engagement, Sales, Traffic or Leads, set Messenger as the message destination, and replace the default greeting with one that matches the ad. Meta's policy page says that once someone messages you from the ad, you may have up to 7 days to reply, instead of the usual 24 hours.** The chat replaces the landing page, so the creative has to give people a reason to ask a question, and someone has to answer it.
@@ -124,6 +125,19 @@ Policies change, so read Meta's current Messenger Platform policy before you bui
 4. **Keep the primary text short.** One benefit and one prompt. The [Facebook ad copy guide](/guides/write-facebook-ad-copy) covers the rest.
 5. **Use a carousel for a range.** Each card can show an item people can ask about. The [Facebook carousel guide](/guides/facebook-carousel-ad) has structures that work.
 6. **Make one size per placement.** A 4:5 image for Feed and a 9:16 version for Stories and Reels.
+
+### A question on the picture
+
+An ad that asks something already sounds like a chat. The template asks about butter, and ours asks about cream. The cream belongs to an example brand we set up with our own logo.
+
+```pair
+id: SKI-5
+template: /ad-packs/beauty/templates/ski-5.webp | Hands with gold rings squeezing thick cream out of a pouch, a question in thin serif type, two spending levels, a red badge
+product: /ad-packs/beauty/products/cream.webp | Open violet and magenta jar of pink face cream with a gold lid
+output: /ad-packs/beauty/ads/ski-5.webp | Hands with gold rings holding the open cream jar with a thick wave of cream, "Back for more Cream?", spend $75 or $125 and save
+```
+
+For a Messenger ad, replace the offer with your prompt, such as "Questions? Message us".
 
 ## Common mistakes
 

@@ -34,6 +34,7 @@ related:
   - /guides/ugc-style-video-ads
   - /guides/ad-creative-brief
   - /lp/solo-founder
+  - /guides/mens-grooming-ad-examples
 ---
 
 **A founder story ad has the person who started the brand explain, in their own words, why the product exists and what they did differently, then invite the viewer to try it. It works best when that reason is also the reason to buy, and it only works if every part of the story is true.** Film it on a phone at eye level, keep it to 15 to 45 seconds, and turn the strongest line into static ads as well.
@@ -98,6 +99,19 @@ Founder stories do not need video to work.
 - **Founder letter.** A short note in your own words, set like a letter with your signature line. Keep it to three or four sentences in the ad and link to the full version on your About page.
 - **Origin timeline.** Three or four dated steps, such as first batch, first market stall, first shop, today. Every date has to be real.
 - **Then and now.** An early photo next to today's workshop or product. Use your actual photos.
+
+### A letter with a signature
+
+This one is a letter in three words, signed at the bottom. The template says sorry to hair gel, and ours says sorry to the old razor. The trimmer belongs to an example brand we set up with our own logo.
+
+```pair
+id: GRO-2
+template: /ad-packs/beauty/templates/gro-2.webp | Man in teal reaching across a checkered floor toward a giant tub of hair paste, Sorry hair gel in huge type, signed at the bottom
+product: /ad-packs/beauty/products/trimmer.webp | Dark beard trimmer with sharp facets and an orange light ring
+output: /ad-packs/beauty/ads/gro-2.webp | A man in burnt orange reaching across a checkered floor behind a giant trimmer, "Sorry old razor", signed AdRender
+```
+
+For a founder letter, put your own two or three sentences where the headline is, and sign with your own name.
 
 ## The honesty rules
 
