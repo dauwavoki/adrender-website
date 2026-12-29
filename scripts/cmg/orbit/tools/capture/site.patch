@@ -1,0 +1,162 @@
+--- a/src/components/ShowcaseTest/desktop/adslib.tsx
++++ b/src/components/ShowcaseTest/desktop/adslib.tsx
+@@ -66,7 +66,13 @@
+ const COLL = [1, 2, 1, 2, 1, 2, 0, 0]
+ const DATES = ['Nov 18, 2026', 'Nov 17, 2026', 'Nov 15, 2026', 'Nov 14, 2026', 'Nov 12, 2026', 'Nov 10, 2026', 'Nov 21, 2026', 'Nov 21, 2026']
+ 
+-export const LIB_ADS: LibAd[] = SRC.map((file, index) => {
++export const LIB_FIRST=["ski-3", "ski-2", "bpk-4", "ski-6", "too-5", "bpk-2", "ski-4", "bpk-6", "bpk-1"]
++export const LIB_REST=["bag-4", "bag-1", "bag-3", "bag-6", "bag-2", "bag-5", "sho-6", "sho-2", "sho-4", "sho-5", "sho-3", "sho-1", "fra-4", "fra-3", "fra-2", "fra-1", "fra-6", "fra-5", "wom-1", "jew-6", "gro-2", "mak-4", "bat-1", "kid-4", "men-5", "str-5", "hai-1", "wom-5", "jew-3", "gro-3", "mak-3", "bat-6", "men-1", "kid-6", "str-1", "hai-2", "las-1", "wom-3", "jew-2", "gro-4", "mak-6", "bat-5", "men-4", "str-6", "act-4", "las-2", "wom-6", "jew-4", "gro-1", "mak-1", "bat-2", "kid-1", "men-3", "str-3", "act-1", "hai-6", "too-3", "ski-5", "jew-1", "gro-5", "mak-2", "kid-5", "men-6", "act-6", "too-1", "ski-1", "wom-4", "jew-5", "bat-3", "str-2", "swi-3", "too-6"]
++const PROD: Record<string,string>={"ski": "Face Serum", "too": "Face Serum", "bpk": "Face Serum", "bag": "Origami Bag", "sho": "Orbit Sneakers", "fra": "Afterglow Perfume", "wom": "Cobalt Gown", "jew": "Impossible Pendant", "gro": "The Edge Trimmer", "mak": "Color Stick", "bat": "Swirl Body Wash", "hai": "Hair Mist", "str": "Wave Tee", "men": "Varsity Jacket", "swi": "Wave Swimsuit", "kid": "Dino Set", "act": "Stripe Leggings", "las": "Twist Mascara"}
++const bea=['bat','bpk','fra','gro','hai','las','mak','ski','too']
++const apath=(g:string)=>'/ad-packs/'+(bea.includes(g.slice(0,3))?'beauty':'fashion')+'/ads/'+g+'.webp'
++export const LIB_ADS: LibAd[] = [...LIB_FIRST,...LIB_REST].map((g,i)=>({id:'a'+(i+1),src:apath(g),ratio:'4:5',product:PROD[g.slice(0,3)],copy:'',coll:0,ready:(window as any).__batch?((window as any).__batch as number[])[0]<=i&&i<((window as any).__batch as number[])[1]:i<9,kw:'',res:'2K',tier:'Standard',date:'Dec 29, 2026'}))
++export const LIB_OLD: LibAd[] = SRC.map((file, index) => {
+   const product = WORDS[file].product
+   return {
+     id: `a${index + 1}`,
+@@ -107,10 +113,7 @@
+ 
+ export const LIB_COLLECTIONS = ['Spring launch', 'Retargeting']
+ 
+-const RENDERING = [
+-  { id: 'r1', product: BRAND.products[0].name },
+-  { id: 'r2', product: BRAND.products[1].name },
+-]
++const RENDERING = Array.from({length:9},(_,i)=>({ id: 'r'+i, product: BRAND.products[0].name }))
+ const FAILED = [
+   { id: 'f1', product: BRAND.products[2].name, size: '1080×1350', when: '11/21/2026, 4:28:37 AM', until: 'Nov 28, 4:28 AM', model: 'Standard', res: '1K', kept: true },
+   { id: 'f2', product: BRAND.products[3].name, size: '300×600', when: '11/20/2026, 9:12:05 PM', until: 'Nov 27, 9:12 PM', model: 'Standard', res: '1K', kept: false },
+@@ -119,10 +122,10 @@
+ export function libCounts(state: SceneState) {
+   const { lt } = state
+   return {
+-    library: adsOf(state).filter((ad) => !ad.ready || lt.approved.includes(ad.id)).length,
+-    ready: adsOf(state).filter((ad) => ad.ready && !lt.approved.includes(ad.id)).length,
+-    rendering: RENDERING.length,
+-    failed: lt.cleared ? 0 : FAILED.length,
++    library: (window as any).__cnt?.[0] ?? adsOf(state).filter((ad) => !ad.ready || lt.approved.includes(ad.id)).length,
++    ready: (window as any).__cnt?.[1] ?? adsOf(state).filter((ad) => ad.ready && !lt.approved.includes(ad.id)).length,
++    rendering: (window as any).__cnt?.[2] ?? RENDERING.length,
++    failed: 0,
+   }
+ }
+ 
+@@ -433,7 +436,7 @@
+           )}
+         </div>
+       ) : lt.tab === 'rendering' ? (
+-        <div className={cx('sc-sv-grid', lt.cols === 4 && 'is-four', phone && 'is-phone')} data-sc="sc-lb-grid">
++        <div className={cx('sc-sv-grid', 'is-four scv2-five', phone && 'is-phone')} data-sc="sc-lb-grid">
+           {RENDERING.map((item) => (
+             <RenderingCard key={item.id} product={item.product} />
+           ))}
+--- a/src/components/ShowcaseTest/showcaseData.ts
++++ b/src/components/ShowcaseTest/showcaseData.ts
+@@ -33,22 +33,50 @@
+ const videoClip = (n: string) => `/app-preview/video-${n}.mp4`
+ 
+ export const IMAGE_TEMPLATES: Media[] = [
+-  { id: 'i1', src: still('13'), title: 'Stride Co', niche: 'Sports/Fitness', days: 214, tint: '#e5484d', brand: 'Stride Co', kw: 'running sport shoes' },
+-  { id: 'i2', src: still('04'), title: 'Sole Theory', niche: 'Fashion', days: 186, tint: '#d9778f', brand: 'Sole Theory', kw: 'shoes sneakers' },
+-  { id: 'i3', src: still('03'), title: 'Iron Form', niche: 'Sports/Fitness', days: 142, tint: '#4f8df7', brand: 'Iron Form', kw: 'gym fitness equipment' },
+-  { id: 'i4', src: still('02'), title: 'Pixel Forge', niche: 'Entertainment', days: 97, tint: '#9b6bf2', brand: 'Pixel Forge', kw: 'game launch' },
+-  { id: 'i5', src: still('06'), title: 'Shoe Depot', niche: 'Fashion', days: 63, tint: '#3db8a5', brand: 'Shoe Depot', kw: 'sale shoes black friday' },
+-  { id: 'i6', src: still('07'), title: 'Brushwork', niche: 'Business/Professional', days: 41, tint: '#e5a33d', brand: 'Brushwork', kw: 'event art' },
+-  { id: 'i7', src: still('10'), title: 'Pulse Sport', niche: 'Fashion', days: 128, tint: '#d6409f', brand: 'Pulse Sport', kw: 'sale coupon sport' },
+-  { id: 'i8', src: still('11'), title: 'Court Kings', niche: 'Sports/Fitness', days: 76, tint: '#f08a3d', brand: 'Court Kings', kw: 'basketball shoes' },
++  { id: 'i1', src: '/ad-packs/fashion/templates/jew-6.webp', title: 'Aurelle', niche: 'Jewelry/Watches', days: 20, tint: '#3db8a5', brand: 'Aurelle' },
++  { id: 'i2', src: '/ad-packs/beauty/templates/ski-3.webp', title: 'Peptide Lab', niche: 'Beauty', days: 57, tint: '#4f8df7', brand: 'Peptide Lab' },
++  { id: 'i3', src: '/ad-packs/fashion/templates/sho-6.webp', title: 'Pacer Run', niche: 'Sports/Fitness', days: 94, tint: '#e5484d', brand: 'Pacer Run' },
++  { id: 'i4', src: '/ad-packs/fashion/templates/bag-4.webp', title: 'Olive & Oak', niche: 'Accessories', days: 131, tint: '#52ad50', brand: 'Olive & Oak' },
++  { id: 'i5', src: '/ad-packs/fashion/templates/wom-6.webp', title: 'Holt Studio', niche: 'Fashion', days: 168, tint: '#a39e98', brand: 'Holt Studio' },
++  { id: 'i6', src: '/ad-packs/beauty/templates/ski-2.webp', title: 'Citra Skin', niche: 'Beauty', days: 205, tint: '#e5a33d', brand: 'Citra Skin' },
++  { id: 'i7', src: '/ad-packs/fashion/templates/str-5.webp', title: 'Further Co', niche: 'Fashion', days: 42, tint: '#00b8d9', brand: 'Further Co' },
++  { id: 'i8', src: '/ad-packs/beauty/templates/bpk-4.webp', title: 'Tidal Care', niche: 'Beauty', days: 79, tint: '#9b6bf2', brand: 'Tidal Care' },
+ ]
+ 
+ /** More image templates, shown only on the Browse page. */
+ export const EXTRA_IMAGE_TEMPLATES: Media[] = [
+-  { id: 'i9', src: still('05'), title: 'Thread & Co', niche: 'Fashion', days: 58, tint: '#a39e98', brand: 'Thread & Co', kw: 'shirt tee clothing' },
+-  { id: 'i10', src: still('08'), title: 'Run Depot', niche: 'Sports/Fitness', days: 33, tint: '#52ad50', brand: 'Run Depot', kw: 'running shoes sale' },
+-  { id: 'i11', src: still('09'), title: 'Sole Theory', niche: 'Fashion', days: 120, tint: '#d9778f', brand: 'Sole Theory', kw: 'shoes sneakers' },
+-  { id: 'i12', src: still('12'), title: 'Yard Gym', niche: 'Sports/Fitness', days: 22, tint: '#e5484d', brand: 'Yard Gym', kw: 'gym fitness franchise' },
++  { id: 'i9', src: '/ad-packs/fashion/templates/men-6.webp', title: 'Coastline', niche: 'Fashion', days: 116, tint: '#f08a3d', brand: 'Coastline' },
++  { id: 'i10', src: '/ad-packs/beauty/templates/gro-2.webp', title: 'Hold Form', niche: 'Health/Wellness', days: 153, tint: '#d6409f', brand: 'Hold Form' },
++  { id: 'i11', src: '/ad-packs/fashion/templates/kid-3.webp', title: 'Little Borg', niche: 'Fashion', days: 190, tint: '#3db8a5', brand: 'Little Borg' },
++  { id: 'i12', src: '/ad-packs/beauty/templates/ski-6.webp', title: 'Lumi Eye', niche: 'Beauty', days: 27, tint: '#4f8df7', brand: 'Lumi Eye' },
++  { id: 'i13', src: '/ad-packs/beauty/templates/fra-6.webp', title: 'Noir Scents', niche: 'Beauty', days: 64, tint: '#e5484d', brand: 'Noir Scents' },
++  { id: 'i14', src: '/ad-packs/beauty/templates/too-5.webp', title: 'Shelfie', niche: 'Beauty', days: 101, tint: '#52ad50', brand: 'Shelfie' },
++  { id: 'i15', src: '/ad-packs/beauty/templates/bpk-2.webp', title: 'Reset Beauty', niche: 'Beauty', days: 138, tint: '#a39e98', brand: 'Reset Beauty' },
++  { id: 'i16', src: '/ad-packs/fashion/templates/bag-5.webp', title: 'Verde Bags', niche: 'Accessories', days: 175, tint: '#e5a33d', brand: 'Verde Bags' },
++  { id: 'i17', src: '/ad-packs/beauty/templates/ski-4.webp', title: 'Dewdrop', niche: 'Beauty', days: 212, tint: '#00b8d9', brand: 'Dewdrop' },
++  { id: 'i18', src: '/ad-packs/fashion/templates/sho-4.webp', title: 'Stride Pop', niche: 'Sports/Fitness', days: 49, tint: '#9b6bf2', brand: 'Stride Pop' },
++  { id: 'i19', src: '/ad-packs/beauty/templates/bpk-6.webp', title: 'Gift Box', niche: 'Beauty', days: 86, tint: '#f08a3d', brand: 'Gift Box' },
++  { id: 'i20', src: '/ad-packs/beauty/templates/fra-5.webp', title: 'Wrapped', niche: 'Beauty', days: 145, tint: '#e5a33d', brand: 'Wrapped' },
++  { id: 'i21', src: '/ad-packs/fashion/templates/wom-5.webp', title: 'Gilded', niche: 'Fashion', days: 160, tint: '#3db8a5', brand: 'Gilded' },
++  { id: 'i22', src: '/ad-packs/beauty/templates/bpk-1.webp', title: 'Memo Skin', niche: 'Beauty', days: 197, tint: '#4f8df7', brand: 'Memo Skin' },
++  { id: 'i23', src: '/ad-packs/fashion/templates/str-1.webp', title: 'Gym to Street', niche: 'Fashion', days: 34, tint: '#e5484d', brand: 'Gym to Street' },
++  { id: 'i24', src: '/ad-packs/beauty/templates/too-6.webp', title: 'Packwell', niche: 'Beauty', days: 71, tint: '#52ad50', brand: 'Packwell' },
++  { id: 'i25', src: '/ad-packs/beauty/templates/mak-5.webp', title: 'Blend Bar', niche: 'Beauty', days: 108, tint: '#a39e98', brand: 'Blend Bar' },
++  { id: 'i26', src: '/ad-packs/fashion/templates/jew-4.webp', title: 'Beadwork', niche: 'Jewelry/Watches', days: 123, tint: '#d6409f', brand: 'Beadwork' },
++  { id: 'i27', src: '/ad-packs/fashion/templates/men-2.webp', title: 'Palma Men', niche: 'Fashion', days: 182, tint: '#00b8d9', brand: 'Palma Men' },
++  { id: 'i28', src: '/ad-packs/beauty/templates/bat-3.webp', title: 'Shower Club', niche: 'Beauty', days: 219, tint: '#9b6bf2', brand: 'Shower Club' },
++  { id: 'i29', src: '/ad-packs/fashion/templates/kid-4.webp', title: 'Mini Sets', niche: 'Fashion', days: 56, tint: '#f08a3d', brand: 'Mini Sets' },
++  { id: 'i30', src: '/ad-packs/beauty/templates/gro-4.webp', title: 'Sharp Trim', niche: 'Health/Wellness', days: 93, tint: '#d6409f', brand: 'Sharp Trim' },
++  { id: 'i31', src: '/ad-packs/beauty/templates/ski-1.webp', title: 'Whip Cream', niche: 'Beauty', days: 130, tint: '#3db8a5', brand: 'Whip Cream' },
++  { id: 'i32', src: '/ad-packs/fashion/templates/str-3.webp', title: 'Leap Sport', niche: 'Fashion', days: 167, tint: '#4f8df7', brand: 'Leap Sport' },
++  { id: 'i33', src: '/ad-packs/fashion/templates/wom-1.webp', title: 'Winter Archive', niche: 'Fashion', days: 204, tint: '#e5484d', brand: 'Winter Archive' },
++  { id: 'i34', src: '/ad-packs/beauty/templates/hai-2.webp', title: 'Ultra Leve', niche: 'Beauty', days: 41, tint: '#52ad50', brand: 'Ultra Leve' },
++  { id: 'i35', src: '/ad-packs/fashion/templates/bag-6.webp', title: 'Petite Bags', niche: 'Accessories', days: 78, tint: '#a39e98', brand: 'Petite Bags' },
++  { id: 'i36', src: '/ad-packs/beauty/templates/too-3.webp', title: 'Lift Gel', niche: 'Beauty', days: 115, tint: '#e5a33d', brand: 'Lift Gel' },
++  { id: 'i37', src: '/ad-packs/fashion/templates/act-5.webp', title: 'Twin Pair', niche: 'Sports/Fitness', days: 152, tint: '#00b8d9', brand: 'Twin Pair' },
++  { id: 'i38', src: '/ad-packs/beauty/templates/bat-2.webp', title: 'Glow Duo', niche: 'Beauty', days: 189, tint: '#9b6bf2', brand: 'Glow Duo' },
++  { id: 'i39', src: '/ad-packs/beauty/templates/fra-2.webp', title: 'Bottled', niche: 'Beauty', days: 26, tint: '#f08a3d', brand: 'Bottled' },
++  { id: 'i40', src: '/ad-packs/fashion/templates/str-2.webp', title: 'Next Gear', niche: 'Fashion', days: 63, tint: '#d6409f', brand: 'Next Gear' },
+ ]
+ 
+ export const VIDEO_TEMPLATES: Media[] = [
+@@ -72,7 +100,8 @@
+ 
+ /** The two templates the story adds in each mode. */
+ export const PICKED_VIDEO = [VIDEO_TEMPLATES[0], VIDEO_TEMPLATES[1]]
+-export const PICKED_IMAGE = [IMAGE_TEMPLATES[0], IMAGE_TEMPLATES[1]]
++const pick=['i2', 'i6', 'i8', 'i12', 'i14', 'i15', 'i17', 'i19', 'i22']
++export const PICKED_IMAGE = pick.map((id) => [...IMAGE_TEMPLATES, ...EXTRA_IMAGE_TEMPLATES].find((t) => t.id === id)!)
+ 
+ /** YourBrand renders. Image: 2 templates × 2 sizes (4:5 and 1:1). Video: 2 templates. */
+ export const IMAGE_RESULTS = [
+@@ -95,17 +124,17 @@
+ }
+ 
+ export const BRAND = {
+-  name: 'YourBrand',
+-  url: 'yourbrand.com',
+-  logo: '/showcase/yourbrand-logo.webp',
++  name: 'AdRender',
++  url: 'adrender.app',
++  logo: '/ad-packs/fashion/logo.webp',
+   voice: 'Bold, performance-driven, and motivational — short hooks that push athletes to move faster.',
+-  colors: ['#00e5ff', '#7b4fd4', '#111827', '#F3F4F6', '#00D2FF'],
+-  audience: ['All genders', 'Adults (25–34)'],
++  colors: ['#7b4fd4', '#d6409f', '#d9778f', '#e5484d', '#f08a3d'],
++  audience: ['Women', 'Adults (25–34)'],
+   products: [
+-    { id: 'p1', name: 'Ultra Light Runner', src: '/showcase/ultra-light-runner.webp', copies: 6 },
+-    { id: 'p2', name: 'Compression Vest', src: '/showcase/compression-vest.webp', copies: 12 },
+-    { id: 'p3', name: 'Speed Elite Shorts', src: '/showcase/speed-elite-shorts.webp', copies: 8 },
+-    { id: 'p4', name: 'Recovery Slides', src: '/showcase/recovery-slides.webp', copies: 10 },
++    { id: 'p1', name: 'Face Serum', src: '/ad-packs/beauty/products/serum.webp', copies: 12 },
++    { id: 'p2', name: 'Origami Bag', src: '/ad-packs/fashion/products/bag-orange-front.webp', copies: 8 },
++    { id: 'p3', name: 'Orbit Sneakers', src: '/ad-packs/fashion/products/sneakers-corner.webp', copies: 10 },
++    { id: 'p4', name: 'Afterglow Perfume', src: '/ad-packs/beauty/products/perfume.webp', copies: 6 },
+   ],
+   /** Sum of the products' ad copies. */
+   adCopies: 36,
+--- a/src/components/ShowcaseTest/v2.css
++++ b/src/components/ShowcaseTest/v2.css
+@@ -3521,3 +3521,4 @@
+   border-radius: 14px;
+ }
+ .sc.is-app-light .scv2-pmenu { background: #fff; color: #1f1e1d; border-color: #e2e0dc; }
++.sc-lb .sc-sv-media{aspect-ratio:4/5 !important}

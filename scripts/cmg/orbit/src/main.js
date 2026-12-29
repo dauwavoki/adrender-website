@@ -67,11 +67,11 @@ const tall = [
   [T.wait, D(560, 440, 1060, 9, 4, 1.3), D(560, 420, 800, 4, 4, 0.5), T.boom - T.wait, 'io'],
   [T.boom, null, D(600, 430, 1000, 2, 4, -0.6), 0.5, 'soft'],
   [T.glide, D(240, 335, 470, 19, 5, 1.8), D(1130, 350, 470, -16, 5, -1.6), T.tpl - T.glide, 'sine'],
-  [T.tpl, D(524, 440, 790, 8, 4, 1.1), D(521, 440, 715, 5, 4, 0.6), T.bottle - T.tpl, 'sine'],
+  [T.tpl, D(524, 580, 900, 8, 4, 1.1), D(521, 548, 840, 5, 4, 0.6), T.bottle - T.tpl, 'sine'],
   [T.bottle - 0.25, null, D(528, 500, 360, 13, 6, 1.6), 0.7, 'io'],
   [T.colors - 0.2, null, D(618, 618, 370, 6, 6, 0.4), 0.6, 'io'],
   [T.logo - 0.2, null, D(526, 542, 240, 10, 6, 1.1), 0.65, 'io'],
-  [T.crazy, D(520, 440, 760, -9, 4, -1.4), D(520, 440, 830, -6, 4, -0.9), T.bags - T.crazy, 'lin'],
+  [T.crazy, D(520, 580, 890, -9, 4, -1.4), D(520, 584, 930, -6, 4, -0.9), T.bags - T.crazy, 'lin'],
   [T.bags, D(290, 345, 460, 15, 5, 1.7), D(690, 345, 480, 8, 5, 1), T.shoes - T.bags, 'sine'],
   [T.shoes, D(420, 345, 450, -13, 5, -1.6), D(560, 345, 465, -10, 5, -1.3), T.perfume - T.shoes, 'lin'],
   [T.perfume, D(480, 345, 450, 15, 5, 1.6), D(660, 345, 470, 11, 5, 1.2), T.flood - T.perfume, 'lin'],
@@ -82,6 +82,10 @@ const tall = [
   [T.end - 0.5, null, D(720, 300, 1760, 5, 2, 0.6, 0), 1.0, 'io'],
   [T.end + 0.4, null, D(720, 330, 1600, 1, 3, 0, 0), 3.8, 'io'],
 ];
+// SAFE: on a phone, TikTok and Reels put their own buttons and text over the top 270 and the bottom 670 pixels (of 1920) and over the right side low down.
+// So words stay between y 270 and 1250, and the action sits a little above the middle: LIFT = how far, as a part of the width.
+const SAFE = { top: 270, bottom: 1250, left: 120, right: 780 };
+if (PHONE) for (const [at, a, b] of tall) { const lift = at >= T.end - 0.6 ? 0.03 : at >= T.crazy && at < T.bags ? 0 : at >= T.bottle - 0.3 && at < T.crazy ? 0.2 : at >= T.tpl && at < T.bottle - 0.3 ? 0 : 0.13; for (const d of [a, b]) if (d) d.v += lift * d.w * (1 - d.f); }
 const SHOTS = (PHONE ? tall : wide).map(([at, from, to, dur, ez]) => ({ at, from, to, dur: Math.max(0.05, dur), ez }));
 const keys = ['u', 'v', 'w', 'yaw', 'pitch', 'roll', 'f'], mix = (a, b, k) => Object.fromEntries(keys.map(n => [n, n === 'w' ? Math.exp(lerp(Math.log(a[n]), Math.log(b[n]), k)) : lerp(a[n], b[n], k)]));
 SHOTS.forEach((s, i) => { s.cut = !!s.from; if (!s.from) { const p = SHOTS[i - 1]; s.from = mix(p.from, p.to, EZ[p.ez](clamp01((s.at - p.at) / p.dur))); } });
@@ -118,6 +122,7 @@ const proj = (t, u, v) => { place(t); const p = v3().set((u - 720) * PX, (450 - 
 // Steady: every picture is drawn for the exact moment the display shows it, 60 times a second also on 120 Hz displays.
 // When a graphics card can't keep up it first gets a lighter lens, then slightly fewer pixels, then an even 30 a second.
 const GAPS_ = []; let gi = 0; window.ORBIT = () => { const g = [...GAPS_].sort((x, y) => x - y), n = g.length; return { level: lvl, frames: n, perSecond: n ? +(1000 * n / g.reduce((x, y) => x + y, 0)).toFixed(1) : 0, median: g[n >> 1], p95: g[Math.floor(n * 0.95)], worst: g[n - 1], late: g.filter(x => x > 20).length }; }; // for checking: how evenly the last 10 seconds played
+Object.assign(window.ORBIT, { camera, cuts: CUTS });
 let lvl = 0, seen = 0, late = 0, lastF = 0, lastRaw = -1; const LEVELS = [[28, 1, 12.9], [14, 1, 12.9], [12, 0.85, 12.9], [10, 0.72, 12.9], [10, 0.72, 29]];
 function setLevel(n) { lvl = n; X.post.uniforms.taps.value = LEVELS[n][0]; if (Q !== LEVELS[n][1]) { Q = LEVELS[n][1]; X.setQ(Q); } seen = late = 0; }
 function live(t) {
@@ -151,16 +156,21 @@ function scene(t) {
 
 // ---------- words on top ----------
 const LN = []; { let i = 0; for (const n of LINES) { const w = WORDS.slice(i, i + n); if (w.length) LN.push(w); i += n; } }
+const CAP = PHONE ? { x: 500, y: 1200, size: 76, max: 560 } : { x: W / 2, y: 985, size: 60, max: W * 0.8 };
+let cut = false; function shortLines() { // phone: long lines are split into short ones that fit the safe area
+  cut = true; if (!PHONE) return; const g = ctx; g.save(); g.font = `800 ${CAP.size}px Inter`; g.letterSpacing = `${-0.03 * CAP.size}px`; const wd = l => l.reduce((a, w) => a + g.measureText(w[0]).width + CAP.size * 0.26, -CAP.size * 0.26);
+  const out = []; for (const l of LN) { let n = 1, best = [l]; while (n < l.length && Math.max(...best.map(wd)) > CAP.max) { n++; const per = wd(l) / n; best = []; let row = []; for (const w of l) { if (row.length && best.length < n - 1 && wd([...row, w]) > per * 1.08) { best.push(row); row = []; } row.push(w); } best.push(row); } out.push(...best); } g.restore(); LN.splice(0, LN.length, ...out); }
 function pill(g, x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
-function caption(t) {
+function caption(t) { if (!cut) shortLines();
   const li = LN.findIndex((l, k) => t >= l[0][1] - 0.03 && t < (LN[k + 1] ? Math.min(LN[k + 1][0][1] - 0.03, l[l.length - 1][2] + 0.45) : l[l.length - 1][2] + 0.3)); if (li < 0) return; const l = LN[li], g = ctx, boom = /^boom/i.test(l[0][0]), one = l.length === 1 && !boom; if (one && t > T.end) return;
-  let size = (PHONE ? 78 : 60) * (boom ? 2 : 1); g.save(); g.font = `800 ${size}px Inter`; g.letterSpacing = `${-0.03 * size}px`; g.textBaseline = 'alphabetic'; const gap = size * 0.26, txt = l.map(w => w[0]); let ws = txt.map(w => g.measureText(w).width), tot = ws.reduce((a, b) => a + b, 0) + gap * (l.length - 1); const maxW = W * (PHONE ? 0.86 : 0.8); if (tot > maxW) { size *= maxW / tot; g.font = `800 ${size}px Inter`; g.letterSpacing = `${-0.03 * size}px`; ws = txt.map(w => g.measureText(w).width); tot = ws.reduce((a, b) => a + b, 0) + size * 0.26 * (l.length - 1); }
-  const k = EASE.energetic(prog(t, l[0][1] - 0.03, l[0][1] + 0.13)), y = PHONE ? 1500 : 985; g.translate(W / 2, y); g.scale(0.8 + 0.2 * k, 0.8 + 0.2 * k); if (boom) g.rotate(-0.05); let x = -tot / 2;
+  let size = CAP.size * (boom ? 2 : 1); g.save(); g.font = `800 ${size}px Inter`; g.letterSpacing = `${-0.03 * size}px`; g.textBaseline = 'alphabetic'; const gap = size * 0.26, txt = l.map(w => w[0]); let ws = txt.map(w => g.measureText(w).width), tot = ws.reduce((a, b) => a + b, 0) + gap * (l.length - 1); const maxW = CAP.max; if (tot > maxW) { size *= maxW / tot; g.font = `800 ${size}px Inter`; g.letterSpacing = `${-0.03 * size}px`; ws = txt.map(w => g.measureText(w).width); tot = ws.reduce((a, b) => a + b, 0) + size * 0.26 * (l.length - 1); }
+  const k = EASE.energetic(prog(t, l[0][1] - 0.03, l[0][1] + 0.13)), y = CAP.y; g.translate(CAP.x, y); g.scale(0.8 + 0.2 * k, 0.8 + 0.2 * k); if (boom) g.rotate(-0.05); let x = -tot / 2;
   l.forEach((w, i) => { const on = t >= w[1] - 0.02 && t < (l[i + 1] ? l[i + 1][1] - 0.02 : 99); if (on) { const p = EASE.energetic(prog(t, w[1] - 0.02, w[1] + 0.12)), px = size * 0.2, ph = size * 1.16, gr = g.createLinearGradient(x - px, 0, x + ws[i] + px, 0); gr.addColorStop(0, '#7b4fd4'); gr.addColorStop(1, '#d6409f'); g.save(); g.translate(x + ws[i] / 2, -size * 0.35); g.scale(0.86 + 0.14 * p, 0.86 + 0.14 * p); g.fillStyle = gr; pill(g, -ws[i] / 2 - px, -ph / 2, ws[i] + px * 2, ph, size * 0.24); g.fill(); g.restore(); }
     g.lineJoin = 'round'; if (!on) { g.strokeStyle = 'rgba(8,6,12,.92)'; g.lineWidth = size * 0.2; g.strokeText(txt[i], x, 0); } g.fillStyle = '#fff'; g.fillText(txt[i], x, 0); x += ws[i] + size * 0.26; }); g.restore();
 }
-function tag(t, a, b, text, dark) { if (t < a || t >= b) return; const g = ctx, s = PHONE ? 62 : 50, k = EASE.energetic(prog(t, a, a + 0.16)); g.save(); g.font = `800 ${s}px Inter`; g.letterSpacing = `${-0.03 * s}px`; const w = g.measureText(text).width; g.translate(PHONE ? W / 2 : W * 0.755, PHONE ? 250 : 190); g.rotate(dark ? -0.045 : 0.04); g.scale(k, k); g.fillStyle = dark ? '#fff' : '#121015'; if (!dark) { const gr = g.createLinearGradient(-w / 2, 0, w / 2, 0); gr.addColorStop(0, '#7b4fd4'); gr.addColorStop(0.55, '#d6409f'); gr.addColorStop(1, '#f08a3d'); g.fillStyle = gr; } pill(g, -w / 2 - s * 0.45, -s * 0.78, w + s * 0.9, s * 1.5, s * 0.34); g.fill(); g.fillStyle = dark ? '#121015' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, 0, 0); g.restore(); }
-function overlay(t) { tag(t, T.tpl + 0.1, T.mine, 'the template', true); tag(t, T.mine + 0.02, T.bottle, 'mine', false); caption(t); }
+function tag(t, a, b, text, dark) { if (t < a || t >= b) return; const g = ctx, s = PHONE ? 62 : 50, k = EASE.energetic(prog(t, a, a + 0.16)); g.save(); g.font = `800 ${s}px Inter`; g.letterSpacing = `${-0.03 * s}px`; const w = g.measureText(text).width; g.translate(PHONE ? W / 2 : W * 0.755, PHONE ? 292 : 190); g.rotate(dark ? -0.045 : 0.04); g.scale(k, k); g.fillStyle = dark ? '#fff' : '#121015'; if (!dark) { const gr = g.createLinearGradient(-w / 2, 0, w / 2, 0); gr.addColorStop(0, '#7b4fd4'); gr.addColorStop(0.55, '#d6409f'); gr.addColorStop(1, '#f08a3d'); g.fillStyle = gr; } pill(g, -w / 2 - s * 0.45, -s * 0.78, w + s * 0.9, s * 1.5, s * 0.34); g.fill(); g.fillStyle = dark ? '#121015' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, 0, 0); g.restore(); }
+function safeBox() { const g = ctx; g.save(); g.fillStyle = 'rgba(255,60,60,.28)'; g.fillRect(0, 0, W, SAFE.top); g.fillRect(0, SAFE.bottom, W, H - SAFE.bottom); g.fillRect(SAFE.right, 840, W - SAFE.right, SAFE.bottom - 840); g.restore(); } // ?safe=1 shows what the apps cover
+function overlay(t) { if (PHONE && A.q.has('safe')) safeBox(); tag(t, T.tpl + 0.1, T.mine, 'the template', true); tag(t, T.mine + 0.02, T.bottle, 'mine', false); caption(t); }
 
 window.TOTAL = TOTAL;
 let warm = false; const breathe = () => new Promise(r => setTimeout(r, 0));

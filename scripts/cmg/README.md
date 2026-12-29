@@ -16,8 +16,23 @@ Run from the repo root. Each script rewrites the ad's page (`index.html` + scrip
 
 `ugc-reaction` (the first UGC ad) was built before the shared engine; its `public/ads/ugc-reaction/ugc.js` is the source.
 
-## Rendered from space (`orbit`, desktop + phone)
-`scripts/cmg/orbit/src/`: `timeline.js` (every spoken word and event time), `ui.js` (the app on the laptop screen), `scene.js` (three.js: laptop, cabin, planet, lens), `main.js` (camera shots for both views, captions). Build: `bash scripts/cmg/orbit/build.sh` (three.js and esbuild live outside `package.json`, see the note in the script). Sound: `python3 scripts/cmg/orbit/sound.py <voice take> public/ads/audio/orbit.mp3`. App layers in `public/ads/orbit/ui/` were captured from the site's own drawn app. Full-size (2K) pictures for the close-ups are in `public/ads/orbit/hd/`; the 3D screen shows them directly (`picAt` in `ui.js`), so use one there whenever the camera goes close to a picture. The camera path is smoothed in `main.js` (`SMOOTH`); don't blur (`shadowBlur`) per frame in `ui.js`, use `soft()`. To check playback on a real computer, run `ORBIT()` in the ad's console: `perSecond` should be 60 and `late` close to 0.
+## Rendered from space (`orbit`, desktop + phone): a live 3D laptop, filmed like UGC
+The full how-to is the Project doc "AdRender - How to Make a Live 3D UGC Ad (Playbook)". In short:
+- **Source:** `scripts/cmg/orbit/src/`: `timeline.js` (every spoken word and event time), `ui.js` (the app on the laptop screen), `scene.js` (three.js: laptop, cabin, planet, lens), `main.js` (camera shots: list `wide` = desktop, list `tall` = phone; captions; playback).
+- **Build:** `bash scripts/cmg/orbit/build.sh` (three.js and esbuild live outside `package.json`, see the note in the script).
+- **Sound:** `python3 scripts/cmg/orbit/sound.py <voice take> public/ads/audio/orbit.mp3` (numpy, scipy, soundfile, ffmpeg).
+- **Pictures:** `public/ads/orbit/`: `ui/` app layers, `t/` templates with other brands' names painted out, `hd/` full-size pictures for close-ups (shown straight on the screen by `picAt` in `ui.js`), cabin, planet, sky.
+
+| Tool in `scripts/cmg/orbit/tools/` | What it does |
+|---|---|
+| `frames.mjs` + `sheet.py` | draw single frames, put them on one sheet. `SAFE=1` shows what TikTok and Reels cover |
+| `smooth.mjs` | measures how smooth the camera is (keep `max` under about 8) |
+| `stitch.py` | puts close-up screenshots of a full-size render back together |
+| `space_tex.py` | paints the planet and the stars |
+| `capture/run.sh` | photographs the app screens again (which templates and ads show: `capture/site.patch`) |
+
+Playback on a real computer: run `ORBIT()` in the ad's own console after 10 seconds. `perSecond` should be 60, `late` close to 0, `level` 0.
+Rules that keep it smooth: no `shadowBlur` per frame in `ui.js` (use `soft()`), no new canvases while it plays, everything drawn once before it starts (the list in `boot()`).
 
 ## Sound (sound effects synthesized in Python, no music)
 - Fun ads (`match`, `recipe`, `forecast`, hand-written, sharing `public/ads/lib/fun.js`): `python3 scripts/cmg/tools/fun_sfx.py <match|recipe|forecast> public/ads/audio/<slug>-sfx.mp3` (needs numpy + scipy; event times are written in the script).
