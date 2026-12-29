@@ -1,6 +1,6 @@
 ---
 title: "Jewelry ad examples: 6 templates turned into 12 ads"
-description: "Six real jewelry ads used as templates, next to the finished ads they became for one brand: on-skin close-ups, engraved gifts, color ranges and holiday ads."
+description: "Six real jewelry ads used as templates, one necklace and a pair of earrings, and the finished ads they became: close-ups, gifts, color ranges and holiday ads."
 category: Ad packs
 slug: jewelry-ad-examples
 date: 2026-12-29
@@ -19,7 +19,7 @@ steps:
     text: "The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta, Pinterest or Google."
 faq:
   - q: "Do I need a model for jewelry ads?"
-    a: "No. Three of the six templates here have no person in them. For size, a hand or a neckline is enough."
+    a: "No. Four of the six templates here have no person in them, and a fifth shows only a hand. For size, a hand or a neckline is enough."
   - q: "How do I keep the jewelry accurate in a rendered ad?"
     a: "Give AdRender several sharp photos of the piece from different angles, then compare the render with the real thing: stone count, clasp and chain. Render again if anything is off."
   - q: "Can I call plated jewelry gold?"
@@ -38,89 +38,94 @@ related:
 
 This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## The brand we used
+## The brand and the product
 
-One gold necklace from our example label, photographed on white and on skin. Small, shiny things need good reference photos, so we added four angles under Assets before rendering.
+A chunky gold chain with a pendant in violet, magenta and orange stones, and a pair of drop earrings to match. Both came from the Product Shots skill. Small, shiny things need sharp reference photos, so use the best ones you have.
 
 ```brandkit
-logo: Logo
-product: Necklace on white
-product: Necklace on skin
-product: Clasp close-up
+logo: /ad-packs/fashion/logo.webp | The AdRender logo
+colors: #7b4fd4, #d6409f, #d9778f, #e5484d, #f08a3d
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+product: /ad-packs/fashion/products/earrings.webp | Gold drop earrings with stone-set charms
 ```
 
-## Six jewelry ads, before and after
+## Six jewelry ads: template, product, finished ad
 
 ### 1. The dramatic close-up
 
 ```pair
 id: JEW-1
 template: https://adrender.b-cdn.net/shared-templates/rLn460wDMf1X4wszH0wQ/0.jpg | Side profile of a woman with a large green stone earring, dark red background, text on her neck
-output: The brand's piece worn close up on a dark background
+product: /ad-packs/fashion/products/earrings.webp | Gold drop earrings with stone-set charms
+output: The gold drop earrings in side profile on a dark red background
 ```
 
 Dark background, one light, and the earring is the brightest thing in the frame. The text sits on bare skin where nothing else is going on. Pick your most detailed piece for this one.
 
-### 2. The engraved gift
+### 2. The sunlit price
 
 ```pair
 id: JEW-2
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/34993e46-9e36-4579-a131-51df45b6248d/0.png | Gold bar necklace engraved with a name beside a wrapped gift, order deadline at the top
-output: The brand's engraved piece with an order-by date
+template: https://adrender.b-cdn.net/shared-templates/ztkX0yMt1iVTMT6DmCys/0.jpg | Silver wreath pendant on a chain over wood and old paper in sunlight, a small inset photo, an offer line and a crossed-out price
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: The stone pendant in sunlight on wood and paper, with an offer line and a small inset
 ```
 
-The name on the pendant is the whole idea. A deadline bar at the top gives people a reason to order today. Change the date and it works for Mother's Day, graduations and Christmas.
+Sunlight, wood, old paper and one pendant, close enough to count the stones. The corner photo shows the other finish, so one ad covers both. A crossed-out price has to be one you really charged.
 
-### 3. The color range
+### 3. The engraved gift
 
 ```pair
 id: JEW-3
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/34993e46-9e36-4579-a131-51df45b6248d/0.png | Gold bar necklace engraved with a name beside a wrapped gift, order deadline at the top
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: The pendant necklace beside a wrapped gift with an order-by date
+```
+
+In the original, the name on the pendant is the whole idea. A deadline bar at the top gives people a reason to order today. Change the date and it works for Mother's Day, graduations and Christmas.
+
+### 4. The color range
+
+```pair
+id: JEW-4
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/03714ce0-c95b-49d8-a345-2c6e83a9c298/0.jpg | Hand holding five patterned snake chains in different colors in front of a white shirt
-output: A hand holding the brand's necklace in several finishes
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: A hand holding the necklace in several stone colors
 ```
 
 One hand, five colors, no words. It looks like a photo a friend would send, so it sits well in Stories. Use it for anything you sell in several finishes or stones.
 
-### 4. The holiday piece
+### 5. The holiday piece
 
 ```pair
-id: JEW-4
+id: JEW-5
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/111f2618-a605-4c2c-886e-03fbeeadf8de/0.jpg | Diamond necklace floating over a snowy scene with a gold ribbon and pine branches
-output: The brand's necklace in a winter gift setting
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: The gold necklace floating over snow with a ribbon and pine branches
 ```
 
 The necklace floats over snow with a ribbon beside it. No price and no offer. This is the kind of set that used to need a studio and a stylist, and now it is a template.
 
-### 5. The gift line
-
-```pair
-id: JEW-5
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/91f3b2bd-077b-4857-9ebd-0850bc928014/0.png | Two gold medallion necklaces on dark green with the line A gift that means more
-output: Two of the brand's pendants on a rich plain color
-```
-
-Two pendants on a deep green surface and one short line. The color makes gold look warmer. If you only try one template on this page, make it this one, because it needs nothing but clean product photos.
-
-### 6. The price and karat
+### 6. The gift line
 
 ```pair
 id: JEW-6
-find: gold ring close up
-template: A ring or hoop close up with the metal and price in small clean type
-output: The brand's ring with its metal and price stated
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/91f3b2bd-077b-4857-9ebd-0850bc928014/0.png | Two gold medallion necklaces on dark green with the line A gift that means more
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: Two of the stone pendants on a deep plain color with one short line
 ```
 
-Metal, size and price in plain type beside a macro shot. It filters out people who would have bounced at the price, and it answers the plated or solid question before the click.
+Two pendants on a deep green surface and one short line. The color makes gold look warmer. If you only try one template on this page, make it this one, because it needs nothing but clean product photos.
 
 ## The same six as Stories
 
 ```adset
 ad: The dramatic close-up, Story size (JEW-1S)
-ad: The engraved gift, Story size (JEW-2S)
-ad: The color range, Story size (JEW-3S)
-ad: The holiday piece, Story size (JEW-4S)
-ad: The gift line, Story size (JEW-5S)
-ad: The price and karat, Story size (JEW-6S)
+ad: The sunlit price, Story size (JEW-2S)
+ad: The engraved gift, Story size (JEW-3S)
+ad: The color range, Story size (JEW-4S)
+ad: The holiday piece, Story size (JEW-5S)
+ad: The gift line, Story size (JEW-6S)
 caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
 ```
 

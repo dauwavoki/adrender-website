@@ -1,6 +1,6 @@
 ---
 title: "Handbag and accessory ad examples: 6 templates turned into 12 ads"
-description: "Six real handbag and accessory ads used as templates, next to the finished ads they became for one brand: street style, collection launches, sales and gifts."
+description: "Six real handbag ads used as templates, one handbag in two colors, and the finished ads they became for one brand: street style, close-ups, offers and sale grids."
 category: Ad packs
 slug: handbag-and-accessory-ad-examples
 date: 2026-12-29
@@ -12,9 +12,9 @@ steps:
   - name: "Connect your brand"
     text: "Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your bags, wallets and belts as well."
   - name: "Pick the ads you like"
-    text: "In Browse Templates, search 100M+ real ads for \"leather tote bag\" or \"crossbody bag outfit\" and press Use on each one you want. Up to 50 templates fit in one batch."
+    text: "In Browse Templates, search 100M+ real ads for \"top handle bag\" or \"crossbody bag outfit\" and press Use on each one you want. Up to 50 templates fit in one batch."
   - name: "Choose the product and sizes"
-    text: "Pick your brand and your bag, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt."
+    text: "Pick your brand and your handbag, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt."
   - name: "Render, check, download"
     text: "The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta or Pinterest."
 faq:
@@ -23,7 +23,7 @@ faq:
   - q: "Can I advertise belts and wallets the same way?"
     a: "Yes. The sale, close-up and gift layouts all work for small accessories. Change the product and render again."
   - q: "How do I show size?"
-    a: "Put something familiar next to it. The contents layout is the clearest, and a worn shot is second best."
+    a: "Put something familiar next to it. A person is the simplest, and five of the six layouts here have a person or a hand in them. For the contents laid out, search \"what fits in my bag\"."
   - q: "Is it fine to copy another brand's ad layout?"
     a: "Layouts are shared across the whole industry. Logos, names, photos and signature designs are not, so AdRender replaces them with yours."
 related:
@@ -38,98 +38,106 @@ related:
 
 This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## The brand we used
+## The brand and the product
 
-One leather tote from our example label, with photos of the front, the strap, the clasp and the inside. Hardware is where a rendered bag goes wrong first, so those close-ups earn their place.
+One structured handbag from our example label, with folded panels, a twisted gold handle and the logo as a gold clasp. We rendered it in orange from three sides, then once more in violet. Hardware is where a rendered bag goes wrong first, so give it clear photos.
 
 ```brandkit
-logo: Logo
-product: Tote, front
-product: Strap and clasp
-product: Inside
+logo: /ad-packs/fashion/logo.webp | The AdRender logo
+colors: #7b4fd4, #d6409f, #d9778f, #e5484d, #f08a3d
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+product: /ad-packs/fashion/products/bag-orange-corner.webp | Orange handbag, at an angle
+product: /ad-packs/fashion/products/bag-orange-back.webp | Orange handbag, back
+product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in violet
 ```
 
-## Six handbag and accessory ads, before and after
+## Six handbag and accessory ads: template, product, finished ad
 
-### 1. The street style launch
+### 1. The phone photo
 
 ```pair
 id: BAG-1
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/70db375e-3923-4ee1-9f0f-73f27ad4e2de/0.jpg | Person in pink trousers and a striped shirt carrying a cream tote past a painted wall, collection headline
-output: Someone carrying the brand's tote in the street
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/90014cad-a6df-4d39-ac21-33f552611a79/0.jpg | Brown suede shoulder bag hanging in a bedroom, with a pink bead charm and an initial tag on the strap, no text
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+output: The orange handbag in a bedroom, photographed like a phone snap
 ```
 
-The face is out of frame, so the bag and the outfit carry it. Color in the wall, color in the trousers, and a cream bag that stands out against both. Good for introducing a new range.
+A bed, a lamp and a bag. It looks like someone took it to show a friend, so it gets a second look between polished ads. The charm turns it into a story about one detail. Good for gifts, initials and anything people personalize.
 
-### 2. The worn close-up
+### 2. The street style launch
 
 ```pair
 id: BAG-2
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/89c2d122-e7fe-45df-994c-263d7b165e33/0.jpg | Woman in a straw hat and navy sweatshirt with a tan pouch bag worn across her chest
-output: The brand's small bag worn crossbody
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/70db375e-3923-4ee1-9f0f-73f27ad4e2de/0.jpg | Person in pink trousers and a striped shirt carrying a cream tote past a painted wall, collection headline
+product: /ad-packs/fashion/products/bag-orange-corner.webp | Orange handbag, at an angle
+output: Someone carrying the orange handbag past a painted wall, collection headline above
 ```
 
-Worn across the body, at chest height, close to the camera. You can see how big it is and how it hangs. Same headline as the street shot, which is how you build two ads from one line of copy.
+The face is out of frame, so the bag and the outfit carry it. Color in the wall, color in the trousers, and a bag that stands out against both. Good for introducing a new range.
 
-### 3. The simple sale
+### 3. The worn close-up
 
 ```pair
 id: BAG-3
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/69bb6855-3ccb-4efa-a0f6-d75bdb1600f2/0.jpg | Hand holding a small green croc-effect bag against a white pleated dress and tan wall, one-line offer
-output: A hand holding the brand's bag with a one-line offer
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/89c2d122-e7fe-45df-994c-263d7b165e33/0.jpg | Woman in a straw hat and navy sweatshirt with a tan pouch bag worn across her chest
+product: /ad-packs/fashion/products/bag-orange-corner.webp | Orange handbag, at an angle
+output: A woman in a straw hat holding the orange handbag close to the camera
 ```
 
-One hand, one bag, one line of text. The dress is white so the green jumps out. It works for any small bag, and the text can be an offer, a price or just the name.
+At chest height and close to the camera, so you can see how big it is next to a person. Same headline as the street shot, which is how you build two ads from one line of copy.
 
-### 4. The four-square sale
+### 4. The simple sale
 
 ```pair
 id: BAG-4
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/69bb6855-3ccb-4efa-a0f6-d75bdb1600f2/0.jpg | Hand holding a small green croc-effect bag against a white pleated dress and tan wall, one-line offer
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+output: A hand holding the orange handbag against a white dress, with a one-line offer
+```
+
+One hand, one bag, one line of text. The dress is white so the bag jumps out. It works for any small bag, and the text can be an offer, a price or just the name.
+
+### 5. The four-square sale
+
+```pair
+id: BAG-5
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/9c439ed5-95fa-4abf-9bba-03bae8fffdb6/0.jpg | Four squares mixing a model and bags on white plinths, sale label in the center
-output: Two of the brand's bags, on a person and on a plinth
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in violet
+output: The handbag in orange and violet, on a person and on a plinth, sale label in the center
 ```
 
 Two bags, each shown on a person and on a plinth, with the offer in the middle. It is a mini catalogue. Use it when the sale covers the whole range.
 
-### 5. What fits inside
-
-```pair
-id: BAG-5
-find: what fits in my bag
-template: A bag laid flat with its contents arranged in rows around it
-output: The brand's tote with a laptop, bottle, wallet and keys
-```
-
-Lay out the laptop, bottle, wallet and keys next to the bag. "Medium" means nothing online, and this answers it at a glance.
-
-### 6. The small gift
+### 6. The softer version
 
 ```pair
 id: BAG-6
-find: leather wallet gift
-template: A wallet or card holder in an open gift box with a price
-output: The brand's card holder boxed with its price
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/b45986c5-1656-4667-9a49-9ea8c918d09d/0.jpg | Four squares in soft beige and pink with a model and brown leather bags on blocks, sale label in the middle
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in violet
+output: The orange and violet handbags in a soft four-part layout with a sale label
 ```
 
-Wallets, belts and card holders sell as gifts. Show the box, state the price, and you have the ad people click in December and before Father's Day.
+The same idea in a quieter mood, all cream, pink and brown, with the label in the same place. Run both. The products and the offer do not change, so the result tells you which mood your buyers like.
 
 ## The same six as Stories
 
 ```adset
-ad: The street style launch, Story size (BAG-1S)
-ad: The worn close-up, Story size (BAG-2S)
-ad: The simple sale, Story size (BAG-3S)
-ad: The four-square sale, Story size (BAG-4S)
-ad: What fits inside, Story size (BAG-5S)
-ad: The small gift, Story size (BAG-6S)
+ad: The phone photo, Story size (BAG-1S)
+ad: The street style launch, Story size (BAG-2S)
+ad: The worn close-up, Story size (BAG-3S)
+ad: The simple sale, Story size (BAG-4S)
+ad: The four-square sale, Story size (BAG-5S)
+ad: The softer version, Story size (BAG-6S)
 caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
 ```
 
 ## Make a batch like this for your own brand
 
 1. **Connect your brand.** Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your bags, wallets and belts as well.
-2. **Pick the ads you like.** In Browse Templates, search 100M+ real ads for "leather tote bag" or "crossbody bag outfit" and press Use on each one you want. Up to 50 templates fit in one batch.
-3. **Choose the product and sizes.** Pick your brand and your bag, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt.
+2. **Pick the ads you like.** In Browse Templates, search 100M+ real ads for "top handle bag" or "crossbody bag outfit" and press Use on each one you want. Up to 50 templates fit in one batch.
+3. **Choose the product and sizes.** Pick your brand and your handbag, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt.
 4. **Render, check, download.** The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta or Pinterest.
 
 Want more? Add variations. Six templates, two sizes and five variations is 60 ads from the same press of the button.

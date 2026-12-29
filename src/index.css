@@ -339,6 +339,44 @@ html.dark {
     gap: 16px;
   }
 
+  .blog-prose .ad-pair-row--product {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 0.7fr) auto minmax(0, 1fr);
+    gap: 12px;
+    align-items: center;
+  }
+
+  .blog-prose .ad-pair-sign {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--text-secondary);
+  }
+
+  .blog-prose .ad-pair-product .ad-tile {
+    aspect-ratio: 1;
+  }
+
+  .blog-prose .ad-pair-product .ad-tile + .ad-tile {
+    margin-top: 12px;
+  }
+
+  /* Phone: template + product side by side, the finished ad full width below. */
+  @media (max-width: 640px) {
+    .blog-prose .ad-pair-row--product {
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 0.8fr);
+    }
+
+    .blog-prose .ad-pair-sign--equals,
+    .blog-prose .ad-pair-row--product .ad-pair-output {
+      grid-column: 1 / -1;
+      justify-self: center;
+    }
+
+    .blog-prose .ad-pair-row--product .ad-pair-output {
+      width: min(100%, 320px);
+    }
+  }
+
   .blog-prose .ad-pair-row p {
     margin: 10px 0 0;
     font-size: 14px;

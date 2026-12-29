@@ -1,6 +1,6 @@
 ---
 title: "Shoe ad examples: 6 templates turned into 12 ads"
-description: "Six real shoe ads used as templates, next to the finished ads they became for one brand: hero close-ups, comfort problems, restocks, prices and big headlines."
+description: "Six real shoe ads used as templates, one chunky sneaker, and the finished ads they became for one brand: character shots, comfort problems, prices and big words."
 category: Ad packs
 slug: shoe-ad-examples
 date: 2026-12-29
@@ -12,7 +12,7 @@ steps:
   - name: "Bring your brand in"
     text: "Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your sneakers, boots and sandals whenever you like."
   - name: "Fill the cockpit with templates"
-    text: "Search the catalogue for \"running shoe\", open the ones that catch your eye and press Use. Add another search such as \"comfortable work shoes\". You can load up to 50 at a time."
+    text: "Search the catalogue for \"chunky sneaker\", open the ones that catch your eye and press Use. Add another search such as \"comfortable work shoes\". You can load up to 50 at a time."
   - name: "Set the batch"
     text: "Choose your shoe and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads."
   - name: "Press Render"
@@ -34,79 +34,87 @@ related:
   - /lp/shopify-ad-maker
 ---
 
-**Six real shoe ads, one brand, one render. On the left of each pair is an ad from AdRender's catalogue. On the right is the same layout with our example brand's sneaker in it.**
+**Six real shoe ads, one brand, one render. On the left of each set is an ad from AdRender's catalogue. On the right is the same layout with our example brand's sneaker in it.**
 
 This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## The brand we used
+## The brand and the product
 
-One running shoe from our example label, shot from the side, the front, the back and underneath. The sole photo matters more than you would think, because two of these layouts show it.
+One chunky sneaker from our example label: cream leather, violet suede and a folded orange sole. We gave AdRender three views, from the corner, the side and the back. More angles mean fewer guesses in the ad.
 
 ```brandkit
-logo: Logo
-product: Shoe, side
-product: Shoe, front
-product: Sole
+logo: /ad-packs/fashion/logo.webp | The AdRender logo
+colors: #7b4fd4, #d6409f, #d9778f, #e5484d, #f08a3d
+product: /ad-packs/fashion/products/sneakers-corner.webp | Cream, violet and orange sneakers
+product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
+product: /ad-packs/fashion/products/sneakers-back.webp | The sneakers from the back
 ```
 
-## Six shoe ads, before and after
+## Six shoe ads: template, product, finished ad
 
-### 1. The two-word slogan
+### 1. The movie poster
 
 ```pair
 id: SHO-1
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/c293851e-6dad-41b1-985d-1df172f0f813/0.jpg | Low shot of a lifter's legs in training shoes with a two-word slogan across the middle
-output: The brand's shoe on foot in a gym with its slogan
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/c7212746-e9bc-4a6e-a5a0-2dc3d0b9bd2f/0.png | Woman with long hair in a red outfit standing in blue mist under a large moon, red sneakers on her feet, shoe name at the side
+product: /ad-packs/fashion/products/sneakers-corner.webp | Cream, violet and orange sneakers
+output: A woman in blue mist wearing the violet and orange sneakers
 ```
 
-The camera is at ankle height, so the shoe is close and the person is anonymous. Two words in the middle, a product name on one side and a promise on the other.
+The shoes are small in the frame and you still look at them, because the outfit, the light and the pose all lead there. It is a movie poster for a sneaker. Match the outfit to your shoe and keep the text at the sides.
 
-### 2. The hero close-up
+### 2. The person and the product
 
 ```pair
 id: SHO-2
-template: https://adrender.b-cdn.net/shared-templates/hqhNZhLqFiMO5bL1In15/0.jpg | Close-up of navy sneakers on concrete with white socks, brand top left and shoe name bottom left
-output: The brand's sneaker close up with its name in the corner
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/b8ea4059-19b3-4963-a6c4-fa9695127015/0.jpg | Two stacked photos: a woman in red sitting on a rock above, and a pair of red sneakers alone on a rock below
+product: /ad-packs/fashion/products/sneakers-corner.webp | Cream, violet and orange sneakers
+output: A woman wearing the sneakers on top, and the pair alone on a rock below
 ```
 
-Just the pair, on the ground, being worn. The logo and the name sit in opposite corners. It is the ad to make for each new color, and changing the color is a product swap.
+Same place, same light, two photos. The top half shows who wears it, and the bottom half shows what you get. Nobody has to swipe, and the shoe is the last thing they see.
 
-### 3. The restock
+### 3. The problem line
 
 ```pair
 id: SHO-3
-template: https://adrender.b-cdn.net/shared-templates/Oc3Dbew9NqvgzmcVHha2/0.png | Orange and purple running shoe on a track inside a thin frame, headline saying it is back
-output: The brand's running shoe on a track with a back-in-stock line
-```
-
-"It's back" does two jobs: it tells old fans to hurry and tells new people others wanted it. The number of pairs is on the ad, so only use a number that is true.
-
-### 4. The problem line
-
-```pair
-id: SHO-4
 template: https://adrender.b-cdn.net/shared-templates/U5qTbQgW1HMKK91VkMjU/0.png | Two hands folding back the collar of a gray loafer beside a headline about sore ankles
-output: The brand's shoe being handled, with one problem as the headline
+product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
+product: /ad-packs/fashion/products/sneakers-back.webp | The sneakers from the back
+output: Two hands holding the sneaker, with one problem as the headline
 ```
 
 The headline names a small daily pain, and the hands show the padding that deals with it. One problem, one feature. Write yours from your reviews: what did people complain about in their last pair?
 
-### 5. The price with attitude
+### 4. The price with attitude
 
 ```pair
-id: SHO-5
+id: SHO-4
 template: https://adrender.b-cdn.net/shared-templates/rFj8Ee4c0RfcQIED61CB/0.jpg | Woman in denim shorts holding white sneakers, price and old price in the corner
-output: Someone holding the brand's pair with its price
+product: /ad-packs/fashion/products/sneakers-corner.webp | Cream, violet and orange sneakers
+output: A woman carrying the sneakers, with the price in the corner
 ```
 
 She is carrying the shoes, not wearing them, so you see both at once and the soles too. The price sits in the corner and the headline is pure style.
+
+### 5. The resting feet
+
+```pair
+id: SHO-5
+template: https://adrender.b-cdn.net/shared-templates/zO9NMugqzVYqFmO7WWYs/0.jpg | Legs from the knee down in gray running shoes resting on a dark block, logo on the left
+product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
+output: The sneakers on someone's feet against a dark block
+```
+
+One foot up and one foot down, so you get the side and the front in a single photo. The wall, the socks and the shorts are nearly one color, which leaves the shoe as the only detail. Make one for each new color.
 
 ### 6. The giant word
 
 ```pair
 id: SHO-6
 template: https://adrender.b-cdn.net/shared-templates/ztcWNWkYZcKv3vYxkcmS/0.jpg | Runner in a low starting pose with one giant blue word behind her and the shoe in front
-output: The brand's shoe in front of one giant word
+product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
+output: A runner in the sneakers in front of one giant word
 ```
 
 One word as wide as the ad, with the runner overlapping it and the shoe pushed toward you. It is loud, so it stands out between two quiet photos in Feed.
@@ -114,11 +122,11 @@ One word as wide as the ad, with the runner overlapping it and the shoe pushed t
 ## The same six as Stories
 
 ```adset
-ad: The two-word slogan, Story size (SHO-1S)
-ad: The hero close-up, Story size (SHO-2S)
-ad: The restock, Story size (SHO-3S)
-ad: The problem line, Story size (SHO-4S)
-ad: The price with attitude, Story size (SHO-5S)
+ad: The movie poster, Story size (SHO-1S)
+ad: The person and the product, Story size (SHO-2S)
+ad: The problem line, Story size (SHO-3S)
+ad: The price with attitude, Story size (SHO-4S)
+ad: The resting feet, Story size (SHO-5S)
 ad: The giant word, Story size (SHO-6S)
 caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
 ```
@@ -126,7 +134,7 @@ caption: Same six templates with the second size ticked, 1080 x 1920. No redesig
 ## Make a batch like this for your own store
 
 1. **Bring your brand in.** Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your sneakers, boots and sandals whenever you like.
-2. **Fill the cockpit with templates.** Search the catalogue for "running shoe", open the ones that catch your eye and press Use. Add another search such as "comfortable work shoes". You can load up to 50 at a time.
+2. **Fill the cockpit with templates.** Search the catalogue for "chunky sneaker", open the ones that catch your eye and press Use. Add another search such as "comfortable work shoes". You can load up to 50 at a time.
 3. **Set the batch.** Choose your shoe and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads.
 4. **Press Render.** You see the token cost first. Finished ads land in your library. Check each one against the real shoe, download, and upload to Meta, TikTok or Google.
 

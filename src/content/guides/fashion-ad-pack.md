@@ -1,6 +1,6 @@
 ---
 title: "Fashion ad pack: 9 real ad templates, one brand, every product"
-description: "Nine real fashion ads turned into nine ads for one brand, from dresses and shirts to shoes, bags and jewelry. See each template next to the finished ad."
+description: "Nine real fashion ads turned into nine ads for one brand, from a gown and a jacket to shoes, bags and jewelry. See template, product and finished ad."
 category: Ad packs
 slug: fashion-ad-pack
 date: 2026-12-29
@@ -42,85 +42,99 @@ Apparel is the largest category on Shopify, with 945,124 stores by Store Leads' 
 
 ## One brand, nine products
 
-We set up one example clothing label a single time: website link, logo, colors, product photos. Every ad on this page and in the nine packs behind it uses that same setup. Only the product and the template change.
+We set up one example label a single time: the AdRender logo, five colors and nine products. Every ad on this page and in the nine packs behind it uses that same setup. Only the product and the template change. The products did not exist either. We described them, and the Product Shots skill in AdRender rendered the pictures.
 
 ```brandkit
-logo: Logo
-product: Dress
-product: Shirt
-product: Hoodie
-product: Sneaker
-product: Tote
+logo: /ad-packs/fashion/logo.webp | The AdRender logo
+colors: #7b4fd4, #d6409f, #d9778f, #e5484d, #f08a3d
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket, front
+product: /ad-packs/fashion/products/tee-front.webp | Washed black oversized tee, front
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+product: /ad-packs/fashion/products/sneakers-corner.webp | Cream, violet and orange sneakers
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
 ```
 
 ## Nine templates, nine finished ads
 
-### 1. Women's clothing: the lineup
+### 1. Women's clothing: the night out
 
 ```pair
-id: WOM-6
-template: https://adrender.b-cdn.net/shared-templates/dHFCPJumd6u1NkGaqHBm/0.jpg | Four women standing in a row on light gray, each in a different outfit, with a small headline above
-output: Four of the brand's outfits in a row
+id: WOM-4
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/ec889090-161b-42ee-9585-2241b1abf302/0.jpg | Woman in a short fringed dress dancing alone in a dim hotel room, with only a logo at the top
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: A woman dancing in the cobalt gown in a dim room, logo above her
 ```
 
-Four outfits in one frame. The template had four models from a different label, and ours has four looks from the same connected brand. Five more in the women's pack. [See all six women's clothing ads](/guides/womens-clothing-ad-examples).
+A dress, a dark room and a logo. The template had a different dress in it, and ours has the gown from the brand we connected. Five more in the women's pack. [See all six women's clothing ads](/guides/womens-clothing-ad-examples).
 
-### 2. Men's clothing: the flat lay
+### 2. Men's clothing: the full outfit, seated
 
 ```pair
-id: MEN-2
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/d071a405-9464-40b5-99c1-ca981afc9785/0.jpg | Palm-print shirt and white shorts laid flat on pale blue with a cap, sunglasses and a drink
-output: The brand's shirt laid flat with matching accessories
+id: MEN-4
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/f7414a12-800c-4db9-bc44-24180c0e7737/0.jpg | Man in light denim sitting in a wooden chair on a wood floor, brand name in white
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket, front
+output: A man seated in the varsity jacket, shot from above, with the brand name in white
 ```
 
-A flat lay with no model. It is the easiest place to start if all you have is product photos. [See all six men's clothing ads](/guides/mens-clothing-ad-examples).
+A jacket for a jacket. The chair, the angle and the white lettering stay, and the clothes change. [See all six men's clothing ads](/guides/mens-clothing-ad-examples).
 
-### 3. Streetwear: the back print
+### 3. Streetwear: the men's version
 
 ```pair
 id: STR-2
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/028ce1f7-0403-463c-91e0-ea44c9071254/0.jpg | Man seen from behind in a white oversized tee with a huge back print, sale text in the corner
-output: The brand's tee from behind with its own artwork
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/0733a25f-1c4a-4d0d-85a0-c758b93bf664/0.png | Man in a black tee and blue shorts carrying a gym bag, headline Gear for what's next
+product: /ad-packs/fashion/products/tee-front.webp | Washed black oversized tee, front
+output: A man in the washed black tee carrying a gym bag, with a one-line headline
 ```
 
-The print faces the camera and the text keeps to the corners, so the artwork stays clear. [See all six streetwear ads](/guides/streetwear-ad-examples).
+One person, one bag, one line. It works for a tee as well as it did for training kit. [See all six streetwear ads](/guides/streetwear-ad-examples).
 
-### 4. Activewear: the gym-to-street look
+### 4. Activewear: the slogan over the athlete
 
 ```pair
-id: ACT-3
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/096c4d80-1e25-48f1-baf6-d4f914e7ef80/0.png | Woman in black leggings and a white tee leaving a gym with a bag, headline Skip the outfit change
-output: The brand's leggings worn outside the gym
+id: ACT-1
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/2775f1fb-2dbf-4dd9-9f46-28a8e59d6dbd/0.jpg | Woman in teal training kit walking with a kettlebell, two-word slogan in heavy type across the middle
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+product: /ad-packs/fashion/products/top-front.webp | Matching one-shoulder top, front
+output: An athlete in the striped set with a two-word slogan across the middle
 ```
 
-She is leaving the gym, not training in it. One line of copy sells the rest of the day. [See all six activewear ads](/guides/activewear-ad-examples).
+Two huge words across the middle, and a set that stands out from a gray room. [See all six activewear ads](/guides/activewear-ad-examples).
 
 ### 5. Jewelry: the gift line
 
 ```pair
-id: JEW-5
+id: JEW-6
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/91f3b2bd-077b-4857-9ebd-0850bc928014/0.png | Two gold medallion necklaces on dark green with the line A gift that means more
-output: Two of the brand's pendants on a rich plain color
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: Two of the stone pendants on a deep plain color with one short line
 ```
 
 Two pendants, one deep color, one short line. It needs nothing but clean product photos. [See all six jewelry ads](/guides/jewelry-ad-examples).
 
-### 6. Shoe: the problem line
+### 6. Shoe: the giant word
 
 ```pair
-id: SHO-4
-template: https://adrender.b-cdn.net/shared-templates/U5qTbQgW1HMKK91VkMjU/0.png | Two hands folding back the collar of a gray loafer beside a headline about sore ankles
-output: The brand's shoe being handled, with one problem as the headline
+id: SHO-6
+template: https://adrender.b-cdn.net/shared-templates/ztcWNWkYZcKv3vYxkcmS/0.jpg | Runner in a low starting pose with one giant blue word behind her and the shoe in front
+product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
+output: A runner in the sneakers in front of one giant word
 ```
 
-One small daily problem as the headline, and a pair of hands showing the part that deals with it. [See all six shoe ads](/guides/shoe-ad-examples).
+One word as wide as the ad, with the shoe pushed toward you. [See all six shoe ads](/guides/shoe-ad-examples).
 
 ### 7. Swimwear: the collage
 
 ```pair
 id: SWI-3
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/1cae9265-11de-4b53-a723-624ea4ba8090/0.jpg | Four-part layout: model, wide shot, product cut-out and detail, with a sale headline in blue
-output: The brand's suit in four views with one line of copy
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+product: /ad-packs/fashion/products/bikini-back.webp | Wave print bikini, back
+output: The wave print bikini in four views with one line of copy
 ```
 
 Model, wide shot, cut-out and close-up in a single image, for shoppers who are nearly sure. [See all six swimwear ads](/guides/swimwear-ad-examples).
@@ -128,22 +142,25 @@ Model, wide shot, cut-out and close-up in a single image, for shoppers who are n
 ### 8. Handbag and accessory: the four-square sale
 
 ```pair
-id: BAG-4
+id: BAG-5
 template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/9c439ed5-95fa-4abf-9bba-03bae8fffdb6/0.jpg | Four squares mixing a model and bags on white plinths, sale label in the center
-output: Two of the brand's bags, on a person and on a plinth
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in violet
+output: The handbag in orange and violet, on a person and on a plinth, sale label in the center
 ```
 
-Two bags, each shown on a person and on a plinth, with the offer in the middle. [See all six handbag and accessory ads](/guides/handbag-and-accessory-ad-examples).
+One bag in two colors, on a person and on a plinth, with the offer in the middle. [See all six handbag and accessory ads](/guides/handbag-and-accessory-ad-examples).
 
-### 9. Kids clothing: the color grid
+### 9. Kids clothing: the color lineup
 
 ```pair
-id: KID-3
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/8c2053a0-e444-4eb1-973f-73ef0cc39329/0.jpg | Eight children in the same hoodie in eight colors in a grid, with color dots and a logo in the last square
-output: The brand's hoodie in every color
+id: KID-4
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/d9601dce-941c-44ce-8370-d696fb8e581d/0.jpg | Eight children in a row on white, each in the same hoodie set in a different color, brand name above
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
+output: Eight kids in a row in the dino set, each in a different color
 ```
 
-One garment in every color, with the logo in the last square. [See all six kids clothing ads](/guides/kids-clothing-ad-examples).
+The same set in every color, in one long row. [See all six kids clothing ads](/guides/kids-clothing-ad-examples).
 
 ## How it works
 
