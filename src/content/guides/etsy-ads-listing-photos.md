@@ -36,6 +36,7 @@ related:
   - /guides/pinterest-ad
   - /guides/text-on-ad-images
   - /guides/ai-labels-on-ads
+  - /guides/ai-product-shots
 ---
 
 **Etsy Ads do not take separate ad creative. Etsy shows your listing as the ad, with the main photo, title, star rating and price, so your first listing photo is the ad. Make it at least 2000 pixels on each side, show the item clearly with room around it for Etsy's crops, set the thumbnail with Adjust Thumbnail, and keep promotional text off it.** Offsite Ads work the same way: Etsy sends your listing's title and images to Google, Facebook, Instagram, Pinterest and Bing. Better photos help both, and they help your unpaid search results too.
@@ -109,6 +110,18 @@ Etsy gives you up to 10 slots, and shoppers who click the ad see all of them. A 
 | 7 to 10 | Back, inside, care label, lifestyle variations | Answers the last doubts |
 
 Two listing videos can be added under Photo and video. Etsy's help center says each must be 3 to 15 seconds, up to 100 MB, with sound removed on upload. Show the item moving, opening or being used.
+
+### Three of the slots as pictures
+
+These show what is meant by the table, with a serum that belongs to an example brand we set up with our own logo. They were rendered, so none of them could be the unedited photo Etsy asks for. Use them as a shot list for your own camera.
+
+```adsizes
+row: 1
+ad: /ad-packs/beauty/products/serum.webp | Violet and magenta glass serum bottle on white | Slot 1 | 1080x1080
+ad: /ad-packs/beauty/products/serum-hand.webp | The serum bottle held up in a hand outdoors in golden light | Slot 3 | 1080x1080
+ad: /ad-packs/beauty/products/serum-six.webp | Six views of the serum bottle: front, back, side, corner, top and close-up | Slots 7 to 10 | 1080x1080
+caption: The item alone, the size in a hand, and the item from every side.
+```
 
 ## Judge your photos with your own numbers
 

@@ -32,6 +32,7 @@ related:
   - /solutions/full-catalog-scale
   - /lp/shopify-ad-maker
   - /blog/ai-ad-management-platforms-shopify
+  - /guides/bath-and-body-ad-examples
 ---
 
 **To sync Shopify products to a Facebook catalog, set up the Facebook & Instagram sales channel, then in Products filter by Availability: Unavailable on Facebook, select the products, choose More actions, Add available channel, pick Facebook and confirm. Products sync within a few minutes, and any that fail show an issue you can fix.** One catalog then feeds Shop, Instagram Shopping and your catalog ads.
@@ -97,6 +98,19 @@ Catalog ads and custom creative do different jobs, and many stores run both:
 | Effort | Set up once | Needs new versions over time |
 
 A common setup is catalog ads for people who already visited your store, and custom ads to reach new people. The custom ads are the ones that need a steady supply of fresh versions.
+
+### The same product in both
+
+The picture in the middle is the kind of photo a catalog holds. On the right is a custom ad with the same body wash, and on the left the real ad we used as its template. The body wash belongs to an example brand we set up with our own logo.
+
+```pair
+id: BAT-1
+template: /ad-packs/beauty/templates/bat-1.webp | Yellow gift boxes and a bottle of shower oil on a dark wooden shelf, a quiet headline at the top
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+output: /ad-packs/beauty/ads/bat-1.webp | The marbled body wash next to violet gift boxes with an orange ribbon on a warm wooden shelf, "The gift of soft skin"
+```
+
+The photo says what it is. The ad gives people a reason to want it now, in this case a gift.
 
 ## The catalog and your ad creative
 

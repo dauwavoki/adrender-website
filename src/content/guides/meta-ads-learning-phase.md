@@ -37,6 +37,7 @@ related:
   - /guides/break-even-roas
   - /guides/advantage-plus-sales-campaign-creative
   - /guides/scale-a-winning-facebook-ad
+  - /guides/fragrance-ad-examples
 ---
 
 **The learning phase is the period after a Meta ad set launches, or after a significant edit, when the delivery system is still working out who responds. Meta's developer docs say learning stabilizes with a minimum of about 50 optimization events over 7 days, and that changes to an ad set can start a new learning period. If an ad set is unlikely to reach that, Ads Manager shows Learning limited.** The fix is almost always the same: give each ad set more of the event it optimizes for, by running fewer ad sets, raising budgets gradually, widening the audience or placements, or optimizing for a more frequent event, and stop editing it while it learns.
@@ -122,6 +123,18 @@ The learning phase is about the ad set, but creative changes how fast it ends. A
 Creative also causes avoidable resets. Trickling one new ad into an ad set every couple of days means more edits. The cleaner habit is to launch an ad set with a small set of clearly different ads, three to six for most small stores, as the [ads per ad set guide](/guides/how-many-ads-per-ad-set) explains, and to add replacements as a batch. After you add a batch, look at the Last significant edit column so you know whether that change restarted learning in your account.
 
 That habit depends on having the next ads ready before you need them, which is the part AdRender helps with.
+
+### A first batch for one product
+
+Three ads for one perfume, which belongs to an example brand we set up with our own logo. No two of them share a setting, so the ad set has something real to choose from.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/fra-1.webp | The orange perfume on a marble counter with a tuxedo, black shoes and flowers behind it, "The Last Thing You Put On"
+ad: /ad-packs/beauty/ads/fra-2.webp | A woman with orange blush holding the perfume on her open hand, "Sunset, bottled"
+ad: /ad-packs/beauty/ads/fra-4.webp | The perfume in gold light on black, "Afterglow" in handwriting under "Back by popular demand"
+caption: Before a big evening, close to a face, and the bottle alone. Launch them together, then leave the ad set alone.
+```
 
 ## Have the next batch ready in AdRender
 

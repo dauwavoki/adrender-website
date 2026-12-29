@@ -36,6 +36,7 @@ related:
   - /guides/linkedin-video-ad
   - /guides/facebook-lead-ad
   - /solutions/multi-client-agencies
+  - /guides/womens-clothing-ad-examples
 ---
 
 **A LinkedIn document ad puts a PDF, Word or PowerPoint file (up to 100 MB) in the feed, where people can page through it, read it and download it without leaving LinkedIn. It runs with the Brand Awareness, Engagement or Lead Generation objective, takes introductory text of up to 150 characters and a headline of up to 70, and can be gated behind a Lead Gen Form so readers see a preview and fill in the form to read the rest.** It suits reports, guides, checklists and case studies, the kind of content B2B buyers already download from websites.
@@ -143,6 +144,15 @@ LinkedIn says document ads let you track what percentage of the document was vie
 ## Make the cover and page visuals in AdRender
 
 AdRender makes ad images and videos. It does not create PDF or PowerPoint documents, and it does not publish ads or set up Lead Gen Forms. You put the document together in your own document or slides tool and upload it in Campaign Manager. What AdRender can do is the visual side, quickly:
+
+A layout like this one would work as a title page: one picture, one big line and one small line. The gown belongs to an example brand we set up with our own logo.
+
+```pair
+id: WOM-1
+template: /ad-packs/fashion/templates/wom-1.webp | Two women in long wool and leather coats leaning together on a tan background, with a tall thin headline and a date
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-1.webp | Two women in the cobalt gown leaning together, "Sartorial Elevation, new season collection now live" across the middle
+```
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. Your logo, colors, voice and audience fill in.
 2. **Upload the document's source text.** In the brand's Documents, upload a PDF, DOCX or TXT version of the report and press Scan documents. AdRender adds ad copy lines from it, each with a performance score and a safety check, which you can trim for the introductory text and headline.

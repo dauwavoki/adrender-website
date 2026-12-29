@@ -33,6 +33,7 @@ related:
   - /guides/utm-parameters-for-meta-ads
   - /guides/facebook-product-catalog-from-shopify
   - /lp/meta-ads-maker
+  - /guides/mens-grooming-ad-examples
 ---
 
 **On Shopify, you turn on the Meta Conversions API in the Facebook & Instagram app: go to Sales channels, then Facebook & Instagram, then Settings, then Data sharing settings, switch on customer data sharing, and choose Enhanced or Maximum. Both levels send events from Shopify's servers to Meta's alongside the pixel. Then turn off any other Meta tracking and check the events in Events Manager.** No code is needed. Better data helps Meta judge your ads on sales rather than clicks, which matters most when you are comparing several creatives. That is where AdRender comes in: you render several versions of an ad from real ads already running in your niche, picked from 100M+ ads searchable by niche and platform, and let the purchase data decide.
@@ -107,6 +108,16 @@ Shopify's help center says app pixels can be limited by your consent settings, i
 ## Give the data something to compare
 
 Once purchases reach Meta reliably, the data is only as useful as the ads you test. In AdRender:
+
+Three different angles for one trimmer, which belongs to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/gro-2.webp | A man in burnt orange reaching across a checkered floor behind a giant trimmer, "Sorry old razor", signed AdRender
+ad: /ad-packs/beauty/ads/gro-4.webp | The trimmer at a man's cheek, very close, orange light ring glowing, "Friday prices before Friday" and $69 on a glass panel
+ad: /ad-packs/beauty/ads/gro-5.webp | The trimmer and four combs on a black tray next to a dark sink, "One trimmer. Six heads." on burnt orange
+caption: A joke, a close-up and a clean bathroom.
+```
 
 1. **Connect your store.** In Brands & Campaigns, enter your your-store.myshopify.com address, press Connect Shopify Store and approve read access to products. This works on every plan, including Free.
 2. **Find templates.** Open Templates and search 100M+ real running ads by niche and platform. Press Use on several with different angles.

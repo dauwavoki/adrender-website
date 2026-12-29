@@ -35,6 +35,7 @@ related:
   - /guides/facebook-carousel-ad
   - /solutions/full-catalog-scale
   - /lp/tiktok-ad-maker
+  - /guides/ai-product-shots
 ---
 
 **A TikTok carousel ad is a set of 2 to 35 images that play in order in the For You feed, with one caption, one call to action, one link and a music track that loops. TikTok recommends 720 x 1280 for vertical, 640 x 640 for square and 1200 x 628 for horizontal images, as JPG or PNG, and suggests keeping each file at 100 KB or less.** It is TikTok's main image format in the feed, useful when you have product images but no video, or want to reuse a set of stills from another platform.
@@ -77,6 +78,18 @@ A carousel is closer to a short slideshow than a single ad. Pick one idea and le
 4. **Problem to fix.** The problem, the product, the result, the offer.
 
 Keep the shape the same across the set. Mixing vertical and square images makes the carousel jump between frames.
+
+### Three images, one shape
+
+The perfume belongs to an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/beauty/products/perfume.webp | Orange triangle perfume bottle with a gold cap on white | Image 1 | 1080x1080
+ad: /ad-packs/beauty/products/perfume-podium.webp | The perfume bottle on a stone podium in violet light | Image 2 | 1080x1080
+ad: /ad-packs/beauty/products/perfumes.webp | Five perfume bottles in orange, red, rose, magenta and violet | Image 3 | 1080x1080
+caption: The best seller, the same bottle in a setting, and the whole range. All square, so nothing jumps.
+```
 
 ## Design each image for TikTok
 

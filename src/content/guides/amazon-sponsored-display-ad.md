@@ -36,6 +36,7 @@ related:
   - /guides/retargeting-ads-for-shopify-abandoned-carts
   - /guides/lifestyle-vs-studio-product-shots
   - /guides/google-display-ad-sizes
+  - /guides/ai-product-shots
 ---
 
 **Amazon's Sponsored Display is now called display ads. You create them in Amazon Ads Agent under Campaigns, Create Campaign, then Display, Video, and Audio, then Display, and existing Sponsored Display campaigns keep running. Amazon builds each ad from your product listing, with the live price, rating and a button, and you can add a logo, a headline of up to 50 characters, text-free custom images at 1200 x 1200, 900 x 1600 and 1200 x 628, and a 16:9 video.** Because Amazon builds the ad around your image, the creative work is mostly one thing: a clean, text-free picture that makes someone stop and look at the product.
@@ -124,6 +125,18 @@ With no text allowed, the picture does all the work.
 3. **Make all three shapes.** Square, tall and wide, each composed for its shape rather than stretched.
 4. **Let the headline sell.** Use the 50 characters for the benefit, not the price.
 5. **Match the listing.** The product in the image must be the one on the detail page, in the same color and size.
+
+### Three pictures with no text on top
+
+No headline, no price and no button, only the product in a setting. The names you see are printed on the bottles themselves. We made these with the [Product Shots skill](/guides/ai-product-shots) for an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/beauty/products/perfume-podium.webp | The perfume bottle on a stone podium in violet light | On a podium | 1080x1080
+ad: /ad-packs/beauty/products/serum-hand.webp | The serum bottle held up in a hand outdoors in golden light | In a hand | 1080x1080
+ad: /ad-packs/beauty/products/serum-floating.webp | The serum bottle floating on orange with drops of serum | On a color | 1080x1080
+caption: All three have a background, because Amazon does not accept a white or transparent one.
+```
 
 ## Common mistakes
 

@@ -35,6 +35,7 @@ related:
   - /guides/ad-creative-testing-framework
   - /lp/meta-ads-maker
   - /lp/shopify-ad-maker
+  - /guides/fragrance-ad-examples
 ---
 
 **To add UTM parameters to Meta ads, paste one template into the URL parameters setting of each ad, such as `utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_content={{ad.name}}`, then read the results in GA4's Traffic acquisition report and Shopify's marketing reports.** Meta fills in the names when someone clicks, so the quality of your tracking depends on how well you name each ad. That matters even more when you run many creatives: AdRender renders ads from templates taken from 100M+ real running ads, searchable by niche and platform, so a single product can have a dozen versions live at once, and clear names are what let you tell them apart in your reports.
@@ -96,6 +97,16 @@ Shopify's help center says visits that arrive with utm_campaign in the URL are a
 ## Name each AdRender ad so tracking stays readable
 
 When you test many creatives, `{{ad.name}}` is only useful if the names say what is different between ads.
+
+Take these three for one perfume, which belongs to an example brand we set up with our own logo. They could be called `perfume_static_beach_4x5_v1`, `perfume_static_comeback_4x5_v1` and `perfume_static_range_4x5_v1`.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/fra-3.webp | The perfume in wet sand at sunset, a couple dancing out of focus behind it, "Where Evening Meets the shore", only $49
+ad: /ad-packs/beauty/ads/fra-4.webp | The perfume in gold light on black, "Afterglow" in handwriting under "Back by popular demand"
+ad: /ad-packs/beauty/ads/fra-6.webp | The perfume in five colors on dark marble steps, "5 scents for the new year." and "Any 3 for $99"
+caption: One look at the report and you know which one sold.
+```
 
 1. **Render a set in AdRender.** Pick a template from 100M+ real running ads, choose your brand and product, set sizes and variations in Settings, and press Render.
 2. **Group the set in My Ads Library.** Put each test in its own collection, named like the campaign, so the files you upload match what you track. My Ads Library also shows how each ad was made, which helps you name it.

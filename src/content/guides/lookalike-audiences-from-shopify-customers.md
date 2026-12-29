@@ -37,6 +37,7 @@ related:
   - /guides/creative-diversity-for-meta-andromeda
   - /guides/google-demand-gen-ad
   - /guides/first-meta-ad-for-a-new-shopify-store
+  - /guides/beauty-ad-pack
 ---
 
 **To build lookalike audiences from your Shopify customers, make a segment of the buyers you want more of, export it from Shopify as a CSV, and upload it as a customer list on Meta, a customer file on TikTok or a Customer Match list on Google. Then create a lookalike from that list: Meta lets you pick a size as a percentage of a country, while TikTok and Google's Demand Gen offer Narrow, Balanced and Broad.** Meta's seed needs at least 100 people from a country, TikTok's at least 1,000, and Google's more than 100 matched people. Lookalike audiences are cold, so they need ads that introduce the product, not ads that assume people know you.
@@ -142,6 +143,18 @@ What works for cold audiences:
 - **Make several different ads.** Give the platform distinct concepts to compare, not small tweaks of one ad. The [creative diversity guide](/guides/creative-diversity-for-meta-andromeda) covers why this matters on Meta.
 
 The [cold vs warm audiences guide](/guides/ads-for-cold-vs-warm-audiences) covers the full message plan.
+
+### Three ads for people who don't know you yet
+
+The products belong to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/ski-2.webp | The violet serum tilted on a slice of grapefruit, "Soaks in fast", "Feels like water", "No sticky finish", and 20% off in a black box
+ad: /ad-packs/beauty/ads/mak-2.webp | Three color sticks in magenta, plum and orange with matching swatches below, "One Stick. Cheeks and Lips."
+ad: /ad-packs/beauty/ads/too-1.webp | The brush set with $49 crossed out and $32.83, four lines that say what each brush is for, New Year sale stickers
+caption: Each one explains the product: three benefits, three shades with their swatches, and what every brush is for.
+```
 
 ## Step 5: test it fairly
 

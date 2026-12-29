@@ -33,6 +33,7 @@ related:
   - /guides/ugc-style-video-ads
   - /lp/no-filming
   - /solutions/test-before-spending
+  - /guides/beauty-ad-pack
 ---
 
 **A video ad hook is the first one to three seconds: show the product, the problem or the result straight away, put a short line of text on screen that makes sense with the sound off, and skip logos and slow intros.** Write ten hooks, plan each one frame by frame, and test three to five of them on the same ad body. The quickest way to get hooks that already hold attention is to start from ads that are running now, which is how AdRender works: you pick from 100M+ real running ads by niche and platform and render the opening you like with your own brand and product.
@@ -64,6 +65,18 @@ The two platforms agree on the main point: the opening has to work fast and be c
 6. **List.** "3 reasons our runners switched." Number each point on screen to hold attention.
 7. **Reaction or person to camera.** A face and a quick line. TikTok's best practices say featuring people such as creators, employees or customers helps capture attention.
 8. **Pattern break.** An unexpected sound, angle or object, as long as it ties straight back to the product.
+
+### Three hooks on still ads
+
+A hook is an idea before it is a video. These are image ads, and each one opens with a type from the list. In a video, the same line would be your first second. The products belong to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/bat-4.webp | A woman holding the body wash and a torn photo of herself just out of bed, 7:00 am and 7:15 am, $24 crossed out and $18
+ad: /ad-packs/beauty/ads/las-2.webp | White speech bubble with "One wand. No clumps." above the open mascara on pale violet
+ad: /ad-packs/beauty/ads/gro-2.webp | A man in burnt orange reaching across a checkered floor behind a giant trimmer, "Sorry old razor", signed AdRender
+caption: A direct question, an answer to a doubt, and a pattern break.
+```
 
 ## How to write the first three seconds
 

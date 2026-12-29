@@ -35,6 +35,7 @@ related:
   - /guides/customer-review-ads
   - /guides/make-video-ads-in-capcut
   - /guides/captions-and-subtitles-for-video-ads
+  - /guides/beauty-tool-ad-examples
 ---
 
 **A green screen ad is a short vertical video where a person talks in front of a background, such as a real customer review, your product page, a before and after photo or a price breakdown, and points at it while they make their case. You can film one with TikTok's Green Screen effect, Instagram's Remix green screen layout, or a green cloth and CapCut's Chroma Key. The background is the proof, so pick one that shows something true, keep its key text inside the safe zone, and keep the whole ad to 15 to 30 seconds.** It works because it looks like a creator explaining something, not like an ad.
@@ -64,6 +65,19 @@ The background decides what the ad is about. Pick one that proves a single point
 | Your own sales or shipping update | Shares a restock, a launch or a deadline | Launches, sales, gift seasons |
 
 Some backgrounds need care. A news article, another brand's website or someone else's post can carry rights you do not hold and can mislead if shown out of context. The honesty section below covers this.
+
+### A price breakdown you could stand in front of
+
+This is the fourth row of the table as a finished ad: the old price, the new price and a line for each part of the set. The brushes belong to an example brand we set up with our own logo.
+
+```pair
+id: TOO-1
+template: /ad-packs/beauty/templates/too-1.webp | Lilac ad for a kids' vitamin: old price crossed out in red, four reasons with small round photos, sale stickers
+product: /ad-packs/beauty/products/brushes.webp | Five makeup brushes with violet handles in a gold cup
+output: /ad-packs/beauty/ads/too-1.webp | The brush set with $49 crossed out and $32.83, four lines that say what each brush is for, New Year sale stickers
+```
+
+Render it in the 9:16 Story size so it fills the frame, use it as the background, and point at one line at a time.
 
 ## How to film a green screen ad
 

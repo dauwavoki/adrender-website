@@ -37,6 +37,7 @@ related:
   - /guides/meta-pixel-on-shopify
   - /guides/retargeting-ads-for-shopify-abandoned-carts
   - /guides/how-to-spot-ad-fatigue
+  - /guides/makeup-ad-examples
 ---
 
 **Shopify Audiences is a Shopify app that builds audience lists from shopping activity across Shopify stores and exports them to your ad accounts on Meta, Google, TikTok, Pinterest, Snapchat and Criteo. As of December 2026, Shopify's help center says it is only for Shopify Plus stores that use Shopify Payments and operate in and sell to the United States or Canada, with Shopify Network Intelligence turned on.** You install it under Apps, turn on data sharing, connect your ad platforms and add the exported lists to your ad sets. It gives you audiences, not ads, so each list still needs creative made for the people in it.
@@ -142,6 +143,16 @@ Shopify Audiences decides who sees an ad. It does not decide what they see. Two 
 ## Make ads for each audience in AdRender
 
 AdRender makes the ads; it does not connect to Shopify Audiences, set up audiences or publish campaigns. You download the ads and add them to the ad sets you built above.
+
+One color stick, three audiences. It belongs to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/mak-2.webp | Three color sticks in magenta, plum and orange with matching swatches below, "One Stick. Cheeks and Lips."
+ad: /ad-packs/beauty/ads/mak-5.webp | Christmas tree and presents, the magenta stick, a brush and a gift card on a side table, "Up to 40% OFF + FREE Gifts"
+ad: /ad-packs/beauty/ads/mak-3.webp | Three color sticks in front of a magenta and gold gift box with roses, figs and yellow flowers, "Give the Gift of Color"
+caption: Prospecting: what it is. Retargeting: an offer. Existing customers: something new, the gift set.
+```
 
 1. **Connect your store.** In Brands & Campaigns, enter your your-store.myshopify.com address, press Connect Shopify Store and approve read access to products. Your catalog syncs on every plan, including Free. The AdRender Shopify app is optional.
 2. **Make one campaign per audience,** such as "prospecting" and "retargeting", so the ads stay apart.

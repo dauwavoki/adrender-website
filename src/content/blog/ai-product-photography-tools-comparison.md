@@ -14,3 +14,12 @@ Flair and Pebblely solve a real, narrow problem well: turning a flat product pho
 **Neither tool writes ad copy, builds a layout, or knows what's actually converting in your niche right now.** You still need headlines, a CTA, sizing for whatever platform you're running on, and some sense of what format is actually working. A beautifully lit product photo sitting alone on a blank page isn't an ad — it's a nicer product photo.
 
 This is the actual gap between "product photography tool" and "ad generator." AdRender starts from the other direction: real ad templates sourced from ads currently running and converting, with your product, copy, and brand applied automatically — a complete, ready-to-run ad, not a raw material you still have to assemble. If you're currently using Flair or Pebblely purely to get a decent product image and then building the actual ad by hand somewhere else, that's the exact step AdRender removes. [Start free](https://adrender.app/?src=ai-product-photography) and compare the output.
+
+Here is that gap in one picture. In the middle is a clean product photo, which is where those tools stop. On the left is a real ad, and on the right is what AdRender made from the two. The perfume belongs to an example brand we set up with our own logo.
+
+```pair
+id: FRA-1
+template: /ad-packs/beauty/templates/fra-1.webp | Dark perfume bottle on a marble counter, a tuxedo, black shoes and flowers behind it, a wedding headline and a button
+product: /ad-packs/beauty/products/perfume.webp | Triangle perfume bottle, orange to red, with a gold cap that looks like melting metal
+output: /ad-packs/beauty/ads/fra-1.webp | The orange perfume on a marble counter with a tuxedo, black shoes and flowers behind it, "The Last Thing You Put On"
+```

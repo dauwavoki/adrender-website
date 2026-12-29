@@ -36,6 +36,7 @@ related:
   - /guides/instagram-reels-ad
   - /guides/customer-review-ads
   - /lp/ugc-creator-scale
+  - /guides/beauty-ad-pack
 ---
 
 **Meta partnership ads, formerly called branded content ads, are Facebook and Instagram ads that run with a creator or another business, with both accounts shown in the ad's header. The creator gives permission, either for their whole account or for one post through an ad code, and you set the ad up in Ads Manager with your budget and targeting.** They work best alongside your own brand ads, not instead of them, so the creative plan has two sides: the creator's content, and the brand ads you make yourself.
@@ -113,6 +114,16 @@ What AdRender is good for in a partnership program:
 - **Filling the gaps between creator deliveries.** Creator content takes time. Your own brand ads keep the account fresh in the meantime.
 
 ## Render your brand-side ads in AdRender
+
+Three brand ads that could run next to a creator's post. The people in them were rendered, and the products belong to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/ski-3.webp | A woman in a white tank top pulling the dropper out of the violet serum, "The three-drop serum is here."
+ad: /ad-packs/beauty/ads/too-2.webp | The brush set, the bag and two loose brushes on a wooden floor in sunlight, each with a small label, "New Year Sale"
+ad: /ad-packs/beauty/ads/gro-6.webp | A man in a white tee looking at the trimmer in his bathroom, three small photos of the stand, heads and combs, "Shape it your way"
+caption: None of them pretends to be a creator's post. That part stays with the creator.
+```
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender picks up your logo, colors, voice, audience and products, and writes hooks, headlines and calls to action for each product with a performance score and a safety check. Shopify stores can connect and sync products on every plan, including Free.
 2. **Pick templates.** Search 100M+ real ads by niche and platform, filtering by Facebook or Instagram, and press Use on ads whose angle you want to test.

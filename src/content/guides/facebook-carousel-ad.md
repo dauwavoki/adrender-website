@@ -32,6 +32,7 @@ related:
   - /lp/meta-ads-maker
   - /solutions/full-catalog-scale
   - /lp/shopify-ad-maker
+  - /guides/ai-product-shots
 ---
 
 **A Facebook carousel ad holds 2 to 10 square cards, each at least 1080 x 1080 pixels with its own headline and link. Pick one idea that runs across the cards, such as a product range, a set of steps or a story, keep each card headline near 20 characters, and set it up at the ad level in Ads Manager.** Carousels give people a reason to swipe, so the first card has to make them want to see the second.
@@ -63,6 +64,19 @@ From Meta's ads guide for a Facebook Feed carousel, checked December 2026:
 **4. Panorama.** One wide image split across the cards, so swiping reveals more. It looks striking, but every card must still make sense on its own, because people may only see the first one or two.
 
 Whatever you choose, keep the visual style the same across cards so the carousel reads as one ad.
+
+### A product range in four cards
+
+This is the first structure: one product per card, all shot the same way. The products belong to an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/beauty/products/serum.webp | Violet and magenta glass serum bottle on white | Card 1 | 1080x1080
+ad: /ad-packs/beauty/products/cream.webp | Open violet and magenta jar of pink face cream | Card 2 | 1080x1080
+ad: /ad-packs/beauty/products/mist.webp | Tall orange hair mist bottle with a gold spray head | Card 3 | 1080x1080
+ad: /ad-packs/beauty/products/wash.webp | Marbled body wash bottle with a white pump | Card 4 | 1080x1080
+caption: Four square pictures with the same background and the same light, so they read as one ad.
+```
 
 ## Set it up in Ads Manager
 

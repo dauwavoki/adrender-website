@@ -35,6 +35,7 @@ related:
   - /guides/write-facebook-ad-copy
   - /guides/ad-creative-testing-framework
   - /guides/why-is-my-facebook-cpm-high
+  - /guides/haircare-ad-examples
 ---
 
 **There is no universal good CTR for Facebook ads. A good link click-through rate is one that, combined with your CPM and your store's conversion rate, gets cost per purchase under your break-even CPA. Work it out: your maximum cost per click is break-even CPA times conversion rate, and the link CTR you need is CPM divided by 1,000 times that cost per click.** With a $12 CPM, a 3% conversion rate and a $19.50 break-even CPA, the ad needs about 2.05%. Then compare ads with each other in the same audience and placement, and use CTR to choose which creative to keep testing, not as a goal on its own.
@@ -128,6 +129,20 @@ Test one change at a time, so you know what moved the number.
 4. **Match the format to the placement.** A 4:5 image in Feed and a 9:16 version in Stories and Reels, so neither is cropped.
 5. **Use a call to action that says what happens next.** Shop the set, see sizes, get the guide.
 6. **Refresh before it fades.** When CTR starts falling with rising frequency, swap in a new version of the same idea.
+
+### One product, three openings
+
+On an image ad, the picture is the first line. Here is one hair mist in three openings. It belongs to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/hai-1.webp | The orange hair mist, very large, spraying to the left on a warm peach background, "A light mist for smooth, glossy hair."
+ad: /ad-packs/beauty/ads/hai-2.webp | The hair mist in the middle, "Ultra" on the left and "light." on the right, one short sentence below
+ad: /ad-packs/beauty/ads/hai-3.webp | The same store, now with the hair mist on the lit sign, "Shine in one spray."
+caption: Very close, very plain, and on a lit sign in a store.
+```
+
+Run them against each other with the same text and you learn which picture earns the click.
 
 ## Test more versions in AdRender
 

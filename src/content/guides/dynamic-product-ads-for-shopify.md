@@ -34,6 +34,7 @@ related:
   - /guides/make-ads-with-meta-advantage-plus-creative
   - /solutions/full-catalog-scale
   - /lp/meta-ads-maker
+  - /guides/fragrance-ad-examples
 ---
 
 **Dynamic product ads, now Meta catalog ads, show products from your Shopify catalog to people based on what they viewed, added to cart or are likely to want. They need three things: a Meta catalog synced from Shopify, a pixel or Conversions API sending product events whose IDs match that catalog, and product sets that decide which items each ad set can show.** Meta builds the ad from your product photos, so the creative is only as good as your feed. That is where custom ads come in. In AdRender, each one begins as a real ad that is already running, picked from 100M+ ads you can search by niche and platform, and remade with your brand and the product you choose.
@@ -94,6 +95,17 @@ Catalog ads are good at one job: showing the right product to someone who alread
 - **Offers and launches**, where the message matters more than the product grid.
 
 A common setup runs catalog ads for retargeting and custom ads for new audiences, then refreshes the custom ads when results drop.
+
+### A picture for the top slot
+
+One picture for the whole range leaves the product cards below it to do the selling. The perfumes belong to an example brand we set up with our own logo.
+
+```pair
+id: FRA-6
+template: /ad-packs/beauty/templates/fra-6.webp | Five perfume bottles in different colors on dark marble steps, one line above, an offer and a button below
+product: /ad-packs/beauty/products/perfumes.webp | The same perfume bottle in orange, red, rose, magenta and violet
+output: /ad-packs/beauty/ads/fra-6.webp | The perfume in five colors on dark marble steps, "5 scents for the new year." and "Any 3 for $99"
+```
 
 ## Make the custom ads in AdRender
 

@@ -35,6 +35,7 @@ related:
   - /guides/meta-pixel-on-shopify
   - /guides/ad-creative-testing-framework
   - /lp/meta-ads-maker
+  - /guides/beauty-tool-ad-examples
 ---
 
 **Meta's attribution setting decides which sales an ad gets credit for: sales within a set number of days after a link click (click-through), after the ad was seen (view-through), or after an interaction such as a share or 5 seconds of video (engaged-view, which Meta is renaming engage-through). Meta's API documentation lists 7-day click and 1-day view as the default. Shopify and GA4 only see visits to your store, so expect them to credit Meta with fewer sales.** Read Meta's numbers against one setting, check them against your own store data, and judge each ad by the trend. That matters most when you are testing many creatives at once, which is how AdRender is used: you render several versions of an ad from real ads already running in your niche, picked from 100M+ ads searchable by niche and platform, and the attribution setting decides which one looks like the winner.
@@ -110,6 +111,16 @@ GA4 knows about Meta only through the visit that reaches your store, usually thr
 - **Reading year-on-year without the 2026 changes in mind.** Click and engaged-view numbers mean something different now.
 
 ## Test creatives under one setting in AdRender
+
+These three are easy to tell apart in a report, because each one sells a different idea. The brush set belongs to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/too-1.webp | The brush set with $49 crossed out and $32.83, four lines that say what each brush is for, New Year sale stickers
+ad: /ad-packs/beauty/ads/too-3.webp | One violet brush hanging from a chain between two heaps of pink powder on black, "Cyber Monday, up to 40% off"
+ad: /ad-packs/beauty/ads/too-4.webp | Six gold cups with brushes in two rows on white satin, a smiling woman with the round brush, "-40%" and free delivery
+caption: What you get for the price, one brush on a chain, and a percentage off.
+```
 
 1. **Add your brand** by scanning your website, or connect your Shopify store on any plan, including Free.
 2. **Pick templates** from 100M+ real running ads, searchable by niche and platform, and press Use.

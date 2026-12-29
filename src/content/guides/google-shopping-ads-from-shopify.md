@@ -33,6 +33,7 @@ related:
   - /guides/youtube-shorts-ad
   - /guides/ads-for-every-product-in-your-shopify-store
   - /lp/shopify-ad-maker
+  - /guides/skincare-ad-examples
 ---
 
 **To run Google Shopping ads from Shopify, install the Google & YouTube app, connect your Google account and a Merchant Center account, fix any product issues so your catalog syncs, then connect Google Ads and launch a Performance Max campaign from the channel.** Shopping listings use your clean product photos, but Performance Max also asks for image and video assets for its other placements. That second part is where AdRender fits. You start from one of 100M+ real ads already running in your niche, searchable by niche and platform, and AdRender remakes it with your brand and product in the sizes Google asks for.
@@ -92,6 +93,15 @@ Images can be JPG or PNG up to 5 MB. Text includes headlines of up to 30 charact
 ## Where AdRender fits
 
 Your Shopping listings use the clean product photos from your feed, and those should stay clean. Your asset group is different: it is where ads with a hook, a headline and an offer belong.
+
+Here is the difference in one row. The clean picture in the middle is the kind that belongs in a feed. The one on the right is an ad for the asset group, and on the left is the real ad we used as its template. The serum belongs to an example brand we set up with our own logo.
+
+```pair
+id: SKI-6
+template: /ad-packs/beauty/templates/ski-6.webp | Small tube on a white block between gift boxes on a pale violet background, big discount at the top, a handwritten note with an arrow
+product: /ad-packs/beauty/products/serum.webp | Violet to magenta glass serum bottle with a gold collar and a white dropper
+output: /ad-packs/beauty/ads/ski-6.webp | The serum on a white block between gift boxes, "Up to 40% off" and a handwritten "three drops are all you need"
+```
 
 1. **Connect the same store.** In Brands & Campaigns, enter your your-store.myshopify.com address, press Connect Shopify Store and approve read access to products. Your catalog syncs on every plan, including Free.
 2. **Find templates.** Open Templates and search real running ads by niche and platform. Press Use on image ads and video ads that fit your product.

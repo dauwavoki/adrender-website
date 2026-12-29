@@ -31,6 +31,19 @@ That's not "replace the creative team." It's stop asking the creative team to be
 
 AdRender is built for volume across several client accounts without expanding headcount. Multiple brand profiles, so client A's voice and catalog never bleed into client B's. Fast batch rendering of static *and* video ads from proven templates — a library of 100M+ real ads currently running, not a blank prompt per variation. No prompting required to get a usable batch out. The team still directs. They just aren't starting from zero on every size and format, for every brand, every week.
 
+This is one jacket from an example brand we set up with our own logo, in six ads.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/men-1.webp | A couple on a dark red floor, him in the varsity jacket, "The New Classic" and the price near the bottom
+ad: /ad-packs/fashion/ads/men-2.webp | A man in the varsity jacket beside a car with "20-60% off almost everything" across his chest
+ad: /ad-packs/fashion/ads/men-3.webp | A man in the varsity jacket in a warm doorway, script logo, $50 off and a code
+ad: /ad-packs/fashion/ads/men-4.webp | A man seated in the varsity jacket, shot from above, with the logo and the brand name in white
+ad: /ad-packs/fashion/ads/men-5.webp | A man in the varsity jacket leaning on a wall of old televisions in a violet and orange room
+ad: /ad-packs/fashion/ads/men-6.webp | A man on a beach in the varsity jacket with "25% off the new varsity" across the middle
+caption: Six real ads as templates, one product, one brand.
+```
+
 If you're already [running creative for more than one client](/lp/agencies-multi-client), the multi-brand part is the difference between a tool you can actually use on an agency account and one you end up stretching. Same idea on the [solutions side for multi-client agencies](/solutions/multi-client-agencies) — one login, separate brands, volume that doesn't require a second subscription per client.
 
 Run your first batch across a client brand for free. See whether the next twenty variations still need to come out of someone else's evening.

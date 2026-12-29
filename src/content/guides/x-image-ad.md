@@ -33,6 +33,7 @@ related:
   - /guides/linkedin-single-image-ad
   - /lp/every-ad-size
   - /solutions/photo-to-full-ad
+  - /guides/jewelry-ad-examples
 ---
 
 **An X image ad is a promoted post with one image: PNG or JPEG up to 5 MB, post copy of up to 280 characters, and, if you add a website button, a 1.91:1 or 1:1 image with a headline of up to 70 characters. Plain image ads also accept 4:5, 2:3, 16:9 and 9:16.** The image does most of the work in a fast text feed. AdRender lets you start that image from a layout that has already proven itself: you pick an ad that is running now, from 100M+ real ads searchable by niche and platform, and AdRender remakes it with your brand and product.
@@ -95,6 +96,18 @@ X's creative best practices add a few useful points: the best performing ads use
 **Run several formats.** X's best practices say running three to five different ad formats has been shown to help brand lift and purchase intent. An image ad, a video and a carousel side by side is a simple start.
 
 **Avoid GIFs for image ads.** X shows an uploaded GIF as a still image, so any animation is lost. Use video if you need motion.
+
+### Two shapes of one idea
+
+The necklace belongs to an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square | 1:1 | 1080x1080
+row: 1
+ad: /ad-packs/fashion/sizes/1200x628.webp | Two stone pendants on violet with "Crafted For The Bold", wide feed banner | 1.91:1 | 1200x628
+caption: The same four words and the same product. In the wide one the words move to the side.
+```
 
 ## Same result in AdRender
 

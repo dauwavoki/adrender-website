@@ -35,6 +35,7 @@ related:
   - /guides/first-meta-ad-for-a-new-shopify-store
   - /guides/bundle-ads-for-shopify
   - /lp/shopify-ad-maker
+  - /guides/beauty-ad-pack
 ---
 
 **Send each ad to the page that shows exactly what the ad promised: one product goes to its product page, a range goes to a collection, and an offer or story that needs room goes to a custom page built from a Shopify template. On that page, the first screen should show the same product, the same headline idea and the same price or discount as the ad, and it should load fast on a phone.** When the ad says "30% off the linen sheets" and the click lands on a home page with a different banner, people leave. Google says the same thing in its own words: "Choose a landing page that closely matches your ad and keywords."
@@ -59,6 +60,18 @@ This guide covers choosing and checking the page. AdRender's part is the other h
 | A Shopping ad | The product page, always | Google requires it |
 
 Shopify also offers cart permalinks, which open checkout with set products already in the cart. Shopify's help center says they can include a discount and suggests them for email, social posts and chat messages. They skip the product page, so use them only when the ad already shows everything a buyer needs to know.
+
+### Three ads, three pages
+
+The ad usually tells you which page it needs. The products belong to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/wom-5.webp | The cobalt gown against a sand-colored wall with the headline "Made To Turn Heads"
+ad: /ad-packs/beauty/ads/fra-6.webp | The perfume in five colors on dark marble steps, "5 scents for the new year." and "Any 3 for $99"
+ad: /ad-packs/fashion/ads/bag-5.webp | Four squares with the handbag in orange and violet, on people and on plinths, sale label in the center
+caption: One product goes to its product page, five scents go to a collection, and the sale goes to a collection with only the sale items.
+```
 
 ## Match the message on the first screen
 

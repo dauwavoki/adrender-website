@@ -34,6 +34,7 @@ related:
   - /guides/vertical-video-safe-zones
   - /guides/customer-review-ads
   - /lp/no-filming
+  - /guides/beauty-ad-pack
 ---
 
 **An unboxing video ad shows a real order arriving and being opened, so the viewer sees the packaging, the product and the first moment of use before they buy. Film it vertically on a phone by a window, keep the natural sound, put the reveal or a strong hook in the first seconds and cut it to 15 to 30 seconds for most placements.** It works for anything with a satisfying open: a candle set, a phone case, a coffee subscription, a toy or a skincare kit.
@@ -135,6 +136,28 @@ The [hooks guide](/guides/write-video-ad-hooks) covers more hook types and how t
 ## Where AdRender fits
 
 AdRender does not film your parcel, so the real unboxing footage comes from you or a creator. What AdRender does is turn the rest of the campaign around fast.
+
+Two still ads with the box in them. Both started from real ads, and the products belong to an example brand we set up with our own logo.
+
+```pair
+id: MAK-1
+template: /ad-packs/beauty/templates/mak-1.webp | Two brown makeup sticks on white paper in an opened parcel, stacked labels with buy one get one
+product: /ad-packs/beauty/products/stick.webp | Magenta color stick in a twisted case with a gold ring
+output: /ad-packs/beauty/ads/mak-1.webp | Two magenta color sticks on white paper in an open box, "Buy 1, get 1 free" on stacked labels
+```
+
+```pair
+id: BPK-2
+template: /ad-packs/beauty/templates/bpk-2.webp | Pale pink shipping box with a pouch rising out of it, two words on each side
+product: /ad-packs/beauty/products/serum.webp | Violet to magenta glass serum bottle with a gold collar and a white dropper
+product: /ad-packs/beauty/products/mist.webp | Orange to coral glass hair mist bottle with a gold spray head
+product: /ad-packs/beauty/products/shampoo.webp | Coral to orange shampoo bottle with a gold cap
+product: /ad-packs/beauty/products/perfume.webp | Triangle perfume bottle, orange to red, with a gold cap that looks like melting metal
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+output: /ad-packs/beauty/ads/bpk-2.webp | Violet shipping box with the serum very large in the middle and four products behind it, "New Year" and "New Shelf"
+```
+
+In both you see what arrives before you have read a word.
 
 1. **Set up your brand.** In Brands & Campaigns press Add, type your website and press Scan, or connect your Shopify store on any plan, including Free. Hooks, headlines and calls to action are written for each product, each with a performance score and a safety check.
 2. **Find unboxing-style references.** Open Templates and search 100M+ real running ads by keyword, niche and platform for unboxing and "what's in the box" ads, image and video. Use them to plan your own shot list.
