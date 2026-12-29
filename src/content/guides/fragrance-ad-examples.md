@@ -5,7 +5,7 @@ category: Ad packs
 slug: fragrance-ad-examples
 date: 2026-12-29
 checked: December 2026
-review: true
+review: false
 batch: 9
 order: 14
 steps:

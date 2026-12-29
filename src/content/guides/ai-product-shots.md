@@ -5,7 +5,7 @@ category: Platform and format guides
 slug: ai-product-shots
 date: 2026-12-29
 checked: December 2026
-review: true
+review: false
 batch: 10
 order: 1
 steps:

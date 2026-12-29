@@ -5,7 +5,7 @@ category: Ad packs
 slug: lash-and-brow-ad-examples
 date: 2026-12-29
 checked: December 2026
-review: true
+review: false
 batch: 9
 order: 16
 steps:
