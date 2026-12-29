@@ -1,5 +1,5 @@
 ---
-title: "Swimwear ad examples: 6 templates turned into 12 ads"
+title: "Swimwear ad examples: 6 real ads remade for one brand"
 description: "Six real swimwear ads used as templates, one bikini and one-piece, and the finished ads they became for one brand: best sellers, collages, sales and fit."
 category: Ad packs
 slug: swimwear-ad-examples
@@ -53,13 +53,15 @@ product: /ad-packs/fashion/products/one-piece-back.webp | Wave print one-piece, 
 
 ## Six swimwear ads: template, product, finished ad
 
+Each one took a template, a product and a note with the exact words for the ad. We rendered all six in Portrait (4:5), in 2K.
+
 ### 1. The best seller frame
 
 ```pair
 id: SWI-1
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/e42b7694-deef-46b1-a386-b66d378e61c6/0.jpg | Floral bikini on a boat inside a white border, with the same floral print around the edge
+template: /ad-packs/fashion/templates/swi-1.webp | Floral bikini on a boat inside a white border, with the same floral print around the edge
 product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
-output: The wave print bikini on a boat, framed by its own print
+output: /ad-packs/fashion/ads/swi-1.webp | The wave print bikini on a boat, framed by a border in the same print, "Best-sellers"
 ```
 
 The border is made from the print on the suit. It ties the ad together and makes every print look like its own campaign. Got eight prints? That is eight ads from one template.
@@ -68,21 +70,21 @@ The border is made from the print on the suit. It ties the ad together and makes
 
 ```pair
 id: SWI-2
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/1c15eb0f-2648-48ae-b466-087bf59b1c2f/0.jpg | Striped bikini on a tanned torso outdoors, with three centered lines and a small white discount label
+template: /ad-packs/fashion/templates/swi-2.webp | Striped bikini on a tanned torso outdoors, with three centered lines and a small white discount label
 product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
-output: The wave print bikini outdoors with a small white discount label
+output: /ad-packs/fashion/ads/swi-2.webp | A woman by a pool in the wave print bikini, "End of season sale" and a small white 30% off label
 ```
 
-Three centered lines and one white label, placed in the only quiet part of the photo. The label can stay small because the print already gets the attention. The original is cropped tight, so ask for a wider shot in your note if you plan to run it on Meta.
+Three centered lines and one white label. The label can stay small because the print already gets the attention. The original is cropped very tight. Ours shows the whole person, which is also the safer choice on Meta.
 
 ### 3. The collage
 
 ```pair
 id: SWI-3
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/1cae9265-11de-4b53-a723-624ea4ba8090/0.jpg | Four-part layout: model, wide shot, product cut-out and detail, with a sale headline in blue
+template: /ad-packs/fashion/templates/swi-3.webp | Four-part layout: model, wide shot, product cut-out and detail, with a sale headline in blue
 product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
 product: /ad-packs/fashion/products/bikini-back.webp | Wave print bikini, back
-output: The wave print bikini in four views with one line of copy
+output: /ad-packs/fashion/ads/swi-3.webp | The wave print bikini in four views with the headline "The Wave, now 60% off"
 ```
 
 Model, wide shot, cut-out and close-up, all in one image. People see the suit from every side without swiping. It is the most useful layout here for a shopper who is nearly sure.
@@ -91,10 +93,10 @@ Model, wide shot, cut-out and close-up, all in one image. People see the suit fr
 
 ```pair
 id: SWI-4
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/69f95965-700c-4bf6-aec3-3f2afd8decb2/0.jpg | Woman in a printed one-piece on a boat, with a narrow back view beside it and a button
+template: /ad-packs/fashion/templates/swi-4.webp | Woman in a printed one-piece on a boat, with a narrow back view beside it and a button
 product: /ad-packs/fashion/products/one-piece-front.webp | Wave print one-piece, front
 product: /ad-packs/fashion/products/one-piece-back.webp | Wave print one-piece, back
-output: The wave print one-piece from the front, with a narrow back view beside it
+output: /ad-packs/fashion/ads/swi-4.webp | The wave print one-piece on a boat, with a narrow back view beside it and a button
 ```
 
 A wide front view and a thin strip of the back. The back is what people scroll the product page for, so put it in the ad. The button at the bottom gives it a finished look.
@@ -103,35 +105,23 @@ A wide front view and a thin strip of the back. The back is what people scroll t
 
 ```pair
 id: SWI-5
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/17e1c7a9-046e-4502-9c3b-967a568207db/0.jpg | Woman laughing with her hair blowing at the beach, print name and 40% off across the middle
+template: /ad-packs/fashion/templates/swi-5.webp | Woman laughing with her hair blowing at the beach, print name and 40% off across the middle
 product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
-output: A woman laughing at the beach in the wave print bikini, print name and offer across the middle
+output: /ad-packs/fashion/ads/swi-5.webp | A woman laughing at the beach in the wave print bikini, "AdRender, now 40% off" across the middle
 ```
 
-Hair in the wind, arms up, and nobody posing for the camera. Naming the print instead of the style makes the offer feel specific.
+Arms up, laughing, and nobody posing for the camera. The template puts the name of the print in the offer, and ours puts the brand there. If your prints have names, use them. A sale on one print feels more specific than a sale on everything.
 
 ### 6. The fit promise
 
 ```pair
 id: SWI-6
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/b93df500-9601-434f-a20c-1ce59ece9853/0.jpg | Woman in a plain black one-piece on a beach, headline about tummy control, black button bar
+template: /ad-packs/fashion/templates/swi-6.webp | Woman in a plain black one-piece on a beach, headline about tummy control, black button bar
 product: /ad-packs/fashion/products/one-piece-front.webp | Wave print one-piece, front
-output: The wave print one-piece, full length, with one fit feature as the headline
+output: /ad-packs/fashion/ads/swi-6.webp | The wave print one-piece on a beach with the words "Stays put" and a black button bar
 ```
 
-Full body, hands on hips, and a single fit feature as the headline. It is the least flashy ad of the six and answers the biggest worry. Use the words your customers use, such as full coverage or long torso.
-
-## The same six as Stories
-
-```adset
-ad: The best seller frame, Story size (SWI-1S)
-ad: The small label, Story size (SWI-2S)
-ad: The collage, Story size (SWI-3S)
-ad: The two-shot split, Story size (SWI-4S)
-ad: The movement shot, Story size (SWI-5S)
-ad: The fit promise, Story size (SWI-6S)
-caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
-```
+Hands on hips, facing the camera, and a single fit feature as the headline. It is the least flashy ad of the six and answers the biggest worry. Use the words your customers use, such as stays put, full coverage or long torso.
 
 ## Make a batch like this for your own store
 
@@ -176,6 +166,6 @@ The steps do not change for video. Choose a video ad as the template instead of 
 
 ## What it costs
 
-Image ads start at 1 token each. Free gives you 12 tokens every month without a card, which covers six templates in two sizes. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
+Image ads start at 1 token each, and ads in 2K like these are 2 tokens. Free gives you 12 tokens every month without a card, which covers a full set of six. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
 
 [Make your first 12 ads free](https://app.adrender.app/signup?src=guide-swimwear-ad-examples)

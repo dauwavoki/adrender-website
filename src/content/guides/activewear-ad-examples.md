@@ -1,5 +1,5 @@
 ---
-title: "Activewear ad examples: 6 templates turned into 12 ads"
+title: "Activewear ad examples: 6 real ads remade for one brand"
 description: "Six real activewear ads used as templates, one leggings set, and the finished ads they became for one brand: slogans, winter walks, labeled features and bundles."
 category: Ad packs
 slug: activewear-ad-examples
@@ -53,14 +53,16 @@ product: /ad-packs/fashion/products/top-front.webp | Matching one-shoulder top, 
 
 ## Six activewear ads: template, product, finished ad
 
+Each one took a template, a product and a note with the exact words for the ad. We rendered all six in Portrait (4:5), in 2K.
+
 ### 1. The slogan over the athlete
 
 ```pair
 id: ACT-1
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/2775f1fb-2dbf-4dd9-9f46-28a8e59d6dbd/0.jpg | Woman in teal training kit walking with a kettlebell, two-word slogan in heavy type across the middle
+template: /ad-packs/fashion/templates/act-1.webp | Woman in teal training kit walking with a kettlebell, two-word slogan in heavy type across the middle
 product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
 product: /ad-packs/fashion/products/top-front.webp | Matching one-shoulder top, front
-output: An athlete in the striped set with a two-word slogan across the middle
+output: /ad-packs/fashion/ads/act-1.webp | A woman in the striped set walking with a kettlebell, "Move everything" in heavy type across the middle
 ```
 
 Two huge words across the body, two tiny lines at the sides. The set and the shoes are lit so they stand out from a gray room. Write a slogan that names what the kit is for, not how it makes you feel.
@@ -69,9 +71,9 @@ Two huge words across the body, two tiny lines at the sides. The set and the sho
 
 ```pair
 id: ACT-2
-template: https://adrender.b-cdn.net/shared-templates/u5pAVkOg2kV4Csu8OLAf/0.jpg | Woman from the chest down in navy leggings, a cream coat and a plaid scarf on a snowy sidewalk, three centered lines of text
+template: /ad-packs/fashion/templates/act-2.webp | Woman from the chest down in navy leggings, a cream coat and a plaid scarf on a snowy sidewalk, three centered lines of text
 product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
-output: The striped leggings under a winter coat on a snowy street, three short lines of text
+output: /ad-packs/fashion/ads/act-2.webp | The striped leggings under a cream coat on a snowy sidewalk, "Winter Walking Style" in the middle
 ```
 
 Leggings under a coat, on snow, in sneakers. It sells a habit, walking, and lets the season set the scene. Three short lines sit in the middle and nothing competes with them. Change the weather and it works in May.
@@ -80,58 +82,46 @@ Leggings under a coat, on snow, in sneakers. It sells a habit, walking, and lets
 
 ```pair
 id: ACT-3
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/d3de5d5c-5998-4aa0-99ac-a53ad0330bf9/0.jpg | Two women from behind in black leggings side by side, thin lines pointing to two features, headline above and an offer bar below
+template: /ad-packs/fashion/templates/act-3.webp | Two women from behind in black leggings side by side, thin lines pointing to two features, headline above and an offer bar below
 product: /ad-packs/fashion/products/leggings-back.webp | Striped leggings, back
 product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
-output: The striped leggings from behind on two women, with two features labeled
+output: /ad-packs/fashion/ads/act-3.webp | The striped leggings from behind on two women, high waist and side stripe labeled, two-for-one bar below
 ```
 
-Thin lines point at the exact part each label describes. That is the idea to borrow. The original headline promised to make you look kilos lighter, and that has to go. Point at the waistband and the stripe, and say what they are.
+Thin lines point at the exact part each label describes. That is the idea to borrow. The original headline promised to make you look kilos lighter, and that had to go. Ours points at the high waist and the side stripe, and says what they are.
 
 ### 4. The detail inset
 
 ```pair
 id: ACT-4
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/cdedd909-27ed-4013-8908-d45662222cf7/0.jpg | Black leggings from the waist down with a small rounded photo of the brushed lining
+template: /ad-packs/fashion/templates/act-4.webp | Black leggings from the waist down with a small rounded photo of the brushed lining
 product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
-output: The striped leggings with a small close-up of the waistband
+output: /ad-packs/fashion/ads/act-4.webp | The striped leggings from the waist down with a small close-up of the hem
 ```
 
-The big picture shows the shape, and the small one shows the lining. Use the inset for whatever people doubt: the pocket, the waistband or the inside of the fabric.
+The big picture shows the shape, and the small one shows how the hem is finished. Use the inset for whatever people doubt: the pocket, the waistband or the inside of the fabric.
 
 ### 5. The two-pair offer
 
 ```pair
 id: ACT-5
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/25da45ab-85d2-4725-8a63-375be9c0fc0c/0.png | Smiling woman in bright blue leggings taking a phone from the pocket, with a one-plus-one offer and three icons
+template: /ad-packs/fashion/templates/act-5.webp | Smiling woman in bright blue leggings taking a phone from the pocket, with a one-plus-one offer and three icons
 product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
-output: A smiling woman in the striped leggings with a bundle offer and three facts
+output: /ad-packs/fashion/ads/act-5.webp | A smiling woman in the striped set with a one-plus-one offer, three facts and the price
 ```
 
-Offer on top, three facts with icons at the bottom, price in a bar. In the original the model is using the pocket, so the picture proves the first fact. Pick three facts your product really has, and show one of them.
+Offer on top, three facts with icons at the bottom, price in a bar. It says a lot and still reads from top to bottom. Pick three facts your product really has, and show at least one of them in the photo.
 
 ### 6. The four icons
 
 ```pair
 id: ACT-6
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/b7b3ad15-ed6a-4fc2-8659-f5b42f37e0b5/0.jpg | Side view of a woman in navy leggings on pink, with a one-plus-one offer, two folded pairs and four small icons
+template: /ad-packs/fashion/templates/act-6.webp | Side view of a woman in navy leggings on pink, with a one-plus-one offer, two folded pairs and four small icons
 product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
-output: The striped leggings from the side with the offer and four labeled icons
+output: /ad-packs/fashion/ads/act-6.webp | A woman in the striped set seen from behind, "Made for every step", a one-plus-one offer and four icons
 ```
 
-One large side view, an offer, two folded pairs and four icons. It holds a lot and still reads in order. The original opened with a weight loss question, the kind of line that gets ads rejected. Keep the grid and open with the product.
-
-## The same six as Stories
-
-```adset
-ad: The slogan over the athlete, Story size (ACT-1S)
-ad: The winter walk, Story size (ACT-2S)
-ad: The labeled back view, Story size (ACT-3S)
-ad: The detail inset, Story size (ACT-4S)
-ad: The two-pair offer, Story size (ACT-5S)
-ad: The four icons, Story size (ACT-6S)
-caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
-```
+One large figure, an offer, two folded pairs and four icons. It holds a lot and still reads in order. The original opened with a weight loss question, the kind of line that gets ads rejected. Keep the grid and open with the product.
 
 ## Make a batch like this for your own store
 
@@ -176,6 +166,6 @@ The steps do not change for video. Choose a video ad as the template instead of 
 
 ## What it costs
 
-Image ads start at 1 token each. Free gives you 12 tokens every month without a card, which covers six templates in two sizes. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
+Image ads start at 1 token each, and ads in 2K like these are 2 tokens. Free gives you 12 tokens every month without a card, which covers a full set of six. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
 
 [Make your first 12 ads free](https://app.adrender.app/signup?src=guide-activewear-ad-examples)

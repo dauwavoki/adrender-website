@@ -1,5 +1,5 @@
 ---
-title: "Jewelry ad examples: 6 templates turned into 12 ads"
+title: "Jewelry ad examples: 6 real ads remade for one brand"
 description: "Six real jewelry ads used as templates, one necklace and a pair of earrings, and the finished ads they became: close-ups, gifts, color ranges and holiday ads."
 category: Ad packs
 slug: jewelry-ad-examples
@@ -51,13 +51,15 @@ product: /ad-packs/fashion/products/earrings.webp | Gold drop earrings with ston
 
 ## Six jewelry ads: template, product, finished ad
 
+Every ad below was made the same way in AdRender: one template, one product and a short note with the words we wanted on it. All six are Portrait (4:5), in 2K. A few needed a second render, and typing the exact words into the note is what fixed them.
+
 ### 1. The dramatic close-up
 
 ```pair
 id: JEW-1
-template: https://adrender.b-cdn.net/shared-templates/rLn460wDMf1X4wszH0wQ/0.jpg | Side profile of a woman with a large green stone earring, dark red background, text on her neck
+template: /ad-packs/fashion/templates/jew-1.webp | Side profile of a woman with a large green stone earring, dark red background, text on her neck
 product: /ad-packs/fashion/products/earrings.webp | Gold drop earrings with stone-set charms
-output: The gold drop earrings in side profile on a dark red background
+output: /ad-packs/fashion/ads/jew-1.webp | A gold drop earring with violet, magenta and orange stones, in side profile on dark red
 ```
 
 Dark background, one light, and the earring is the brightest thing in the frame. The text sits on bare skin where nothing else is going on. Pick your most detailed piece for this one.
@@ -66,68 +68,56 @@ Dark background, one light, and the earring is the brightest thing in the frame.
 
 ```pair
 id: JEW-2
-template: https://adrender.b-cdn.net/shared-templates/ztkX0yMt1iVTMT6DmCys/0.jpg | Silver wreath pendant on a chain over wood and old paper in sunlight, a small inset photo, an offer line and a crossed-out price
+template: /ad-packs/fashion/templates/jew-2.webp | Silver wreath pendant on a chain over wood and old paper in sunlight, a small inset photo, an offer line and a crossed-out price
 product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
-output: The stone pendant in sunlight on wood and paper, with an offer line and a small inset
+output: /ad-packs/fashion/ads/jew-2.webp | The stone pendant in sunlight on wood and old paper, "Today only", $129 crossed out and $79
 ```
 
-Sunlight, wood, old paper and one pendant, close enough to count the stones. The corner photo shows the other finish, so one ad covers both. A crossed-out price has to be one you really charged.
+Sunlight, wood, old paper and one pendant, close enough to count the stones. The corner photo shows a second color, so one ad covers both. A crossed-out price has to be one you really charged.
 
-### 3. The engraved gift
+### 3. The order deadline
 
 ```pair
 id: JEW-3
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/34993e46-9e36-4579-a131-51df45b6248d/0.png | Gold bar necklace engraved with a name beside a wrapped gift, order deadline at the top
+template: /ad-packs/fashion/templates/jew-3.webp | Gold bar necklace engraved with a name beside a wrapped gift, order deadline at the top
 product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
-output: The pendant necklace beside a wrapped gift with an order-by date
+output: /ad-packs/fashion/ads/jew-3.webp | The pendant beside a wrapped gift, "A gift that means everything", order date in a bar at the top
 ```
 
-In the original, the name on the pendant is the whole idea. A deadline bar at the top gives people a reason to order today. Change the date and it works for Mother's Day, graduations and Christmas.
+The template sells an engraved name. Ours has nothing engraved, so the line became "A gift that means everything" and the rest stayed. The deadline bar at the top gives people a reason to order today. Change the date and it works for Mother's Day, graduations and Christmas.
 
 ### 4. The color range
 
 ```pair
 id: JEW-4
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/03714ce0-c95b-49d8-a345-2c6e83a9c298/0.jpg | Hand holding five patterned snake chains in different colors in front of a white shirt
+template: /ad-packs/fashion/templates/jew-4.webp | Hand holding five patterned snake chains in different colors in front of a white shirt
 product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
-output: A hand holding the necklace in several stone colors
+output: /ad-packs/fashion/ads/jew-4.webp | A woman wearing the pendant and holding four more in other stone colors, "The Impossible Pendant" above
 ```
 
-One hand, five colors, no words. It looks like a photo a friend would send, so it sits well in Stories. Use it for anything you sell in several finishes or stones.
+The template had no words at all. We gave ours a name, a price and a button. One pendant is around her neck and four more hang from her hand, each in other stones. Use it for anything you sell in several finishes or colors.
 
 ### 5. The holiday piece
 
 ```pair
 id: JEW-5
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/111f2618-a605-4c2c-886e-03fbeeadf8de/0.jpg | Diamond necklace floating over a snowy scene with a gold ribbon and pine branches
+template: /ad-packs/fashion/templates/jew-5.webp | Diamond necklace floating over a snowy scene with a gold ribbon and pine branches
 product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
-output: The gold necklace floating over snow with a ribbon and pine branches
+output: /ad-packs/fashion/ads/jew-5.webp | The gold chain and stone pendant floating over snow with a gold ribbon and pine branches
 ```
 
 The necklace floats over snow with a ribbon beside it. No price and no offer. This is the kind of set that used to need a studio and a stylist, and now it is a template.
 
-### 6. The gift line
+### 6. Two pieces, one line
 
 ```pair
 id: JEW-6
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/91f3b2bd-077b-4857-9ebd-0850bc928014/0.png | Two gold medallion necklaces on dark green with the line A gift that means more
+template: /ad-packs/fashion/templates/jew-6.webp | Two gold medallion necklaces on dark green with the line A gift that means more
 product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
-output: Two of the stone pendants on a deep plain color with one short line
+output: /ad-packs/fashion/ads/jew-6.webp | Two of the stone pendants on deep violet with the line "Crafted For The Bold"
 ```
 
-Two pendants on a deep green surface and one short line. The color makes gold look warmer. If you only try one template on this page, make it this one, because it needs nothing but clean product photos.
-
-## The same six as Stories
-
-```adset
-ad: The dramatic close-up, Story size (JEW-1S)
-ad: The sunlit price, Story size (JEW-2S)
-ad: The engraved gift, Story size (JEW-3S)
-ad: The color range, Story size (JEW-4S)
-ad: The holiday piece, Story size (JEW-5S)
-ad: The gift line, Story size (JEW-6S)
-caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
-```
+Two pendants on a deep plain color and one short line. The template was dark green, and ours moved to the brand's violet. If you only try one template on this page, make it this one, because it needs nothing but clean product photos.
 
 ## Make a batch like this for your own brand
 
@@ -172,6 +162,6 @@ Videos are made the same way. Switch the cockpit to Video, pick a video ad from 
 
 ## What it costs
 
-An image ad starts at 1 token, so the 12 ads on a page like this one fit inside the 12 tokens the Free plan gives you every month. No card and no watermark. Solo is $19 a month for 150 tokens, and Growth is $49 for 400.
+An image ad starts at 1 token. The six on this page are in 2K, which is 2 tokens each, so a set like this is 12 tokens. That is what the Free plan gives you every month, with no card and no watermark. Solo is $19 a month for 150 tokens, and Growth is $49 for 400.
 
 [Make your first 12 ads free](https://app.adrender.app/signup?src=guide-jewelry-ad-examples)

@@ -1,5 +1,5 @@
 ---
-title: "Women's clothing ad examples: 6 templates turned into 12 ads"
+title: "Women's clothing ad examples: 6 real ads remade for one brand"
 description: "Six real women's clothing ads used as templates, one satin gown, and the finished ads they became. See the template, the product and the result side by side."
 category: Ad packs
 slug: womens-clothing-ad-examples
@@ -19,7 +19,7 @@ steps:
     text: "One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Meta, TikTok or Pinterest."
 faq:
   - q: "What makes a good women's clothing ad?"
-    a: "One clear subject and one message. The six on this page each do a single job: a date, a price, a collection, a mood, a headline or a range. Pick two that do different jobs and test them against each other."
+    a: "One clear subject and one message. The six on this page each do a single job: a launch, a price, a collection, a mood, a headline or a range. Pick two that do different jobs and test them against each other."
   - q: "Can I use my own model photos?"
     a: "Yes. Add them under Assets on your brand, or press + in the cockpit, and AdRender uses them as references when it renders the ad."
   - q: "Will my ad look like the brand I took the template from?"
@@ -51,24 +51,26 @@ product: /ad-packs/fashion/products/gown-back.webp | Cobalt satin gown, back
 
 ## Six women's clothing ads: template, product, finished ad
 
-### 1. The date to remember
+Each one took a template, a product and a note with the exact words for the ad. We rendered all six in Portrait (4:5), in 2K.
+
+### 1. The launch line
 
 ```pair
 id: WOM-1
-template: https://adrender.b-cdn.net/shared-templates/wz4l7nd7rKNhe4IZusG3/0.jpg | Two women in long wool and leather coats leaning together on a tan background, with a tall thin headline and a date
+template: /ad-packs/fashion/templates/wom-1.webp | Two women in long wool and leather coats leaning together on a tan background, with a tall thin headline and a date
 product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
-output: Two women in the cobalt gown with an event name and a date
+output: /ad-packs/fashion/ads/wom-1.webp | Two women in the cobalt gown leaning together, "Sartorial Elevation, new season collection now live" across the middle
 ```
 
-A name and a date, and nothing to buy yet. It sells a day: a private sale, a pop-up, a launch. The type is tall and thin, and the date is the smallest line, so people get the mood first. Run it in the week before anything with a start time.
+The template announces a date. Ours announces a launch: a tall thin name, one small line under it, and nothing to buy yet. People get the mood first and the news second. If you have a private sale or a pop-up, put the day and time in the small line instead.
 
 ### 2. The big price
 
 ```pair
 id: WOM-2
-template: https://adrender.b-cdn.net/shared-templates/yuvsfUJNRjdK2pdQNH1n/0.png | Studio shot of a woman in a blue sweater with the sale price in very large type and the old price below
+template: /ad-packs/fashion/templates/wom-2.webp | Studio shot of a woman in a blue sweater with the sale price in very large type and the old price below
 product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
-output: The cobalt gown with its price as the headline
+output: /ad-packs/fashion/ads/wom-2.webp | The cobalt gown on gray with $149 in very large type and "instead of $450" below
 ```
 
 One item, one price, nothing else. The sale price is the largest thing on the ad and the old price sits right under it. Your garment, price and logo go in, and the order stays the same. Use it for a single piece with a real markdown.
@@ -77,20 +79,20 @@ One item, one price, nothing else. The sale price is the largest thing on the ad
 
 ```pair
 id: WOM-3
-template: https://adrender.b-cdn.net/shared-templates/YXxAeOEjPUfIiFE2gmbb/0.jpg | Night-time flash photo of two women in sequins and faux fur with a collection name in script across the middle
+template: /ad-packs/fashion/templates/wom-3.webp | Night-time flash photo of two women in sequins and faux fur with a collection name in script across the middle
 product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
-output: The gown in a night-time flash photo with a collection name in script
+output: /ad-packs/fashion/ads/wom-3.webp | A woman laughing in the cobalt gown and a white fur jacket at night, "The Cobalt Edit" in script
 ```
 
-This one sells a mood. The clothes are only half visible, and the name of the edit does the talking. It works when you launch six or ten pieces together and no single one is the hero.
+This one sells a mood: a night-time flash, a friend beside her, and the name of the edit in script. There is no price and no button. It works when you launch six or ten pieces together and no single one is the hero.
 
 ### 4. The night out
 
 ```pair
 id: WOM-4
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/ec889090-161b-42ee-9585-2241b1abf302/0.jpg | Woman in a short fringed dress dancing alone in a dim hotel room, with only a logo at the top
+template: /ad-packs/fashion/templates/wom-4.webp | Woman in a short fringed dress dancing alone in a dim hotel room, with only a logo at the top
 product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
-output: A woman dancing in the cobalt gown in a dim room, logo above her
+output: /ad-packs/fashion/ads/wom-4.webp | A woman dancing in the cobalt gown in a dim hotel room, white AdRender logo above her
 ```
 
 One woman, one room, no offer and no headline. The dress is the only thing that catches the light. It is an ad for the evening you would wear it to. A strong color helps here, which is why the cobalt gown suits it.
@@ -99,9 +101,9 @@ One woman, one room, no offer and no headline. The dress is the only thing that 
 
 ```pair
 id: WOM-5
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/c68ffa87-8956-44eb-bdca-76509c208e73/0.jpg | Woman in a black halter dress against a sand-colored wall with a four-word headline
+template: /ad-packs/fashion/templates/wom-5.webp | Woman in a black halter dress against a sand-colored wall with a four-word headline
 product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
-output: The cobalt gown on a plain wall with a short headline
+output: /ad-packs/fashion/ads/wom-5.webp | The cobalt gown against a sand-colored wall with the headline "Made To Turn Heads"
 ```
 
 A plain wall, one outfit and four words. Nothing competes with the dress. This is an easy template to run with several headlines from your ad copy, because only the words change.
@@ -110,24 +112,12 @@ A plain wall, one outfit and four words. Nothing competes with the dress. This i
 
 ```pair
 id: WOM-6
-template: https://adrender.b-cdn.net/shared-templates/dHFCPJumd6u1NkGaqHBm/0.jpg | Four women standing in a row on light gray, each in a different outfit, with a small headline above
+template: /ad-packs/fashion/templates/wom-6.webp | Four women standing in a row on light gray, each in a different outfit, with a small headline above
 product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
-output: Four women in a row, each in the gown in a different color
+output: /ad-packs/fashion/ads/wom-6.webp | Four women in a row, each in the gown in a different color, "The Art of the Gown" above
 ```
 
-Four outfits in one frame, cut off at the edges so the row feels longer than it is. It shows range without a carousel. If you have one dress in four colors, that works just as well as four different looks.
-
-## The same six as Stories
-
-```adset
-ad: The date to remember, Story size (WOM-1S)
-ad: The big price, Story size (WOM-2S)
-ad: The collection name, Story size (WOM-3S)
-ad: The night out, Story size (WOM-4S)
-ad: The one-line headline, Story size (WOM-5S)
-ad: The lineup, Story size (WOM-6S)
-caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
-```
+The template shows four outfits in one frame, so you see a range without a carousel. We had one gown, so ours shows it in four colors, one of them from the back. If you sell one dress in several colors, make this ad first.
 
 ## Make a batch like this for your own store
 
@@ -172,6 +162,6 @@ The steps do not change for video. Choose a video ad as the template instead of 
 
 ## What it costs
 
-Image ads start at 1 token each. Free gives you 12 tokens every month without a card, which covers six templates in two sizes. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
+Image ads start at 1 token each, and ads in 2K like these are 2 tokens. Free gives you 12 tokens every month without a card, which covers a full set of six. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
 
 [Make your first 12 ads free](https://app.adrender.app/signup?src=guide-womens-clothing-ad-examples)

@@ -1,5 +1,5 @@
 ---
-title: "Handbag and accessory ad examples: 6 templates turned into 12 ads"
+title: "Handbag and accessory ad examples: 6 real ads remade for one brand"
 description: "Six real handbag ads used as templates, one handbag in two colors, and the finished ads they became for one brand: street style, close-ups, offers and sale grids."
 category: Ad packs
 slug: handbag-and-accessory-ad-examples
@@ -53,13 +53,15 @@ product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in 
 
 ## Six handbag and accessory ads: template, product, finished ad
 
+Every ad below was made the same way in AdRender: one template, one product and a short note with the words we wanted on it. All six are Portrait (4:5), in 2K. A few needed a second render, and typing the exact words into the note is what fixed them.
+
 ### 1. The phone photo
 
 ```pair
 id: BAG-1
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/90014cad-a6df-4d39-ac21-33f552611a79/0.jpg | Brown suede shoulder bag hanging in a bedroom, with a pink bead charm and an initial tag on the strap, no text
+template: /ad-packs/fashion/templates/bag-1.webp | Brown suede shoulder bag hanging in a bedroom, with a pink bead charm and an initial tag on the strap, no text
 product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
-output: The orange handbag in a bedroom, photographed like a phone snap
+output: /ad-packs/fashion/ads/bag-1.webp | The orange handbag in a bedroom like a phone snap, with a bead charm on the side, no text
 ```
 
 A bed, a lamp and a bag. It looks like someone took it to show a friend, so it gets a second look between polished ads. The charm turns it into a story about one detail. Good for gifts, initials and anything people personalize.
@@ -68,20 +70,20 @@ A bed, a lamp and a bag. It looks like someone took it to show a friend, so it g
 
 ```pair
 id: BAG-2
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/70db375e-3923-4ee1-9f0f-73f27ad4e2de/0.jpg | Person in pink trousers and a striped shirt carrying a cream tote past a painted wall, collection headline
+template: /ad-packs/fashion/templates/bag-2.webp | Person in pink trousers and a striped shirt carrying a cream tote past a painted wall, collection headline
 product: /ad-packs/fashion/products/bag-orange-corner.webp | Orange handbag, at an angle
-output: Someone carrying the orange handbag past a painted wall, collection headline above
+output: /ad-packs/fashion/ads/bag-2.webp | Someone carrying the orange handbag past a painted wall, "Meet the Origami Bag" across the middle
 ```
 
-The face is out of frame, so the bag and the outfit carry it. Color in the wall, color in the trousers, and a bag that stands out against both. Good for introducing a new range.
+The face is out of frame, so the bag and the outfit carry it. Color in the wall, color in the trousers, and a bag that stands out against both. Good for introducing something new.
 
 ### 3. The worn close-up
 
 ```pair
 id: BAG-3
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/89c2d122-e7fe-45df-994c-263d7b165e33/0.jpg | Woman in a straw hat and navy sweatshirt with a tan pouch bag worn across her chest
+template: /ad-packs/fashion/templates/bag-3.webp | Woman in a straw hat and navy sweatshirt with a tan pouch bag worn across her chest
 product: /ad-packs/fashion/products/bag-orange-corner.webp | Orange handbag, at an angle
-output: A woman in a straw hat holding the orange handbag close to the camera
+output: /ad-packs/fashion/ads/bag-3.webp | A woman in a straw hat holding the orange handbag to the camera, "Meet the Origami Bag"
 ```
 
 At chest height and close to the camera, so you can see how big it is next to a person. Same headline as the street shot, which is how you build two ads from one line of copy.
@@ -90,9 +92,9 @@ At chest height and close to the camera, so you can see how big it is next to a 
 
 ```pair
 id: BAG-4
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/69bb6855-3ccb-4efa-a0f6-d75bdb1600f2/0.jpg | Hand holding a small green croc-effect bag against a white pleated dress and tan wall, one-line offer
+template: /ad-packs/fashion/templates/bag-4.webp | Hand holding a small green croc-effect bag against a white pleated dress and tan wall, one-line offer
 product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
-output: A hand holding the orange handbag against a white dress, with a one-line offer
+output: /ad-packs/fashion/ads/bag-4.webp | A hand holding the orange handbag against a white dress, "50% off the Origami Collection"
 ```
 
 One hand, one bag, one line of text. The dress is white so the bag jumps out. It works for any small bag, and the text can be an offer, a price or just the name.
@@ -101,10 +103,10 @@ One hand, one bag, one line of text. The dress is white so the bag jumps out. It
 
 ```pair
 id: BAG-5
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/9c439ed5-95fa-4abf-9bba-03bae8fffdb6/0.jpg | Four squares mixing a model and bags on white plinths, sale label in the center
+template: /ad-packs/fashion/templates/bag-5.webp | Four squares mixing a model and bags on white plinths, sale label in the center
 product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
 product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in violet
-output: The handbag in orange and violet, on a person and on a plinth, sale label in the center
+output: /ad-packs/fashion/ads/bag-5.webp | Four squares with the handbag in orange and violet, on people and on plinths, sale label in the center
 ```
 
 Two bags, each shown on a person and on a plinth, with the offer in the middle. It is a mini catalogue. Use it when the sale covers the whole range.
@@ -113,25 +115,13 @@ Two bags, each shown on a person and on a plinth, with the offer in the middle. 
 
 ```pair
 id: BAG-6
-template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/b45986c5-1656-4667-9a49-9ea8c918d09d/0.jpg | Four squares in soft beige and pink with a model and brown leather bags on blocks, sale label in the middle
+template: /ad-packs/fashion/templates/bag-6.webp | Four squares in soft beige and pink with a model and brown leather bags on blocks, sale label in the middle
 product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
 product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in violet
-output: The orange and violet handbags in a soft four-part layout with a sale label
+output: /ad-packs/fashion/ads/bag-6.webp | Four soft beige and pink squares with the handbag in orange and violet, sale label in the middle
 ```
 
-The same idea in a quieter mood, all cream, pink and brown, with the label in the same place. Run both. The products and the offer do not change, so the result tells you which mood your buyers like.
-
-## The same six as Stories
-
-```adset
-ad: The phone photo, Story size (BAG-1S)
-ad: The street style launch, Story size (BAG-2S)
-ad: The worn close-up, Story size (BAG-3S)
-ad: The simple sale, Story size (BAG-4S)
-ad: The four-square sale, Story size (BAG-5S)
-ad: The softer version, Story size (BAG-6S)
-caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
-```
+The same idea in a quieter mood, all cream and soft pink, with the label in the same place. Run both. The products and the offer do not change, so the result tells you which mood your buyers like.
 
 ## Make a batch like this for your own brand
 
@@ -176,6 +166,6 @@ Videos are made the same way. Switch the cockpit to Video, pick a video ad from 
 
 ## What it costs
 
-An image ad starts at 1 token, so the 12 ads on a page like this one fit inside the 12 tokens the Free plan gives you every month. No card and no watermark. Solo is $19 a month for 150 tokens, and Growth is $49 for 400.
+An image ad starts at 1 token. The six on this page are in 2K, which is 2 tokens each, so a set like this is 12 tokens. That is what the Free plan gives you every month, with no card and no watermark. Solo is $19 a month for 150 tokens, and Growth is $49 for 400.
 
 [Make your first 12 ads free](https://app.adrender.app/signup?src=guide-handbag-and-accessory-ad-examples)
