@@ -7,7 +7,7 @@ date: 2026-12-18
 checked: December 2026
 review: true
 batch: 9
-order: 24
+order: 38
 steps:
   - name: "Connect your store"
     text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors, voice and products come in."

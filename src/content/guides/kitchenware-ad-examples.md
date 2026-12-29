@@ -7,7 +7,7 @@ date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
-order: 17
+order: 25
 steps:
   - name: "Set up your brand once"
     text: "A website link is enough. AdRender scans it for your logo, colors, voice and products. Add documents, or your own photos of your pans, knives and sets, if you want the ads closer to your style."
