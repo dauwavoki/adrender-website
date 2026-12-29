@@ -83,7 +83,7 @@ on-brand without stitching a second video pipeline.
 
 |  | DIY static production | AdRender |
 |---|---|---|
-| Cost | ~$150/day for ~20 ads | Plans from $19/mo, up to 800 ads/mo on Pro ($79/mo) |
+| Cost | ~$150/day for ~20 ads | Plans from $19/mo, up to 1,000 image ads/mo on Pro ($99/mo) |
 | Turnaround | Days, with revision rounds | Hundreds of ads in under 10 minutes |
 | Template base | Designer's own reference library | 100M+ real, currently-running ads |
 
