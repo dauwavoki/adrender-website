@@ -36,6 +36,7 @@ related:
   - /guides/facebook-carousel-ad
   - /guides/write-facebook-ad-copy
   - /lp/meta-ads-maker
+  - /guides/activewear-ad-examples
 ---
 
 **Meta's flexible ad format lets you put several images and videos, up to 10 in one ad, plus several primary texts and headlines, into a single ad. Meta's delivery system then chooses which asset to show and in which format, single image, video or carousel, for each placement and person. You set it up at the ad level in a Sales or App Promotion campaign.** The format saves you from building a separate ad for every image, but it only works as well as the assets you give it. Ten strong, different creatives beat ten near-copies of one.

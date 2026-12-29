@@ -35,6 +35,7 @@ related:
   - /guides/ad-landing-page-for-shopify
   - /guides/sale-and-discount-ads-for-shopify
   - /lp/shopify-ad-maker
+  - /guides/fashion-ad-pack
 ---
 
 **A gift ad has to answer three questions the shopper is asking for someone else: who is this for, what will they get, and will it arrive in time. Name the recipient, show the product as it will be unwrapped, give the price, and add a delivery date only if your shipping can keep it. On the Shopify side, build gift collections by price and recipient, and sell a gift card with a recipient email for people who are out of time.** Gift buyers are often unsure about the product itself, so the ad does more reassuring and less explaining than a normal product ad.
@@ -161,6 +162,8 @@ output: /ad-packs/fashion/ads/kid-5.webp | A family walking through a room, thre
 ```
 
 This one shows the moment, not the item. A tree, a few wrapped boxes, and children wearing what you sell. Good for early in the season, when people are still collecting ideas.
+
+The other ads in each set are on the [jewelry](/guides/jewelry-ad-examples) and [kids clothing](/guides/kids-clothing-ad-examples) pages.
 
 ## Make gift ads in AdRender
 

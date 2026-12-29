@@ -37,6 +37,7 @@ related:
   - /guides/lifestyle-vs-studio-product-shots
   - /guides/resize-one-ad-into-every-size
   - /solutions/no-prompt-engineering
+  - /guides/shoe-ad-examples
 ---
 
 **To make an ad image in Leonardo.Ai, start from your product: run the Product Photography Blueprint, or upload the photo through Image Guidance and describe the scene. Set the dimensions for the placement, fix parts in the Canvas Editor, then lay out the headline in a design tool and check the product before you download.** Leonardo is an AI image and video platform with many models, presets and ready-made workflows, which makes it a flexible place to make product scenes.

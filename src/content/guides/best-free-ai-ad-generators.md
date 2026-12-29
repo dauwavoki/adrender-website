@@ -37,6 +37,7 @@ related:
   - /guides/make-ads-with-google-pomelli
   - /guides/make-ads-in-microsoft-designer
   - /tools/ad-size-finder
+  - /guides/kids-clothing-ad-examples
 ---
 
 **The best free AI ad generator depends on what you can live without. AdRender's Free plan gives you 12 tokens a month for finished image or video ads, with no card and no watermark. Google Pomelli is free with several hundred generations while it is a Labs experiment, and Meta's Advantage+ creative tools add AI variations inside Ads Manager at no extra fee.** Canva, Adobe Express, CapCut, Microsoft Designer and Creatify all have free plans too, but each one limits something: premium elements, exports, credits or how you may use the result. Details below come from each tool's own pages, checked December 2026.

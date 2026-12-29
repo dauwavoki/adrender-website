@@ -37,6 +37,7 @@ related:
   - /guides/ad-aspect-ratios-explained
   - /guides/product-photo-to-ad
   - /guides/ad-sizes-cheat-sheet
+  - /guides/jewelry-ad-examples
 ---
 
 **Upload Shopify product photos as square 2048 x 2048 pixel JPEGs (PNG if you need transparency), under 8 MB, with the product filling about 75 to 90 percent of the frame and no text on the image. That one size meets Shopify's own recommendation and clears every catalog rule we checked for Google Merchant Center, Meta, TikTok and Pinterest. It does not make your ads: feed and story ads want 4:5 and 9:16 versions with a headline and offer, built from that photo.** So think of the store photo as the source, and the ad sizes as what you make from it.

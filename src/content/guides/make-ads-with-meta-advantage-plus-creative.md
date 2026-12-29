@@ -32,6 +32,7 @@ related:
   - /lp/meta-ads-maker
   - /solutions/instagram-ad-maker
   - /solutions/test-before-spending
+  - /guides/activewear-ad-examples
 ---
 
 **Advantage+ creative is a set of optional enhancements that Meta can apply to the ad you upload, such as image touch-ups, overlays, image expansion and text changes. You turn each one on or off at the ad level in Ads Manager, and you should preview every placement before you publish.** The enhancements work on your media and your words, so the quality of what you upload still decides most of the result.

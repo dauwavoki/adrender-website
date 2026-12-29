@@ -35,6 +35,7 @@ related:
   - /guides/static-ad-headline-formulas
   - /guides/listicle-ads
   - /guides/ad-creative-testing-framework
+  - /guides/fashion-ad-pack
 ---
 
 **A native-style static ad is an image made to look like everyday content rather than an ad: a notes app list, a text message, a short post, a sticky note or a handwritten card, with the product in it. They stop the scroll because people read them as content first, but they must not fake any interface: Meta's Advertising Standards ban images of play buttons, notifications or checkboxes that do not work, and a made-up customer message is a fake testimonial.** The format is cheap to make and easy to test, which is why it is worth a slot in most creative tests.

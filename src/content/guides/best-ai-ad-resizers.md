@@ -37,6 +37,7 @@ related:
   - /tools/aspect-ratio-and-size-calculator
   - /vs-abyssale
   - /vs-canva
+  - /guides/jewelry-ad-examples
 ---
 
 **The best ad resizer is the one that re-lays out your ad for each shape instead of cropping it. For design teams with a master file, Abyssale and The Brief (formerly known as Creatopy) adapt layouts by rules, and Canva and Adobe Express have one-click resize on paid plans. If you want each size rendered as its own finished ad from the start, AdRender renders several of its 11 ad sizes in one render, with your brand and product.**

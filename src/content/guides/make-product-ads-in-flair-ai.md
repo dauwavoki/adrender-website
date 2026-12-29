@@ -35,6 +35,7 @@ related:
   - /guides/make-product-ads-in-pixelcut
   - /guides/product-photo-to-ad
   - /blog/ai-product-photography-tools-comparison
+  - /guides/jewelry-ad-examples
 ---
 
 **To make a product ad in Flair, upload clean product photos, make the product shot on Flair's drag and drop canvas or with a custom model trained on your product, then open AI Ad Generation, choose an ad format and style, generate several variations, check them and export.** Flair is built around AI product photography, with ad generation and short videos added on top. AdRender starts from the other end: you pick an ad that is already running in your niche and AdRender remakes it with your brand and your product.

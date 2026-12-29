@@ -35,6 +35,7 @@ related:
   - /guides/make-product-ads-in-pixelcut
   - /guides/lifestyle-vs-studio-product-shots
   - /solutions/photo-to-full-ad
+  - /guides/activewear-ad-examples
 ---
 
 **To make product photos for ads in Claid, upload a clean product shot, remove the background, run AI Photoshoot with a short scene prompt in the aspect ratio you need, then add shadows, upscale and resize for each placement.** Claid makes the photo, not the finished ad: you still need a headline, an offer and a call to action laid out for each size. AdRender does that last part, using an ad that is already running in your niche as the layout.

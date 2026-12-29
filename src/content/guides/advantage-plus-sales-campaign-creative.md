@@ -35,6 +35,7 @@ related:
   - /guides/meta-flexible-ad-format
   - /guides/how-many-ads-per-ad-set
   - /guides/creative-diversity-for-meta-andromeda
+  - /guides/handbag-and-accessory-ad-examples
 ---
 
 **Advantage+ sales campaigns (formerly known as Advantage+ shopping campaigns) let Meta automate audience, placements and budget for a Sales campaign, so creative is the main lever you still control. For a Shopify store, give the campaign a connected catalog plus a small set of clearly different concepts, each as a static image and a short video in 4:5 and 9:16, and review the Advantage+ creative enhancements before you publish.** Meta's own pages do not publish a fixed number of ads to use. What they do stress is variety: Meta's Performance 5 guidance lists creative diversification as one of its five practices.

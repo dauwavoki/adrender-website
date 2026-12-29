@@ -37,6 +37,7 @@ related:
   - /guides/fix-a-rejected-facebook-ad
   - /guides/ai-labels-on-ads
   - /guides/sale-and-discount-ads-for-shopify
+  - /guides/activewear-ad-examples
 ---
 
 **In the US, the Federal Trade Commission (FTC) requires ads to be truthful, not misleading and backed by evidence before they run. That covers what an ad says outright and what it implies through images, numbers or a product name, and any disclosure has to be clear, close to the claim and readable on a phone.** A handful of claim types have their own extra rules: "free", sale prices, Made in USA, environmental claims, health claims and endorsements. This guide sums up the FTC's own guidance as of December 2026. It is general information, not legal advice. If your ads make health, money or safety claims, talk to a lawyer who works in advertising law.

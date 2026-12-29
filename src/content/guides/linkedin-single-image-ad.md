@@ -32,6 +32,7 @@ related:
   - /lp/every-ad-size
   - /solutions/multi-client-agencies
   - /lp/agencies-multi-client
+  - /guides/jewelry-ad-examples
 ---
 
 **A LinkedIn single image ad can be horizontal 1.91:1 at 1200 x 628, square 1:1 at 1200 x 1200, or vertical for mobile only, as JPG, PNG or GIF up to 5 MB. Keep introductory text to 150 characters and the headline to 70.** On LinkedIn, a clear, specific message tends to work better than a busy design, because people are reading in a work frame of mind.

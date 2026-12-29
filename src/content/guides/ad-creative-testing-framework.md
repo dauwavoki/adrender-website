@@ -32,6 +32,7 @@ related:
   - /solutions/test-before-spending
   - /lp/win-with-volume
   - /blog/creative-volume-agency-testing
+  - /guides/handbag-and-accessory-ad-examples
 ---
 
 **Test ad creative one question at a time: make two to five versions that differ in one thing, such as the hook, run them with the same audience, budget and goal, give the test at least a week and enough conversions, then keep the winner and test the next question.** The framework is simple. The hard part is having enough good versions ready, which is where rendering helps.

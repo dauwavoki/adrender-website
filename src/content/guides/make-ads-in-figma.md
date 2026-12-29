@@ -32,6 +32,7 @@ related:
   - /blog/why-adrender-doesnt-feel-like-figma
   - /lp/built-for-designers-too
   - /lp/every-ad-size
+  - /guides/jewelry-ad-examples
 ---
 
 **To make ads in Figma, create one frame per ad size with exact dimensions, design the strongest size first, adapt the layout to each other frame, then export each frame as PNG or JPG at the right scale.** Figma gives you full control, and the price of that control is that every size and every variation is a manual job. AdRender renders the sizes for you from one setup, which helps once you need many ads rather than one perfect one.

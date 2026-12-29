@@ -34,6 +34,7 @@ related:
   - /guides/instagram-story-ad-9x16
   - /guides/text-on-ad-images
   - /lp/instagram-ad-maker
+  - /guides/womens-clothing-ad-examples
 ---
 
 **Instagram has two Explore placements: Instagram Explore, where ads show as people scroll posts they opened from the Explore tab, and Instagram Explore home, where an ad sits in the Explore grid itself. Meta's ads guide lists a 4:5 image at 1440 x 1800 pixels or a 9:16 video at 1080 x 1920 for Explore home, and Meta's API docs say Explore home must run alongside Instagram Feed and Instagram Explore.** You do not buy Explore on its own. You switch it on with other placements and give it creative that still reads as a small tile.

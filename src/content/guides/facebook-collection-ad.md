@@ -34,6 +34,7 @@ related:
   - /guides/facebook-carousel-ad
   - /lp/meta-ads-maker
   - /lp/shopify-ad-maker
+  - /guides/jewelry-ad-examples
 ---
 
 **A collection ad shows one cover image or video with three product images under it, and a tap opens a full-screen Instant Experience inside Facebook or Instagram. To make one, pick an Instant Experience template (Storefront for a catalog grid, Lookbook for products in use, Customer Acquisition for a mobile landing page), make a cover between 1.91:1 and 1:1 at 1080 x 1080 pixels or larger, keep the primary text near 125 characters and the headline near 40, and add a landing page URL.** The cover does most of the selling, so treat it as its own ad, not as a catalog thumbnail.

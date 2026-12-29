@@ -33,6 +33,7 @@ related:
   - /guides/facebook-product-catalog-from-shopify
   - /guides/ad-creative-testing-framework
   - /lp/shopify-ad-maker
+  - /guides/fashion-ad-pack
 ---
 
 **To launch a new product with ads, run three short waves: teaser ads before the product is live, launch ads timed to the moment it goes on sale in Shopify, and social proof ads once real reviews and orders come in.** Each wave needs different creative, so the work adds up fast. AdRender helps you keep up: instead of a blank canvas, you start each wave from a real ad already running in your niche, found among 100M+ ads you can search by niche and platform, and AdRender remakes it with your new product and your brand.
@@ -119,6 +120,8 @@ output: /ad-packs/fashion/ads/bag-2.webp | Someone carrying the orange handbag p
 ```
 
 The name of the product is the headline, and the bag is the strongest color in the picture. For launch day, add your price to the small line.
+
+Our [women's clothing](/guides/womens-clothing-ad-examples) and [handbag](/guides/handbag-and-accessory-ad-examples) pages show six ads each, made the same way.
 
 ## Make each wave in AdRender
 

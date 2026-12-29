@@ -37,6 +37,7 @@ related:
   - /guides/make-ads-with-chatgpt
   - /guides/static-ad-headline-formulas
   - /tools/ad-copy-character-limits
+  - /guides/activewear-ad-examples
 ---
 
 **The best AI ad copy generator depends on where the copy ends up. For a full marketing team writing across channels, Jasper's ad agents fit. For a score on each line before you test, Anyword is built around prediction. For quick drafts, ChatGPT and the AI built into Meta and Google Ads are free or cheap. AdRender writes hooks, headlines and calls to action for each product with a performance score and a safety check, and renders finished image and video ads from the same brand setup.**

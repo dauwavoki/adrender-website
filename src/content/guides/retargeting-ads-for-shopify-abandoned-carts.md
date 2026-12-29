@@ -34,6 +34,7 @@ related:
   - /guides/facebook-product-catalog-from-shopify
   - /guides/how-to-spot-ad-fatigue
   - /lp/shopify-ad-maker
+  - /guides/mens-clothing-ad-examples
 ---
 
 **To retarget Shopify shoppers who added to cart but did not buy, build a Meta audience that includes the AddToCart event from the last few days and excludes Purchase, then run two kinds of ads to it: catalog ads that show the exact product they left, and custom ads that answer the doubt that stopped them, such as delivery time, returns or whether it fits.** Keep the window short, change the message as the days pass, and refresh the ads often, because a small audience sees them many times.

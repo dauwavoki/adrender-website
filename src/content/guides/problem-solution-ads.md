@@ -34,6 +34,7 @@ related:
   - /guides/write-video-ad-hooks
   - /guides/us-vs-them-comparison-ads
   - /solutions/no-design-skills
+  - /guides/shoe-ad-examples
 ---
 
 **A problem-solution ad opens on one specific problem the viewer recognizes, shows your product fixing it on screen, adds one piece of real proof and ends with a single call to action. It works as a static image, a carousel or a 15 to 30 second video, and it stays within platform rules when it describes the situation rather than the viewer and claims only what the product really does.** The structure fits most products that remove a daily annoyance, from a lint shaver to a cable organizer to a leak-proof bottle.

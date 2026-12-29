@@ -33,6 +33,7 @@ related:
   - /lp/meta-ads-maker
   - /guides/ad-creative-testing-framework
   - /guides/how-to-spot-ad-fatigue
+  - /guides/streetwear-ad-examples
 ---
 
 **To research competitor ads in the Meta Ad Library, choose a country, search for the brand or a keyword, open the advertiser's active ads, and note the format, hook, offer, platforms and start date of each one.** The library shows you what is running, not how well it performs, so you look for patterns across many ads. AdRender takes the next step for you: its templates come from 100M+ real ads that are already running, searchable by niche and platform, and you can remake any of them with your own brand and product instead of rebuilding it by hand.

@@ -37,6 +37,7 @@ related:
   - /guides/instagram-feed-ad-4x5
   - /guides/shopify-product-image-size-for-ads
   - /lp/every-ad-size
+  - /guides/jewelry-ad-examples
 ---
 
 **An aspect ratio is the shape of an ad, written as width to height: 1:1 is square, 4:5 is a little taller than wide, 9:16 fills a phone screen, and 16:9 and 1.91:1 are wide. To get pixels, divide the width by the ratio: 1080 wide at 4:5 gives 1080 / 0.8 = 1350 tall. Most ads need three shapes: 4:5 for feeds, 9:16 for Stories, Reels, TikTok and Shorts, and 1:1 for carousels, plus 1.91:1 for Google and 2:3 for Pinterest.** The ratio decides the layout. The pixel size only decides how sharp it looks.

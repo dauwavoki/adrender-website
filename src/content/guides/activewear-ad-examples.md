@@ -5,7 +5,7 @@ category: Ad packs
 slug: activewear-ad-examples
 date: 2026-12-29
 checked: December 2026
-review: true
+review: false
 batch: 9
 order: 5
 steps:

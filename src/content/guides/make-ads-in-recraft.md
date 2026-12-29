@@ -37,6 +37,7 @@ related:
   - /guides/build-a-brand-kit-for-ads
   - /guides/image-ad-file-formats-jpg-png
   - /solutions/not-ai-slop
+  - /guides/mens-clothing-ad-examples
 ---
 
 **To make an ad in Recraft, use a paid plan so the images are private and yours, set up a custom style and your brand color palette, put the product in a scene with Remove background or Change background, add the headline in quotes or with the text tool, then size the design with a Frame and export PNG or JPG.** Recraft is an AI design tool known for vector graphics, consistent styles and text, with a canvas where you can mix generated images, your own uploads and editable text.

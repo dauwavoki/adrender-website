@@ -33,6 +33,7 @@ related:
   - /guides/youtube-shorts-ad
   - /guides/ad-sizes-cheat-sheet
   - /lp/every-ad-size
+  - /guides/jewelry-ad-examples
 ---
 
 **A Google Demand Gen ad needs at least one horizontal 1.91:1 image (1200 x 628 recommended), one square 1:1 image (1200 x 1200), a square logo, headlines of up to 40 characters and descriptions of up to 90. Vertical 4:5 and 9:16 images and videos in four ratios are optional, but they let the ad show in more places.** That is a lot of creative for one campaign. AdRender shortens the job: you search 100M+ real ads that are already running, by niche and platform, pick one that fits, and AdRender remakes it with your brand and product in each size the campaign asks for.

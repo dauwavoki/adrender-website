@@ -36,6 +36,7 @@ related:
   - /guides/resize-one-ad-into-every-size
   - /vs-canva
   - /solutions/no-design-skills
+  - /guides/streetwear-ad-examples
 ---
 
 **To make an ad design in Kittl, start from a template, a ready-made ad idea in Marketing Studio or a brief to the Creative Agent, add your product photo and brand, edit with the AI tools, then export a PNG or JPG for each placement.** Kittl is a browser design tool with strong typography, templates and built-in AI, so you get both a layout editor and image generation in one place.

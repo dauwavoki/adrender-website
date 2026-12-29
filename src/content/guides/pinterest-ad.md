@@ -32,6 +32,7 @@ related:
   - /lp/every-ad-size
   - /solutions/photo-to-full-ad
   - /lp/beauty-skincare-ads
+  - /guides/jewelry-ad-examples
 ---
 
 **Build Pinterest ads at 2:3, 1000 x 1500 pixels, as PNG or JPEG. Put the message in the image and in the first 40 characters of the title, because descriptions do not show in the home or search feed. Pins taller than 2:3 may be cut off.** Pinterest is a place people go to plan and save ideas, so an ad that looks like a useful Pin tends to fit better than one that looks like a banner.

@@ -33,6 +33,7 @@ related:
   - /lp/meta-ads-maker
   - /guides/make-ads-with-meta-advantage-plus-creative
   - /solutions/too-many-tools
+  - /guides/swimwear-ad-examples
 ---
 
 **To make an ad creative in Madgicx, open the AI Ad Generator, start from one of your own Meta creatives, an uploaded image or an Ad Library example, describe the change you want, pick the output size and number of outputs, and generate. Then fix details in the AI Image Editor and launch the result to Meta.** AdRender takes a different first step: instead of reworking your own past ads, you pick a template from 100M+ real ads that are already running, filtered by niche and platform, and AdRender remakes it with your brand and product.

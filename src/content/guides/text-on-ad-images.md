@@ -34,6 +34,7 @@ related:
   - /guides/google-display-ad-sizes
   - /guides/instagram-feed-ad-4x5
   - /solutions/no-design-skills
+  - /guides/fashion-ad-pack
 ---
 
 **There is no text limit on Meta ad images any more: Meta, then Facebook, dropped its 20% text rule in 2020. The practical rule is to put one short line on the image, such as the headline, the offer or a piece of proof, at a size that reads on a phone, with strong contrast and away from the edges. Google is stricter: it discourages overlaid text in responsive display ads and rejects it in Search image assets.** The rest of your message belongs in the ad's text fields, where it does not compete with the picture.
@@ -163,6 +164,8 @@ output: /ad-packs/fashion/ads/act-6.webp | A woman in the striped set seen from 
 ```
 
 An offer, a headline and four labels. It still works because every piece has its own place and the sizes tell you what to read first.
+
+See the rest of each set on the [women's clothing](/guides/womens-clothing-ad-examples) and [activewear](/guides/activewear-ad-examples) pages.
 
 ## The same job in AdRender
 

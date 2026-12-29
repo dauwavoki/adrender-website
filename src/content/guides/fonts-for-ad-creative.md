@@ -37,6 +37,7 @@ related:
   - /guides/captions-and-subtitles-for-video-ads
   - /guides/call-to-action-for-ads
   - /guides/make-ads-in-bannerbear
+  - /guides/fashion-ad-pack
 ---
 
 **The right font for an ad is one that reads in a second at phone size and that you are licensed to use in ads. For most product ads that means a clear sans serif in a bold weight for the headline, one supporting font or weight for the offer, price and call to action, and nothing decorative in small text.** Check the license before you design: some font licenses cover websites or print but not ads, video or uploading the font to another tool. This guide covers choosing, pairing, setting and licensing fonts. For how much text to put on an image, and contrast and safe zones, see our guide on [text on ad images](/guides/text-on-ad-images).

@@ -33,6 +33,7 @@ related:
   - /guides/facebook-feed-ad-from-a-product-url
   - /solutions/no-design-skills
   - /lp/meta-ads-maker
+  - /guides/kids-clothing-ad-examples
 ---
 
 **To make an ad in Microsoft Designer, sign in at designer.microsoft.com, describe the post, add your product images, pick a size for the platform and select Generate, then open the result in the editor, fix the text, add your call to action and download it.** Before you do, read the license: Microsoft's Designer FAQ says the tool is licensed for personal, non-commercial use. AdRender is built for ads from the start. You pick an ad that is already running in your niche, from a library of 100M+ real ads searchable by niche and platform, and AdRender remakes it with your brand and product.

@@ -30,6 +30,7 @@ related:
   - /vs-adobe-express
   - /solutions/no-design-skills
   - /solutions/too-many-tools
+  - /guides/womens-clothing-ad-examples
 ---
 
 **To make an ad in Adobe Express, open its social media ad maker, pick a template, replace the text and images, apply your brand, resize the design for other platforms and download it.** In AdRender the same job starts from a real running ad instead of a template, and one Render makes the ads for your brand and your sizes.

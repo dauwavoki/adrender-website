@@ -32,6 +32,7 @@ related:
   - /solutions/photo-to-full-ad
   - /solutions/no-design-skills
   - /lp/shopify-ad-maker
+  - /guides/fashion-ad-pack
 ---
 
 **To turn a product photo into an ad, start with a sharp photo where the product is easy to recognize, decide the one message the ad should carry, then add a short headline, proof or the offer, your logo and a call to action, laid out for each placement size.** In AdRender you add the photo, pick a real running ad as the template, and it renders the full ad around your product.
@@ -117,6 +118,8 @@ output: /ad-packs/fashion/ads/bag-4.webp | A hand holding the orange handbag aga
 ```
 
 One photo of the bag, and the ad puts it in someone's hand. It also shows how big it is, which the product photo could not.
+
+The [fashion ad pack](/guides/fashion-ad-pack) shows nine products done this way.
 
 ## Render it in AdRender
 

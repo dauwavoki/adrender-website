@@ -37,6 +37,7 @@ related:
   - /guides/product-photo-to-ad
   - /guides/resize-one-ad-into-every-size
   - /solutions/too-many-tools
+  - /guides/streetwear-ad-examples
 ---
 
 **Freepik is now Magnific. To make an ad image there, use a paid plan, train your product as a Custom Object, generate the scene in the Image Generator with the right aspect ratio, fix parts and resize in the Image Editor, then add your headline and check the product before you download.** Magnific combines a large stock library with an AI image generator that offers more than 30 models, so you can mix stock assets and AI scenes in one account.

@@ -34,6 +34,7 @@ related:
   - /guides/instagram-story-ad-9x16
   - /lp/instagram-ad-maker
   - /solutions/full-catalog-scale
+  - /guides/fashion-ad-pack
 ---
 
 **An Instagram carousel ad holds 2 to 10 cards. In Instagram Feed, use 4:5 cards when every card is an image and 1:1 when any card is a video, at 1080 x 1080 pixels or larger. In Instagram Stories and Reels, use 9:16 cards, at least 1080 x 1920 in Stories, and keep text out of the top 14 percent, the bottom 35 percent and 6 percent on each side.** The shape is the part that differs from Facebook. How to plan the cards and set the ad up in Ads Manager is the same, and the [Facebook carousel ad guide](/guides/facebook-carousel-ad) covers it.

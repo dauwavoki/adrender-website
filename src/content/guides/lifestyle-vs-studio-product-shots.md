@@ -35,6 +35,7 @@ related:
   - /guides/make-product-photos-for-ads-in-claid
   - /guides/google-shopping-ads-from-shopify
   - /guides/dynamic-product-ads-for-shopify
+  - /guides/jewelry-ad-examples
 ---
 
 **Use a studio shot, the product alone on a plain background, when the ad has to show exactly what the product is: shopping listings, catalog ads and people who already know you. Use a lifestyle shot, the product in use in a real setting, when the ad has to show why someone would want it, which is most cold traffic on social feeds.** Neither wins everywhere, so make one of each with the same headline and offer, test only the image, and decide on cost per purchase.

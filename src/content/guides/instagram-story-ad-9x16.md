@@ -32,6 +32,7 @@ related:
   - /solutions/instagram-ad-maker
   - /lp/instagram-ad-maker
   - /lp/every-ad-size
+  - /guides/womens-clothing-ad-examples
 ---
 
 **Make Instagram Story ads at 9:16, 1440 x 2560 pixels, and keep roughly the top 14 percent, the bottom 35 percent and 6 percent on each side free of text and logos. Put the product and the hook in the space that is left, and let Instagram's call-to-action button sit in the bottom area.** Stories are full screen and fast, so one message per frame works better than a busy layout.

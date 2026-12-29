@@ -32,6 +32,7 @@ related:
   - /vs-predis
   - /solutions/no-prompt-engineering
   - /solutions/instagram-ad-maker
+  - /guides/swimwear-ad-examples
 ---
 
 **To make an ad in Predis, start from a product link or a one-line idea, set up your brand, let Predis make the visual and the copy, edit it, then download it or post it from the calendar.** In AdRender the starting point is different: you pick a real running ad in your niche, and AdRender remakes it in your brand and your size.

@@ -35,6 +35,7 @@ related:
   - /guides/whatsapp-status-ads
   - /guides/ad-sizes-cheat-sheet
   - /lp/meta-ads-maker
+  - /guides/womens-clothing-ad-examples
 ---
 
 **A Facebook Stories ad is a full-screen 9:16 image or video, and Meta's ads guide recommends 1440 x 2560 pixels with about 14 percent of the top, 35 percent of the bottom and 6 percent of each side kept free of text and logos. Image Story ads show for about eight seconds, and videos over 15 seconds can be split into cards, so the product and the promise belong in the first frame.** Facebook Stories share almost all their specs with Instagram Stories, so one well-made 9:16 file usually serves both. The differences sit in the text fields, the video length limit and how each app plays longer videos.

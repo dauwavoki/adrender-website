@@ -37,6 +37,7 @@ related:
   - /guides/make-ads-in-bannerbear
   - /guides/call-to-action-for-ads
   - /vs-adcreative
+  - /guides/activewear-ad-examples
 ---
 
 **To make an ad with Jasper, set your Brand Voice, Audience and Knowledge in a project, run the Social Media Ad agent for primary text, headlines and a call to action, then make an image with the Image Generator agent or upload your own product photo. Jasper is built for marketing copy first, so plan to assemble the final ad, with copy and image at each placement size, yourself.** This guide follows Jasper's own pricing page, help center and agent pages as of December 2026. At the end you will see the same job in AdRender, which starts from ads that are already running instead of a blank brief.

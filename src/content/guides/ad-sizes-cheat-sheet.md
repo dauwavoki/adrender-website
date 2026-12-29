@@ -30,6 +30,7 @@ related:
   - /lp/every-ad-size
   - /solutions/too-many-tools
   - /lp/win-with-volume
+  - /guides/jewelry-ad-examples
 ---
 
 **Most campaigns need three shapes: 4:5 for Facebook and Instagram feeds (1440 x 1800), 9:16 for Stories, Reels, TikTok and YouTube Shorts (1440 x 2560 or at least 540 x 960 on TikTok), and 1:1 for carousels and square placements (at least 1080 x 1080). Add 2:3 for Pinterest (1000 x 1500), 1.91:1 for LinkedIn and Google (1200 x 628), and fixed banners for Google display.** The tables below list each platform's recommendations as checked in December 2026.

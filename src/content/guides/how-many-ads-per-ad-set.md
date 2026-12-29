@@ -34,6 +34,7 @@ related:
   - /guides/how-to-spot-ad-fatigue
   - /guides/meta-ads-naming-convention
   - /lp/win-with-volume
+  - /guides/kids-clothing-ad-examples
 ---
 
 **Put as many ads in one ad set as your budget can give a fair chance, which for most small stores is three to six ads with clearly different angles. Meta's Marketing API caps an ad set at 50 non-deleted ads, and Meta's help center has warned that too many ads at once means each gets fewer impressions and can hurt performance.** The right number comes from your budget, not from a rule: decide how much spend an ad needs before you judge it, and divide. The numbers in this guide are worked examples, not benchmarks.

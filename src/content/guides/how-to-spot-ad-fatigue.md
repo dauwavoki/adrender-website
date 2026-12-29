@@ -32,6 +32,7 @@ related:
   - /solutions/creative-fatigue
   - /lp/beat-creative-fatigue
   - /solutions/test-before-spending
+  - /guides/streetwear-ad-examples
 ---
 
 **Ad fatigue shows up as a pattern: frequency keeps rising while click rate falls and cost per result goes up, compared with the ad's own earlier numbers. Rule out other causes such as budget, audience, offer or tracking changes, then swap in a fresh version, starting with a new hook on the same idea.** The best defence is having new creative ready before you need it.

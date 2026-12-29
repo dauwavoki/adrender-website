@@ -32,6 +32,7 @@ related:
   - /lp/every-ad-size
   - /lp/win-with-volume
   - /solutions/too-many-tools
+  - /guides/jewelry-ad-examples
 ---
 
 **Google accepts uploaded display ads as GIF, JPG or PNG files of 150 KB or less, in fixed sizes. Start with 300 x 250, 728 x 90, 160 x 600, 300 x 600 and 320 x 50. For responsive display ads you upload assets instead: a 1.91:1 image at 1200 x 628, a square at 1200 x 1200, logos, headlines and descriptions, and Google builds the ad.** Most accounts get the best coverage by running both.
