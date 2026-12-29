@@ -1,193 +1,174 @@
 ---
-title: "Bath and body ad examples: 5 ad ideas for soap, lotion and bath bombs"
-description: "Five bath and body ad ideas for soap, body wash, lotion and bath bombs, with hooks, captions, sizes and FDA claim checks, plus how to make them in AdRender."
+title: "Bath and body ad examples: 6 real ads remade for one brand"
+description: "Six real bath and body ads used as templates, a body wash and a body butter, and the finished ads they became: a gift, a duo, a bundle, a winter ad."
 category: Ad packs
 slug: bath-and-body-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
 order: 17
 steps:
-  - name: "Connect your store"
-    text: "In Brands & Campaigns, connect your Shopify store or scan your website so your scents, logo and colors come in."
-  - name: "Make one campaign per angle"
-    text: "Set up a campaign for one product, bundle or season, such as a holiday gift box, so the copy stays on that angle."
-  - name: "Pick a bath and body template"
-    text: "Search Templates for terms like \"bath bomb\" or \"handmade soap\", pick a real running ad and press Use."
-  - name: "Add your own product photos"
-    text: "In the cockpit, pick the brand and product, press + to upload real photos of the bar, jar or bomb, and add an optional note."
-  - name: "Render, check and download"
-    text: "Pick Portrait and Story/Reel sizes, render, then check every scent name, price and skin claim before you download."
+  - name: "Set up your brand once"
+    text: "A website link is enough. AdRender scans it for your logo, colors, voice and products. Add documents, or your own photos of your soaps, washes and lotions, if you want the ads closer to your style."
+  - name: "Choose real ads as templates"
+    text: "Look through 100M+ ads by keyword, niche or platform. \"body wash gift set\" and \"body butter texture\" are good first searches. Press Use on everything you would like a version of."
+  - name: "Pick your product and sizes"
+    text: "Select the body wash, tick Portrait and Story/Reel, and set how many variations you want of each. Notes are optional."
+  - name: "Render the whole batch"
+    text: "One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Meta, TikTok or Pinterest."
 faq:
   - q: "How do you advertise a scent people cannot smell?"
-    a: "Show the ingredients behind the scent next to the product, name the notes in plain words and say how strong it is. A close look at texture, lather or fizz also helps people imagine using it. A carousel with one scent per card lets them pick."
+    a: "Name the notes in plain words, show what they come from and say how strong it is. The texture helps too, because people can imagine that."
   - q: "Can I say my soap is antibacterial or good for eczema?"
-    a: "Not as a regular soap or cosmetic. FDA's soap page says claims such as killing germs or treating skin conditions like acne or eczema make a product a drug. Stick to cleansing, moisturizing and scent unless your product is sold as a drug."
-  - q: "Can I say a lavender bath product helps you sleep?"
-    a: "Be careful. FDA says a fragrance marketed to help the user sleep is a drug, while one marketed for its scent is a cosmetic. Describe the scent and the ritual, such as \"a calm evening bath\", rather than a health effect."
-  - q: "What bath and body ads work best before the holidays?"
-    a: "Gift boxes and bundles with a clear price and shipping cutoff tend to fit the season, because many bath products are bought as gifts. Show exactly what is in the box and render a Story/Reel size for last-minute shoppers."
+    a: "Not as a regular soap or cosmetic. The FDA says claims like that make the product a drug. Keep to cleansing, softening and scent."
+  - q: "Which of these ads should I run before the holidays?"
+    a: "The gift on the shelf for new people and the set on stone for people who have visited your store. Put your last shipping date in the text."
+  - q: "My two products have different packaging. Can I still use the duo ads?"
+    a: "Yes. The numbers and the texture photos hold them together. If they look very different, ask for a plain background in the note."
 related:
   - /guides/beauty-ad-pack
   - /guides/skincare-ad-examples
   - /guides/fragrance-ad-examples
   - /guides/mens-grooming-ad-examples
-  - /guides/bundle-ads-for-shopify
+  - /guides/ai-product-shots
   - /lp/shopify-ad-maker
 ---
 
-**Bath and body ads work when they make a scent and a texture visible: the ingredients behind the smell, the lather or fizz, and how the skin feels after. This pack gives you five ready-to-copy ads for soap, body wash, lotion and bath bombs: a scent ingredients ad, a bath bomb video, a gift box carousel, a texture close-up and a how-long-it-lasts ad.** Each comes with a hook, a sample caption, sizes and who to show it to.
+**Everybody has soap at home. A bath and body ad has to make a normal Tuesday shower sound like something to look forward to, or make the product a present. Here are six real ads that do it and the six one brand got from them.**
 
-This pack is part of the [beauty ad pack](/guides/beauty-ad-pack).
+This page is part of the [beauty ad pack](/guides/beauty-ad-pack).
 
-## What bath and body shoppers need to see in an ad
+## The brand and the products
 
-- **What it smells like.** This is the main doubt online. Name the notes, show the real ingredients and say whether the scent is light or strong.
-- **How it feels on skin.** Greasy, sticky or tight after washing are the worries. Show the texture and describe the after-feel.
-- **What is in it.** Many buyers read ingredient lists for oils, butters and fragrance. Make sure the ad matches your product page.
-- **How long it lasts.** A $12 bar or a $24 jar needs a sense of weeks of use, or it feels pricey.
-- **Whether it works for sensitive skin.** If you have a fragrance-free option, say so. Avoid words you cannot back up.
-- **Whether it makes a good gift.** A lot of bath and body is bought for someone else, so the box and the presentation matter.
+A body wash and a body butter with the same marbled pattern in violet, magenta and orange. The pattern had to match on both, so we described it once and used the same words for the second one in the [Product Shots skill](/guides/ai-product-shots). Prices and offers are examples.
 
-## The ad pack
-
-### 1. The scent you can see
-
-```visual
-id: BEAU-28-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: One handmade soap bar standing on its edge on a wet slate tray, surrounded by its scent ingredients (a sprig of rosemary, a halved grapefruit, coarse sea salt), droplets on the bar, bright soft daylight from above
-text on ad: "Grapefruit, rosemary, sea salt" and a small line "Bright and fresh, light scent, $12"
-template: a product-with-ingredients static from Templates (search "handmade soap")
-save as: /ad-packs/beauty/bath-and-body-ad-examples-01.jpg
+```brandkit
+logo: /ad-packs/fashion/logo.webp | The AdRender logo
+colors: #7b4fd4, #d6409f, #d9778f, #e5484d, #f08a3d
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+product: /ad-packs/beauty/products/butter.webp | Open marbled jar of body butter
 ```
 
-**Hook:** "Smells like grapefruit, rosemary and sea salt."
+## Six bath and body ads: template, product, finished ad
 
-**Primary text:** Cold-processed with olive and coconut oil, scented with grapefruit and rosemary. Light, fresh and $12 a bar. Free shipping on three or more.
+Each one took a template, a product and a short note with our words in quotation marks. AdRender kept the layout and changed the rest. A few needed a second render, because something small from the template was still in the picture. All six are Portrait (4:5), in 2K.
 
-**Why it works:** The ingredients do the job the nose cannot do online. Only show ingredients that are really in the bar.
+### 1. The gift on the shelf
 
-**Best for:** Cold audiences on Feed and Pinterest.
-
-### 2. The bath bomb fizz video
-
-```visual
-id: BEAU-28-02
-format: Video ad (15 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-2s top-down shot of a hand dropping a pink and white bath bomb into clear bath water, hook text on screen; 2-7s slow fizz spreading pink swirls and a few dried petals; 7-11s water turns soft pink, hand trails through it; 11-15s the bath bomb box of six on the tub edge with price and "Ships in 2 days"
-text on ad: "Watch this one fizz" then "Rose and vanilla, no glitter" then "Box of 6, $28"
-template: a top-down bath bomb fizz video from Templates (search "bath bomb")
-save as: /ad-packs/beauty/bath-and-body-ad-examples-02.mp4
+```pair
+id: BAT-1
+template: /ad-packs/beauty/templates/bat-1.webp | Yellow gift boxes and a bottle of shower oil on a dark wooden shelf, a quiet headline at the top
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+output: /ad-packs/beauty/ads/bat-1.webp | The marbled body wash next to violet gift boxes with an orange ribbon on a warm wooden shelf, "The gift of soft skin"
 ```
 
-**Hook:** "Watch this one fizz."
+Warm wood, two boxes and a ribbon. It turns a daily product into a present without mentioning a holiday, so it works for birthdays too. The words "Gift box included" do more here than a discount would.
 
-**Primary text:** Rose and vanilla bath bombs with real petals and no glitter to scrub off the tub. Box of six for $28.
+### 2. The numbered duo
 
-**Why it works:** The fizz is the product's best moment and it stops the scroll. Use real footage of your own bath bomb as the reference, and add your own music, since AdRender video renders do not keep the reference ad's music.
-
-**Best for:** Cold audiences on Reels, Stories and TikTok.
-
-### 3. The gift box carousel
-
-```visual
-id: BEAU-28-03
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Card 1 a closed sage-green gift box tied with twine on a linen tablecloth; card 2 the same box open showing a soap bar, a body butter tin and a bath bomb on crinkle paper; card 3 the three items laid out with price tags and a handwritten gift card
-text on ad: Card 1 "The Unwind Box", card 2 "Soap, body butter, bath bomb", card 3 "$36, gift note included"
-template: a gift box reveal carousel from Templates (search "bath gift set")
-save as: /ad-packs/beauty/bath-and-body-ad-examples-03.jpg
+```pair
+id: BAT-2
+template: /ad-packs/beauty/templates/bat-2.webp | Two products in snow with numbered steps, small round texture photos, a half-price bar at the bottom
+product: /ad-packs/beauty/products/butter.webp | Open marbled jar of body butter
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+output: /ad-packs/beauty/ads/bat-2.webp | The body butter and the body wash in snow, "1 Wash" and "2 Soften" with round texture photos, a 30% off bar
 ```
 
-**Hook:** "The gift that gets used, not regifted."
+One is for washing and two is for afterwards. The small round pictures show what is inside each pack, which a closed bottle never does. The black bar at the bottom holds the offer, and you can change it without touching the rest.
 
-**Primary text:** A soap bar, a tin of body butter and a bath bomb in a ready-to-give box. $36 with a free handwritten note. Order by your real cutoff date for holiday delivery.
+### 3. The set on stone
 
-**Why it works:** The swipe recreates opening the box, and the last card answers price. Put your real shipping cutoff in the caption. See [bundle ads for Shopify](/guides/bundle-ads-for-shopify).
-
-**Best for:** Warm audiences and retargeting before holidays on Feed and Instagram.
-
-### 4. The texture close-up
-
-```visual
-id: BEAU-28-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Extreme close-up of a finger swiping through an open jar of whipped body butter, showing the soft peaks, lid resting beside the jar, warm cream background, light from the side to show texture
-text on ad: "Whipped, not greasy" and "Shea and cocoa butter, 8 oz, $24"
-template: a texture close-up static from Templates (search "body butter")
-save as: /ad-packs/beauty/bath-and-body-ad-examples-04.jpg
+```pair
+id: BAT-3
+template: /ad-packs/beauty/templates/bat-3.webp | Dark haircare products and a towel on beige stone blocks, a discount with free gifts in serif type
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+product: /ad-packs/beauty/products/butter.webp | Open marbled jar of body butter
+output: /ad-packs/beauty/ads/bat-3.webp | The body wash, the body butter, a rolled towel, a brush and eucalyptus on beige stone blocks, "Up to 30% off with 2 free gifts"
 ```
 
-**Hook:** "Whipped, not greasy."
+Beige stone, soft light and lots of air. A bright pattern like ours becomes the only color in the picture. Lay out everything that comes with the order, the free things too.
 
-**Primary text:** Shea and cocoa butter whipped light, so it sinks in without the slick feeling. 8 oz for $24. Unscented and vanilla.
+### 4. Seven o'clock, a quarter past
 
-**Why it works:** Texture shots answer "how will it feel?" Keep the claim to feel and moisture, which are cosmetic, and use a real photo of your product as the base.
-
-**Best for:** Cold and warm audiences on Feed and Pinterest.
-
-### 5. The bar that lasts
-
-```visual
-id: BEAU-28-05
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Four identical soap bars in a row on a white shelf, each smaller than the last to show use over time, small week labels under each, a soap dish at the end, clean bathroom tiles behind
-text on ad: "Week 1, week 2, week 3, week 4" labels and the headline "One bar, about a month"
-template: a timeline or "lasts longer" product static from Templates (search "soap bar")
-save as: /ad-packs/beauty/bath-and-body-ad-examples-05.jpg
+```pair
+id: BAT-4
+template: /ad-packs/beauty/templates/bat-4.webp | Wide ad with a woman holding a torn photo of her own face with dull skin, a tube, a question, a price
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+output: /ad-packs/beauty/ads/bat-4.webp | A woman holding the body wash and a torn photo of herself just out of bed, 7:00 am and 7:15 am, $24 crossed out and $18
 ```
 
-**Hook:** "One bar, about a month."
+The template compared skin before and after. We kept the torn photo and turned it into a joke about mornings. Same person, same skin, fifteen minutes later. It makes the point and it does not make anyone feel bad about their face.
 
-**Primary text:** Our 5 oz bars are cured for six weeks so they last. That is about $3 a week for a shower that smells like this. Add a line from "[a real customer review, word for word]" only with the customer's permission.
+### 5. The winter pair
 
-**Why it works:** It turns a $12 bar into a weekly price. Test how long a bar lasts with daily use before you print the number.
+```pair
+id: BAT-5
+template: /ad-packs/beauty/templates/bat-5.webp | Two white pump bottles in the snow, heavy headline, a large number-one mark and a button
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+product: /ad-packs/beauty/products/butter.webp | Open marbled jar of body butter
+output: /ad-packs/beauty/ads/bat-5.webp | The body wash and the body butter in the snow, "Shop your winter shower essentials", a large 1 + 1 and a button
+```
 
-**Best for:** Retargeting on Feed and Stories.
+Cold outside, soft skin inside. The template had a "number one recommended" mark. That is a claim you need proof for, so we used the same big number for "1 + 1", which is just the two products.
 
-## Sizes to render
+### 6. The split circle
 
-| Ad | Format | Sizes to render |
+```pair
+id: BAT-6
+template: /ad-packs/beauty/templates/bat-6.webp | A pump and a jar in front of a two-part circle of textures, two discount badges and a button. The words are in Italian
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+product: /ad-packs/beauty/products/butter.webp | Open marbled jar of body butter
+output: /ad-packs/beauty/ads/bat-6.webp | The body wash and the body butter in front of a circle of textures, "Wash off the day, keep the glow", 30% off
+```
+
+Each product stands in front of its own texture, and the two halves make one circle. The second badge offers a bit more to people who join the email list. That way the ad can earn you something even when nobody buys today.
+
+## Make a batch like this for your own store
+
+1. **Set up your brand once.** A website link is enough. AdRender scans it for your logo, colors, voice and products. Add documents, or your own photos of your soaps, washes and lotions, if you want the ads closer to your style.
+2. **Choose real ads as templates.** Look through 100M+ ads by keyword, niche or platform. "body wash gift set" and "body butter texture" are good first searches. Press Use on everything you would like a version of.
+3. **Pick your product and sizes.** Select the body wash, tick Portrait and Story/Reel, and set how many variations you want of each. Notes are optional.
+4. **Render the whole batch.** One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Meta, TikTok or Pinterest.
+
+To make the same set for another product, keep the templates where they are, switch the product and render again.
+
+No good product photo yet? Make one with the [Product Shots skill](/guides/ai-product-shots) first.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. Scent you can see | Static image | Portrait, Square |
-| 2. Bath bomb fizz video | Video, 15 seconds | Story/Reel, Portrait |
-| 3. Gift box carousel | Carousel (3 cards) | Square, Portrait |
-| 4. Texture close-up | Static image | Portrait, Story/Reel |
-| 5. Bar that lasts | Static image | Portrait, Story/Reel |
+| body wash gift set | Boxes, ribbons and shelves | Gift seasons |
+| body butter texture | Open jars and swipes | Showing feel |
+| handmade soap | Bars, herbs and stone | Small brands |
+| shower routine | Numbered steps | Selling a pair |
 
-## Rules to check before you run bath and body ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-Checked December 2026. This is general information, not legal advice.
+## What bath and body shoppers check first
 
-- **Soap, cosmetic or drug.** FDA's soap page says a product that meets its narrow definition of soap is regulated by the Consumer Product Safety Commission. Claims like moisturizing or making you smell nice make a product a cosmetic, and claims like killing germs or treating acne or eczema make it a drug.
-- **Scent and sleep claims.** FDA says a fragrance marketed for its scent is a cosmetic, but one marketed to help you sleep is a drug. Keep bath ads about the scent and the moment, not a health effect.
-- **"Hypoallergenic" and "sensitive skin."** FDA says there is no federal standard or definition for "hypoallergenic," so the word means whatever a company wants it to mean. Only use it, or similar wording, if you have your own proof.
-- **"Made in USA" and "handmade."** The FTC's guidance says an unqualified Made in USA claim needs the product to be "all or virtually all" made in the US, and it covers ads and social media. If your oils are imported, qualify it, for example "Handmade in Oregon with imported oils." Read [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules) for more.
+Put these in your note or your brand document, and they can go straight into the ad.
 
-## Make this pack in AdRender
+- **What it smells like.** Name two or three notes, and say if it is light or strong.
+- **How it feels after.** Not sticky, not tight.
+- **How long it lasts.** Weeks of showers make the price easy to judge.
+- **Whether it is a gift.** If there is a box, show the box.
 
-1. In Brands & Campaigns, connect your Shopify store (it works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice, audience and products come in, and each product gets hooks, headlines and calls to action with a performance score and a safety check.
-2. Make one campaign per product, bundle or season, such as "Unwind gift box, holidays", so the copy stays on that angle.
-3. Open Templates and search "handmade soap", "bath bomb" or "bath gift set". Filter by image or video and press Use on a real running ad that fits.
-4. In the cockpit, pick the brand and product. A note is optional, for example "soap bar on wet slate with grapefruit and rosemary", and "Improve prompt" expands it. Press + to upload your own photos so the bar, jar or bomb looks exactly like what you ship.
-5. In Settings, pick your sizes from the 11 options, such as Square (1080 x 1080), Portrait (1080 x 1350) and Story/Reel (1080 x 1920), set the number of variations and press Render. The token cost shows before you render.
-6. For ad 2, use Clone to remake a template fizz video for your brand, or Playground to make a new one from your prompt. Add your own music. Download PNG, JPG or MP4, check every scent, price and claim, then upload to Meta, TikTok, Pinterest or wherever you advertise.
+## Check before you launch
 
-## What it costs in AdRender
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+- **Soap, cosmetic or drug.** The FDA goes by your claims. Cleaning and softening are cosmetic. Killing germs or treating eczema makes the product a drug.
+- **Sleep.** A scent sold to help people sleep is a drug to the FDA. "A calm evening shower" is fine.
+- **Hypoallergenic.** The FDA has no standard for this word. Use it only if you have your own proof.
 
-## Next step
+## Video works the same way
 
-Render the scent ingredients ad and the bath bomb fizz video first and test them against each other on cold audiences. Before a holiday, swap in the gift box carousel for warm audiences with your real shipping cutoff.
+The steps do not change for video. Choose a video ad as the template instead of an image, and AdRender rebuilds it around your brand and product, in the same shape and length.
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+## What it costs
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-bath-and-body-ad-examples)
+Image ads start at 1 token each, and ads in 2K like these are 2 tokens. Free gives you 12 tokens every month without a card, which covers a full set of six. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-bath-and-body-ad-examples)

@@ -361,6 +361,23 @@ html.dark {
     margin-top: 12px;
   }
 
+  /* Three products or more: two small columns, so the block stays as tall as the ad. */
+  .blog-prose .ad-pair-product:has(.ad-tile:nth-child(3)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .blog-prose .ad-pair-product:has(.ad-tile:nth-child(3)) .ad-tile {
+    margin-top: 0;
+    border-radius: 10px;
+  }
+
+  .blog-prose .ad-pair-product:has(.ad-tile:nth-child(3)) p {
+    grid-column: 1 / -1;
+    margin-top: 2px;
+  }
+
   /* Phone: template + product side by side, the finished ad full width below. */
   @media (max-width: 640px) {
     .blog-prose .ad-pair-row--product {

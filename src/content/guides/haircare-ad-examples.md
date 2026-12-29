@@ -1,6 +1,6 @@
 ---
-title: "Haircare ad examples: 6 templates turned into 12 ads"
-description: "Six haircare ad layouts from a catalogue of 100M+ real ads, beside the finished ads they became for one brand: hair types, ingredients, bundles and shine."
+title: "Haircare ad examples: 6 real ads remade for one brand"
+description: "Six real haircare ads used as templates, a hair mist and a shampoo, and the finished ads they became: a spray close-up, a store sign, clay figures, a sale."
 category: Ad packs
 slug: haircare-ad-examples
 date: 2026-12-29
@@ -9,14 +9,14 @@ review: true
 batch: 9
 order: 12
 steps:
-  - name: "Bring your brand in"
-    text: "Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your shampoos, oils and masks whenever you like."
-  - name: "Fill the cockpit with templates"
-    text: "Search the catalogue for \"curly hair shampoo ad\", open the ones that catch your eye and press Use. Add another search such as \"hair oil\". You can load up to 50 at a time."
-  - name: "Set the batch"
-    text: "Choose your hair oil and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads."
-  - name: "Press Render"
-    text: "You see the token cost first. Finished ads land in your library. Check each one against the real hair oil, download, and upload to Meta or TikTok."
+  - name: "Connect your brand"
+    text: "Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your shampoos, oils and stylers as well."
+  - name: "Pick the ads you like"
+    text: "In Browse Templates, search 100M+ real ads for \"frizz free hair\" or \"hair oil dropper\" and press Use on each one you want. Up to 50 templates fit in one batch."
+  - name: "Choose the product and sizes"
+    text: "Pick your brand and your shampoo, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt."
+  - name: "Render, check, download"
+    text: "The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta, TikTok or Pinterest."
 faq:
   - q: "How do I advertise one product to different hair types?"
     a: "Keep the template and change two things: the model described in your note and the hair type in the headline. That is one render per hair type, not one shoot."
@@ -27,115 +27,112 @@ faq:
   - q: "Can I say it reduces breakage?"
     a: "Only with testing behind it. The FTC wants a reasonable basis for any factual claim before the ad runs."
 related:
+  - /guides/beauty-ad-pack
   - /guides/skincare-ad-examples
   - /guides/makeup-ad-examples
   - /guides/fragrance-ad-examples
+  - /guides/ai-product-shots
   - /lp/shopify-ad-maker
 ---
 
-**If your ad does not say whose hair it is for, most people assume it is not for theirs. That is why haircare brands need several ads instead of one. Here are six layouts, all rendered for the same brand.**
+**If your ad does not say whose hair it is for, most people assume it is not for theirs. That is why haircare brands need several ads instead of one. Here are six real ones and the versions one brand got from them.**
 
 There are 59,661 Shopify stores in Hair Care, by Store Leads' count in December 2026.
 
-## The brand we used
+This page is part of the [beauty ad pack](/guides/beauty-ad-pack).
 
-One shampoo and one hair oil from our example beauty brand. It is the same brand as our skincare page, so the setup was already done. We only chose two different products.
+## The brand and the products
+
+A hair mist and a shampoo, both in orange and coral, with a bottle shape that waves like hair. We made up both and rendered the pictures with the [Product Shots skill](/guides/ai-product-shots). Prices and offers are examples.
 
 ```brandkit
-logo: Logo
-product: Shampoo
-product: Hair oil
-product: Bottle close-up
+logo: /ad-packs/fashion/logo.webp | The AdRender logo
+colors: #7b4fd4, #d6409f, #d9778f, #e5484d, #f08a3d
+product: /ad-packs/beauty/products/mist.webp | Orange to coral glass hair mist bottle with a gold spray head
+product: /ad-packs/beauty/products/shampoo.webp | Coral to orange shampoo bottle with a gold cap
 ```
 
-## Six haircare ads, before and after
+## Six haircare ads: template, product, finished ad
 
-### 1. The hair type headline
+Every ad below was made the same way in AdRender: one template, one product and a note. The note says what to swap and has our words in quotation marks. Most came out right the first time. Where a price or a name from the template was still there, we rendered again. All six are Portrait (4:5), in 2K.
+
+### 1. The spray, very close
 
 ```pair
 id: HAI-1
-find: curly hair shampoo ad
-template: A bottle or a head of hair with the hair type as the headline
-output: The brand's shampoo with one hair type named
+template: /ad-packs/beauty/templates/hai-1.webp | Extreme close-up of a beige spray bottle with a fine mist and one small sentence on the left
+product: /ad-packs/beauty/products/mist.webp | Orange to coral glass hair mist bottle with a gold spray head
+output: /ad-packs/beauty/ads/hai-1.webp | The orange hair mist, very large, spraying to the left on a warm peach background, "A light mist for smooth, glossy hair."
 ```
 
-Fine, thick, curly, coily, colored. Say it in the biggest type on the ad. Then render the same layout once for each hair type you serve, with a different model each time.
+One bottle, cropped hard, and the mist you are paying for. The words are small on purpose, because the spray already tells you what it is. Give it a warm plain background and it looks expensive.
 
-### 2. The ingredient still life
+### 2. The split headline
 
 ```pair
 id: HAI-2
-find: rosemary hair oil
-template: A bottle surrounded by its main ingredient
-output: The brand's oil with its main ingredient around it
+template: /ad-packs/beauty/templates/hai-2.webp | Bottle in the middle of a pale background with one word on each side. The words are in Portuguese
+product: /ad-packs/beauty/products/mist.webp | Orange to coral glass hair mist bottle with a gold spray head
+output: /ad-packs/beauty/ads/hai-2.webp | The hair mist in the middle, "Ultra" on the left and "light." on the right, one short sentence below
 ```
 
-The bottle, and the plant or oil that is in it. It explains the product without a word. Keep it to one ingredient, or it turns into a salad.
+The bottle stands between two words and finishes the sentence. You need two short words and one clean product photo, and that is all. Ours says "Ultra light." Try your own pair in a second render.
 
-### 3. The set and the saving
+### 3. The ad inside a store
 
 ```pair
 id: HAI-3
-find: shampoo and conditioner set
-template: Two or three bottles together with the set price and saving
-output: The brand's set with its price
+template: /ad-packs/beauty/templates/hai-3.webp | Photo of a lit sign inside a perfume store, with shelves of bottles around it. The words are in Portuguese
+product: /ad-packs/beauty/products/mist.webp | Orange to coral glass hair mist bottle with a gold spray head
+output: /ad-packs/beauty/ads/hai-3.webp | The same store, now with the hair mist on the lit sign, "Shine in one spray."
 ```
 
-Two bottles, one price, the difference in small type. Hair products run out together, so the set is an easy yes.
+It looks as if somebody walked past your poster in a store and took a picture. People look twice because it does not look like an ad at first. We asked for plain labels on everything else on the shelves, so no other name shows.
 
-### 4. The finish shot
+### 4. The black-and-white portrait
 
 ```pair
 id: HAI-4
-find: shiny hair ad
-template: Hair in motion or falling over a shoulder, product small in the corner
-output: Healthy-looking hair with the brand's product in the corner
+template: /ad-packs/beauty/templates/hai-4.webp | Black-and-white portrait of a woman with very long hair, two lines of type, three small products in the corner
+product: /ad-packs/beauty/products/shampoo.webp | Coral to orange shampoo bottle with a gold cap
+product: /ad-packs/beauty/products/mist.webp | Orange to coral glass hair mist bottle with a gold spray head
+output: /ad-packs/beauty/ads/hai-4.webp | Black-and-white portrait of a smiling woman with long silver curls, the shampoo and the mist in full color in front of her
 ```
 
-The hair is the hero, and the bottle is small. Choose a finish your product can really give, and keep the shine believable.
+Everything is black and white apart from the products. Your eye goes to the face and then straight to the bottles. We asked for a different woman with silver curls, because a face from somebody else's ad should never end up in yours.
 
-### 5. The shower shelf
+### 5. The clay figures
 
 ```pair
 id: HAI-5
-find: shower shelf shampoo
-template: Bottles on a wet shelf or tile with water drops
-output: The brand's bottles on a shower shelf
+template: /ad-packs/beauty/templates/hai-5.webp | Clay scene with two women from behind, thin hair on the left and long hair on the right, before and after labels, a percentage and a shop button
+product: /ad-packs/beauty/products/mist.webp | Orange to coral glass hair mist bottle with a gold spray head
+output: /ad-packs/beauty/ads/hai-5.webp | Clay scene with two women from behind, tangled hair labeled Monday and shiny hair labeled Friday, the hair mist on a wooden board
 ```
 
-Wet tiles, water drops, your bottle where it will actually live. It is relaxed enough to pass for a customer's own photo.
+Clay makes a before and after fun, and nobody takes it for a photo of a real customer. The template promised fuller hair by a percentage. We cannot prove that, so ours only says Monday and Friday.
 
-### 6. The wash-day steps
+### 6. The New Year sale
 
 ```pair
 id: HAI-6
-find: curly hair routine steps
-template: Three or four small photos with numbered steps
-output: The brand's products in a short wash-day routine
+template: /ad-packs/beauty/templates/hai-6.webp | Two dark bottles, a wash bag and a scalp brush on a warm background, large discount and two free gifts
+product: /ad-packs/beauty/products/shampoo.webp | Coral to orange shampoo bottle with a gold cap
+output: /ad-packs/beauty/ads/hai-6.webp | Two shampoo bottles, a violet wash bag and a scalp brush, "Up to 30% off" and "+ 2 Free gifts!"
 ```
 
-Numbered steps in a strip. It tells people when to use the oil and how much. Routine ads get saved, and saved ads get seen twice.
+The offer is big, the gifts are in the picture and there is a real end date. If you give something away, show it. A line of text about a free gift is easy to miss and a bag is not.
 
-## The same six as Stories
+## Make a batch like this for your own brand
 
-```adset
-ad: The hair type headline, Story size (HAI-1S)
-ad: The ingredient still life, Story size (HAI-2S)
-ad: The set and the saving, Story size (HAI-3S)
-ad: The finish shot, Story size (HAI-4S)
-ad: The shower shelf, Story size (HAI-5S)
-ad: The wash-day steps, Story size (HAI-6S)
-caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
-```
+1. **Connect your brand.** Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your shampoos, oils and stylers as well.
+2. **Pick the ads you like.** In Browse Templates, search 100M+ real ads for "frizz free hair" or "hair oil dropper" and press Use on each one you want. Up to 50 templates fit in one batch.
+3. **Choose the product and sizes.** Pick your brand and your shampoo, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt.
+4. **Render, check, download.** The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta, TikTok or Pinterest.
 
-## Make a batch like this for your own store
+Want more? Add variations. Six templates, two sizes and five variations is 60 ads from the same press of the button.
 
-1. **Bring your brand in.** Scan your website, connect Shopify or upload your brand documents. AdRender picks up the logo, colors, voice and products, and keeps them for every ad after this one. Add more photos of your shampoos, oils and masks whenever you like.
-2. **Fill the cockpit with templates.** Search the catalogue for "curly hair shampoo ad", open the ones that catch your eye and press Use. Add another search such as "hair oil". You can load up to 50 at a time.
-3. **Set the batch.** Choose your hair oil and the sizes you need. Templates times sizes times variations is your total, so six templates, two sizes and five variations is 60 ads.
-4. **Press Render.** You see the token cost first. Finished ads land in your library. Check each one against the real hair oil, download, and upload to Meta or TikTok.
-
-Next time the brand is already there. A new product means changing one field and pressing Render again.
+No good product photo yet? Make one with the [Product Shots skill](/guides/ai-product-shots) first.
 
 ## What to search for in the catalogue
 
@@ -167,10 +164,10 @@ Checked December 2026. General information, not legal advice. More in our guide 
 
 ## Video works the same way
 
-Everything here applies to video too. Browse Templates has video ads next to the image ads. Press Use on one, keep your brand and product, and render. You add your own music afterwards.
+Videos are made the same way. Switch the cockpit to Video, pick a video ad from the catalogue, choose the same brand and product, and press Render. The new video keeps the template's shape and length.
 
 ## What it costs
 
-The Free plan has 12 tokens a month with no card, and an image ad starts at 1 token. That is one batch like this, free. After that, Solo is $19 a month for 150 tokens and Growth is $49 for 400. No plan adds a watermark.
+An image ad starts at 1 token. The six on this page are in 2K, which is 2 tokens each, so a set like this is 12 tokens. That is what the Free plan gives you every month, with no card and no watermark. Solo is $19 a month for 150 tokens, and Growth is $49 for 400.
 
 [Make your first 12 ads free](https://app.adrender.app/signup?src=guide-haircare-ad-examples)
