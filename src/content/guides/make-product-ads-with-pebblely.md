@@ -33,6 +33,7 @@ related:
   - /guides/product-photo-to-ad
   - /solutions/photo-to-full-ad
   - /lp/shopify-ad-maker
+  - /guides/jewelry-ad-examples
 ---
 
 **To make a product ad with Pebblely, upload your product, place it in a theme or a custom scene at the Portrait (4:5) or Facebook Ad size, download the best image, then add your headline, offer and call to action in a design tool or in Ads Manager.** Pebblely gives you the product photo. The ad around it is a separate step. AdRender does both in one pass: you choose an ad that is already running from 100M+ real ads, searchable by niche and platform, and AdRender remakes it with your product, brand colors and copy, so the photo arrives as part of a full ad.

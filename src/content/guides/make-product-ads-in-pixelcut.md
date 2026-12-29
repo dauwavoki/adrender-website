@@ -34,6 +34,7 @@ related:
   - /guides/make-ads-in-photoroom
   - /solutions/photo-to-full-ad
   - /lp/shopify-ad-maker
+  - /guides/handbag-and-accessory-ad-examples
 ---
 
 **To make a product ad in Pixelcut, import a clean product photo, run Remove Background, use AI Backgrounds to put the product in a scene, then open an ad or social template, add your headline and offer, set the size for the placement and export it.** Pixelcut is strongest at the product photo itself. AdRender starts from the finished ad instead: you pick an ad that is already running in your niche, from a library of 100M+ real ads searchable by niche and platform, and AdRender remakes it with your brand and your product.

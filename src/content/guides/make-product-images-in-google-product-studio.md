@@ -39,6 +39,7 @@ related:
   - /guides/make-ads-with-google-pomelli
   - /guides/lifestyle-vs-studio-product-shots
   - /vs-photoroom
+  - /guides/jewelry-ad-examples
 ---
 
 **Google Product Studio is a free set of AI image tools inside Google Merchant Center and Shopify's Google & YouTube app. It generates new scenes around your product, removes backgrounds, increases resolution, and in some countries turns product photos into short videos. You save the results straight to your product data, where they can show in Shopping ads, free listings and Performance Max.** It makes product images, not finished ads. For ads with a headline, offer and call to action in each placement size, you still need a design step or an ad maker.

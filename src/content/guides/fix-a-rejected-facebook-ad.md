@@ -35,6 +35,7 @@ related:
   - /guides/ad-creative-testing-framework
   - /guides/facebook-feed-ad-from-a-product-url
   - /lp/not-ai-slop
+  - /guides/activewear-ad-examples
 ---
 
 **When Meta rejects an ad, read the reason it gives, check every part of the ad it reviews (image or video, text, targeting and landing page), then either fix the problem and save the ad, which Meta reviews again as a new ad, or, if you believe the decision is wrong, request a review in Account Quality.** Most store ads that get rejected trip over a short list of rules: personal attributes, health claims, exaggerated results and pages that do not match the ad. Policies change, so treat this guide as a starting point and check Meta's current Advertising Standards before you edit. Starting from ads that are already running helps too, which is how AdRender works: you pick from 100M+ real running ads, searchable by niche and platform, and render them with your own brand, product and claims.

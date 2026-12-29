@@ -34,6 +34,7 @@ related:
   - /guides/ad-creative-testing-framework
   - /lp/meta-ads-maker
   - /solutions/solo-founder
+  - /guides/shoe-ad-examples
 ---
 
 **For your first Meta ad, make sure the store can take an order and the Meta pixel records it, pick one product with one clear promise, make three to five ads with different angles, and run one simple sales campaign on a budget you can afford to lose while you learn. In the first week, judge the ads by clicks, add to carts and checkouts, because a handful of purchases is too few to trust.** Nothing here guarantees sales. The goal of week one is to learn which angle earns attention and whether the store turns that attention into orders. AdRender shortens the making part: you start from real ads already running in your niche, found among 100M+ ads you can search by niche and platform, and render them with your own brand and product.

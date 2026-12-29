@@ -37,6 +37,7 @@ related:
   - /guides/make-ads-in-google-ads-asset-studio
   - /guides/make-product-images-in-google-product-studio
   - /vs-pomelli
+  - /guides/jewelry-ad-examples
 ---
 
 **For Google Ads creative, start with Google's own free tools: Asset studio inside Google Ads for images, text and video, Product Studio in Merchant Center for product photos, and Pomelli from Google Labs for on-brand campaign sets. Add a second tool when you need more distinct angles, display banner sizes or video than those give you. AdRender fills that gap by rendering ads from real running ads in your niche, in Google's landscape, square, portrait and banner sizes.**

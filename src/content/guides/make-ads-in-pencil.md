@@ -36,6 +36,7 @@ related:
   - /guides/ad-creative-testing-framework
   - /solutions/test-before-spending
   - /lp/win-with-volume
+  - /guides/swimwear-ad-examples
 ---
 
 **To make ads in Pencil, set up a workspace with a Brand Library, write a short topic and any offer, choose the product shots, lifestyle images and videos to work from, generate ad ideas, edit them in the browser and launch them to your ad accounts or export them.** Pencil also has chat agents that take you from audience research to finished ads. AdRender takes a shorter route to the first ad: you pick an ad that is already running in your niche, from a library of 100M+ real ads searchable by niche and platform, and AdRender remakes it with your brand and product.

@@ -37,6 +37,7 @@ related:
   - /guides/product-photo-to-ad
   - /guides/resize-one-ad-into-every-size
   - /solutions/not-ai-slop
+  - /guides/shoe-ad-examples
 ---
 
 **To make an ad image in Adobe Firefly, open Image, then Edit image, upload your product photo and describe the scene you want, or generate a scene with Generate image and add the product later. Resize each version with Crop and expand to the placement size, add the headline in Adobe Express or Photoshop, then check the product and download.** Firefly is Adobe's AI image and video app. Its main selling point for advertisers is that Adobe says outputs from its own Firefly models are safe for commercial use.

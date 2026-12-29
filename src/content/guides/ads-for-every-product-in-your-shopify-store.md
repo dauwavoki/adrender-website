@@ -32,6 +32,7 @@ related:
   - /solutions/full-catalog-scale
   - /lp/shopify-ad-maker
   - /blog/adrender-shopify-app
+  - /guides/fashion-ad-pack
 ---
 
 **To make ads for every product in a Shopify store, sort the catalog into tiers, connect the store so the products and images sync, pick two or three proven templates per tier, then render best sellers first in several sizes and work down to the long tail with at least one or two ads each.** The aim is not equal effort for every product. It is making sure no product that could sell is left without an ad.

@@ -37,6 +37,7 @@ related:
   - /guides/fonts-for-ad-creative
   - /vs-abyssale
   - /vs-creatopy
+  - /guides/kids-clothing-ad-examples
 ---
 
 **To make ads in Bannerbear, design one template with named text and image objects, make it responsive so it works at other sizes, then generate a variation for each product or offer from a Form, Zapier, Make, Airtable, an Instant URL or the API. Bannerbear is an automation tool: it fills a design you made with your data at scale, but the design and the copy come from you.** This guide follows Bannerbear's own pricing page, help center and product posts as of December 2026. At the end you will see the same job in AdRender, which starts from ads already running in your niche instead of a template you design.

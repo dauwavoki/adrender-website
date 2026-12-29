@@ -32,6 +32,7 @@ related:
   - /vs-adcreative
   - /solutions/transparent-pricing
   - /solutions/no-prompt-engineering
+  - /guides/mens-clothing-ad-examples
 ---
 
 **To make ads in AdCreative.ai, create a project, pick a size, add your text and a background image, click Generate, then download the creatives you like.** In AdRender you scan your website once, pick a real running ad as the starting point, choose a size and press Render. Image and video come from the same flow.

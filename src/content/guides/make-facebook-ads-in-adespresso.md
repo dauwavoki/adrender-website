@@ -33,6 +33,7 @@ related:
   - /guides/ad-creative-testing-framework
   - /solutions/test-before-spending
   - /lp/meta-ads-maker
+  - /guides/swimwear-ad-examples
 ---
 
 **To create Facebook ads and split tests in AdEspresso, start a Facebook and Instagram campaign, add the images, headlines and ad text you want to test, pick the audience segments, publish, then let optimization rules pause the weak ads and move budget to the winners.** AdEspresso runs and tests campaigns. It does not make the creatives, so you need images and videos ready first. That is where AdRender comes in: you pick ads that are already running from a library of 100M+ real ads, searched by niche and platform, and AdRender remakes them with your brand and product, giving you creatives worth testing.

@@ -33,6 +33,7 @@ related:
   - /guides/make-facebook-ads-in-canva
   - /solutions/no-design-skills
   - /lp/meta-ads-maker
+  - /guides/streetwear-ad-examples
 ---
 
 **To make an ad in Placeit, open its Facebook ad templates, pick a design, upload your product photo, replace the text with your headline and offer, change at least two elements and download the PNG for Ads Manager.** Placeit, part of Envato, is a template library with an online editor for mockups, design templates, logos and videos. AdRender starts from a different kind of template: an ad that is already running, picked from a library of 100M+ real ads searchable by niche and platform, which AdRender remakes with your brand and product.

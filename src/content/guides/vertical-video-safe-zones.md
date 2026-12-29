@@ -34,6 +34,7 @@ related:
   - /guides/youtube-shorts-ad
   - /guides/instagram-reels-ad
   - /lp/every-ad-size
+  - /guides/womens-clothing-ad-examples
 ---
 
 **A safe zone is the part of a 9:16 ad that no button, caption or profile name covers. Meta publishes the clearest numbers: keep roughly the top 14 percent, the bottom 35 percent and 6 percent on each side free of text and logos in Stories and Reels. TikTok and YouTube Shorts do not give one fixed margin, but both put buttons down the right side and text along the bottom. If you keep key text inside Meta's box and leave a little extra room on the right, one vertical ad reads cleanly on all four.** The background and the product can fill the whole frame. Only words, prices and logos need protecting.

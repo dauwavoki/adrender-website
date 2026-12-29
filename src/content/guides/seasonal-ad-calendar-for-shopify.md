@@ -34,6 +34,7 @@ related:
   - /guides/meta-ads-budget-for-a-small-shopify-store
   - /guides/resize-one-ad-into-every-size
   - /lp/shopify-ad-maker
+  - /guides/fashion-ad-pack
 ---
 
 **A seasonal ad calendar lists the holidays and shopping events your customers buy for, in each country you ship to, with three dates worked back from each one: when the creative is ready, when the ads launch, and the last day an order still arrives in time. As a rule of thumb, have creative ready three to four weeks before a peak and launch at least a week before it, so ad review, fixes and Meta's learning are done before the days that matter.** Below is a year of retail moments for the US, UK, Canada and Australia, with dates that move each year marked as approximate.

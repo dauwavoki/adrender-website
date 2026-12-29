@@ -35,6 +35,7 @@ related:
   - /guides/instagram-feed-ad-4x5
   - /solutions/instagram-ad-maker
   - /lp/instagram-ad-maker
+  - /guides/kids-clothing-ad-examples
 ---
 
 **To make a social media ad in Picsart, open the social media ad maker, pick an ad template, add your product photo and brand kit, write the headline and call to action, resize it for each placement and export it.** You shape the layout yourself, starting from a design template. AdRender works from a different starting point: you search 100M+ real ads that are already running, by niche and platform, press Use on one, and AdRender remakes it with your logo, colors, product and copy.

@@ -115,15 +115,6 @@
       ]
     },
     {
-      "source": "/guides/activewear-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
       "source": "/guides/bedding-and-bath-ad-examples",
       "headers": [
         {
@@ -134,15 +125,6 @@
     },
     {
       "source": "/guides/coffee-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/fashion-ad-pack",
       "headers": [
         {
           "key": "X-Robots-Tag",
@@ -178,34 +160,7 @@
       ]
     },
     {
-      "source": "/guides/handbag-and-accessory-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
       "source": "/guides/home-decor-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/jewelry-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/kids-clothing-ad-examples",
       "headers": [
         {
           "key": "X-Robots-Tag",
@@ -232,24 +187,6 @@
       ]
     },
     {
-      "source": "/guides/mens-clothing-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/shoe-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
       "source": "/guides/skincare-ad-examples",
       "headers": [
         {
@@ -259,34 +196,7 @@
       ]
     },
     {
-      "source": "/guides/streetwear-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
       "source": "/guides/supplement-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/swimwear-ad-examples",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/guides/womens-clothing-ad-examples",
       "headers": [
         {
           "key": "X-Robots-Tag",

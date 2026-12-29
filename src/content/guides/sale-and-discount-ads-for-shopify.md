@@ -33,6 +33,7 @@ related:
   - /solutions/creative-fatigue
   - /guides/ad-creative-testing-framework
   - /guides/ads-for-every-product-in-your-shopify-store
+  - /guides/fashion-ad-pack
 ---
 
 **To run a sale ad for a Shopify store, first create the discount in Shopify with its value, products and Active dates, then link the ad straight to it and make the offer the first thing people read: how much off, on what, and until when.** The rest is creative volume, because a sale needs fresh ads in every size for a short window. AdRender gets you there without starting from scratch: you pick a sale ad that real brands are already running, from 100M+ ads searchable by niche and platform, and AdRender remakes it with your brand, your product and your offer.
@@ -119,6 +120,8 @@ output: /ad-packs/fashion/ads/bag-5.webp | Four squares with the handbag in oran
 ```
 
 Two bags, on people and on plinths, with one label in the center. Use this kind when the discount covers more than one product.
+
+You can see six finished ads on each of our pages for [women's clothing](/guides/womens-clothing-ad-examples), [streetwear](/guides/streetwear-ad-examples) and [handbags](/guides/handbag-and-accessory-ad-examples).
 
 ## Make sale ads in AdRender
 

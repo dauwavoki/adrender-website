@@ -35,6 +35,7 @@ related:
   - /guides/product-photo-to-ad
   - /solutions/photo-to-full-ad
   - /lp/shopify-ad-maker
+  - /guides/handbag-and-accessory-ad-examples
 ---
 
 **To make a product ad in Photoroom, start a design from your product photo, let Photoroom remove the background, pick a template or a blank canvas, add your headline and offer, resize it for the placement and download it.** Photoroom is built around the product photo, so the photo is where every design begins. AdRender begins one step later: you pick an ad that is already running in your niche, from a library of 100M+ real ads you can search by niche and platform, and AdRender remakes that ad with your brand and your product.

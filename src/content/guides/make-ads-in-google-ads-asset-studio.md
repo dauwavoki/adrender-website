@@ -35,6 +35,7 @@ related:
   - /guides/google-demand-gen-ad
   - /guides/google-display-ad-sizes
   - /lp/every-ad-size
+  - /guides/streetwear-ad-examples
 ---
 
 **To make ads in Google Ads Asset studio, open Tools, select Asset studio, go to the Asset library, then create images with Generate and edit with AI or build a video from a template, save the aspect ratios you need and apply the assets to your campaign.** Asset studio comes with your Google Ads account and works from what Google already knows about it. AdRender starts somewhere else: you pick an ad that is already running in your niche, from a library of 100M+ real ads you can search by niche and platform, and AdRender remakes it with your brand and product in the sizes you choose.

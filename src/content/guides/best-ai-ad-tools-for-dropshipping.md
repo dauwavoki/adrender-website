@@ -37,6 +37,7 @@ related:
   - /guides/ads-for-a-new-shopify-product-launch
   - /guides/ugc-style-video-ads
   - /solutions/test-before-spending
+  - /guides/shoe-ad-examples
 ---
 
 **For dropshippers testing many products, AdRender is the strongest all-round pick for static and video test ads based on what already runs in a niche, Creatify, Topview and Pippit (formerly known as CapCut Commerce Pro) are the picks for product-link video with AI avatars, Arcads is the pick for scripted AI actor videos, and Photoroom is the pick for cleaning up supplier photos.** Prices below come from each company's own pages, checked December 2026.

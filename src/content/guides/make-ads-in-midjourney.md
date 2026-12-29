@@ -36,6 +36,7 @@ related:
   - /guides/ad-sizes-cheat-sheet
   - /solutions/not-ai-slop
   - /solutions/no-prompt-engineering
+  - /guides/mens-clothing-ad-examples
 ---
 
 **To make an ad visual in Midjourney, choose a plan that covers your business, set the shape with --ar (for example --ar 4:5 for a feed ad), bring in your product photo with the Edit Model, describe the scene and keep any text short, then check the product and finish the copy before you export each size.** Midjourney makes some of the most striking images of any AI tool. It does not know your brand or your product, and its default setting makes your images public, so both need handling before you use it for ads.

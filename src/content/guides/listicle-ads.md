@@ -35,6 +35,7 @@ related:
   - /guides/native-style-static-ads
   - /guides/static-ad-headline-formulas
   - /guides/customer-review-ads
+  - /guides/activewear-ad-examples
 ---
 
 **A listicle ad is a numbered list of reasons to buy, such as "5 reasons dog owners switch to this lead", shown on one image, across carousel cards or as beats in a short video. It works when every reason is true, specific and different in kind, and it gets rejected or ignored when the list is padded, sensational or full of claims you cannot prove.** Pick three to five real reasons, lead with the strongest, and match the format to how much each reason needs to be seen.

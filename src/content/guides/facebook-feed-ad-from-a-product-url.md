@@ -32,6 +32,7 @@ related:
   - /solutions/photo-to-full-ad
   - /lp/meta-ads-maker
   - /lp/shopify-ad-maker
+  - /guides/kids-clothing-ad-examples
 ---
 
 **To turn a product URL into a Facebook feed ad, pull the product name, main benefit, offer and best photos from the page, build a 4:5 image at 1440 x 1800 with a short headline and clear call to action, and send clicks back to the same URL.** In AdRender the first step is done for you: Import from URL fetches the product and its images, and you pick a template, press Render and get a finished 4:5 ad.

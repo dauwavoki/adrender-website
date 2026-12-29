@@ -37,6 +37,7 @@ related:
   - /vs-predis
   - /vs-creatify
   - /vs-pencil
+  - /guides/activewear-ad-examples
 ---
 
 **The best AdCreative.ai alternative depends on why you are leaving. If you want a free plan, no watermark and ads that start from formats already running in your niche, AdRender is the closest swap. For avatar video ads pick Creatify, for social posts plus ads Predis.ai, for launching ads from the same tool Pencil, and for teams that already design in Canva, Canva Grow.**

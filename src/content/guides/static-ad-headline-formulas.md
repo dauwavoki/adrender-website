@@ -35,6 +35,7 @@ related:
   - /guides/listicle-ads
   - /guides/ad-creative-testing-framework
   - /guides/native-style-static-ads
+  - /guides/fashion-ad-pack
 ---
 
 **A static ad headline is the short line people read first: on the image itself, or in the headline field under it. The most useful formulas name an outcome, a problem, proof, the offer or an objection answered, in about three to seven words on the image. Write the image line and the field headline as a pair, so one stops the scroll and the other names what people get.** Below are twelve formulas with examples written for a generic online store, the platform character limits as of December 2026, and the claims that get headlines rejected.
@@ -175,6 +176,8 @@ output: /ad-packs/fashion/ads/swi-6.webp | The wave print one-piece on a beach w
 ```
 
 "Stays put" is two words and answers the biggest worry about a swimsuit. Say it only if your product keeps the promise.
+
+The [fashion ad pack](/guides/fashion-ad-pack) shows nine more finished ads and explains the words on each one.
 
 ## Get headlines per product in AdRender
 

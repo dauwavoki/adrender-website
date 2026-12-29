@@ -35,6 +35,7 @@ related:
   - /guides/product-titles-for-google-shopping
   - /guides/ads-for-every-product-in-your-shopify-store
   - /lp/shopify-ad-maker
+  - /guides/activewear-ad-examples
 ---
 
 **A bundle ad has two jobs: show everything the shopper gets, and make the value obvious in one look. Set the bundle up as its own product in Shopify first, with the free Shopify Bundles app for fixed bundles and multipacks, then build ads that lay out every item, state the count, and frame the price against what the items cost bought separately, only if that saving is true today.** A bundle is not the same as a sale. A sale says "this is cheaper for now". A bundle says "this set is a better way to buy". That changes how the ad should look.
@@ -151,6 +152,8 @@ output: /ad-packs/fashion/ads/act-6.webp | A woman in the striped set seen from 
 ```
 
 Two folded pairs sit behind the words, so people see what they get before they read it. Four small icons answer the questions about the product.
+
+All six ads in this set are on the [activewear page](/guides/activewear-ad-examples).
 
 ## Make bundle ads in AdRender
 

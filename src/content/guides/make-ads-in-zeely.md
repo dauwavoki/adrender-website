@@ -35,6 +35,7 @@ related:
   - /guides/facebook-feed-ad-from-a-product-url
   - /solutions/transparent-pricing
   - /lp/solo-founder
+  - /guides/shoe-ad-examples
 ---
 
 **To make ads in Zeely, add your product from a single product page link, check the details and market intelligence it fills in, build static ads from edit-ready templates and video ads from a reference format and an avatar, then launch a Meta campaign from the app or download the ads.** Zeely is an all-in-one tool for small businesses that want the ads and the Meta campaign in one place. AdRender starts from ads that are already running in your niche, picked from 100M+ real ads, and remakes them with your brand and product.

@@ -35,6 +35,7 @@ related:
   - /guides/creative-diversity-for-meta-andromeda
   - /guides/resize-one-ad-into-every-size
   - /guides/meta-ads-learning-phase
+  - /guides/mens-clothing-ad-examples
 ---
 
 **To scale a winning Facebook ad, first confirm it beats your break-even cost per purchase over at least a week, then raise its budget in steps (Meta's developer docs for game advertisers say no more than 20% a day), copy it into new ad sets using the original post ID so its likes and comments come along, and make new versions of the same idea before the original wears out.** Scaling usually raises cost per result, because extra budget reaches people less likely to buy than the first ones. The aim is to grow spend while staying under your break-even line, and to stop at the point where you no longer do.

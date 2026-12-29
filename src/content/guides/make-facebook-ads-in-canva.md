@@ -30,6 +30,7 @@ related:
   - /vs-canva
   - /blog/canva-enough-for-shopify-ads
   - /solutions/no-design-skills
+  - /guides/womens-clothing-ad-examples
 ---
 
 **To make a Facebook ad in Canva, open a Facebook ad template or a blank design, add your product image and text, apply your brand, resize it for the placements you need, then share or download it.** It takes a few minutes per design. The same job in AdRender is a different shape: you scan your website once, pick a template that is already running as an ad, choose a size, and press Render.

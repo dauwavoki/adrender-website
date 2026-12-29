@@ -33,6 +33,7 @@ related:
   - /guides/google-display-ad-sizes
   - /lp/every-ad-size
   - /solutions/full-catalog-scale
+  - /guides/jewelry-ad-examples
 ---
 
 **To make banner ads in several sizes in Abyssale, create a design, set your main format and Brand Preset, add the other banner sizes to the same design with AI Auto-resize, save it, then generate all formats at once from a form or a spreadsheet.** Abyssale is a template-automation tool: you design the master once and it produces the variations. AdRender skips the master design. You pick an ad that is already running from a library of 100M+ real ads, searchable by niche and platform, and AdRender remakes it with your brand and product in every size you choose.

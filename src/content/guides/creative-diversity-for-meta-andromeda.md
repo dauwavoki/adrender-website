@@ -35,6 +35,7 @@ related:
   - /guides/how-to-spot-ad-fatigue
   - /guides/meta-ad-library-competitor-research
   - /lp/win-with-volume
+  - /guides/womens-clothing-ad-examples
 ---
 
 **Andromeda is Meta's ads retrieval system: the first stage of ad delivery, which picks a few thousand relevant ads out of tens of millions of candidates before ranking decides what each person sees. Meta has said Andromeda improved how well that stage finds relevant ads and that the number of ad creatives in its systems is growing fast. It has not said, in the engineering posts we checked, that similar ads are penalized. That idea comes from advertisers, and the practical lesson most draw is the same: give Meta a few genuinely different concepts rather than many near copies.** This guide keeps the two apart, then shows a simple way to plan a varied set.

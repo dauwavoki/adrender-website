@@ -35,6 +35,7 @@ related:
   - /guides/ads-for-cold-vs-warm-audiences
   - /guides/meta-flexible-ad-format
   - /guides/ad-claims-and-ftc-rules
+  - /guides/fashion-ad-pack
 ---
 
 **A call to action (CTA) tells people the next step. In most ads it lives in two places: the platform's button, which you pick from a list or let the platform choose, and a short line on the image or in the video that you write yourself. Pick the button that names what really happens after the click, write a verb-first line that says what people get, keep both saying the same thing, and place the line inside the safe zones.** Specs and lists below come from Meta, TikTok and Google's own help and developer pages, checked December 2026. We do not quote industry CTA benchmarks here. Test on your own account instead, as shown at the end.

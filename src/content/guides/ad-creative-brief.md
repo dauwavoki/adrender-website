@@ -34,6 +34,7 @@ related:
   - /guides/ad-sizes-cheat-sheet
   - /guides/meta-ads-naming-convention
   - /lp/agencies-multi-client
+  - /guides/handbag-and-accessory-ad-examples
 ---
 
 **A good ad creative brief fits on one page and answers six questions: what the ads must achieve, who they are for, the one message they carry, the proof behind it, what they must look like (references and sizes), and what this round will test. Write the single message as one sentence, attach real reference ads, and list exact deliverables.** A brief like that works the same whether it goes to a designer, a freelancer, an agency or a tool, and the template below is ready to copy.

@@ -35,6 +35,7 @@ related:
   - /guides/youtube-shorts-ad
   - /lp/every-ad-size
   - /solutions/full-catalog-scale
+  - /guides/jewelry-ad-examples
 ---
 
 **A Performance Max asset group needs landscape 1.91:1 images at 1200 x 628 and square 1:1 images at 1200 x 1200, ideally four or more of each, plus a square logo at 1200 x 1200. Vertical 4:5 images at 960 x 1200, a 4:1 logo and videos in 16:9, 1:1 and 9:16 of at least 10 seconds are optional but recommended. Images are JPG or PNG up to 5 MB, and key content should sit in the center 80 percent.** Making a dozen images and three videos from scratch is the hard part. AdRender shortens it: you start from real ads that are already running, chosen from 100M+ ads searchable by niche and platform, and AdRender renders them with your brand and product in the sizes you pick.

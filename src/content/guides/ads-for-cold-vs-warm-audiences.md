@@ -34,6 +34,7 @@ related:
   - /guides/customer-review-ads
   - /guides/problem-solution-ads
   - /guides/sale-and-discount-ads-for-shopify
+  - /guides/womens-clothing-ad-examples
 ---
 
 **Show cold audiences, people who have never heard of you, what the product is and the problem it solves, in the first seconds. Show warm audiences, people who visited, engaged or added to cart, the proof and reassurance that answer their doubts, such as reviews, returns and the exact product they looked at. Show past customers what to buy next, not a first-order discount.** The same ad rarely does all three jobs, so plan creative per stage and keep each audience out of the others' ads.

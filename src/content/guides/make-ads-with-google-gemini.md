@@ -36,6 +36,7 @@ related:
   - /guides/make-product-ads-with-pebblely
   - /solutions/not-ai-slop
   - /solutions/photo-to-full-ad
+  - /guides/jewelry-ad-examples
 ---
 
 **To make an ad image with Google Gemini, open Images in the Gemini app, upload a clear photo of your product, describe the scene with the headline in quotes and the shape you need, then use the editing tools to fix one part at a time and check every product detail before you download.** As of December 2026, Gemini makes and edits images with Nano Banana 3, Google's newest image model, which follows Nano Banana and Nano Banana Pro (Google Cloud lists Nano Banana Pro as Gemini 3 Pro Image).

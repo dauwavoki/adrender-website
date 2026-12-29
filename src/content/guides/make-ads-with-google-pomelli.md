@@ -39,6 +39,7 @@ related:
   - /guides/google-performance-max-image-assets
   - /guides/build-a-brand-kit-for-ads
   - /solutions/fast-brand-setup
+  - /guides/mens-clothing-ad-examples
 ---
 
 **To make ads with Google Pomelli, enter your website so it builds a Business DNA profile of your brand, add your products to its Catalog, generate a campaign for one product, then edit each creative, animate the 9:16 ones and download or share them. Pomelli is a free Google Labs experiment as of December 2026.** It does not run ads for you: you take the finished images and videos into Google Ads, Meta or TikTok and build the campaign there.

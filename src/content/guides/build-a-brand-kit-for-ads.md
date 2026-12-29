@@ -34,6 +34,7 @@ related:
   - /guides/write-facebook-ad-copy
   - /solutions/fast-brand-setup
   - /lp/shopify-ad-maker
+  - /guides/fashion-ad-pack
 ---
 
 **A brand kit for ads is one folder and one page that hold everything needed to make an on-brand ad: logo files in several versions, your colors as hex codes, your fonts, a short voice guide, product photos for each product, and a do and don't list. Build it once and every ad, whoever makes it, starts from the same pieces.** If you sell online, AdRender can build most of it for you by scanning your website or Shopify store, and you then check and correct what it found.

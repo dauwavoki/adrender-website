@@ -30,6 +30,7 @@ related:
   - /solutions/instagram-ad-maker
   - /lp/instagram-ad-maker
   - /lp/every-ad-size
+  - /guides/fashion-ad-pack
 ---
 
 **Build Instagram feed ads at 4:5, 1440 x 1800 pixels. Meta accepts shapes from 4:5 down to 1.91:1, but 4:5 takes up the most of the screen in the feed, so it gives your ad the most room to stop the scroll.** Keep the key message away from the top and bottom edges, keep primary text near 125 characters, and render a 9:16 version for Stories and Reels alongside it.
@@ -98,6 +99,8 @@ output: /ad-packs/fashion/ads/swi-3.webp | The wave print bikini in four views w
 ```
 
 The tall shape has room for a model, a wide shot, a cut-out and a close-up, plus the offer. People see the product from every side without swiping.
+
+All 54 ads in the [fashion ad pack](/guides/fashion-ad-pack) and its pages are in this 4:5 shape.
 
 ## Render it in AdRender
 

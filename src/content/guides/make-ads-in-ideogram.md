@@ -36,6 +36,7 @@ related:
   - /guides/write-facebook-ad-copy
   - /guides/sale-and-discount-ads-for-shopify
   - /solutions/not-ai-slop
+  - /guides/kids-clothing-ad-examples
 ---
 
 **To make an ad with text in Ideogram, write a prompt that describes the layout and puts the exact headline in quotes, choose whether Magic Prompt should expand it, pick the aspect ratio for the placement, add your product photo as a reference, then read every word and check the product before you download.** Ideogram is known for putting readable text into images, which makes it a good fit for offer ads, posters and headline-led layouts.

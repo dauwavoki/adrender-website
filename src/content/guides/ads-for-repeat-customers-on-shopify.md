@@ -37,6 +37,7 @@ related:
   - /guides/bundle-ads-for-shopify
   - /guides/customer-review-ads
   - /guides/how-to-spot-ad-fatigue
+  - /guides/swimwear-ad-examples
 ---
 
 **To run ads for repeat customers on Shopify, first find when your customers tend to buy again with Shopify's customer reports, then build segments for each message, such as people near their reorder time, recent buyers of one product, loyal customers and lapsed ones. Export each segment and upload it as a customer list on Meta, Google or TikTok, and show each group what to buy next: a refill, an add-on, a launch or a reason to come back.** Keep past buyers out of your first-order ads, re-upload the lists on a schedule, and expect to change creative often, because customer audiences are small.

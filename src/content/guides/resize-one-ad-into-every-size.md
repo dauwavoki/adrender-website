@@ -33,6 +33,7 @@ related:
   - /lp/every-ad-size
   - /solutions/too-many-tools
   - /guides/instagram-story-ad-9x16
+  - /guides/jewelry-ad-examples
 ---
 
 **To turn one ad into every platform size, split it into parts (product, headline, proof, call to action, logo), design the hardest shape first, then resize the canvas for each placement and re-arrange the parts so nothing is cropped, covered by platform buttons or too small to read.** Cropping alone breaks most layouts. In AdRender you skip the re-layout: you start from one of 100M+ real ads that are already running, searchable by niche and platform, tick the sizes you need in Settings, and press Render, so each size comes out laid out for its own shape with your brand and product.

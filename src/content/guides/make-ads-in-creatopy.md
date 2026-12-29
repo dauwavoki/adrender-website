@@ -33,6 +33,7 @@ related:
   - /guides/google-display-ad-sizes
   - /guides/ad-sizes-cheat-sheet
   - /lp/every-ad-size
+  - /guides/handbag-and-accessory-ad-examples
 ---
 
 **To make ads in Creatopy today, sign in at The Brief (formerly known as Creatopy, renamed in October 2025), open a project, press + New Design, choose Design Set, add the display and social sizes you need from the Sizes menu, then press Export & Publish and download HTML5 or image files.** Creatopy's design editor lives on as Ad Studio. AdRender starts from a different place: you pick an ad that is already running from 100M+ real ads, searchable by niche and platform, and AdRender remakes it with your brand and product in each size you select.

@@ -36,6 +36,7 @@ related:
   - /guides/instagram-feed-ad-4x5
   - /solutions/not-ai-slop
   - /solutions/photo-to-full-ad
+  - /guides/shoe-ad-examples
 ---
 
 **To make an ad image with ChatGPT, open Images or a new chat, upload a clear photo of your product, describe the scene and layout with the headline in quotes, pick an aspect ratio such as 4:5, then edit the result and check every detail of the product before you download it.** ChatGPT is quick for ideas and backgrounds. It does not know your brand or your product unless you upload them, so most of the work is checking what it drew.

@@ -39,6 +39,7 @@ related:
   - /guides/ai-labels-on-ads
   - /blog/adrender-shopify-app
   - /lp/shopify-ad-maker
+  - /guides/womens-clothing-ad-examples
 ---
 
 **Shopify Magic was the name for the AI tools built into your Shopify admin. As of December 2026, Shopify's Help Center files them under Sidekick and "other AI features in your Shopify admin". For product ads, the useful parts are the file editor (swap the background, generate a scene, extend the image to a new shape), Sidekick image generation, and Shopify's free Tinker mobile app.** They fix and restage the product photo. The headline, offer and call to action are still your job.
