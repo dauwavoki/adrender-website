@@ -36,6 +36,7 @@ related:
   - /guides/instagram-feed-ad-4x5
   - /guides/meta-conversions-api-on-shopify
   - /lp/meta-ads-maker
+  - /guides/beauty-ad-pack
 ---
 
 **A Facebook lead ad is an image, video or carousel ad that opens an instant form inside Facebook or Instagram, with name and email prefilled from the person's profile. To run one, create a Leads campaign, choose instant forms as the conversion location, pick a volume or higher intent form, write a few short questions, link your privacy policy, and connect a CRM so you can follow up quickly.** The form is the easy part. Lead quality depends on what the ad promises and what the form asks, so both need as much care as the targeting.
@@ -119,6 +120,18 @@ Meta's lead ads page recommends a lead retrieval integration that sends each lea
 ## Make the lead ad creative in AdRender
 
 AdRender does not build the form or store your leads. It makes the images and videos in front of the form, starting from real ads that are already running, so you can test several offers and angles quickly.
+
+Here is an ad with one clear offer, a free sample. The products belong to an example brand we set up with our own logo.
+
+```pair
+id: BPK-4
+template: /ad-packs/beauty/templates/bpk-4.webp | Two puzzle pieces as frames for two products on pale blue, free samples and a discount circle
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+product: /ad-packs/beauty/products/serum.webp | Violet to magenta glass serum bottle with a gold collar and a white dropper
+output: /ad-packs/beauty/ads/bpk-4.webp | Two white puzzle frames with the body wash and the serum, "Free samples with every order", flat 10% off
+```
+
+In a lead ad the line would be "Get a free sample", and the form asks where to send it.
 
 1. **Scan your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender picks up your logo, colors, voice, audience and products, and writes hooks, headlines and calls to action for each product with a performance score and a safety check. Use the best lines for your primary text and headline. You can also drop a PDF, DOCX or TXT into Documents to add lines from a brochure or service sheet.
 2. **Pick templates.** Search Templates by niche and filter by Facebook or Instagram. Ads that state one offer clearly, such as a free quote or a sample, suit lead ads. Press Use on the ones you like.

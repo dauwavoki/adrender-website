@@ -33,6 +33,7 @@ related:
   - /guides/ad-sizes-cheat-sheet
   - /lp/every-ad-size
   - /solutions/no-filming
+  - /guides/fashion-ad-pack
 ---
 
 **A Snapchat single image or video ad is a full-screen 9:16 vertical ad. Snap lists MP4 or MOV for video and JPG or PNG for images, 3 to 180 seconds of length, a brand name of up to 25 characters and a headline of up to 34. Build it at 1080 x 1920 and put the product on screen straight away.** AdRender gives you a head start here: instead of a blank 9:16 canvas, you pick a vertical ad that is already running from 100M+ real ads, searchable by niche and platform, and AdRender rebuilds it around your brand and product.
@@ -80,6 +81,17 @@ Snap's developer docs also say a still image ad is turned into a 5-second video 
 **Reuse your vertical work.** A 9:16 video made for TikTok, Instagram Reels or YouTube Shorts is the same shape as a Snap ad. Check that no other platform's buttons or watermarks are baked into the file. The [TikTok video ad guide](/guides/tiktok-video-ad) covers the same shape for TikTok.
 
 **Refresh often.** Snapchat audiences see a lot of full-screen ads in a short session. Have new hooks ready so one ad does not run until people tire of it.
+
+### Three finished ads in 9:16
+
+All three are images, made from real ads and product photos. The products belong to an example brand we set up with our own logo.
+
+```adset
+ad: /ad-packs/fashion/sizes/story-gown.webp | A woman in the cobalt gown on a sand-colored wall, "Made To Turn Heads" across the middle, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-tee.webp | A man running in the washed black tee under a dark blue sky, "Labor Day sale, 40% off" above him, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-sneaker.webp | A woman in violet in front of a huge moon wearing the sneakers, "Orbit, $129" beside her, full 9:16 height
+caption: One idea per ad, and nothing important at the very top or bottom.
+```
 
 ## Same result in AdRender
 

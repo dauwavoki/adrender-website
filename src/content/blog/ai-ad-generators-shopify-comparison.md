@@ -16,3 +16,12 @@ If you've searched "AI ad generator" in the last year, you've run into AdCreativ
 **What connects all three:** none of them are built Shopify-first. You're either manually entering product info, pasting URLs one at a time, or working from a generic product feed integration that doesn't actually sync your catalog — colors, variants, and all — the way a Shopify-native tool would.
 
 That gap is exactly what we built AdRender to close. It pulls your Shopify catalog automatically — products, images, variants — and every ad starts from a template sourced from real, currently-running ads (not a historical swipe file), with your brand voice and colors applied without a manual setup step. If you're evaluating this category, it's worth trying alongside whichever of the three above you're currently considering — [start free](https://adrender.app/?src=ai-ad-generators), no card required.
+
+One example: a real ad, leggings from an example brand we set up with our own logo, and the finished ad.
+
+```pair
+id: ACT-4
+template: /ad-packs/fashion/templates/act-4.webp | Black leggings from the waist down with a small rounded photo of the brushed lining
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+output: /ad-packs/fashion/ads/act-4.webp | The striped leggings from the waist down with a small close-up of the hem
+```

@@ -33,6 +33,7 @@ related:
   - /guides/ad-creative-testing-framework
   - /lp/beauty-skincare-ads
   - /solutions/not-ai-slop
+  - /guides/lash-and-brow-ad-examples
 ---
 
 **A before-and-after ad stays within Meta's and TikTok's rules when it shows a real, unedited result, makes no claim the product cannot back up, and does not use bodies or appearance to make people feel bad about themselves. The safest version shows a change in a thing, such as a stain, a room or a car, rather than a body.** Weight loss and health products face the strictest limits on both platforms, so check the current policy for your category before you plan anything. This guide is general information, not legal advice.
@@ -65,6 +66,19 @@ related:
 5. **Keep the copy about the product, not the person.** "Gets the stain out" works. "Stop being embarrassed by your skin" is the kind of line both platforms' body image rules are written against.
 6. **Label edits and AI.** If any part of the ad was significantly edited or made with AI, label it on TikTok as its policy describes, and be open about it everywhere else.
 7. **Target adults where required.** Health, weight and cosmetic procedure ads need an 18+ audience on both platforms.
+
+### The split layout, and what belongs in it
+
+The ad on the left is a real one. Ours keeps the two halves and the labels, for a mascara that belongs to an example brand we set up with our own logo.
+
+```pair
+id: LAS-5
+template: /ad-packs/beauty/templates/las-5.webp | Two halves of the same face, before and after, a curved pink panel with three tubes and a holiday offer
+product: /ad-packs/beauty/products/mascara.webp | Open mascara with a twisted violet and magenta tube and a gold cap
+output: /ad-packs/beauty/ads/las-5.webp | Two halves of the same face, without mascara and with two coats, three closed mascaras on a violet panel
+```
+
+We rendered both halves, so our version shows the layout and proves nothing. In an ad you run, put your own two photos there: the same person, the same light, and the product on one side only.
 
 ## Common mistakes
 

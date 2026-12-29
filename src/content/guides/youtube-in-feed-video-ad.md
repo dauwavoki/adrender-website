@@ -37,6 +37,7 @@ related:
   - /guides/youtube-bumper-ad
   - /guides/write-video-ad-hooks
   - /solutions/no-filming
+  - /guides/jewelry-ad-examples
 ---
 
 **A YouTube in-feed video ad is a thumbnail, a headline and a short description that sit in YouTube search results, beside related videos, in the Home feed and in the Subscriptions feed. It does not interrupt anything: people choose to click it. With cost-per-view bidding you pay when someone clicks to watch or watches an autoplay for at least 10 seconds. Make the video 16:9, 1:1 or 9:16 at 1080p, and treat the thumbnail as the ad.** Google's specs ask for a 1280 x 720 thumbnail, two headline lines of up to 40 characters and two description lines of up to 35.
@@ -116,6 +117,16 @@ On most in-feed placements, the thumbnail and headline are all anyone sees until
 4. **Keep text on the image short.** A few large words at most, and do not repeat the headline.
 5. **Look like a video people want to watch.** A face, a hands-on moment or a clear result fits the feed better than a logo on a plain background.
 6. **Deliver the promise in the first seconds.** If the thumbnail shows a before and after, open the video on it.
+
+### A 16:9 picture with one subject
+
+The necklace belongs to an example brand we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/16x9.webp | Two stone pendants on violet with "Crafted For The Bold", wide landscape | 16:9 | 1200x675
+caption: The product is large, the text is four words, and there is nothing else to look at.
+```
 
 ## A structure for the video
 

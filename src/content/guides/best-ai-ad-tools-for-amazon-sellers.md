@@ -95,6 +95,15 @@ Amazon's Creative Studio also has an audio generator (US only) and a conversatio
 
 AdRender starts from a real ad instead of your listing. You search 100M+ ads that are already running, by niche and platform, press Use on one whose hook and pace you like, and AdRender remakes it with your brand and product. You add your brand by scanning your website, uploading product photos and documents, or connecting a Shopify store on any plan.
 
+One we made: a real ad, a trimmer that belongs to an example brand we set up with our own logo, and the result.
+
+```pair
+id: GRO-5
+template: /ad-packs/beauty/templates/gro-5.webp | Trimmer and combs on a black tray next to a stone sink, blue top half with a short headline
+product: /ad-packs/beauty/products/kit.webp | The trimmer in its charging stand with four combs and a nose trimmer head
+output: /ad-packs/beauty/ads/gro-5.webp | The trimmer and four combs on a black tray next to a dark sink, "One trimmer. Six heads." on burnt orange
+```
+
 **What it does well for Amazon sellers.** For Sponsored Brands video, press Use on a 16:9 running video ad: output matches the reference's aspect ratio, and length follows the reference, up to 45 seconds on Pro quality in Saver mode, inside Amazon's 6 to 45 second range. For display ads, use Playground with a prompt such as "product on a kitchen counter, no text, no logo, no price" and render Square, Story/Reel and Feed Banner sizes together. If you also send shoppers to your listings from Meta, TikTok or Google, the same cockpit renders those ads in several of 11 sizes, with hooks, headlines and calls to action that carry a performance score and a safety check.
 
 **Where it falls short.** AdRender has no Amazon integration: it does not read your ASIN, create campaigns or upload. Clone and Playground videos do not keep the reference ad's music, and Amazon video plays muted anyway, so use clear captions. AI can add stray text, so check every display ad image before you upload.

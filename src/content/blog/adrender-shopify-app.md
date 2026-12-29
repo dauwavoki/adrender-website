@@ -14,6 +14,15 @@ If you run a Shopify store, the hard part of advertising usually isn't the budge
 
 AdRender turns your product catalog into image and video ads for Facebook and Instagram. Install the app and your products and collections connect automatically. Choose a template modeled on ads from your category, and AdRender renders it with your products, your brand colors, your logo and your brand voice. An ad copy generator with a built-in safety check writes the text, so the ad is ready to download and launch.
 
+One example: a real ad, a product photo from an example brand we set up with our own logo, and the finished ad.
+
+```pair
+id: GRO-5
+template: /ad-packs/beauty/templates/gro-5.webp | Trimmer and combs on a black tray next to a stone sink, blue top half with a short headline
+product: /ad-packs/beauty/products/kit.webp | The trimmer in its charging stand with four combs and a nose trimmer head
+output: /ad-packs/beauty/ads/gro-5.webp | The trimmer and four combs on a black tray next to a dark sink, "One trimmer. Six heads." on burnt orange
+```
+
 ## Why use the Shopify app
 
 - **It starts from your catalog.** Your products and collections connect when you install, so you aren't uploading product photos one by one.

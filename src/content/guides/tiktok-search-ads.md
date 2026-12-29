@@ -37,6 +37,7 @@ related:
   - /guides/tiktok-creative-center-ad-research
   - /guides/tiktok-pixel-on-shopify
   - /lp/tiktok-ad-maker
+  - /guides/lash-and-brow-ad-examples
 ---
 
 **TikTok Search Ads show your ad on TikTok's search results page, with a Sponsored label, when people search for related terms. There are two ways in: Automatic Search Placement, which is on by default for eligible in-feed campaigns and reuses those ads with no keywords to manage, and a Search Ads Campaign, where you choose keywords and match types and the ads run only in search results.** Search ads use the same video and carousel creative as in-feed ads, so the work is mostly in the keywords and in making creative that answers what people searched for.
@@ -130,6 +131,19 @@ TikTok's optimization guide says relevance is measured per keyword and creative 
 6. **Reuse what works in-feed.** Your best in-feed hooks are a good starting point. The [Creative Center research guide](/guides/tiktok-creative-center-ad-research) shows how to find hooks that are working in your category.
 
 Search Ads Campaigns also support Spark Ads, which run from organic posts. The [Spark Ads guide](/guides/tiktok-spark-ads) covers authorization codes.
+
+### An answer in three steps
+
+Someone who searches for a cat eye look wants to see how it is done. This ad shows it before it sells anything. The lashes belong to an example brand we set up with our own logo.
+
+```pair
+id: LAS-3
+template: /ad-packs/beauty/templates/las-3.webp | Grid with three close-ups of an eye while false lashes go on, and a lash box with a headline and a button. The words are in Dutch
+product: /ad-packs/beauty/products/lashes.webp | Magenta box with four pairs of half lashes
+output: /ad-packs/beauty/ads/las-3.webp | Three close-ups of a woman putting on half lashes with tweezers, and the magenta lash box with "The Cat Eye in 3 Steps"
+```
+
+On TikTok, each of the three close-ups could be its own image in a carousel, with the box as the last one.
 
 ## Common mistakes
 

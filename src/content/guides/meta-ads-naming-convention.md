@@ -33,6 +33,7 @@ related:
   - /guides/how-to-spot-ad-fatigue
   - /solutions/test-before-spending
   - /solutions/multi-client-agencies
+  - /guides/skincare-ad-examples
 ---
 
 **A good Meta ads naming convention puts the same fields in the same order at every level: campaign names say when, what goal, which market and which offer; ad set names say which audience and placement; ad names say which product, format, hook, size and version.** Use lowercase, underscores between fields and a shared list of allowed words, and name everything before you publish. A clear ad name matters most when you test many creatives, and AdRender makes that easy to do: you render from templates taken from 100M+ real ads that are already running, searchable by niche and platform, so one product can have several versions ready in minutes, each needing its own readable name.
@@ -79,6 +80,24 @@ A test only works if you can read it. Put the one thing you are testing in the n
 - **Testing formats:** `serum_static_problem-hook_4x5_v1` against `serum_demo_problem-hook_4x5_v1`.
 
 In a report you can then group by the hook or format field and see which wins across products, not just in one ad set. The [ad creative testing framework](/guides/ad-creative-testing-framework) covers how long to run tests and how to judge them. Names also help when results drop: filtering by format or hook makes it easy to see which creative types are tiring, which the guide to [spotting ad fatigue](/guides/how-to-spot-ad-fatigue) explains.
+
+### Three ads and their names
+
+Three finished ads for a serum, which belongs to an example brand we set up with our own logo. The hook is the only thing that changes in the name.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/ski-2.webp | The violet serum tilted on a slice of grapefruit, "Soaks in fast", "Feels like water", "No sticky finish", and 20% off in a black box
+ad: /ad-packs/beauty/ads/ski-3.webp | A woman in a white tank top pulling the dropper out of the violet serum, "The three-drop serum is here."
+ad: /ad-packs/beauty/ads/ski-6.webp | The serum on a white block between gift boxes, "Up to 40% off" and a handwritten "three drops are all you need"
+caption: Benefits, a product launch and a holiday sale.
+```
+
+From left to right:
+
+- `serum_static_benefits-hook_4x5_v1`
+- `serum_static_launch-hook_4x5_v1`
+- `serum_static_sale-hook_4x5_v1`
 
 ## Common naming mistakes
 

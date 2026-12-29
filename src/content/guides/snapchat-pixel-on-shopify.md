@@ -37,6 +37,7 @@ related:
   - /guides/pinterest-tag-on-shopify
   - /guides/vertical-video-safe-zones
   - /guides/shopify-audiences
+  - /guides/fashion-ad-pack
 ---
 
 **To set up the Snap Pixel on Shopify, install Snap's own Snapchat Ads app from the Shopify App Store, connect your Snapchat business and ad account, and let the app install the pixel. Snap says that when you install the pixel this way, the Conversions API is installed automatically. Then check events with the Snap Pixel Helper Chrome extension and the Test Events tool in Events Manager, and confirm each order is counted once.** Remove any Snap Pixel code pasted into your theme first, or purchases can be reported twice.
@@ -130,6 +131,15 @@ Shopify's help center says app pixels follow your store's privacy settings. If a
 ## Make Snapchat ads in AdRender
 
 With events flowing, Snapchat needs full-screen vertical ads that look like Snaps, not like a banner. AdRender makes the creative; it does not install pixels or publish ads.
+
+Three finished ads in 9:16. The products belong to an example brand we set up with our own logo.
+
+```adset
+ad: /ad-packs/fashion/sizes/story-gown.webp | A woman in the cobalt gown on a sand-colored wall, "Made To Turn Heads" across the middle, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-tee.webp | A man running in the washed black tee under a dark blue sky, "Labor Day sale, 40% off" above him, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-sneaker.webp | A woman in violet in front of a huge moon wearing the sneakers, "Orbit, $129" beside her, full 9:16 height
+caption: One picture and one line each, with the product large enough to see on a phone.
+```
 
 1. **Connect your store.** In Brands & Campaigns, enter your your-store.myshopify.com address, press Connect Shopify Store and approve read access to products. Your catalog syncs on every plan, including Free.
 2. **Find vertical templates.** Open Templates and search 100M+ real running ads by niche and platform, then press Use on 9:16 image or video ads with a hook you like.

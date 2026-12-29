@@ -37,6 +37,7 @@ related:
   - /guides/google-performance-max-image-assets
   - /guides/product-titles-for-google-shopping
   - /guides/lifestyle-vs-studio-product-shots
+  - /guides/fragrance-ad-examples
 ---
 
 **Google Merchant Center product images must be JPEG, WebP, PNG, GIF, BMP or TIFF, no larger than 64 megapixels or 16 MB, and show a clean view of the product filling 75 to 90 percent of the frame, with no promotional text, watermarks, borders or added logos. Google recommends about 1500 x 1500 pixels. The minimum rises to 500 x 500 pixels for every product on January 31, 2027, replacing the current 100 x 100 (250 x 250 for apparel).** If your store photos already meet that, most image problems come from overlays, placeholders and stripped AI metadata.
@@ -128,6 +129,19 @@ Merchant Center has an automatic image improvements setting. Google says it trie
 | Where it shows | Shopping ads, free listings, Performance Max Shopping placements | Performance Max asset groups, Demand Gen, Meta, TikTok |
 
 The [guide to Shopify product image sizes for ads](/guides/shopify-product-image-size-for-ads) covers how one store photo feeds Google, Meta, TikTok and Pinterest catalogs at once.
+
+### One product, both jobs
+
+The picture in the middle is the kind a feed needs: one product on white, with no added text. The one on the right could never be a feed image, because it has a headline and a button. The perfume belongs to an example brand we set up with our own logo.
+
+```pair
+id: FRA-1
+template: /ad-packs/beauty/templates/fra-1.webp | Dark perfume bottle on a marble counter, a tuxedo, black shoes and flowers behind it, a wedding headline and a button
+product: /ad-packs/beauty/products/perfume.webp | Triangle perfume bottle, orange to red, with a gold cap that looks like melting metal
+output: /ad-packs/beauty/ads/fra-1.webp | The orange perfume on a marble counter with a tuxedo, black shoes and flowers behind it, "The Last Thing You Put On"
+```
+
+We rendered both, so in a real feed the middle one would also need Google's AI tag.
 
 ## Where AdRender fits
 

@@ -34,6 +34,7 @@ related:
   - /guides/facebook-carousel-ad
   - /guides/instagram-feed-ad-4x5
   - /lp/meta-ads-maker
+  - /guides/makeup-ad-examples
 ---
 
 **A click-to-WhatsApp ad is a normal Facebook or Instagram ad whose button opens a WhatsApp chat with your business instead of a website. To run one, connect a WhatsApp Business number to your Facebook Page, pick an objective such as Engagement, Leads, Sales or Traffic, set WhatsApp as the messaging destination, and write a greeting that matches the ad.** The chat replaces the landing page, so the creative's job is to give people a clear reason to send that first message, and your job is to answer quickly once they do.
@@ -94,6 +95,19 @@ A click-to-WhatsApp ad competes with every other ad in the feed, so the creative
 4. **Keep the primary text short.** One benefit and one prompt. Meta's feed guidance suggests 50 to 150 characters of primary text. The [Facebook ad copy guide](/guides/write-facebook-ad-copy) covers the rest.
 5. **Use a carousel for ranges.** Each card can show a product people can ask about. The [Facebook carousel guide](/guides/facebook-carousel-ad) has card structures that work.
 6. **Make one size per placement.** A 4:5 image for Feed, a 9:16 version for Stories and Reels. The [Instagram feed ad guide](/guides/instagram-feed-ad-4x5) covers the 4:5 layout.
+
+### A picture that invites a question
+
+Three shades in a row make people wonder which one is theirs. The color sticks belong to an example brand we set up with our own logo.
+
+```pair
+id: MAK-2
+template: /ad-packs/beauty/templates/mak-2.webp | Three makeup sticks in a row on pale pink with three thick swatches below, a question at the top, a store logo at the bottom
+product: /ad-packs/beauty/products/sticks.webp | Three color sticks in magenta, plum and orange
+output: /ad-packs/beauty/ads/mak-2.webp | Three color sticks in magenta, plum and orange with matching swatches below, "One Stick. Cheeks and Lips."
+```
+
+Add "Not sure which shade? Ask us" and there is a reason to tap.
 
 ## Common mistakes
 

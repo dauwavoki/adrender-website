@@ -35,6 +35,7 @@ related:
   - /guides/google-shopping-ads-from-shopify
   - /guides/ad-claims-and-ftc-rules
   - /lp/shopify-ad-maker
+  - /guides/beauty-ad-pack
 ---
 
 **To run free shipping ads for a Shopify store, first pick a minimum order value you can afford, then turn free shipping on in Shopify, either on a shipping rate for a standing offer or as a Free shipping discount for a dated promotion, and make the ad say the condition in the same line: "Free shipping on orders over $50".** The offer only works if the cart shows free shipping when the shopper reaches the threshold, so test it before you spend. The ads themselves need volume, because the same "free shipping" line wears out fast. AdRender helps there: you pick offer ads that real brands are already running, from 100M+ ads searchable by niche and platform, and render them with your brand, your product and your exact threshold.
@@ -136,6 +137,27 @@ Three angles worth testing side by side:
 | The bundle | The $58 starter set ships free |
 
 Repeat the same words in the primary text and on the landing page. If the ad says $50 and the cart says $60, people abandon the cart and the ad loses trust.
+
+### Two finished ads with free shipping on them
+
+In both, free shipping is the second message, next to a bigger offer. The products belong to an example brand we set up with our own logo.
+
+```pair
+id: MAK-1
+template: /ad-packs/beauty/templates/mak-1.webp | Two brown makeup sticks on white paper in an opened parcel, stacked labels with buy one get one
+product: /ad-packs/beauty/products/stick.webp | Magenta color stick in a twisted case with a gold ring
+output: /ad-packs/beauty/ads/mak-1.webp | Two magenta color sticks on white paper in an open box, "Buy 1, get 1 free" on stacked labels
+```
+
+```pair
+id: BPK-5
+template: /ad-packs/beauty/templates/bpk-5.webp | Very large word SALE with a line cut through it, two tubes on a card, speech bubbles with the offer
+product: /ad-packs/beauty/products/shampoo.webp | Coral to orange shampoo bottle with a gold cap
+product: /ad-packs/beauty/products/wash.webp | Marbled violet, magenta and orange body wash bottle with a white pump
+output: /ad-packs/beauty/ads/bpk-5.webp | Very large "SALE" with "New Year" cut through it, shampoo and body wash in water and foam, two speech bubbles
+```
+
+Neither one names a condition, so they only suit a store that ships everything free. If you have a threshold, write it in the same place: "Free over $50".
 
 ## Stay within the rules
 

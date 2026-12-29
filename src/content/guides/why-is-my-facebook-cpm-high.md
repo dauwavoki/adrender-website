@@ -37,6 +37,7 @@ related:
   - /guides/break-even-roas
   - /guides/creative-diversity-for-meta-andromeda
   - /guides/meta-ads-learning-phase
+  - /guides/makeup-ad-examples
 ---
 
 **Your Facebook CPM is high when many advertisers compete for the people you target, or when your setup leaves Meta few cheap places to show the ad. The usual causes are a busy season such as November and December, a narrow audience, few placements, a costly optimization event on a small budget, low ad quality signals and an audience that has seen the ad too often. Check cost per purchase before you fix anything: a high CPM is fine if click rate and conversion rate keep each sale under your break-even CPA.** Then compare with your own history, break the numbers down by placement and audience, and fix the cause you find.
@@ -128,6 +129,16 @@ Change one thing at a time and give it several days before you judge it.
 ## Refresh creative in AdRender
 
 Creative is the part of CPM you control most directly: a more relevant, higher-quality ad can win impressions without a higher bid. AdRender makes that creative. It does not set bids, budgets or targeting, and it does not run your campaigns.
+
+This is what a refresh can look like. The color stick belongs to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/mak-2.webp | Three color sticks in magenta, plum and orange with matching swatches below, "One Stick. Cheeks and Lips."
+ad: /ad-packs/beauty/ads/mak-4.webp | A tower of open color sticks in three shades on pink, "Your Holiday Gifts Come with a Treat"
+ad: /ad-packs/beauty/ads/mak-5.webp | Christmas tree and presents, the magenta stick, a brush and a gift card on a side table, "Up to 40% OFF + FREE Gifts"
+caption: Swatches, a pink tower and a Christmas table. Same product, three new pictures.
+```
 
 1. **Add your brand** by scanning your website, uploading assets, or connecting your Shopify store on any plan, including Free. Each product gets hooks, headlines and calls to action, with a performance score and a safety check.
 2. **Find new concepts** among 100M+ real ads already running, searchable by niche and platform. Choose angles different from your tired ad, not the same layout again.

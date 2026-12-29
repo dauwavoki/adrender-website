@@ -33,6 +33,7 @@ related:
   - /guides/ad-creative-testing-framework
   - /lp/every-ad-size
   - /solutions/test-before-spending
+  - /guides/beauty-ad-pack
 ---
 
 **A Reddit image ad should be a 4:3 landscape image at 1440 x 1080 pixels if you want one file for every device, or 1:1, 4:5 or 16:9 for mobile, as JPG, PNG or WEBP up to 20 MB. Video ads are MP4 or MOV up to 1 GB, 2 seconds to 15 minutes long, with 5 to 30 seconds recommended. Keep the headline under 100 characters.** On Reddit an ad sits inside community threads, so it has to look worth a look, not like a banner. AdRender helps with the starting point: you choose a layout from 100M+ real ads that are running now, searched by niche and platform, and AdRender turns it into your brand and product.
@@ -94,6 +95,19 @@ From Reddit's video ad specifications, checked December 2026.
 **Match the community.** A gaming audience and a parenting audience want different images and words. If you target several communities, make a version for each.
 
 **Test several images at once.** Reddit audiences can be small and tire of the same ad. Rotate in new images and headlines before results drop. The [ad creative testing framework](/guides/ad-creative-testing-framework) shows a simple way to plan those tests.
+
+### An ad that reads like a post
+
+A messy drawer and a handwritten note. The template is a real ad, and the jar in front belongs to an example brand we set up with our own logo.
+
+```pair
+id: BPK-3
+template: /ad-packs/beauty/templates/bpk-3.webp | Drawer full of half-used cream jars with a handwritten yellow note, a black item hanging in front
+product: /ad-packs/beauty/products/cream.webp | Open violet and magenta jar of pink face cream with a gold lid
+output: /ad-packs/beauty/ads/bpk-3.webp | Drawer full of plain cream jars, a yellow note that says "9 half-used creams. One I finish.", the violet jar in front
+```
+
+The joke comes first and the product second. The name at the top is small.
 
 ## Same result in AdRender
 

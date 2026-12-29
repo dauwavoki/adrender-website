@@ -10,6 +10,7 @@ import { blogPostingJsonLd, blogPostPath, blogPosts, formatPostDate, getPostBySl
 import { LinkTable } from '../components/site/LinkTable'
 import { ClosingCta } from '../components/site/ClosingCta'
 import { BlogCover } from '../components/site/BlogCover'
+import { adBlockPre } from '../components/site/guideMarkdown'
 import { getSignupUrl } from '../lib/appUrl'
 
 const SHOPIFY_APP_STORE_URL = 'https://apps.shopify.com/adrender'
@@ -26,6 +27,8 @@ function linkLabel(children: ReactNode): string {
 }
 
 const markdownComponents: Components = {
+  // The ad blocks from the guides: template + product = finished ad, or a row of ads.
+  pre: adBlockPre,
   // A paragraph that only holds an image becomes a wide figure (no <p> around it).
   p: ({ node, children }) => {
     const kids = node?.children ?? []

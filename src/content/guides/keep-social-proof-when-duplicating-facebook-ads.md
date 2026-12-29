@@ -37,6 +37,7 @@ related:
   - /guides/how-to-spot-ad-fatigue
   - /guides/meta-partnership-ads
   - /guides/creative-diversity-for-meta-andromeda
+  - /guides/bath-and-body-ad-examples
 ---
 
 **To keep a winning ad's likes and comments when you move it to a new ad set or campaign, build the new ad from the same post: use the existing post option in Ads Manager and select or enter the original ad's post ID. Engagement belongs to the post, not the ad, so every ad that points at the same post shows the same reactions and comments.** A plain duplicate, or any edit to the media or text, can create a new post that starts at zero. Dynamic creative, catalog ads and ads customized by placement work differently, so the trick does not apply to them in the same way.
@@ -115,6 +116,16 @@ Sharing a post shares everything on it, good and bad.
 ## Where AdRender fits
 
 AdRender does not publish ads, read post IDs or move engagement. It makes the creative you test before there is a winner to scale, and the next concepts to run beside it.
+
+Here are three concepts for one body wash, which belongs to an example brand we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/bat-1.webp | The marbled body wash next to violet gift boxes with an orange ribbon on a warm wooden shelf, "The gift of soft skin"
+ad: /ad-packs/beauty/ads/bat-4.webp | A woman holding the body wash and a torn photo of herself just out of bed, 7:00 am and 7:15 am, $24 crossed out and $18
+ad: /ad-packs/beauty/ads/bat-5.webp | The body wash and the body butter in the snow, "Shop your winter shower essentials", a large 1 + 1 and a button
+caption: A gift, a question and a winter set. When one of them wins, that is the post to keep.
+```
 
 1. **Add your brand** by scanning your website, uploading assets, or connecting Shopify on any plan, including Free. Each product gets hooks, headlines and calls to action with a performance score and a safety check, so the copy is settled before launch, which matters once ads share a post.
 2. **Render several concepts** from 100M+ real ads already running, searchable by niche and platform, in 4:5 and 9:16.

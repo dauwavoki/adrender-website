@@ -35,6 +35,7 @@ related:
   - /guides/write-video-ad-hooks
   - /guides/hook-rate-and-hold-rate
   - /guides/us-vs-them-comparison-ads
+  - /guides/beauty-ad-pack
 ---
 
 **A meme ad borrows a format people already recognize, such as a two-panel reaction, an expectation vs reality split or a "POV:" line, and lands the punchline on your product. Use the format, not the original image: most meme pictures are photos, film stills or art that someone else owns, often showing real people, and Meta and TikTok both reject ads that infringe third-party rights.** Rebuild the joke with your own product shots, footage or licensed stock, keep one clear offer on screen, and test it against your normal ads before you scale it.
@@ -61,6 +62,19 @@ The risk is that the joke is remembered and the product is not. A good meme ad m
 | Reaction video | A face reacting to something on screen | Someone's first try of the product, filmed with their permission |
 
 Every one of these works with your own pictures. The format is the joke structure, and that is what people recognize.
+
+### A joke without a meme picture
+
+You do not need a famous image to be funny. This is a habit many people share, a drawer full of half-used creams, shot like a phone photo with a handwritten note. The jar in front belongs to an example brand we set up with our own logo.
+
+```pair
+id: BPK-3
+template: /ad-packs/beauty/templates/bpk-3.webp | Drawer full of half-used cream jars with a handwritten yellow note, a black item hanging in front
+product: /ad-packs/beauty/products/cream.webp | Open violet and magenta jar of pink face cream with a gold lid
+output: /ad-packs/beauty/ads/bpk-3.webp | Drawer full of plain cream jars, a yellow note that says "9 half-used creams. One I finish.", the violet jar in front
+```
+
+There is no movie still and no celebrity in it, so there is nothing to license.
 
 ## The copyright problem with meme images
 

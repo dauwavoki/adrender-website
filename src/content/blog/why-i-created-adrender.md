@@ -27,4 +27,17 @@ Not a smarter prompt box. Not another template library bolted onto a generic AI 
 
 That's the whole premise of AdRender. Not a bigger feature list. Not a cleverer AI. Just the actual gap I kept hitting, closed.
 
+A small batch, all for an example brand we set up with our own logo:
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/wom-5.webp | The cobalt gown against a sand-colored wall with the headline "Made To Turn Heads"
+ad: /ad-packs/fashion/ads/sho-6.webp | A runner in the sneakers in a low starting pose with the word "Unstoppable" as wide as the ad
+ad: /ad-packs/fashion/ads/jew-6.webp | Two of the stone pendants on deep violet with the line "Crafted For The Bold"
+ad: /ad-packs/beauty/ads/fra-4.webp | The perfume in gold light on black, "Afterglow" in handwriting under "Back by popular demand"
+ad: /ad-packs/beauty/ads/mak-3.webp | Three color sticks in front of a magenta and gold gift box with roses, figs and yellow flowers, "Give the Gift of Color"
+ad: /ad-packs/beauty/ads/gro-2.webp | A man in burnt orange reaching across a checkered floor behind a giant trimmer, "Sorry old razor", signed AdRender
+caption: Six products, six real ads as templates, one brand.
+```
+
 If you've felt that same gap — the six-tabs-open, three-hours-for-twenty-ads problem — [start free](https://adrender.app/?src=why-i-created) and see if it's gone.

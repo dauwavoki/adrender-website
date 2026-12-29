@@ -23,6 +23,16 @@ Simple doesn't mean fewer features. It means removing decisions that shouldn't b
 
 So the actual interface is deliberately boring: connect your brand once, browse real ad structures that are already proven to work, render. No blank canvas. No layers panel. No prompt box waiting for you to describe something you don't have the vocabulary for. The complexity is still there underneath — brand extraction, a hundred-million-ad template index, rendering across formats — you just never have to look at it to get a finished ad out the other end.
 
+The whole job in one row: a real ad, a product from an example brand we set up with our own logo, and the finished ad.
+
+```pair
+id: TOO-2
+template: /ad-packs/beauty/templates/too-2.webp | Shower head and accessories on a wooden floor in sunlight, each with a small label, a New Year sale bar on top
+product: /ad-packs/beauty/products/brushes.webp | Five makeup brushes with violet handles in a gold cup
+product: /ad-packs/beauty/products/bag.webp | Quilted satin makeup bag, violet to magenta, with an orange strap
+output: /ad-packs/beauty/ads/too-2.webp | The brush set, the bag and two loose brushes on a wooden floor in sunlight, each with a small label, "New Year Sale"
+```
+
 **Why this is a UX decision, not a feature decision**
 
 A lot of software adds simplicity as a marketing line — "easy to use!" — without actually removing any of the friction underneath. Real simplicity is subtractive. It means having the discipline to not show someone forty options when three are the ones that matter, even if a design tool "could" offer forty. That's a UX principle, not an accident, and it's the same principle whether you're designing a checkout flow or an ad generator.

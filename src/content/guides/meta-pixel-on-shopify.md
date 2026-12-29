@@ -32,6 +32,7 @@ related:
   - /lp/shopify-ad-maker
   - /lp/meta-ads-maker
   - /blog/adrender-shopify-app
+  - /guides/shoe-ad-examples
 ---
 
 **To set up the Meta pixel on Shopify, install the Facebook & Instagram sales channel, go to Settings, then Data sharing settings, turn on customer data sharing, choose Standard, Enhanced or Maximum, and connect your pixel. Then remove any old pixel code from your theme so purchases are not counted twice.** Shopify then sends the standard shopping events to Meta for you.
@@ -93,6 +94,17 @@ Shopify lists these events as tracked automatically: PageView, ViewContent, Sear
 Once purchases come through, the next limit is usually creative. Meta needs several ads to compare, and each one should be a real contender. AdRender starts each ad from one of 100M+ real ads that are already running. AdRender connects to the same Shopify store: under Connect Shopify Store, enter your your-store.myshopify.com address and approve read access to products. Your catalog syncs, and you can render image and video ads for any product from real running ads in your niche. Connecting Shopify works on every plan, including Free, and there is also an optional AdRender app in the Shopify App Store. The post on [the AdRender Shopify app](/blog/adrender-shopify-app) explains both routes.
 
 AdRender's Free plan has 12 tokens a month with no card. Solo is $19 a month with 150 tokens, Growth $49 with 400, Pro $99 with 1,000 and Scale $299 with 3,500.
+
+### From a running ad to one of your own
+
+One example: a real ad, a sneaker that belongs to an example brand we set up with our own logo, and the ad AdRender made from the two.
+
+```pair
+id: SHO-5
+template: /ad-packs/fashion/templates/sho-5.webp | Legs from the knee down in gray running shoes resting on a dark block, logo on the left
+product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
+output: /ad-packs/fashion/ads/sho-5.webp | The sneakers on someone's feet, one foot up on a dark block, logo on the left
+```
 
 ## Next step
 

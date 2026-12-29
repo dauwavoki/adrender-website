@@ -33,6 +33,7 @@ related:
   - /guides/utm-parameters-for-meta-ads
   - /guides/how-to-spot-ad-fatigue
   - /solutions/transparent-pricing
+  - /guides/beauty-ad-pack
 ---
 
 **Break-even CPA is the money left from one order after every cost of that order, and break-even ROAS is the order value divided by that same number. If a $40 product costs you $20.50 to make, pack, ship and process, you have $19.50 left, so you break even at $19.50 per purchase or a ROAS of about 2.05.** Below those lines each ad-driven sale loses money on the first order. The numbers below are worked examples, not benchmarks: use your own costs. Knowing your break-even line also tells you how many ad versions you can afford to test, and that is where AdRender fits: you render several versions from real ads already running in your niche, found among 100M+ ads searchable by niche and platform, and the token cost is shown before you render.
@@ -89,6 +90,18 @@ Two units for $70. Costs: product $24, shipping $7, packaging $1, fees $2.50, to
 - Break-even ROAS: $70 ÷ $35.50 = **1.97** (rounded).
 
 A bigger order spreads shipping and packaging across more revenue, so you can afford about 1.8 times as much per purchase, and the ROAS line drops.
+
+### Three offers as ads
+
+The three examples above are also three kinds of ads. The products belong to an example brand we set up with our own logo, and the prices on them are examples too.
+
+```adset
+shape: portrait
+ad: /ad-packs/beauty/ads/fra-3.webp | The perfume in wet sand at sunset, a couple dancing out of focus behind it, "Where Evening Meets the shore", only $49
+ad: /ad-packs/beauty/ads/ski-2.webp | The violet serum tilted on a slice of grapefruit, "Soaks in fast", "Feels like water", "No sticky finish", and 20% off in a black box
+ad: /ad-packs/beauty/ads/mak-1.webp | Two magenta color sticks on white paper in an open box, "Buy 1, get 1 free" on stacked labels
+caption: One price, a percentage off, and buy one, get one. Each has its own break-even line, so work it out before the ad goes live.
+```
 
 ## Add the profit you want to keep
 

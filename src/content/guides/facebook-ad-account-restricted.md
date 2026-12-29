@@ -35,6 +35,7 @@ related:
   - /guides/meta-ad-library-competitor-research
   - /guides/first-meta-ad-for-a-new-shopify-store
   - /lp/not-ai-slop
+  - /guides/lash-and-brow-ad-examples
 ---
 
 **When Meta restricts your ad account, open Account Quality, find which asset is restricted (the ad account, your profile, a Page or the whole business portfolio) and the reason Meta gives, then fix that cause: pay an unsettled balance, secure the accounts and complete verification, or remove the ads that broke a policy. If you believe Meta got it wrong, request a review of the decision once, with accurate details, and wait.** Do not open a new account to keep advertising. Meta lists evading its enforcement as a reason to restrict advertisers, so a workaround can turn one restriction into several. Meta makes every decision here and its help pages change often, so treat this as general information, not legal advice, and follow what Account Quality shows for your account.
@@ -138,6 +139,15 @@ When the account is back:
 ## Where AdRender fits
 
 AdRender makes ad creatives. It does not publish ads, manage ad accounts, contact Meta or lift a restriction. What it can do is help you have clean replacement ads ready when you are allowed to advertise again.
+
+A clean replacement can keep the whole layout. The ad on the left promises results in 45 days. Ours counts coats of mascara. The mascara belongs to an example brand we set up with our own logo.
+
+```pair
+id: LAS-1
+template: /ad-packs/beauty/templates/las-1.webp | Dark red ad with a woman's face in shadow and light on one eye, a wand, a large number of days and two round icons
+product: /ad-packs/beauty/products/mascara.webp | Open mascara with a twisted violet and magenta tube and a gold cap
+output: /ad-packs/beauty/ads/las-1.webp | A face in shadow with light on one eye, the open mascara beside it, "Long lashes in just 2 coats" on deep violet
+```
 
 1. **Add your brand.** In Brands & Campaigns press Add, type your website and press Scan, or connect your Shopify store on any plan, including Free.
 2. **Read the copy checks.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check that looks for words on AdRender's banned-words list and words Meta is most likely to reject. Read it before you pick a line, and still check the final ad against Meta's policy, because approval is Meta's decision.

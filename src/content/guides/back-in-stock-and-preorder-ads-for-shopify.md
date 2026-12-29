@@ -37,6 +37,7 @@ related:
   - /guides/dynamic-product-ads-for-shopify
   - /guides/google-shopping-ads-from-shopify
   - /lp/shopify-ad-maker
+  - /guides/fragrance-ad-examples
 ---
 
 **For a back-in-stock ad, wait until the stock is live at the location that fulfills online orders and the product is back in your ad catalog, then tell the people who wanted it, in plain words: "Back in stock". For a preorder ad, install a preorder app, set an expected ship date you have a reasonable basis for, mark the product as preorder in your Google feed with an availability date, and put that ship month in the ad.** Both ads work because some demand is already there. They fail when the ad promises something the store cannot deliver, such as stock that has sold out again or a ship date that slips. AdRender helps with the creative side: you pick ads that real brands are running for restocks and launches, from 100M+ ads searchable by niche and platform, and render them with your own product.
@@ -77,6 +78,17 @@ For Google, the availability attribute should read in_stock again once the feed 
 - **Give a reason to act now only if it is true.** "Last restock sold out in two weeks" needs your own sales record behind it. "Limited stock" needs limited stock.
 - **One call to action**: Shop now.
 - **Social proof works well here.** A short real review shows people wanted it.
+
+Here is the news on a finished ad. The template is a real perfume ad, and the bottle belongs to an example brand we set up with our own logo.
+
+```pair
+id: FRA-4
+template: /ad-packs/beauty/templates/fra-4.webp | Gold perfume bottle in warm rays of light on black, a handwritten name, the line Back by popular demand
+product: /ad-packs/beauty/products/perfume.webp | Triangle perfume bottle, orange to red, with a gold cap that looks like melting metal
+output: /ad-packs/beauty/ads/fra-4.webp | The perfume in gold light on black, "Afterglow" in handwriting under "Back by popular demand"
+```
+
+"Back by popular demand" is a claim too, so use it when people really did ask. Otherwise "Back in stock" is enough.
 
 ### Who to show it to first
 
