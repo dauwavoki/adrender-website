@@ -124,6 +124,17 @@ What tends to help:
 - **Keep copy about the product, not the person.** Meta's personal attributes policy says ads must not imply that the advertiser knows someone's personal attributes. "Time for a refill?" is about the product.
 - **Save discounts for win-back.** Loyal customers will often buy a launch at full price.
 
+### One for people who already know you
+
+A best seller, a print people recognize, and one quiet line about free returns for members at the side. No introduction needed. The bikini belongs to an example label we set up with our own logo.
+
+```pair
+id: SWI-1
+template: /ad-packs/fashion/templates/swi-1.webp | Floral bikini on a boat inside a white border, with the same floral print around the edge
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+output: /ad-packs/fashion/ads/swi-1.webp | The wave print bikini on a boat, framed by a border in the same print, "Best-sellers"
+```
+
 ## Step 5: exclusions, frequency and measurement
 
 **Exclude customers from acquisition ads.** Add your customer list as an exclusion in prospecting ad sets, so a loyal buyer does not get a "15% off your first order" ad.

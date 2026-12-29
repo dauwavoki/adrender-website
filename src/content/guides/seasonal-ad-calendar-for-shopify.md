@@ -128,6 +128,20 @@ If you are launching a new product for a season, the [product launch guide](/gui
 
 Keep claims honest. Meta's advertising standards ban deceptive or exaggerated claims, and a fake deadline is one. If you show a was price, it has to be real.
 
+### Three moments, three ads
+
+The brand is the same example label each time, set up with our own logo. The season does the rest.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/jew-5.webp | The gold chain and stone pendant floating over snow with a gold ribbon and pine branches
+ad: /ad-packs/fashion/ads/str-3.webp | A man mid-run in the tee, shot from below, with "Labor Day sale, 40% off" in the sky above him
+ad: /ad-packs/fashion/ads/swi-2.webp | A woman by a pool in the wave print bikini, "End of season sale" and a small white 30% off label
+caption: Christmas with no offer at all, Labor Day with a number, and the end of summer with a small label.
+```
+
+The holiday one sells a gift, so it leads with the piece. The other two sell a date, so they lead with the discount.
+
 ## Common mistakes
 
 - **One calendar for every country.** UK Mothering Sunday and US Mother's Day are about two months apart in 2027.

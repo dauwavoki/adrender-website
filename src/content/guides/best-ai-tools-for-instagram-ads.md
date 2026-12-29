@@ -71,6 +71,16 @@ We looked at:
 
 AdRender scans your website, or connects your Shopify store, and builds your brand from it: logo, colors, voice, audience and products. You then pick a template from 100M+ real ads that are already running, searchable by niche and platform, so you can filter to Instagram and see Reels and Stories formats that brands in your niche run today. AdRender remakes the ad with your brand and product.
 
+One we made in 4:5: a four-picture layout, a bikini from an example label with our own logo, and the result.
+
+```pair
+id: SWI-3
+template: /ad-packs/fashion/templates/swi-3.webp | Four-part layout: model, wide shot, product cut-out and detail, with a sale headline in blue
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+product: /ad-packs/fashion/products/bikini-back.webp | Wave print bikini, back
+output: /ad-packs/fashion/ads/swi-3.webp | The wave print bikini in four views with the headline "The Wave, now 60% off"
+```
+
 **What it does well for Instagram.** One render gives you several of 11 ad sizes, such as Portrait (1080 x 1350) for Feed and Story/Reel (1080 x 1920) for Stories and Reels, so you do not redesign each shape. For Reels, Clone remakes a running video ad for your brand, and Playground makes a new video from your prompt, with a template optional. Video output matches the reference video's aspect ratio, so a 9:16 template gives you a 9:16 ad, up to 45 seconds on Pro quality in Saver mode. Each product also gets hooks, headlines and calls to action, each with a performance score and a safety check against a banned-words list plus words likely to be banned by Meta.
 
 **Where it falls short.** It does not post or run ads. You download PNG, JPG or MP4 files and upload them in Ads Manager. Clone and Playground videos do not keep the reference ad's music, so add a track you have the rights to. It is not an editor for your own phone footage.

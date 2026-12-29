@@ -111,6 +111,18 @@ Some formulas that work for products:
 
 Write the CTA after the headline, not before. If the headline already names the offer, the CTA can be short.
 
+### Three ads with the action on the picture
+
+All three carry a short button line, and each says something different: the plain one, the one that names the product, and the one that follows a price. The products on this page belong to an example label we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/swi-4.webp | The wave print one-piece on a boat, with a narrow back view beside it and a button
+ad: /ad-packs/fashion/ads/kid-5.webp | A family walking through a room, three children in the dino set, parents in violet and orange
+ad: /ad-packs/fashion/ads/jew-4.webp | A woman wearing the pendant and holding four more in other stone colors, "The Impossible Pendant" above
+caption: From left to right: "Shop now", "Shop the dino sets", and "Today only, $79" with a button under it.
+```
+
 ## Place it where it reads
 
 - **Near the bottom of the design, inside the safe zones.** In Stories, Reels and TikTok, buttons and captions cover the bottom of the screen. Our [safe zones guide](/guides/vertical-video-safe-zones) shows where the platform UI sits.

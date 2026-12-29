@@ -64,6 +64,26 @@ These reasons come from how the format works, not from a benchmark. Results vary
 
 The flip side: native ads tire quickly when many brands in a niche use the same look. Keep checking frequency and results, as the [ad fatigue guide](/guides/how-to-spot-ad-fatigue) explains.
 
+### Two ads that look like photos from a friend
+
+Not every native ad is a note or a chat. A plain photo with no words works for the same reason. Each set shows a real ad, a product from an example label we set up with our own logo, and the ad they became.
+
+```pair
+id: BAG-1
+template: /ad-packs/fashion/templates/bag-1.webp | Brown suede shoulder bag hanging in a bedroom, with a pink bead charm and an initial tag on the strap, no text
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+output: /ad-packs/fashion/ads/bag-1.webp | The orange handbag in a bedroom like a phone snap, with a bead charm on the side, no text
+```
+
+```pair
+id: STR-4
+template: /ad-packs/fashion/templates/str-4.webp | Man in a black tank and shorts standing beside a large black truck outside a brick building, no text
+product: /ad-packs/fashion/products/tee-front.webp | Washed black oversized tee, front
+output: /ad-packs/fashion/ads/str-4.webp | A man in the tee beside a black truck outside a brick building, no text
+```
+
+Both leave the talking to the caption. Both also show the product clearly, so people still know it is an ad for something.
+
 ## The rules to respect
 
 These come from the platforms' own policy pages and the FTC, checked December 2026. Policies change, so check the current wording before you launch.

@@ -77,6 +77,15 @@ The limit for ads is the layout. You still decide what the ad says, where the te
 
 In AdRender you do not design the layout. You pick a real ad that is already running and AdRender rebuilds it around your product.
 
+Photoroom is strong at clean product shots. This is the opposite kind of picture: an ad that looks like a phone photo, made from a plain photo of a bag from our example brand.
+
+```pair
+id: BAG-1
+template: /ad-packs/fashion/templates/bag-1.webp | Brown suede shoulder bag hanging in a bedroom, with a pink bead charm and an initial tag on the strap, no text
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+output: /ad-packs/fashion/ads/bag-1.webp | The orange handbag in a bedroom like a phone snap, with a bead charm on the side, no text
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products, with ad copy written for each product. On Shopify, you can connect your store on every plan, including Free.
 2. **Find a template.** Open Templates and search the 100M+ real ads by niche and platform. Press Use on the ads you like. You can add several, image and video.
 3. **Pick your brand and product.** In the cockpit, choose your brand, then the product. To use a specific product photo, press + and add it as a reference.

@@ -61,6 +61,16 @@ The trade-off is that you still design the master layout yourself. The structure
 
 ## Same result in AdRender
 
+To show the difference, here is a four-part sale ad and what it turned into with a handbag from our example brand. No layout was built by hand.
+
+```pair
+id: BAG-6
+template: /ad-packs/fashion/templates/bag-6.webp | Four squares in soft beige and pink with a model and brown leather bags on blocks, sale label in the middle
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in violet
+output: /ad-packs/fashion/ads/bag-6.webp | Four soft beige and pink squares with the handbag in orange and violet, sale label in the middle
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in, each product with ready ad copy. Shopify stores can connect on any plan, including Free.
 2. **Pick a running ad.** Open Templates and search 100M+ real ads by niche and platform. Press Use on an image ad whose layout suits your offer. It goes into the cockpit at the bottom of the app.
 3. **Choose brand and product.** In the cockpit choose image, then pick your brand and the product. Press + to add references or your own product photos.

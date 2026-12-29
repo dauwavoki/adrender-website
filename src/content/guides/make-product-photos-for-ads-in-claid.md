@@ -102,6 +102,16 @@ The guide on [turning a product photo into an ad](/guides/product-photo-to-ad) c
 
 AdRender takes your Claid photo and builds the rest of the ad around it, using a real running ad as the layout.
 
+Here is that last step with leggings from our example brand. Two clean product photos went in. The labels, the headline and the offer bar came with the layout.
+
+```pair
+id: ACT-3
+template: /ad-packs/fashion/templates/act-3.webp | Two women from behind in black leggings side by side, thin lines pointing to two features, headline above and an offer bar below
+product: /ad-packs/fashion/products/leggings-back.webp | Striped leggings, back
+product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
+output: /ad-packs/fashion/ads/act-3.webp | The striped leggings from behind on two women, high waist and side stripe labeled, two-for-one bar below
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Your logo, colors, voice, audience and products fill in. On Shopify, connect your store on any plan, including Free.
 2. **Check the ad copy.** Each product gets hooks, headlines and calls to action written for it, each with a performance score and a safety check.
 3. **Add the Claid photo.** In the cockpit, press + and upload it as a product photo or reference image.

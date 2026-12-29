@@ -102,6 +102,21 @@ A few rules make the set work:
 
 For the text, the [Facebook ad copy guide](/guides/write-facebook-ad-copy) covers primary text, headline and description lengths.
 
+### Six images for one flexible ad
+
+One pair of leggings from an example label we set up with our own logo. Every image is complete on its own, so Meta can pick any of them.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/act-1.webp | A woman in the striped set walking with a kettlebell, "Move everything" in heavy type across the middle
+ad: /ad-packs/fashion/ads/act-2.webp | The striped leggings under a cream coat on a snowy sidewalk, "Winter Walking Style" in the middle
+ad: /ad-packs/fashion/ads/act-3.webp | The striped leggings from behind on two women, high waist and side stripe labeled, two-for-one bar below
+ad: /ad-packs/fashion/ads/act-4.webp | The striped leggings from the waist down with a small close-up of the hem
+ad: /ad-packs/fashion/ads/act-5.webp | A smiling woman in the striped set with a one-plus-one offer, three facts and the price
+ad: /ad-packs/fashion/ads/act-6.webp | A woman in the striped set seen from behind, "Made for every step", a one-plus-one offer and four icons
+caption: A slogan, a season, labeled details, a close-up and two offers.
+```
+
 ## Flexible format, dynamic creative and Advantage+ creative
 
 These three names are easy to mix up. They do different jobs.

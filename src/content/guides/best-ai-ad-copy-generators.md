@@ -73,6 +73,16 @@ A quick reminder on limits. Meta's guide suggests 50 to 150 characters of primar
 
 When you scan your website, each product in AdRender gets hooks, headlines and calls to action written for it. Every line gets a performance score and a safety check against a banned-words list plus words likely to be banned by Meta. You can also upload brand documents, and AdRender pulls in copy you have already written, product by product.
 
+One we made, with the copy on the picture: a two-word slogan, leggings from an example label with our own logo, and our own two words in the same place.
+
+```pair
+id: ACT-1
+template: /ad-packs/fashion/templates/act-1.webp | Woman in teal training kit walking with a kettlebell, two-word slogan in heavy type across the middle
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+product: /ad-packs/fashion/products/top-front.webp | Matching one-shoulder top, front
+output: /ad-packs/fashion/ads/act-1.webp | A woman in the striped set walking with a kettlebell, "Move everything" in heavy type across the middle
+```
+
 **What it does well.** The copy is not a separate project. The same brand setup that writes the lines also renders the ads: you press Use on one of 100M+ real running ads, pick the product, and AdRender renders the finished ad in several of 11 sizes, or as a video. That removes the handoff from writer to designer.
 
 **Where it falls short.** It writes ad lines for products, not blog posts, emails or long landing pages. If you need a writing tool for every channel, pair it with one of the tools below.

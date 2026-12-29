@@ -115,6 +115,15 @@ For performance ads, the trade-offs are:
 
 AdRender starts from ads that are already running in your niche, so the layout, hook and structure come from a proven ad and your brand fills it in. You do not need to write a prompt.
 
+Here is one from our example brand. The three short lines in the middle follow the ad on the left, and the leggings are ours.
+
+```pair
+id: ACT-2
+template: /ad-packs/fashion/templates/act-2.webp | Woman from the chest down in navy leggings, a cream coat and a plaid scarf on a snowy sidewalk, three centered lines of text
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+output: /ad-packs/fashion/ads/act-2.webp | The striped leggings under a cream coat on a snowy sidewalk, "Winter Walking Style" in the middle
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in. Shopify stores can connect on every plan, including Free.
 2. **Bring your Jasper copy.** Paste the hooks, headlines and calls to action you like into a brand document and upload it. AdRender pulls in copy you have already written, product by product. Or let AdRender write its own: each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 3. **Pick templates.** Open Browse Templates, search 100M+ real running ads by niche and platform, and press Use on a few with different angles.

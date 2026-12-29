@@ -89,6 +89,23 @@ Three to six ads only work if they are different enough to learn from:
 
 Avoid near copies with a new background color. They split spend without answering a question.
 
+### A set of six that does not repeat itself
+
+Here is one children's set in six ads. You could cover the logo and still tell every one of them apart. The products on this page belong to an example label we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/kid-1.webp | Two kids in the violet dino set among gold sparks, "Dressed to Sparkle and Play" above
+ad: /ad-packs/fashion/ads/kid-2.webp | Two kids on a swing in the dino set, "the coolest dinosaur styles" in green blocks
+ad: /ad-packs/fashion/ads/kid-3.webp | The dino set in four photos: a close-up, the spikes from behind, the full set, and one with a bag
+ad: /ad-packs/fashion/ads/kid-4.webp | Eight kids in a row on white, each in the dino set in a different color
+ad: /ad-packs/fashion/ads/kid-5.webp | A family walking through a room, three children in the dino set, parents in violet and orange
+ad: /ad-packs/fashion/ads/kid-6.webp | A boy in the dino set in a field with a large 50% off tag in the corner
+caption: A party, a playground, four close-ups, every color, the family, and a sale.
+```
+
+If your budget only feeds three, pick the three that differ most: the lineup, the family and the sale.
+
 ## When to add new ads
 
 - **An ad shows fatigue.** Frequency rising, click rate falling, cost per result climbing, against its own early numbers. The [ad fatigue guide](/guides/how-to-spot-ad-fatigue) covers the pattern.

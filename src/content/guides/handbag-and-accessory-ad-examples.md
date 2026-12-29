@@ -53,7 +53,7 @@ product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in 
 
 ## Six handbag and accessory ads: template, product, finished ad
 
-Every ad below was made the same way in AdRender: one template, one product and a short note with the words we wanted on it. All six are Portrait (4:5), in 2K. A few needed a second render, and typing the exact words into the note is what fixed them.
+Every ad below was made the same way in AdRender: one template, one product and a note. Most notes only described the product and asked for new copy. When a line came back wrong, we typed the exact words into the note and rendered it again. All six are Portrait (4:5), in 2K.
 
 ### 1. The phone photo
 

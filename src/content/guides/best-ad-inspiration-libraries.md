@@ -70,6 +70,15 @@ We looked at five things:
 
 **What it is.** An AI ad maker whose templates are 100M+ real ads that are already running, image and video, searchable by niche and platform. On this page the library is the point: you search it the way you search the Meta Ad Library, then press Use and the ad goes straight into the cockpit.
 
+One we made, from inspiration to finished ad: the ad we saved, a jacket from an example label with our own logo, and our version.
+
+```pair
+id: MEN-4
+template: /ad-packs/fashion/templates/men-4.webp | Man in light denim sitting in a wooden chair on a wood floor, brand name in white
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket, front
+output: /ad-packs/fashion/ads/men-4.webp | A man seated in the varsity jacket, shot from above, with the logo and the brand name in white
+```
+
 **What it does well.** You can filter templates by how long an ad has been running and by target market, and open a brand to see everything it is running right now. Brand tracking saves you the weekly check: press the Track icon on a brand, pick a collection, and when that brand starts new ads, AdRender saves them there. Ads the brand was already running before you started tracking are not added. Solo tracks 20 brands, Growth 40, Pro 60 and Scale unlimited. The real difference is the next step. Pick a template, choose your brand and product, and AdRender renders your version, as image ads in several of 11 ad sizes or as a video, with hooks, headlines and calls to action written for your product, each with a performance score and a safety check.
 
 **Where it falls short.** It shows no spend, reach or engagement data, and it is not a full legal record of one advertiser the way the platforms' own libraries are. Brand tracking is not on the Free plan.

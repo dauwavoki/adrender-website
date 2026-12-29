@@ -71,6 +71,15 @@ The trade-off is time per ad. Every layout, headline position and resize is a de
 
 In AdRender the layout comes from an ad that is already out in the market, so you spend your time picking, not placing.
 
+An example: a busy playground photo with the headline on colored blocks, and the same layout with a children's set from our example brand.
+
+```pair
+id: KID-2
+template: /ad-packs/fashion/templates/kid-2.webp | Two girls on a swing in sporty outfits with a green highlighted headline
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
+output: /ad-packs/fashion/ads/kid-2.webp | Two kids on a swing in the dino set, "the coolest dinosaur styles" in green blocks
+```
+
 1. **Add your brand once.** Open Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products, with ad copy for each product. You can also connect a Shopify store on every plan, including Free.
 2. **Search real ads.** Open Templates and search the 100M+ real ads by niche and platform. Press Use on the image or video ads you like.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product. Press + to add your own product photos or other references.

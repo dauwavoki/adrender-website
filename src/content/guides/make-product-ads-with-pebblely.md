@@ -69,6 +69,15 @@ The trade-off for ads is that the photo is only one part. Layout, headline and o
 
 ## Same result in AdRender
 
+Pebblely changes the background behind a product. This goes a step further. The background, the headline and the order date all arrive together, around a necklace from our example brand.
+
+```pair
+id: JEW-3
+template: /ad-packs/fashion/templates/jew-3.webp | Gold bar necklace engraved with a name beside a wrapped gift, order deadline at the top
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: /ad-packs/fashion/ads/jew-3.webp | The pendant beside a wrapped gift, "A gift that means everything", order date in a bar at the top
+```
+
 1. **Add your brand.** In Brands & Campaigns press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in, and each product gets ready hooks, headlines and CTAs. Shopify stores connect on any plan, including Free, and the catalog syncs in.
 2. **Pick a running ad as the template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on a product ad whose layout and offer style you like.
 3. **Choose brand and product, and add your photo.** In the cockpit pick your brand and the product. Press + to upload your own product photos or references, including a scene you made in Pebblely if you want that look.

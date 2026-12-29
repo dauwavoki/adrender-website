@@ -72,6 +72,15 @@ Our criteria:
 
 AdRender scans your website, or connects your Shopify store, and builds your brand: logo, colors, voice, audience and products. You pick one of 100M+ real ads already running, searchable by niche and platform, and AdRender remakes it with your brand and product.
 
+An ad like this one is 2 tokens in 2K, so it fits the Free plan: a color lineup, a children's set from an example label with our own logo, and the result.
+
+```pair
+id: KID-4
+template: /ad-packs/fashion/templates/kid-4.webp | Eight children in a row on white, each in the same hoodie set in a different color, brand name above
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
+output: /ad-packs/fashion/ads/kid-4.webp | Eight kids in a row on white, each in the dino set in a different color
+```
+
 **What Free includes.** 12 tokens a month, no card needed, one brand and campaign, Shopify sync, up to 10 concurrent renders and no watermarks. Each product gets hooks, headlines and calls to action with a performance score and a safety check. Image ads come in your choice of 11 ad sizes, and video is included on Free too: Clone remakes a template video for your brand, and Playground makes a new video from your prompt. Downloads are PNG, JPG and MP4.
 
 **Limits.** 12 tokens covers up to 12 image ads or a short video, since video is priced per second. Free does not include brand tracking or team workspaces. AdRender does not publish ads, so you upload them yourself.

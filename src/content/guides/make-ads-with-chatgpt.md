@@ -93,6 +93,15 @@ So OpenAI does not stop you using your images in ads. You are still responsible 
 
 AdRender does not start from a blank prompt. It starts from your real product photos and from real ads that are already running, and it builds the ad around your product.
 
+Here is what starting from a real ad gives you. The runner, the light and the giant word were already in the ad on the left. We added a photo of a sneaker from our example brand and the price.
+
+```pair
+id: SHO-6
+template: /ad-packs/fashion/templates/sho-6.webp | Runner in a low starting pose with one giant blue word behind her and the shoe in front
+product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
+output: /ad-packs/fashion/ads/sho-6.webp | A runner in the sneakers in a low starting pose with the word "Unstoppable" as wide as the ad
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. AdRender pulls in your logo, colors, voice, audience and products, so you do not retype them in every prompt. Shopify stores can connect on every plan, including Free.
 2. **Read the copy it wrote.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 3. **Pick a template.** Open Templates and search 100M+ real running ads by niche and platform. Press Use on a few with different angles. An ad that has run for a long time is a useful sign that it works for that brand.

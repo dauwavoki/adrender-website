@@ -121,6 +121,15 @@ For performance ads, the trade-offs are:
 
 AdRender takes the opposite route. Instead of designing a template and feeding it data, you pick ads that are already running in your niche and AdRender remakes them with your brand and products.
 
+Here is one template and one product from our example brand. The corner tag, the field and the framing come from the ad on the left, so there are no layers to set up first.
+
+```pair
+id: KID-6
+template: /ad-packs/fashion/templates/kid-6.webp | Boy in a black puffer jacket in a field with a large sale tag in the corner
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
+output: /ad-packs/fashion/ads/kid-6.webp | A boy in the dino set in a field with a large 50% off tag in the corner
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in. Shopify stores can connect on every plan, including Free, and the catalog syncs names, descriptions, images, variants and pricing.
 2. **Read the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 3. **Pick templates.** Open Browse Templates, search 100M+ real running ads by niche and platform, and press Use on a few with different angles.

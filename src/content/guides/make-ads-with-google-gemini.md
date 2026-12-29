@@ -105,6 +105,15 @@ Google's help center lists Nano Banana 3 image generation on every plan, includi
 
 AdRender starts from your real product photos and from ads that are already running in your niche, so you are not describing a layout from scratch.
 
+An example with a necklace from our example brand. The snow, the ribbon and the pine branches come from the ad on the left. The necklace is copied from a product photo, not imagined from a description.
+
+```pair
+id: JEW-5
+template: /ad-packs/fashion/templates/jew-5.webp | Diamond necklace floating over a snowy scene with a gold ribbon and pine branches
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: /ad-packs/fashion/ads/jew-5.webp | The gold chain and stone pendant floating over snow with a gold ribbon and pine branches
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in. Shopify stores can connect on every plan, including Free.
 2. **Check the copy.** Each product gets hooks, headlines and calls to action, with a performance score and a safety check.
 3. **Pick templates.** Open Templates, search 100M+ real running ads by niche and platform, and press Use on a few with different angles.

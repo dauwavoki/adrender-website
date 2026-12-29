@@ -69,6 +69,16 @@ The trade-off is that each design is a fresh set of choices, and the template is
 
 AdRender starts from the ad instead of the design. You find a running ad in your niche and AdRender rebuilds it for your brand.
 
+Here is one from our example brand. Four pictures, one sale label in the center, and two colors of the same bag, all from product photos.
+
+```pair
+id: BAG-5
+template: /ad-packs/fashion/templates/bag-5.webp | Four squares mixing a model and bags on white plinths, sale label in the center
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+product: /ad-packs/fashion/products/bag-violet-front.webp | The same handbag in violet
+output: /ad-packs/fashion/ads/bag-5.webp | Four squares with the handbag in orange and violet, on people and on plinths, sale label in the center
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Your logo, colors, voice, audience and products fill in, with ad copy for each product. Shopify stores can connect on every plan, including Free.
 2. **Find a running ad.** Open Templates and search the 100M+ real ads by niche and platform. Press Use on the image or video ads you like.
 3. **Pick your brand and product.** In the cockpit, choose your brand, then your product. Press + to add your own photos or references.

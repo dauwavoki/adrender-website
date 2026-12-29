@@ -51,7 +51,7 @@ product: /ad-packs/fashion/products/gown-back.webp | Cobalt satin gown, back
 
 ## Six women's clothing ads: template, product, finished ad
 
-Each one took a template, a product and a note with the exact words for the ad. We rendered all six in Portrait (4:5), in 2K.
+Each one took a template, a product and a short note about the product. AdRender reworked the words from the template, and where we wanted our own line we typed it in. We rendered all six in Portrait (4:5), in 2K.
 
 ### 1. The launch line
 

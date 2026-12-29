@@ -71,6 +71,15 @@ Two things to keep in mind. As of December 2026, Madgicx's AI ads page says the 
 
 AdRender starts from outside your account. Instead of your own past ads, you begin with a real ad that is running now, from any brand in your niche, and AdRender rebuilds it for your brand.
 
+Here is one from our example brand. The ad on the left is a simple sale layout: three centered lines and a small label. Ours keeps that and changes everything else.
+
+```pair
+id: SWI-2
+template: /ad-packs/fashion/templates/swi-2.webp | Striped bikini on a tanned torso outdoors, with three centered lines and a small white discount label
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+output: /ad-packs/fashion/ads/swi-2.webp | A woman by a pool in the wave print bikini, "End of season sale" and a small white 30% off label
+```
+
 1. **Add your brand.** In Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products, with ad copy written for each product. You can also connect a Shopify store on any plan, including Free.
 2. **Find a template.** Open Templates and search 100M+ real ads by niche and platform. Filter by run time to find ads that have stayed live. Press Use on the ones you like.
 3. **Pick brand and product.** In the cockpit, choose image or video, then your brand and your product. Press + to add product photos or other references.

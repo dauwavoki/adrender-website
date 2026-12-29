@@ -96,6 +96,15 @@ The page also shows an annual discount, so check which billing period the price 
 
 In AdRender, the product photo is an input and the layout comes from an ad that is already running in your niche.
 
+An example with earrings from our example brand. All we had was a photo of the pair on white. The person, the light and the place for the text came from the ad on the left.
+
+```pair
+id: JEW-1
+template: /ad-packs/fashion/templates/jew-1.webp | Side profile of a woman with a large green stone earring, dark red background, text on her neck
+product: /ad-packs/fashion/products/earrings.webp | Gold drop earrings with stone-set charms
+output: /ad-packs/fashion/ads/jew-1.webp | A gold drop earring with violet, magenta and orange stones, in side profile on dark red
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Your logo, colors, voice, audience and products fill in. On Shopify, connect your store on any plan, including Free.
 2. **Check the ad copy.** Each product gets hooks, headlines and calls to action written for it, each with a performance score and a safety check. You can also upload a brand guide or product sheet and AdRender pulls copy from it.
 3. **Pick a template.** Open Templates and search 100M+ real ads already running, image and video, by niche and platform. Press Use on the layouts you like. You can add several.

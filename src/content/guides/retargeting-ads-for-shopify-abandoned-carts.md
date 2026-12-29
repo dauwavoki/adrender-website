@@ -78,6 +78,19 @@ What tends to work in each ad:
 - **A plain call to action.** "Complete your order" or "Back to your cart". The link should go to the product or cart, not your home page.
 - **Real numbers only.** Review counts, ratings and delivery times must match what the store shows today.
 
+### An offer for the last week
+
+For the third row of the table: the exact jacket, a clear amount off and a code. It belongs to an example label we set up with our own logo.
+
+```pair
+id: MEN-3
+template: /ad-packs/fashion/templates/men-3.webp | Man in a tweed jacket and tie by a doorway, with a script logo and 40% off
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket, front
+output: /ad-packs/fashion/ads/men-3.webp | A man in the varsity jacket in a warm doorway, script logo, $50 off and a code
+```
+
+Use a code like this only if it really works at checkout, and only for people who did not come back without it.
+
 ## Common mistakes
 
 - **Not excluding buyers.** People who just bought see "you left something behind", which wastes money and annoys customers.

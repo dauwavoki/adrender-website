@@ -73,6 +73,19 @@ That leaves a box in the upper middle of the frame, roughly 1268 x 1300 pixels, 
 
 If you need to say more than one thing, split it across a video or several cards rather than crowding one frame.
 
+### Three finished Story ads
+
+Rendered at 9:16 in AdRender, each from a real ad and a product photo. The label is an example we set up with our own logo.
+
+```adset
+ad: /ad-packs/fashion/sizes/story-gown.webp | A woman in the cobalt gown on a sand-colored wall, "Made To Turn Heads" across the middle, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-tee.webp | A man running in the washed black tee under a dark blue sky, "Labor Day sale, 40% off" above him, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-sneaker.webp | A woman in violet in front of a huge moon wearing the sneakers, "Orbit, $129" beside her, full 9:16 height
+caption: The headline sits in the middle or the upper part, and the bottom stays quiet for the button.
+```
+
+In the second one the sky is the empty space, so the offer reads at once. In the third the product is small, but the pose and the light lead you down to it.
+
 ## Mistakes to avoid
 
 - **A feed ad dropped into Stories.** Meta can place a 4:5 image on a filled background, but it looks small and borrowed next to native Stories.

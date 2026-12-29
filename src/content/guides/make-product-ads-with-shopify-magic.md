@@ -105,6 +105,15 @@ For paid ads, the trade-offs are:
 
 AdRender starts from your real product photos and from ads that are already running in your niche, so the layout, headline placement and offer are part of the template you pick.
 
+Here is an example with a gown from our example label. A product photo went in, and an ad with the name, the price and the old price came out.
+
+```pair
+id: WOM-2
+template: /ad-packs/fashion/templates/wom-2.webp | Studio shot of a woman in a blue sweater with the sale price in very large type and the old price below
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-2.webp | The cobalt gown on gray with $149 in very large type and "instead of $450" below
+```
+
 1. **Connect your store.** In Brands & Campaigns, enter your store domain and click Connect Shopify Store, or scan your website. This works on every plan, including Free. The [AdRender Shopify app](/blog/adrender-shopify-app) is optional if you would rather install and pay inside Shopify.
 2. **Read the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 3. **Pick templates.** In Templates, search 100M+ real running ads by niche and platform, and press Use on a few with different angles. Clone remakes the template for your brand and product. If no template fits, Playground makes a new ad from a short prompt, with a template optional.

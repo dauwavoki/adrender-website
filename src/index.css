@@ -329,6 +329,7 @@ html.dark {
 
   .blog-prose .blog-figure.ad-pair,
   .blog-prose .blog-figure.ad-set,
+  .blog-prose .blog-figure.ad-sizes,
   .blog-prose .blog-figure.brand-kit {
     width: min(760px, calc(100vw - 32px));
   }
@@ -434,6 +435,56 @@ html.dark {
 
   .blog-prose .ad-set .ad-tile {
     aspect-ratio: 9 / 16;
+  }
+
+  .blog-prose .ad-set--portrait .ad-tile {
+    aspect-ratio: 4 / 5;
+  }
+
+  /* One ad in many sizes: every picture keeps its shape, and all pictures on a line share one height. */
+  .blog-prose .ad-sizes-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .blog-prose .ad-sizes-row + .ad-sizes-row {
+    margin-top: 16px;
+  }
+
+  .blog-prose .ad-size {
+    flex: 0 1 calc(var(--ratio) * 240px);
+    min-width: 0;
+  }
+
+  .blog-prose .blog-figure .ad-size img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: var(--ratio);
+    border: 0;
+    border-radius: 8px;
+  }
+
+  .blog-prose .ad-size p {
+    display: flex;
+    justify-content: center;
+    white-space: nowrap;
+    margin: 6px 0 0;
+    font-size: 13px;
+    line-height: 18px;
+    text-align: center;
+    color: var(--text-secondary);
+  }
+
+  @media (max-width: 640px) {
+    .blog-prose .ad-sizes-row {
+      flex-wrap: wrap;
+    }
+
+    .blog-prose .ad-size {
+      flex: 0 0 min(100%, calc(var(--ratio) * 170px));
+    }
   }
 
   .blog-prose .brand-kit-row {

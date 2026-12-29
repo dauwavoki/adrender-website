@@ -66,6 +66,16 @@ What it cannot do is decide what goes into the test. A split test only finds the
 
 ## Make the creatives in AdRender
 
+AdEspresso tests ads, so it needs some to test. Here is how one is made: a real ad, a swimsuit from our example brand, and the finished ad with its back view and button.
+
+```pair
+id: SWI-4
+template: /ad-packs/fashion/templates/swi-4.webp | Woman in a printed one-piece on a boat, with a narrow back view beside it and a button
+product: /ad-packs/fashion/products/one-piece-front.webp | Wave print one-piece, front
+product: /ad-packs/fashion/products/one-piece-back.webp | Wave print one-piece, back
+output: /ad-packs/fashion/ads/swi-4.webp | The wave print one-piece on a boat, with a narrow back view beside it and a button
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in, and each product gets hooks, headlines and CTAs you can reuse as AdEspresso text variations. Shopify stores connect on any plan, including Free.
 2. **Pick running ads that test different angles.** Open Templates and search 100M+ real ads by niche and platform. Press Use on three or four ads with clearly different hooks, for example a price-led ad, a problem-solution ad and a testimonial-style ad.
 3. **Choose brand and product.** In the cockpit pick your brand, then the product. Press + to add your own product photos if you want them used.

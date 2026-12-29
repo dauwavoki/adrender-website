@@ -1,13 +1,13 @@
 import type { Components } from 'react-markdown'
 import { withGuideSrc } from '../../data/guides'
-import { AdPair, AdSet, BrandKit } from './GuideBlocks'
+import { AdPair, AdSet, AdSizes, BrandKit } from './GuideBlocks'
 
 type MdNode = { type: string; tagName?: string; value?: string; properties?: Record<string, unknown>; children?: MdNode[] }
 
-const FENCES = ['visual', 'brandkit', 'pair', 'adset'] as const
+const FENCES = ['visual', 'brandkit', 'pair', 'adset', 'adsizes'] as const
 type FenceName = (typeof FENCES)[number]
 
-/** The name and text of one of our own fences (visual, brandkit, pair, adset), or null for any other code block. */
+/** The name and text of one of our own fences (visual, brandkit, pair, adset, adsizes), or null for any other code block. */
 function guideFence(node: MdNode | undefined): { name: FenceName; source: string } | null {
   const code = node?.children?.[0]
   if (!code || code.type !== 'element' || code.tagName !== 'code') return null
@@ -68,6 +68,7 @@ export function guideMarkdownComponents(slug: string): Components {
       if (fence.name === 'brandkit') return <BrandKit source={fence.source} />
       if (fence.name === 'pair') return <AdPair source={fence.source} />
       if (fence.name === 'adset') return <AdSet source={fence.source} />
+      if (fence.name === 'adsizes') return <AdSizes source={fence.source} />
       return <VisualPlaceholder source={fence.source} />
     },
     p: ({ node, children }) => {

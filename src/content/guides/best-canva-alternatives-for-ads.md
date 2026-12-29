@@ -73,6 +73,16 @@ For reference, Canva's own comparison article (updated October 2026) lists Canva
 
 AdRender takes the design step out. You scan your website (or connect Shopify), and your logo, colors, voice, audience and products fill in. Then you pick one of 100M+ real ads that are already running, searchable by niche and platform, and AdRender remakes it with your brand and product. One render can cover several of 11 ad sizes, so a feed, story and banner version come out together instead of one resize at a time.
 
+One we made: four photos in one ad, a children's set from an example label with our own logo, and the same collage with our product.
+
+```pair
+id: KID-3
+template: /ad-packs/fashion/templates/kid-3.webp | Four photos of a girl in a plum hoodie and joggers: a close-up, the back print, the full set, and one with a bag
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
+product: /ad-packs/fashion/products/kids-back.webp | Violet dino hoodie and joggers, back
+output: /ad-packs/fashion/ads/kid-3.webp | The dino set in four photos: a close-up, the spikes from behind, the full set, and one with a bag
+```
+
 **What it does well for ads.** Each product gets hooks, headlines and calls to action, and each copy line gets a performance score and a safety check against a banned-words list plus words likely to be banned by Meta. Video comes from the same cockpit: Clone remakes a template video for your brand, and Playground makes a new video from your prompt. Downloads are PNG, JPG and MP4 with no watermark on any plan.
 
 **Where it falls short.** It is not a general editor. There is no drag-and-drop canvas for a flyer, a presentation or a menu, and it does not publish ads to your ad accounts: you download and upload. Fonts follow your notes as closely as the render allows, so do not count on an exact typeface.

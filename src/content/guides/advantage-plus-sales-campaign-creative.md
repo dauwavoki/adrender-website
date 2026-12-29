@@ -112,6 +112,18 @@ In practice, change at least one of these between concepts:
 
 A new background color on the same layout is not a new concept.
 
+### Three concepts for one bag
+
+None of these is a new color on an old layout. The bag belongs to an example label we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/bag-1.webp | The orange handbag in a bedroom like a phone snap, with a bead charm on the side, no text
+ad: /ad-packs/fashion/ads/bag-3.webp | A woman in a straw hat holding the orange handbag to the camera, "Meet the Origami Bag"
+ad: /ad-packs/fashion/ads/bag-5.webp | Four squares with the handbag in orange and violet, on people and on plinths, sale label in the center
+caption: A phone photo with no text, a person with a headline, and a sale with the whole range.
+```
+
 ## Review the Advantage+ creative enhancements
 
 At the ad level, Meta offers optional enhancements such as visual touch-ups, image expansion, overlays, text changes and music. They work on the media and text you upload. Our [Advantage+ creative guide](/guides/make-ads-with-meta-advantage-plus-creative) explains each one. For a Shopify store, two rules help:

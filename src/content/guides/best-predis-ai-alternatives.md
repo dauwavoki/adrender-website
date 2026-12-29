@@ -73,6 +73,15 @@ For reference, Predis's pricing page lists Core at $230 billed yearly (shown as 
 
 AdRender is built for paid ads, not a content calendar. You scan your website or connect Shopify, then pick one of 100M+ real ads that are already running, searchable by niche and platform, and AdRender remakes it with your brand and product. Where Predis starts from a prompt or a link and invents a layout, AdRender starts from a format that is already in the market.
 
+One we made: a swimwear ad with one short promise, a one-piece from an example label with our own logo, and the result.
+
+```pair
+id: SWI-6
+template: /ad-packs/fashion/templates/swi-6.webp | Woman in a plain black one-piece on a beach, headline about tummy control, black button bar
+product: /ad-packs/fashion/products/one-piece-front.webp | Wave print one-piece, front
+output: /ad-packs/fashion/ads/swi-6.webp | The wave print one-piece on a beach with the words "Stays put" and a black button bar
+```
+
 **What it does well.** Your logo, colors, voice, audience and products fill in from one scan, and you can upload marketing documents for richer copy. Each product gets hooks, headlines and calls to action, each with a performance score and a safety check against a banned-words list plus words likely to be banned by Meta. One render covers several of 11 ad sizes. Video is on every plan: Clone remakes a template video for your brand, Playground makes a new one from your prompt. Paid plans add brand tracking (20 brands on Solo up to unlimited on Scale), so new ads from competitors you follow land in a folder for you.
 
 **Where it falls short.** It does not schedule organic posts, write social captions for a calendar, or publish ads. You download PNG, JPG or MP4 and upload them yourself.

@@ -103,6 +103,15 @@ Pomelli is good at turning a website into a consistent set of social posts and s
 
 AdRender also builds your brand from your website, but the creative starts from an ad that is already running in your niche, not from a blank campaign idea.
 
+Here is one from our example brand: a holiday ad with a couple on the left, and the same picture with our jacket, our name and our price on the right.
+
+```pair
+id: MEN-1
+template: /ad-packs/fashion/templates/men-1.webp | Man and woman in black sitting close together on a red floor, brand name at the top and a collection line near the bottom
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket, front
+output: /ad-packs/fashion/ads/men-1.webp | A couple on a dark red floor, him in the varsity jacket, "The New Classic" and the price near the bottom
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Your logo, colors, voice, audience and products fill in. You can also upload assets or connect Shopify on every plan, including Free.
 2. **Check the copy.** Each product gets hooks, headlines and calls to action written for it, each with a performance score and a safety check.
 3. **Pick templates.** Open Templates and search 100M+ real ads already running, image and video, by niche and platform. Press Use on a few with different angles: a product demo, a review, an offer.

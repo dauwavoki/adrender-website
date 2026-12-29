@@ -85,6 +85,17 @@ AdRender is built to start from a product, so a URL is enough to begin. The layo
 
 If you run a Shopify store, you can skip the URL step. Connect your store under Connect Shopify Store and the products sync to AdRender on any plan, including Free.
 
+### What comes out
+
+One example with a children's set from an example label we set up with our own logo. A product page gives you the photo in the middle. The ad on the left gives you the rest.
+
+```pair
+id: KID-6
+template: /ad-packs/fashion/templates/kid-6.webp | Boy in a black puffer jacket in a field with a large sale tag in the corner
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
+output: /ad-packs/fashion/ads/kid-6.webp | A boy in the dino set in a field with a large 50% off tag in the corner
+```
+
 ## Turn one URL into a small test
 
 One product URL can give you several angles to test. In AdRender, render the same product on three different templates: a clean product shot with an offer, a benefit-led layout and a review-led layout. Upload all three to one ad set and let Meta show which one people respond to. The page on [turning a product photo into a full ad](/solutions/photo-to-full-ad) shows more of what the layouts look like.

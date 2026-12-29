@@ -153,6 +153,18 @@ A few things help keep claims clean:
 
 The Free plan gives you 12 tokens a month with no card and no watermark. Solo is $19 a month for 150 tokens, Growth $49 for 400, Pro $99 for 1,000 and Scale $299 for 3,500.
 
+### A claim taken out, the layout kept
+
+The headline on the left says, in German, that you will look six kilos lighter in these leggings. A claim like that needs proof. Ours keeps the arrows and points at things you can check: the waist and the stripe. The leggings belong to an example label we set up with our own logo.
+
+```pair
+id: ACT-3
+template: /ad-packs/fashion/templates/act-3.webp | Two women from behind in black leggings side by side, thin lines pointing to two features, headline above and an offer bar below
+product: /ad-packs/fashion/products/leggings-back.webp | Striped leggings, back
+product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
+output: /ad-packs/fashion/ads/act-3.webp | The striped leggings from behind on two women, high waist and side stripe labeled, two-for-one bar below
+```
+
 ## Common mistakes
 
 - **Finding proof after launch.** The FTC expects it before the ad runs.

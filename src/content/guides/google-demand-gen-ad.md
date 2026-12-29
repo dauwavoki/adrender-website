@@ -99,6 +99,20 @@ From Google Ads Help, checked December 2026:
 - **Keep videos at 10 seconds or more** if you want In-stream placements.
 - **For classic Display uploads,** Google lists 300 x 250, 336 x 280, 728 x 90, 970 x 90, 160 x 600, 300 x 600 and 320 x 50, still images only, up to 150 KB each.
 
+### One ad in all four Demand Gen shapes
+
+Made in one render from the same template and the same product photo. Look at where the line and the logo go in each one. The necklace belongs to an example label we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/9x16.webp | Two stone pendants on violet with "Crafted For The Bold", tall Story size | 9:16 | 1080x1920
+ad: /ad-packs/fashion/sizes/4x5.webp | Two stone pendants on violet with "Crafted For The Bold", portrait | 4:5 | 1080x1350
+ad: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square | 1:1 | 1080x1080
+row: 1
+ad: /ad-packs/fashion/sizes/1200x628.webp | Two stone pendants on violet with "Crafted For The Bold", wide feed banner | 1200 x 628 | 1200x628
+caption: 9:16, 4:5, 1:1 and 1.91:1. Laid out four times, not cropped four times.
+```
+
 ## Make the whole set in AdRender
 
 1. **Add your brand.** In Brands & Campaigns press Add, type your website and press Scan. AdRender picks up your logo, colors, voice and products. If you sell on Shopify, enter your store address and press Connect Shopify Store instead; this works on every plan, including Free.

@@ -110,6 +110,30 @@ AdRender's eleven sizes are Square (1080 x 1080), Portrait (1080 x 1350), Story/
 
 The [every ad size page](/lp/every-ad-size) shows a full set side by side.
 
+### The whole list as finished ads
+
+Here is every AdRender size with a real ad in it, so you can see the shapes instead of the numbers. The necklace belongs to an example label we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/160x600.webp | Two stone pendants on violet with "Crafted For The Bold", skyscraper | 160 x 600 | 160x600
+ad: /ad-packs/fashion/sizes/300x600.webp | Two stone pendants on violet with "Crafted For The Bold", half page | 300 x 600 | 300x600
+ad: /ad-packs/fashion/sizes/9x16.webp | Two stone pendants on violet with "Crafted For The Bold", tall Story size | 9:16 | 1080x1920
+ad: /ad-packs/fashion/sizes/2x3.webp | Two stone pendants on violet with "Crafted For The Bold", Pinterest Pin size | 2:3 | 1000x1500
+ad: /ad-packs/fashion/sizes/4x5.webp | Two stone pendants on violet with "Crafted For The Bold", portrait | 4:5 | 1080x1350
+row: 1
+ad: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square | 1:1 | 1080x1080
+ad: /ad-packs/fashion/sizes/300x250.webp | Two stone pendants on violet with "Crafted For The Bold", medium rectangle | 300 x 250 | 300x250
+ad: /ad-packs/fashion/sizes/16x9.webp | Two stone pendants on violet with "Crafted For The Bold", wide landscape | 16:9 | 1200x675
+row: 1
+ad: /ad-packs/fashion/sizes/1200x628.webp | Two stone pendants on violet with "Crafted For The Bold", wide feed banner | 1200 x 628 | 1200x628
+row: 1
+ad: /ad-packs/fashion/sizes/728x90.webp | Two stone pendants on violet with "Crafted For The Bold", leaderboard | 728 x 90 | 728x90
+row: 1
+ad: /ad-packs/fashion/sizes/320x50.webp | Two stone pendants on violet with "Crafted For The Bold", mobile banner | 320 x 50 | 320x50
+caption: One template and one product. Each size has its own layout.
+```
+
 ## What it costs
 
 The Free plan has 12 tokens a month and needs no card. Solo is $19 a month with 150 tokens, enough for up to 150 image ads. Growth is $49 with 400 tokens, Pro $99 with 1,000 and Scale $299 with 3,500. There is no watermark on any plan.

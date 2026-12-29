@@ -56,6 +56,20 @@ Fonts also carry the brand. When someone sees your ad, then your product page, t
 | Display | Made for big sizes, often bold or quirky | One short headline that carries personality | Hard to read in more than a few words |
 | Script and handwritten | Joined or hand-drawn letters | A single word or a signature-style accent | Prices, small print and anything in all caps |
 
+### Three kinds on finished ads
+
+Same example label, three different voices. We set the label up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/sho-6.webp | A runner in the sneakers in a low starting pose with the word "Unstoppable" as wide as the ad
+ad: /ad-packs/fashion/ads/wom-5.webp | The cobalt gown against a sand-colored wall with the headline "Made To Turn Heads"
+ad: /ad-packs/fashion/ads/men-3.webp | A man in the varsity jacket in a warm doorway, script logo, $50 off and a code
+caption: A tall sans serif for energy, a serif for elegance, and a script name over a solid offer line.
+```
+
+Look at the third one. The script is only used for the name. The offer and the code are in plain letters, because people have to read those.
+
 ## What makes a font readable at phone size
 
 Look for these traits when you choose a headline font. You can see them by typing your real headline in the font and shrinking it.

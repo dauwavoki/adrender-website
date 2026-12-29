@@ -121,6 +121,17 @@ We could not load every relevant Meta help page when this guide was checked, so 
 - **Leave the bottom quiet.** A plain or softly graded area at the bottom lets the call to action stand out.
 - **Use native touches with care.** Meta suggests stickers, emojis and other creative elements. Keep them inside the safe box, and do not let them crowd the product.
 
+### Three finished Stories
+
+All three were rendered at 9:16. Check the bottom of each one: there is floor, sand or fabric, and no text. The label is an example we set up with our own logo.
+
+```adset
+ad: /ad-packs/fashion/sizes/story-gown.webp | A woman in the cobalt gown on a sand-colored wall, "Made To Turn Heads" across the middle, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-tee.webp | A man running in the washed black tee under a dark blue sky, "Labor Day sale, 40% off" above him, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-sneaker.webp | A woman in violet in front of a huge moon wearing the sneakers, "Orbit, $129" beside her, full 9:16 height
+caption: A headline, a sale and a product with its price. The words stay between the top and the lower third.
+```
+
 ## Common mistakes
 
 - **A feed ad dropped into Stories.** It shows small on a filled background next to full-screen Stories.

@@ -104,6 +104,19 @@ If you add no video, Google Ads Help says Google may create one or more videos f
 
 For uploaded banners and responsive display ads, see the [Google display ad sizes guide](/guides/google-display-ad-sizes). For a vertical video built for Shorts, see the [YouTube Shorts ad guide](/guides/youtube-shorts-ad).
 
+### The three image shapes, side by side
+
+Performance Max asks for landscape, square and portrait. Here is one ad in all three, from one render. The necklace belongs to an example label we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/4x5.webp | Two stone pendants on violet with "Crafted For The Bold", portrait | 4:5 | 1080x1350
+ad: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square | 1:1 | 1080x1080
+row: 1
+ad: /ad-packs/fashion/sizes/1200x628.webp | Two stone pendants on violet with "Crafted For The Bold", wide feed banner | 1200 x 628 | 1200x628
+caption: Portrait, square and landscape. In the wide one the words move to the side, so nothing is cut off.
+```
+
 ## Same result in AdRender
 
 AdRender renders the landscape, square and portrait images from one template in one go, and renders video from video templates.

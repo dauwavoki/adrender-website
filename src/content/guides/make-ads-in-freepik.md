@@ -123,6 +123,16 @@ For performance ads, watch for:
 
 AdRender starts from your real product photos and from ads that are already running in your niche, so you pick a proven layout instead of building one, and the copy is written for you.
 
+A quick look at that in practice: a streetwear ad with fabric details down the side, and the same idea with a tee from our example brand.
+
+```pair
+id: STR-6
+template: /ad-packs/fashion/templates/str-6.webp | Washed black graphic tee shown front and back with fabric weight and print details listed
+product: /ad-packs/fashion/products/tee-front.webp | Washed black oversized tee, front
+product: /ad-packs/fashion/products/tee-back.webp | Washed black tee, back, with a big wave print
+output: /ad-packs/fashion/ads/str-6.webp | The tee from the front on a man and from the back on a woman, with fabric weight and print method listed
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in. You can also upload assets, and Shopify stores can connect on every plan, including Free.
 2. **Read the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 3. **Pick templates.** Open Templates, search 100M+ real running ads by niche and platform, and press Use on a few with different angles.

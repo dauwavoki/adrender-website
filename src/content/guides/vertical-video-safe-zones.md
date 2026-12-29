@@ -103,6 +103,17 @@ If you want a single vertical ad for TikTok, Reels, Stories and Shorts:
 6. **Burn captions in above the bottom margin**, not at the very bottom where most editors place them by default.
 7. **Preview on each platform.** Use TikTok's Ad Preview Tool, Meta's preview in Ads Manager and Google's Shorts preview.
 
+### Where the words sit on finished ads
+
+These are images, but the zones are the same. The label is an example we set up with our own logo.
+
+```adset
+ad: /ad-packs/fashion/sizes/story-gown.webp | A woman in the cobalt gown on a sand-colored wall, "Made To Turn Heads" across the middle, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-tee.webp | A man running in the washed black tee under a dark blue sky, "Labor Day sale, 40% off" above him, full 9:16 height
+ad: /ad-packs/fashion/sizes/story-sneaker.webp | A woman in violet in front of a huge moon wearing the sneakers, "Orbit, $129" beside her, full 9:16 height
+caption: No text in the top strip and none in the bottom third.
+```
+
 ## Common mistakes
 
 - **Captions at the default bottom position.** They end up under the call to action or the caption text.
