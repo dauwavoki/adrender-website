@@ -1,16 +1,21 @@
 import type { Components } from 'react-markdown'
 import { withGuideSrc } from '../../data/guides'
+import { AdPair, AdSet, BrandKit } from './GuideBlocks'
 
 type MdNode = { type: string; tagName?: string; value?: string; properties?: Record<string, unknown>; children?: MdNode[] }
 
-/** The text of a ```visual fence, or null when the block is any other code. */
-function visualFence(node: MdNode | undefined): string | null {
+const FENCES = ['visual', 'brandkit', 'pair', 'adset'] as const
+type FenceName = (typeof FENCES)[number]
+
+/** The name and text of one of our own fences (visual, brandkit, pair, adset), or null for any other code block. */
+function guideFence(node: MdNode | undefined): { name: FenceName; source: string } | null {
   const code = node?.children?.[0]
   if (!code || code.type !== 'element' || code.tagName !== 'code') return null
   const className = code.properties?.className
   const classes = Array.isArray(className) ? className.map(String) : typeof className === 'string' ? [className] : []
-  if (!classes.includes('language-visual')) return null
-  return (code.children ?? []).map((child) => child.value ?? '').join('')
+  const name = FENCES.find((fence) => classes.includes(`language-${fence}`))
+  if (!name) return null
+  return { name, source: (code.children ?? []).map((child) => child.value ?? '').join('') }
 }
 
 /**
@@ -58,8 +63,12 @@ function VisualPlaceholder({ source }: { source: string }) {
 export function guideMarkdownComponents(slug: string): Components {
   return {
     pre: ({ node, children }) => {
-      const visual = visualFence(node as unknown as MdNode | undefined)
-      return visual === null ? <pre>{children}</pre> : <VisualPlaceholder source={visual} />
+      const fence = guideFence(node as unknown as MdNode | undefined)
+      if (!fence) return <pre>{children}</pre>
+      if (fence.name === 'brandkit') return <BrandKit source={fence.source} />
+      if (fence.name === 'pair') return <AdPair source={fence.source} />
+      if (fence.name === 'adset') return <AdSet source={fence.source} />
+      return <VisualPlaceholder source={fence.source} />
     },
     p: ({ node, children }) => {
       const kids = node?.children ?? []

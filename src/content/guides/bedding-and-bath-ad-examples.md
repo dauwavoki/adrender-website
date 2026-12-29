@@ -1,191 +1,176 @@
 ---
-title: "Bedding and bath ad examples: 5 ad ideas for sheets, duvets and towels"
-description: "Five bedding and bath ad ideas for sheets, duvets and towels, with fabric close-ups, fit tests, a fabric picker carousel, sizes to render and rules to check."
+title: "Bedding and bath ad examples: 6 templates turned into 12 ads"
+description: "Six bedding and bath ad layouts from a catalogue of 100M+ real ads, beside the finished ads they became for one brand: made beds, fabric, fit, colors and care."
 category: Ad packs
 slug: bedding-and-bath-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
-order: 14
+order: 20
 steps:
-  - name: "Bring your store in"
-    text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your bedding and towel products come in."
-  - name: "Make a campaign for one fabric or set"
-    text: "Set up one campaign per product or offer, such as linen sheets or a six-piece towel set, so the copy stays on that fabric."
-  - name: "Pick real bedding ads as templates"
-    text: "In Templates, search real running ads with terms like \"linen sheets\", \"fitted sheet\" or \"towel set\" and press Use on the ones that fit."
-  - name: "Render the image ads"
-    text: "In Cockpit, pick the product, upload your own fabric close-ups with +, choose Portrait and Story/Reel sizes and press Render."
-  - name: "Make the bed-making video"
-    text: "Use Clone on a bed-making video template, then add your own music, because Clone renders do not keep the reference ad's music."
+  - name: "Set up your brand once"
+    text: "A website link is enough. AdRender scans it for your logo, colors, voice and products. Add documents, or your own photos of your sheets, duvets and towels, if you want the ads closer to your style."
+  - name: "Choose real ads as templates"
+    text: "Look through 100M+ ads by keyword, niche or platform. \"linen bedding ad\" and \"deep pocket fitted sheet\" are good first searches. Press Use on everything you would like a version of."
+  - name: "Pick your product and sizes"
+    text: "Select the sheet set, tick Portrait and Story/Reel, and set how many variations you want of each. Notes are optional."
+  - name: "Render the whole batch"
+    text: "One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Pinterest, Meta or Google."
 faq:
-  - q: "How do you show softness in a bedding ad?"
-    a: "Show texture and movement. A tight close-up of the weave, a hand running over the fabric, or a sheet dropping slowly onto the bed all suggest feel better than the word soft. Then describe it in plain words, like crisp, cool, smooth or heavy."
-  - q: "Should bedding ads mention thread count?"
-    a: "Only if it is accurate and useful to your buyer. Many shoppers now care more about the fiber and the weave, like percale or sateen, than a big number. Say what the fabric feels like and how it is made."
-  - q: "Can I call my sheets bamboo?"
-    a: "The FTC says most bamboo textiles are really rayon. Unless the fabric is made directly from bamboo fiber, it has to be called rayon or rayon made from bamboo, and claims like antimicrobial need proof."
-  - q: "What sizes should I render for bedding ads?"
-    a: "Portrait 1080 x 1350 for Feed and Story/Reel 1080 x 1920 for Reels, Stories and TikTok cover most needs. Add Square for carousels, so each fabric or color gets its own card."
+  - q: "Can I make bedding ads without a bedroom shoot?"
+    a: "Yes. Use product photos and a fabric close-up, and choose templates with the bedroom you want. Check the color against a real sheet in daylight."
+  - q: "What should the headline say?"
+    a: "The fabric or the feel. \"Washed linen, gets softer\" says more than \"luxury bedding\"."
+  - q: "How do I advertise ten colors?"
+    a: "Use the stack for all ten at once, then one template with ten products for single-color ads."
+  - q: "Which size suits bedding ads?"
+    a: "Portrait for Feed and the tall Story/Reel size for Stories and Pinterest. Beds are wide, so check nothing important is cropped."
 related:
-  - /guides/home-and-garden-ad-pack
-  - /guides/home-decor-ad-examples
   - /guides/furniture-ad-examples
-  - /guides/candle-ad-examples
-  - /guides/lifestyle-vs-studio-product-shots
-  - /guides/bundle-ads-for-shopify
+  - /guides/home-decor-ad-examples
+  - /guides/kitchenware-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Bedding and bath ads sell a feeling people cannot touch through a screen, so they lean on texture close-ups, clear fabric names and proof of fit. Show the weave, say what it feels like in plain words, prove the sheet fits a deep mattress, and give the price per set. This pack gives you five bedding and bath ad ideas, from a fabric macro to a 15-second bed-making video, each with a hook, a sample caption and a placeholder for the visual.** This pack is part of the [home and garden ad pack](/guides/home-and-garden-ad-pack).
+**Every sheet ad says soft. The ones people stop for show it: a creased corner, a hand on the fabric, a bed nobody has made yet. Here are six layouts that do, and what they became for one brand.**
 
-## What bedding and bath shoppers need to see in an ad
+Bed & Bath had 33,282 Shopify stores in December 2026, by Store Leads' count.
 
-- **How it feels.** Crisp, cool, smooth, heavy, airy. Shoppers want the feel described in words they know, backed by a close-up of the weave.
-- **The fiber and weave.** Cotton percale, cotton sateen, linen, rayon from bamboo. These words mean something to buyers who have been burned by "luxury" sheets before.
-- **Fit.** Will the fitted sheet stay on a 14-inch mattress with a topper? Pocket depth is one of the most searched bedding questions.
-- **Sleeping hot or cold.** Many buyers are shopping for a cooler or warmer bed. Describe how the fabric breathes, without promising a temperature.
-- **Care.** Machine wash, tumble dry, softens with each wash, does not pill. Care sells bedding to busy people.
-- **Towel weight.** For towels, shoppers look at how thick and absorbent they are, how fast they dry, and how many pieces come in the set.
+## The brand we used
 
-## The ad pack
+One linen sheet set and one towel from our example home brand. A fabric close-up went in under Assets so the weave looks the same in every ad.
 
-### 1. The fabric close-up
-
-```visual
-id: HOME-14-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: An extreme close-up of rumpled stonewashed linen sheets in a soft clay color, the weave and slubs clearly visible, morning side light making soft shadows in the folds, a corner of a pillow at the top edge, no people
-text on ad: "100% linen, stonewashed" at the top and "Softer every wash" at the bottom
-template: a fabric texture close-up ad from Templates (search "linen sheets")
-save as: /ad-packs/home/bedding-and-bath-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: Sheet set
+product: Towel
+product: Weave close-up
 ```
 
-**Hook:** "Softer every wash"
+## Six bedding and bath ads, before and after
 
-**Primary text:** Stonewashed linen that feels lived-in from night one. Breathable, a little textured, and it gets softer with every wash. Queen set from $189.
+### 1. The unmade bed
 
-**Why it works:** Linen buyers buy texture. A tight crop shows the weave the way a store shelf would, and the fiber name on the image does the filtering.
-
-**Best for:** Cold audiences on Feed and Pinterest.
-
-### 2. The deep-pocket fit test
-
-```visual
-id: HOME-14-02
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: The corner of a tall mattress with a thick topper, a white cotton percale fitted sheet pulled snug around it, a hand tugging the corner to show it stays put, a tape measure along the side showing the mattress height, bright clean bedroom light
-text on ad: "Fits mattresses up to 16 in" and "Stays on all night"
-template: a product detail close-up ad from Templates (search "fitted sheet")
-save as: /ad-packs/home/bedding-and-bath-ad-examples-02.jpg
+```pair
+id: BED-1
+find: linen bedding ad
+template: A rumpled bed in morning light with a small headline
+output: The brand's sheets on a lived-in bed
 ```
 
-**Hook:** "Stays on all night"
+Morning light and a bed someone just left. It feels better than a hotel-perfect bed because it looks like yours. Leave the headline small.
 
-**Primary text:** 16-inch pockets and elastic all the way around, so the fitted sheet stays put on thick mattresses and toppers. Cotton percale, queen set $129.
+### 2. The fabric macro
 
-**Why it works:** It names a common frustration and solves it with a number, which is easy to believe and easy to check.
-
-**Best for:** Warm audiences and retargeting on Feed and Stories. Match the pocket depth to your real product.
-
-### 3. Which sheet is yours
-
-```visual
-id: HOME-14-03
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Card 1 crisp white cotton percale sheets on a neatly made bed in cool daylight; card 2 smooth ivory cotton sateen sheets with a soft sheen on a bed in warm lamp light; card 3 rumpled sage linen sheets on an unmade bed in morning light; same bed and angle in each card
-text on ad: Card 1 "Percale, crisp and cool", card 2 "Sateen, smooth and warm", card 3 "Linen, airy and textured"
-template: a product comparison carousel from Templates (search "sheet set")
-save as: /ad-packs/home/bedding-and-bath-ad-examples-03.jpg
+```pair
+id: BED-2
+find: cotton sheets close up
+template: A very tight shot of weave or a folded edge
+output: The brand's weave up close with the fabric named
 ```
 
-**Hook:** "Crisp, smooth or airy? Pick your sheet."
+Thread, fold, shadow. Name the fabric under it: percale, sateen or linen. People who know the difference will stop, and the rest will learn it.
 
-**Primary text:** Percale for hot sleepers who like crisp, sateen for a smooth feel, linen for relaxed texture. Swipe to find yours. Sets from $129.
+### 3. The color stack
 
-**Why it works:** Many shoppers do not know which weave they want. Helping them choose builds trust and sends each person to the right product page.
-
-**Best for:** Cold audiences on Feed.
-
-### 4. The towel set bundle
-
-```visual
-id: HOME-14-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: A neat stack of six thick cotton towels in a warm grey, two bath towels, two hand towels and two washcloths, on a wooden bath stool beside a white tub, a small plant and a bar of soap nearby, soft daylight from a frosted window
-text on ad: "The full set, $64" and "2 bath, 2 hand, 2 wash"
-template: a bundle product ad from Templates (search "towel set")
-save as: /ad-packs/home/bedding-and-bath-ad-examples-04.jpg
+```pair
+id: BED-3
+find: bed sheets colors
+template: Folded sheets or towels stacked by color
+output: The brand's sheets stacked in every color
 ```
 
-**Hook:** "The full set, $64"
+Folded edges in a stack, light to dark. It shows the range in one narrow column, so it suits Stories. Name the colors beside it.
 
-**Primary text:** Two bath towels, two hand towels and two washcloths in long-staple cotton. Thick enough to feel good, quick enough to dry by morning. $64 for all six.
+### 4. The fit proof
 
-**Why it works:** Listing every piece makes the bundle easy to value, and the set price feels simple next to buying piece by piece. The [bundle ads guide](/guides/bundle-ads-for-shopify) covers how to set up bundle offers.
-
-**Best for:** Warm audiences on Feed and Stories, and gift seasons. Add a real review line under the price if you have one: "[a real customer review, word for word]". Use a real review with the customer's permission.
-
-### 5. The morning bed-make
-
-```visual
-id: HOME-14-05
-format: Video ad (15 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-2s an unmade bed with a flat old duvet, hook text on screen; 2-6s hands shake out a clay linen duvet cover and it floats down onto the bed in slow motion; 6-10s pillows get fluffed and placed, a hand smooths the top sheet; 10-13s close-up of fingers running across the linen texture; 13-15s wide shot of the made bed in morning light with logo and "Shop linen bedding"
-text on ad: "Make the bed you want to get back into" at the start and "Shop linen bedding" at the end
-template: a bed-making video from Templates (search "bed making")
-save as: /ad-packs/home/bedding-and-bath-ad-examples-05.mp4
+```pair
+id: BED-4
+find: deep pocket fitted sheet
+template: A mattress corner with the sheet pulled over it and a number
+output: The brand's fitted sheet on a deep mattress corner
 ```
 
-**Hook:** "Make the bed you want to get back into"
+A corner, a hand and the pocket depth in inches. It is not a pretty picture, but it answers the question that sends sheets back.
 
-**Primary text:** Stonewashed linen in six colors. Duvet covers, sheets and pillowcases, sold as a set or on their own.
+### 5. The set and its price
 
-**Why it works:** The slow drop and the hand on the fabric show feel and weight, which a still photo cannot. It is also calm to watch, which suits bedding.
+```pair
+id: BED-5
+find: bedding set price
+template: A full set folded together with what is included
+output: The brand's set with its contents and price
+```
 
-**Best for:** Cold audiences on Reels, Stories and TikTok.
+Flat sheet, fitted sheet, two pillowcases, one price. List it. Nobody should have to click to find out whether pillowcases are included.
 
-## Sizes to render
+### 6. The towel shelf
 
-| Ad | Format | Sizes to render |
+```pair
+id: BED-6
+find: bath towels stack
+template: Rolled or folded towels on a bathroom shelf
+output: The brand's towels on a bathroom shelf
+```
+
+Rolled towels, a plant, warm light. Put the weight or the number of pieces on the image. It runs next to the bed ads and looks like the same house.
+
+## The same six as Stories
+
+```adset
+ad: The unmade bed, Story size (BED-1S)
+ad: The fabric macro, Story size (BED-2S)
+ad: The color stack, Story size (BED-3S)
+ad: The fit proof, Story size (BED-4S)
+ad: The set and its price, Story size (BED-5S)
+ad: The towel shelf, Story size (BED-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
+
+## Make a batch like this for your own store
+
+1. **Set up your brand once.** A website link is enough. AdRender scans it for your logo, colors, voice and products. Add documents, or your own photos of your sheets, duvets and towels, if you want the ads closer to your style.
+2. **Choose real ads as templates.** Look through 100M+ ads by keyword, niche or platform. "linen bedding ad" and "deep pocket fitted sheet" are good first searches. Press Use on everything you would like a version of.
+3. **Pick your product and sizes.** Select the sheet set, tick Portrait and Story/Reel, and set how many variations you want of each. Notes are optional.
+4. **Render the whole batch.** One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Pinterest, Meta or Google.
+
+To make the same set for another product, keep the templates where they are, switch the product and render again.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. The fabric close-up | Static | Portrait, Story/Reel, Square |
-| 2. The deep-pocket fit test | Static | Portrait, Story/Reel |
-| 3. Which sheet is yours | Carousel | Square |
-| 4. The towel set bundle | Static | Portrait, Square |
-| 5. The morning bed-make | Video | Story/Reel, Portrait |
+| percale sheets | Crisp, bright bed shots | People who sleep warm |
+| duvet cover styling | Layered beds | Covers and throws |
+| waffle towels | Texture close-ups | Bath |
+| dorm bedding | Small rooms and color | August and September |
 
-## Rules to check before you run bedding and bath ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-- **Textile labeling in ads.** The FTC's guide to the Textile and Wool Acts covers bedding (sheets, covers, blankets, comforters, pillows, pillowcases, quilts, bedspreads and pads) and towels and washcloths. It says mail order and internet advertising for these must disclose the country of origin, and if that advertising mentions a fiber, the fiber content must appear too, without percentages. Put both on your product page and check your ad copy against the guide. Checked December 2026.
-- **Bamboo.** The FTC says most bamboo textiles are rayon. Unless the fabric is made directly from bamboo fiber, call it "rayon made from bamboo", and back up claims like antimicrobial with competent and reliable evidence. Checked December 2026.
-- **Made in USA.** The FTC's textile guide says to use "Made in U.S.A." only if the product is made entirely in the US from US-made materials. The FTC's general Made in USA standard, "all or virtually all", also covers online ads. Checked December 2026.
-- **Eco and safety words.** The FTC's Green Guides say broad claims like "eco-friendly" are hard to back up and "non-toxic" needs scientific evidence. If you say organic, certified or hypoallergenic, keep the certificate or test that backs it up.
-- **Personal attributes on Meta.** Copy like "Can't sleep?" can read as speaking to a person's health. Check Meta's Advertising Standards on personal attributes and write about the product, not the reader's condition.
+## What bedding and bath shoppers check first
 
-## Make this pack in AdRender
+Put these in your note or your brand document, and they can go straight into the ad.
 
-1. In Brands & Campaigns, connect your Shopify store (this works on every plan, including Free) or press Add and Scan your website. Your logo, colors, voice and products come in, and each product gets hooks, headlines and calls to action with a performance score and a safety check.
-2. Make a campaign for one fabric or set, such as "Linen bedding" or "Towel set", so the copy stays on that product.
-3. Open Templates, search real running ads by keyword, niche and platform, such as "linen sheets", "fitted sheet", "towel set" or "bed making", and press Use.
-4. In Cockpit, pick your brand and product. A note is optional; try "extreme close-up of the weave, morning light" and press Improve prompt to expand it. Press + to upload your own fabric photos, since real texture reads best.
-5. In Settings, pick Portrait (1080 x 1350), Story/Reel (1080 x 1920) or Square (1080 x 1080), set the number of variations and press Render. The token cost shows before you render.
-6. For the bed-making video, use Clone to remake a template video for your brand, then add your own music. Download PNG, JPG or MP4, check the product, color, price and every claim on each render, and upload the ads to Meta, Pinterest, TikTok or wherever you advertise.
+- **How it feels.** Crisp, smooth, heavy or airy.
+- **What it is made of.** Fiber and weave.
+- **Whether it fits.** Pocket depth in inches.
+- **How to wash it.** One line.
 
-## What it costs in AdRender
+## Check before you launch
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-## Next step
+- **Origin and fiber.** The FTC's textile rules cover sheets, blankets and towels. Online ads need the country of origin, and the fiber content if you mention a fiber.
+- **Bamboo.** Most of it is rayon. Write "rayon made from bamboo".
+- **Sleep claims.** Sell the fabric. "Can't sleep?" speaks to a person's health, and Meta does not allow that.
 
-Render the fabric close-up, the fabric picker carousel and the bed-making video first. Test the close-up against the carousel on a cold audience, run the video on Reels, and use the fit test and towel bundle for retargeting.
+## Video works the same way
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+The steps do not change for video. Choose a video ad as the template instead of an image, and AdRender rebuilds it around your brand and product, in the same shape and length.
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-bedding-and-bath-ad-examples)
+## What it costs
+
+Image ads start at 1 token each. Free gives you 12 tokens every month without a card, which covers six templates in two sizes. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-bedding-and-bath-ad-examples)

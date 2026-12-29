@@ -78,6 +78,17 @@ function optionalNumber(data: GuideFrontmatter, key: string, source: string): nu
   return n
 }
 
+/** True while an ad pack still has a visual to make, or a picture line without a picture. */
+function hasEmptySlot(content: string): boolean {
+  if (/^```visual/m.test(content)) return true
+  const blocks = content.match(/^```(?:brandkit|pair|adset)\r?\n[\s\S]*?^```/gm) ?? []
+  return blocks.some((block) =>
+    block
+      .split(/\r?\n/)
+      .some((line) => /^(?:logo|product|template|output|ad|find):/.test(line) && !/^[a-z]+:\s*(?:https:\/\/|\/)/.test(line)),
+  )
+}
+
 function parseGuide(raw: string, source: string): Guide {
   const { data, content } = parseGuideFile(raw)
   const category = text(data, 'category', source)
@@ -87,6 +98,10 @@ function parseGuide(raw: string, source: string): Guide {
   if (typeof data.review !== 'boolean') throw new Error(`Guide ${source}: "review" must be true or false`)
   const date = text(data, 'date', source).slice(0, 10)
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`Guide ${source}: "date" must be YYYY-MM-DD`)
+
+  if (!data.review && hasEmptySlot(content)) {
+    throw new Error(`Guide ${source}: cannot be published yet, a visual, template, finished ad or brand picture is still missing`)
+  }
 
   const related = data.related === undefined ? [] : data.related
   if (!Array.isArray(related) || related.some((item) => typeof item !== 'string')) {

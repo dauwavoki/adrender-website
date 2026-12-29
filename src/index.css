@@ -327,6 +327,100 @@ html.dark {
     color: var(--text-secondary);
   }
 
+  .blog-prose .blog-figure.ad-pair,
+  .blog-prose .blog-figure.ad-set,
+  .blog-prose .blog-figure.brand-kit {
+    width: min(760px, calc(100vw - 32px));
+  }
+
+  .blog-prose .ad-pair-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .blog-prose .ad-pair-row p {
+    margin: 10px 0 0;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: var(--text-secondary);
+  }
+
+  .blog-prose .ad-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border: 1px solid var(--border-strong);
+    border-radius: 14px;
+    background: var(--bg-inset);
+  }
+
+  .blog-prose .blog-figure .ad-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .blog-prose .ad-tile--waiting {
+    padding: 16px;
+    border: 2px dashed var(--border-strong);
+    background: repeating-linear-gradient(135deg, transparent 0 14px, rgba(127, 127, 127, 0.06) 14px 28px);
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: var(--text-secondary);
+  }
+
+  .blog-prose .ad-tile--waiting span {
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .blog-prose .ad-tile--waiting small {
+    font-size: 13px;
+    line-height: 18px;
+  }
+
+  .blog-prose .ad-set-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .blog-prose .ad-set .ad-tile {
+    aspect-ratio: 9 / 16;
+  }
+
+  .blog-prose .brand-kit-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+  }
+
+  .blog-prose .brand-kit .ad-tile {
+    aspect-ratio: 1;
+  }
+
+  .blog-prose .brand-kit-colors {
+    display: flex;
+    height: 28px;
+    margin-top: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border-strong);
+    border-radius: 10px;
+  }
+
+  .blog-prose .brand-kit-colors span {
+    flex: 1;
+  }
+
   .blog-prose .blog-figure video {
     display: block;
     width: 100%;

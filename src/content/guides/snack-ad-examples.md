@@ -7,7 +7,7 @@ date: 2026-12-18
 checked: December 2026
 review: true
 batch: 9
-order: 34
+order: 39
 steps:
   - name: "Bring your snack brand in"
     text: "In Brands & Campaigns, connect your Shopify store or press Add and Scan your website so your logo, colors, voice and snacks come in."

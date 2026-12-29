@@ -1,193 +1,171 @@
 ---
-title: "Women's clothing ad examples: 5 ad ideas to copy for your store"
-description: "Five women's clothing ad ideas with visual briefs, hooks and captions: size-range lineups, outfit carousels, pocket close-ups, real reviews and a try-on video."
+title: "Women's clothing ad examples: 6 templates turned into 12 ads"
+description: "Six real women's clothing ads used as templates, and the finished ads they became for one brand. See the template, the brand and the result side by side."
 category: Ad packs
 slug: womens-clothing-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
 order: 2
 steps:
-  - name: "Bring your store into AdRender"
-    text: "In Brands & Campaigns, connect your Shopify store or scan your website so your logo, colors, voice and clothing products come in."
-  - name: "Make a campaign for one piece or collection"
-    text: "Set up a campaign for one dress, collection or season so every hook stays on that angle."
-  - name: "Pick women's fashion templates"
-    text: "Search Templates for try-on, outfit and close-up ads, choose image or video, and press Use."
-  - name: "Add your photos and render the sizes"
-    text: "Pick brand and product in the cockpit, upload your on-model photos with +, choose Portrait and Story/Reel, and press Render."
-  - name: "Make the try-on video and download"
-    text: "Clone a try-on video for your brand, add your own music, download PNG, JPG or MP4 and check every price and claim."
+  - name: "Set up your brand once"
+    text: "A website link is enough. AdRender scans it for your logo, colors, voice and products. Add documents, or your own photos of your dresses, tops and basics, if you want the ads closer to your style."
+  - name: "Choose real ads as templates"
+    text: "Look through 100M+ ads by keyword, niche or platform. \"satin midi dress\" and \"new in womenswear\" are good first searches. Press Use on everything you would like a version of."
+  - name: "Pick your product and sizes"
+    text: "Select the dress, tick Portrait and Story/Reel, and set how many variations you want of each. Notes are optional."
+  - name: "Render the whole batch"
+    text: "One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Meta, TikTok or Pinterest."
 faq:
-  - q: "What makes a good women's clothing ad on Instagram?"
-    a: "Show the piece on real bodies, answer fit and fabric questions in the image, and keep the caption short. Try-on videos and outfit carousels are good starting points. Test two or three angles against each other instead of guessing."
-  - q: "Should I show more than one size in my clothing ads?"
-    a: "If you sell a wide size range, yes. Showing the same piece on two or three people with their sizes and heights answers the most common question before the shopper asks it. Only show sizes you actually stock."
-  - q: "Can I use customer photos and reviews in my clothing ads?"
-    a: "Yes, with the customer's permission, and quote reviews word for word. Never write or generate a review yourself. The FTC's rule on reviews bans fake ones, including AI-generated reviews."
-  - q: "How many women's clothing ads should I test at first?"
-    a: "Start with two or three. A try-on video against a size-range static is a good first test, with the same budget and audience. Keep the winner and try a new angle against it."
+  - q: "What makes a good women's clothing ad?"
+    a: "One clear subject and one message. The six on this page each do a single job: a price, a collection, a detail, a sale, a headline or a range. Pick two that do different jobs and test them against each other."
+  - q: "Can I use my own model photos?"
+    a: "Yes. Add them under Assets on your brand, or press + in the cockpit, and AdRender uses them as references when it renders the ad."
+  - q: "Will my ad look like the brand I took the template from?"
+    a: "No. The template gives you the layout. Your logo, colors, product photos and copy replace theirs, which is why we show both side by side here."
+  - q: "What sizes should clothing ads be?"
+    a: "Portrait 1080 x 1350 for Feed and Story/Reel 1080 x 1920 for Stories, Reels and TikTok. You can pick both before you render, so every template comes back in both sizes."
 related:
   - /guides/fashion-ad-pack
   - /guides/mens-clothing-ad-examples
-  - /guides/jewelry-ad-examples
   - /guides/shoe-ad-examples
-  - /guides/customer-review-ads
+  - /guides/jewelry-ad-examples
   - /lp/shopify-ad-maker
 ---
 
-**Women's clothing ads work when they answer fit before the shopper has to ask: how it looks on a body like theirs, where the hem lands, whether the fabric is see-through and how to wear it. This pack gives you five ready-to-copy ads for dresses, tops and basics: a size-range lineup, an outfit carousel, a pocket close-up, a real review ad and a try-on video, each with a visual brief, hook and caption.**
+**You do not need a new idea for every dress. Below are six real women's fashion ads, picked from a catalogue of 100M+, next to the ads AdRender made from them for one clothing brand. Same layouts, new brand, new clothes.**
 
-This pack is part of the [fashion ad pack](/guides/fashion-ad-pack).
+This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## What women's clothing shoppers need to see in an ad
+## The brand we used
 
-- **Fit on a real body.** The model's size and height next to the piece, so shoppers can compare with their own.
-- **Where things land.** Hem, sleeve and waist position on the body. "Midi" means different things on someone 5 ft 2 and someone 5 ft 10.
-- **Fabric truth.** Is it sheer, does it wrinkle, does it stretch? A close-up or a hand behind the fabric answers this better than words.
-- **Care.** Machine wash or dry clean only changes whether a $70 dress feels practical.
-- **How to wear it.** Two or three outfit ideas make a single piece feel like more value.
-- **Easy returns.** If you offer free returns or exchanges, say so. It takes the risk out of a first order.
+A small womenswear label. We gave AdRender its website link, and the logo, colors and product photos came in with the scan. The product for this page is one dress and one top.
 
-## The ad pack
-
-### 1. The size-range lineup
-
-```visual
-id: FASH-02-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Three women of clearly different body types standing side by side in the same sage green wrap dress, full length, plain warm white studio wall, soft even light, relaxed natural poses, small label under each person
-text on ad: Headline at top "One dress, three bodies" and labels under each person "Size S, 5 ft 4", "Size L, 5 ft 7", "Size 2X, 5 ft 5"
-template: a group shot of models in the same outfit from Templates (search "size inclusive dress")
-save as: /ad-packs/fashion/womens-clothing-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: Dress
+product: Top
+product: Fabric close-up
 ```
 
-**Hook:** "One dress, three bodies"
+## Six women's clothing ads, before and after
 
-**Primary text:** "Our Juniper wrap dress in sizes XS to 3X. Adjustable tie waist, lined skirt, and it hits just below the knee on most heights. $72."
+### 1. The big price
 
-**Why it works:** It shows shoppers someone close to their own build, which answers the fit question in one look.
-
-**Best for:** Cold audiences in Feed and Instagram Stories.
-
-### 2. The outfit builder carousel
-
-```visual
-id: FASH-02-02
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Card 1: oatmeal knit cardigan worn open over a white tee and straight jeans, woman walking on a city sidewalk in morning light; card 2: same cardigan buttoned as a top with a black satin midi skirt, indoor cafe setting; card 3: same cardigan over a floral slip dress, sitting on a park bench in late afternoon light
-text on ad: Card 1 "Look 1: weekend", card 2 "Look 2: office", card 3 "Look 3: dinner", small "$64" on each card
-template: a fashion carousel showing one item styled several ways from Templates (search "how to style cardigan")
-save as: /ad-packs/fashion/womens-clothing-ad-examples-02.jpg
+```pair
+id: WOM-1
+template: https://adrender.b-cdn.net/shared-templates/yuvsfUJNRjdK2pdQNH1n/0.png | Studio shot of a woman in a blue sweater with the sale price in very large type and the old price below
+output: One garment with the brand's own price as the headline
 ```
 
-**Hook:** "One cardigan, three outfits"
+One item, one price, nothing else. The sale price is the largest thing on the ad and the old price sits right under it. Your garment, price and logo go in, and the order stays the same. Use it for a single piece with a real markdown.
 
-**Primary text:** "The Maple cardigan goes from jeans to a slip dress without trying. Soft knit, real buttons, roomy enough to layer. $64."
+### 2. The collection name
 
-**Why it works:** It sells versatility, which makes the price feel spread across three outfits instead of one.
-
-**Best for:** Warm audiences and retargeting in Feed. Also works as a Pinterest pin with each card saved separately.
-
-### 3. The "yes, it has pockets" close-up
-
-```visual
-id: FASH-02-03
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Mid-torso crop of a woman in a navy linen midi dress with both hands tucked into deep side pockets, a phone peeking out of one pocket, natural daylight, plain light background, face cropped out at the chin
-text on ad: "Yes, it has pockets. Real ones." and a small line "Fits your phone"
-template: a close-up apparel detail ad with a short headline from Templates (search "dress with pockets")
-save as: /ad-packs/fashion/womens-clothing-ad-examples-03.jpg
+```pair
+id: WOM-2
+template: https://adrender.b-cdn.net/shared-templates/YXxAeOEjPUfIiFE2gmbb/0.jpg | Night-time flash photo of two women in sequins and faux fur with a collection name in script across the middle
+output: The brand's collection name over an evening scene
 ```
 
-**Hook:** "Yes, it has pockets. Real ones."
+This one sells a mood. The clothes are only half visible, and the name of the edit does the talking. It works when you launch six or ten pieces together and no single one is the hero.
 
-**Primary text:** "Deep side pockets that hold a phone, keys and lip balm. The Harbor midi in breathable linen, $78. Machine washable."
+### 3. The close crop
 
-**Why it works:** Pockets are a well-known want in women's clothing, and showing a phone inside proves the claim instead of just saying it.
-
-**Best for:** Cold audiences in Feed and Reels.
-
-### 4. The real review
-
-```visual
-id: FASH-02-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Clean flat lay of a cream ribbed knit top folded on a light linen sheet, with a white review card overlapping the bottom third, five small star icons above the review text, soft daylight from the top
-text on ad: "[a real customer review, word for word]" with the reviewer's first name below if they agree, and the star rating they gave
-template: a review-card apparel ad from Templates (search "customer review clothing")
-save as: /ad-packs/fashion/womens-clothing-ad-examples-04.jpg
+```pair
+id: WOM-3
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/546e03b3-19ae-4018-b0cb-36d712615014/0.jpg | Tight crop of a plum tailored blazer with the brand name in large white capitals across the bottom
+output: A close crop of the brand's jacket or dress with its name across it
 ```
 
-**Hook:** "[a real customer review, word for word]"
+No headline and no offer. The crop shows the lapel, the buttons and the cut, and the brand name fills the lower third. Good for retargeting people who already know you.
 
-**Primary text:** "Our ribbed knit top, now in six colors. $38. Read every review on the product page." Use a real review with the customer's permission, and pick one that reflects what most buyers say.
+### 4. The straight sale ad
 
-**Why it works:** Another shopper's words carry more weight than yours, and a review about fit or fabric answers a doubt you cannot answer yourself.
-
-**Best for:** Retargeting in Feed and Stories.
-
-### 5. The two-height try-on video
-
-```visual
-id: FASH-02-05
-format: Video ad (15 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-2s hook text over a hand pulling a rust satin slip skirt off a hanger in a bright bedroom; 2-6s woman (around 5 ft 2) wearing it with a white tee, turning once in front of a mirror; 6-10s second woman (around 5 ft 9) in the same skirt with a black knit top, walking toward camera, showing where the hem lands on each; 10-13s close-up of the elastic waistband being stretched by hand; 13-15s end card with skirt on hanger, price and call to action
-text on ad: "Petite or tall, here's where it lands" then "5 ft 2" and "5 ft 9" labels on each person, then "Slip skirt, $58" and "Shop now"
-template: a try-on clothing video from Templates (search "try on skirt")
-save as: /ad-packs/fashion/womens-clothing-ad-examples-05.mp4
+```pair
+id: WOM-4
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/21445a2d-91db-4c44-97d8-57ffb0187c07/0.jpg | Woman in a silver sequin dress walking through a doorway with 30% off in bold white type
+output: The brand's dress with its own discount in the middle
 ```
 
-**Hook:** "Petite or tall, here's where it lands"
+The discount is dead center, the clothes are behind it, and the small print is at the bottom. It reads in under a second on a phone. Change the offer and you have next month's ad too.
 
-**Primary text:** "The Ember slip skirt on 5 ft 2 and 5 ft 9. Stretchy waist, no zip, satin that doesn't cling. $58, free exchanges."
+### 5. The one-line headline
 
-**Why it works:** Hem length is one of the hardest things to judge online, and showing two heights answers it in seconds.
+```pair
+id: WOM-5
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/c68ffa87-8956-44eb-bdca-76509c208e73/0.jpg | Woman in a black halter dress against a sand-colored wall with a four-word headline
+output: The brand's dress on a plain wall with a short headline
+```
 
-**Best for:** Cold audiences in Reels, Stories and TikTok.
+A plain wall, one outfit and four words. Nothing competes with the dress. This is an easy template to run with several headlines from your ad copy, because only the words change.
 
-## Sizes to render
+### 6. The lineup
 
-| Ad | Format | Sizes to render |
+```pair
+id: WOM-6
+template: https://adrender.b-cdn.net/shared-templates/dHFCPJumd6u1NkGaqHBm/0.jpg | Four women standing in a row on light gray, each in a different outfit, with a small headline above
+output: Four of the brand's outfits in a row
+```
+
+Four outfits in one frame, cut off at the edges so the row feels longer than it is. It shows range without a carousel. Pick it when shoppers know you for one thing and you want to show the rest.
+
+## The same six as Stories
+
+```adset
+ad: The big price, Story size (WOM-1S)
+ad: The collection name, Story size (WOM-2S)
+ad: The close crop, Story size (WOM-3S)
+ad: The straight sale ad, Story size (WOM-4S)
+ad: The one-line headline, Story size (WOM-5S)
+ad: The lineup, Story size (WOM-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
+
+## Make a batch like this for your own store
+
+1. **Set up your brand once.** A website link is enough. AdRender scans it for your logo, colors, voice and products. Add documents, or your own photos of your dresses, tops and basics, if you want the ads closer to your style.
+2. **Choose real ads as templates.** Look through 100M+ ads by keyword, niche or platform. "satin midi dress" and "new in womenswear" are good first searches. Press Use on everything you would like a version of.
+3. **Pick your product and sizes.** Select the dress, tick Portrait and Story/Reel, and set how many variations you want of each. Notes are optional.
+4. **Render the whole batch.** One press makes all of them. The cost in tokens shows before you start. Look over the finished ads, download the ones you like and upload them to Meta, TikTok or Pinterest.
+
+To make the same set for another product, keep the templates where they are, switch the product and render again.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. Size-range lineup | Static image | Portrait, Story/Reel |
-| 2. Outfit builder | Carousel (3 cards) | Square, Portrait |
-| 3. Pockets close-up | Static image | Portrait, Story/Reel |
-| 4. Real review | Static image | Portrait, Square |
-| 5. Try-on video | Video, 15 seconds | Story/Reel, Portrait |
+| size inclusive dress | The same dress on several bodies | Fit questions |
+| how to style cardigan | One piece worn three ways | Basics and knitwear |
+| dress with pockets | Detail shots with a short headline | Practical selling points |
+| linen summer dress | Daylight, natural fabric looks | Seasonal launches |
 
-## Rules to check before you run women's clothing ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-Checked December 2026. General information, not legal advice.
+## What women's clothing shoppers check first
 
-- **Fiber names in the ad.** The FTC's textile labeling guide says internet ads count as written advertising, and if a written ad mentions or implies a fiber ("linen", "satin-soft cotton"), the fiber content from the label must appear in the ad, minus the percentages.
-- **Made in USA or imported.** The same guide says online product descriptions for textile products must say whether the product was made in the USA, imported, or both. Make sure the ad and the label agree.
-- **"Sustainable" and "eco-friendly".** The FTC's Green Guides say marketers should not make unqualified general environmental benefit claims. Name the specific benefit you can prove, such as "made with 100% recycled polyester", instead.
-- **Fit shots and body focus.** Meta's Advertising Standards say ads must not contain imagery focused on individual body parts such as the buttocks or breasts. Frame fit shots on the outfit, not a body part.
-- **Sale prices.** The FTC's Guides Against Deceptive Pricing say a "was" price should be one you actually charged on a regular basis for a reasonably substantial period.
+Put these in your note or your brand document, and they can go straight into the ad.
 
-## Make this pack in AdRender
+- **Fit on a body like theirs.** Put the model's size and height in your note and it can go on the ad.
+- **Where it lands.** Hem, sleeve and waist. "Midi" is a different length at 5 ft 2 and 5 ft 10.
+- **Fabric truth.** Sheer, stretchy, wrinkles easily. Say it before they ask.
+- **Returns.** Free exchanges take the risk out of a first order.
 
-1. **Bring your store in.** In Brands & Campaigns, connect your Shopify store (any plan, including Free) or press Add and Scan your website. Logo, colors, voice, audience and products come in, and each product gets hooks, headlines and calls to action with a performance score and a safety check.
-2. **Make a campaign for one piece or collection.** A campaign is one product, offer or season, such as "Linen dresses" or "Fall knits", so its copy stays on that angle.
-3. **Pick women's fashion templates.** Search Templates by keyword, niche and platform, for example "size inclusive dress" or "how to style cardigan", choose image or video, and press Use.
-4. **Add your photos and render.** In the cockpit, pick your brand and product. A note is optional, and "Improve prompt" expands a short one. Press + to upload your own on-model photos. In Settings, pick Portrait (1080 x 1350), Story/Reel (1080 x 1920) or Square, set variations, and press Render. The token cost shows before you render.
-5. **Make the try-on video and download.** Use Clone to remake a try-on template for your brand, or Playground to start from your own prompt. The video follows the reference's aspect ratio and length and does not keep its music, so add your own. Download PNG, JPG or MP4 with no watermark, upload to Meta, TikTok or Pinterest, and check product, price and every claim before launch.
+## Check before you launch
 
-## What it costs in AdRender
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+- **Fiber names.** The FTC's textile guide treats internet ads as written advertising. If the ad names a fiber, such as linen, the fiber content from the label has to appear too, minus the percentages.
+- **Sale prices.** A "was" price should be one you really charged for a reasonable time.
+- **Framing.** Meta does not allow images focused on single body parts. Keep the whole outfit in frame.
 
-## Next step
+## Video works the same way
 
-Render the size-range lineup and the two-height try-on video first, and run them against each other on a cold audience. Then test the pockets close-up against whichever wins.
+The steps do not change for video. Choose a video ad as the template instead of an image, and AdRender rebuilds it around your brand and product, in the same shape and length.
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+## What it costs
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-womens-clothing-ad-examples)
+Image ads start at 1 token each. Free gives you 12 tokens every month without a card, which covers six templates in two sizes. Solo is $19 for 150 tokens a month, Growth is $49 for 400, and nothing carries a watermark.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-womens-clothing-ad-examples)

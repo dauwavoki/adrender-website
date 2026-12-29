@@ -1,192 +1,171 @@
 ---
-title: "Men's clothing ad examples: 5 ad ideas to copy for your brand"
-description: "Five men's clothing ad ideas with visual briefs, hooks and captions: fabric close-ups, fit by build, a three-looks carousel, bundle math and a stretch video."
+title: "Men's clothing ad examples: 6 templates turned into 12 ads"
+description: "Six real menswear ads used as templates, shown next to the finished ads they became for one brand: offers, flat lays, tailoring, denim and knitwear."
 category: Ad packs
 slug: mens-clothing-ad-examples
-date: 2026-12-18
+date: 2026-12-29
 checked: December 2026
 review: true
 batch: 9
 order: 3
 steps:
-  - name: "Bring your store into AdRender"
-    text: "In Brands & Campaigns, connect your Shopify store or scan your website so your logo, colors, voice and products come in."
-  - name: "Make a campaign for one product or offer"
-    text: "Set up a campaign for one shirt, a bundle or a season so every hook stays on that angle."
-  - name: "Pick men's clothing templates"
-    text: "Search Templates for fabric close-ups, fit shots and outfit carousels, choose image or video, and press Use."
-  - name: "Add your photos and render the sizes"
-    text: "Pick brand and product in the cockpit, upload your own photos with +, choose Portrait and Story/Reel, and press Render."
-  - name: "Make the stretch test video and download"
-    text: "Clone a fit test video for your brand, add your own music, download PNG, JPG or MP4 and check every price and claim."
+  - name: "Connect your brand"
+    text: "Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your shirts, tees and trousers as well."
+  - name: "Pick the ads you like"
+    text: "In Browse Templates, search 100M+ real ads for \"linen shirt men\" or \"men's t-shirt bundle\" and press Use on each one you want. Up to 50 templates fit in one batch."
+  - name: "Choose the product and sizes"
+    text: "Pick your brand and your shirt, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt."
+  - name: "Render, check, download"
+    text: "The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta, TikTok or Google."
 faq:
-  - q: "What do men want to see in a clothing ad?"
-    a: "Mostly practical answers: how it fits on their build, what the fabric feels like, how to care for it and whether it is worth the price. Close-ups, fit shots on different builds and simple price math tend to answer those faster than lifestyle shots alone. Test to see what your buyers respond to."
-  - q: "Do bundle offers work in men's clothing ads?"
-    a: "They often suit basics like tees, socks and underwear, where buyers want several of the same thing. Show the per-item price next to the bundle price. Only show a 'regular' price you really charge."
-  - q: "Should I use influencers or creators for men's clothing ads?"
-    a: "Creator videos can work well, especially for fit and styling. If a creator got free product or payment, the FTC says that connection should be disclosed in the video itself, not only in the caption. AdRender can also render creator-style videos from templates for your own products."
-  - q: "What size should men's clothing ads be?"
-    a: "Portrait 1080 x 1350 for Feed and Story/Reel 1080 x 1920 for Reels, Stories and TikTok cover most placements. Add Square 1080 x 1080 for carousels."
+  - q: "Do men's clothing ads need a model?"
+    a: "No. The flat lay on this page has no model, and it is one of the easiest to make from product photos you already have. For fit questions, people help."
+  - q: "How many menswear ads should I test at once?"
+    a: "Start with three that do different jobs, such as an offer, a flat lay and a category close-up. In AdRender that is three templates in one render, so testing three costs you minutes."
+  - q: "Can I run the same template for every product?"
+    a: "Yes. Keep the template in the cockpit, change the product and render again. That is the quickest way to give each shirt its own ad."
+  - q: "Do I have to write the headline?"
+    a: "No. AdRender writes hooks, headlines and calls to action for each product, and you can load copy you already have from a brand document."
 related:
   - /guides/fashion-ad-pack
   - /guides/womens-clothing-ad-examples
   - /guides/streetwear-ad-examples
   - /guides/shoe-ad-examples
-  - /guides/bundle-ads-for-shopify
   - /lp/shopify-ad-maker
 ---
 
-**Men's clothing ads work when they skip the mood board and answer practical questions: how it fits on my build, what the fabric is like up close, how often I have to iron it and whether it is worth the money. This pack gives you five ready-to-copy ads for shirts, chinos and basics: a fabric close-up, a fit-by-build lineup, a three-looks carousel, a bundle offer and a stretch test video, each with a visual brief, hook and caption.**
+**Six real menswear ads on the left, six finished ads for one brand on the right. Each pair started as an ad in AdRender's catalogue of 100M+, and each one came back with a different logo, different clothes and different copy.**
 
-This pack is part of the [fashion ad pack](/guides/fashion-ad-pack).
+This page is part of the [fashion ad pack](/guides/fashion-ad-pack).
 
-## What men's clothing shoppers need to see in an ad
+## The brand we used
 
-- **Fit on their build.** Slim, athletic and broad builds wear the same size very differently. Show more than one, with chest or waist size.
-- **Fabric up close.** Weave, weight and texture, ideally in a macro shot. Many men buy on feel, and a photo has to stand in for touch.
-- **Care in one line.** "Machine wash, hang dry" or "no ironing needed" (only if true) can be the deciding line for a work shirt.
-- **Movement.** Can you sit, reach and bike in it? Stretch and range of motion matter for chinos and dress shirts.
-- **Value over time.** Price per item in a bundle, or how it holds up after many washes, if you can show it honestly.
-- **How to wear it.** Many buyers want a simple formula: what to pair it with for work, weekend and evening.
+The same clothing label as our women's page, this time with its men's shirt and tee. Because the brand was already connected, the only new step was choosing a different product.
 
-## The ad pack
-
-### 1. The fabric close-up
-
-```visual
-id: FASH-03-01
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Extreme close-up of a light blue oxford cloth shirt collar and top button, the basket weave clearly visible, soft side light from the left, shallow depth of field, a small inset circle in the bottom right corner showing the full shirt on a hanger
-text on ad: "Look closer: real oxford cloth" and a small line "100% cotton, $58"
-template: a macro fabric detail ad for menswear from Templates (search "oxford shirt close up")
-save as: /ad-packs/fashion/mens-clothing-ad-examples-01.jpg
+```brandkit
+logo: Logo
+product: Shirt
+product: Tee
+product: Fabric close-up
 ```
 
-**Hook:** "Look closer: real oxford cloth"
+## Six men's clothing ads, before and after
 
-**Primary text:** "The Ridge oxford in 100% cotton, with a button-down collar that keeps its shape. Machine wash, hang dry. $58."
+### 1. The framed offer
 
-**Why it works:** It replaces touch with sight. The inset of the full shirt keeps the detail shot from feeling abstract.
-
-**Best for:** Cold audiences in Feed. Also Pinterest.
-
-### 2. Fit by build
-
-```visual
-id: FASH-03-02
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Three men of different builds (slim, athletic, broad) standing side by side in the same khaki stretch chinos and plain white tees, full length, plain light gray studio wall, even soft light, relaxed stance, small label under each man
-text on ad: Headline "Same chino, three builds" and labels "Slim fit, 30W", "Athletic fit, 32W", "Relaxed fit, 36W"
-template: a menswear group fit comparison ad from Templates (search "chino fit guide")
-save as: /ad-packs/fashion/mens-clothing-ad-examples-02.jpg
+```pair
+id: MEN-1
+template: https://adrender.b-cdn.net/shared-templates/lGIf6QXY0xQadzGf6UZl/0.jpg | Man in a gray tee leaning on an old pickup at sunset, with a thin frame, a bold headline and an offer bar
+output: The brand's tee with its own offer in the bar
 ```
 
-**Hook:** "Same chino, three builds"
+Headline on top, a real-looking guy in the middle, offer bar at the bottom. It is busy, but each part has its place. It suits a store that always has something running: a bundle, a free gift, a last-chance color.
 
-**Primary text:** "Slim, athletic or relaxed. Pick the cut for your build, not the other way around. Stretch cotton chinos, $68, free exchanges on size."
+### 2. The flat lay
 
-**Why it works:** It shows shoppers their own body type, and it tells them which cut to choose without a size chart.
-
-**Best for:** Cold audiences in Feed and Stories.
-
-### 3. One shirt, three looks
-
-```visual
-id: FASH-03-03
-format: Carousel ad (3 cards)
-size: Square 1080 x 1080 (1:1)
-shows: Card 1: man in a navy knit polo with gray trousers and loafers at an office desk, daylight; card 2: same polo with shorts and white sneakers at an outdoor cafe, bright midday light; card 3: same polo under an unstructured tan blazer with dark jeans at a restaurant entrance at dusk
-text on ad: Card 1 "Work", card 2 "Weekend", card 3 "Dinner", small "$54" on each card
-template: a menswear carousel showing one item styled three ways from Templates (search "how to style polo")
-save as: /ad-packs/fashion/mens-clothing-ad-examples-03.jpg
+```pair
+id: MEN-2
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/d071a405-9464-40b5-99c1-ca981afc9785/0.jpg | Palm-print shirt and white shorts laid flat on pale blue with a cap, sunglasses and a drink
+output: The brand's shirt laid flat with matching accessories
 ```
 
-**Hook:** "One polo, three looks, zero thinking"
+No model at all. The shirt is laid out with the things you would wear or carry with it, and the offer sits across the middle. If you only have product photos, start here.
 
-**Primary text:** "The Harbor knit polo works with trousers, shorts or under a blazer. Soft cotton knit that doesn't cling. $54."
+### 3. The dressed-up discount
 
-**Why it works:** It gives a simple outfit formula, which many men are looking for, and spreads the price across more occasions.
-
-**Best for:** Warm audiences and retargeting in Feed.
-
-### 4. The bundle math
-
-```visual
-id: FASH-03-04
-format: Static image ad
-size: Portrait 1080 x 1350 (4:5)
-shows: Three folded crew neck tees (white, heather gray, black) stacked on a dark wood surface, top-down view, crisp even light, a simple price tag graphic next to the stack
-text on ad: "3 tees for $75" and below it "That's $25 each, instead of $30"
-template: a bundle or multipack apparel ad from Templates (search "t-shirt 3 pack")
-save as: /ad-packs/fashion/mens-clothing-ad-examples-04.jpg
+```pair
+id: MEN-3
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/ee9ae219-766d-48de-8cfd-2e0647234420/0.png | Man in a tweed jacket and tie by a doorway, with a script logo and 40% off
+output: The brand's smart outfit with its discount
 ```
 
-**Hook:** "3 tees for $75"
+A discount that does not look cheap. The type is thin, the setting is warm, and the list of what is included is small. Use it for tailoring, shirts and gifts, where a loud sale ad would feel wrong.
 
-**Primary text:** "Heavyweight cotton tees that keep their shape after the wash. Buy one for $30 or grab the 3-pack for $75. Mix any colors."
+### 4. The full outfit, seated
 
-**Why it works:** Basics are bought in multiples, and showing the per-item saving makes the offer clear in one glance. Only use $30 as the comparison if that is the price you really charge for a single tee.
-
-**Best for:** Warm audiences and retargeting in Feed and Stories.
-
-### 5. The sit, reach, walk test
-
-```visual
-id: FASH-03-05
-format: Video ad (15 seconds)
-size: Story/Reel 1080 x 1920 (9:16)
-shows: 0-2s hook text over a man in navy stretch chinos and a white oxford shirt standing in a bright apartment; 2-5s he sits down low on a sofa and crosses one leg, camera at knee height; 5-8s he reaches up to a high shelf, shirt stays tucked; 8-11s he walks out the door and down stairs, side view; 11-13s close-up of hands pulling the chino fabric to show stretch; 13-15s end card with folded chinos, price and call to action
-text on ad: "Sit, reach, walk. Still looks sharp." then "Stretch chinos, $68" then "Shop now"
-template: a menswear movement or stretch test video from Templates (search "stretch pants test")
-save as: /ad-packs/fashion/mens-clothing-ad-examples-05.mp4
+```pair
+id: MEN-4
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/f7414a12-800c-4db9-bc44-24180c0e7737/0.jpg | Man in light denim sitting in a wooden chair on a wood floor, brand name in white
+output: The brand's denim outfit with its name in the corner
 ```
 
-**Hook:** "Sit, reach, walk. Still looks sharp."
+Head to toe denim, shot from above, with only a name on it. The pose shows how the jacket and jeans sit when you are not standing up straight. It is a good second ad for people who saw your offer first.
 
-**Primary text:** "Chinos that move when you do. Cotton with a little stretch, a clean taper and a waistband that doesn't dig in. $68."
+### 5. The category close-up
 
-**Why it works:** It shows comfort in action instead of claiming it, and the everyday moves make it easy to picture a workday in them.
+```pair
+id: MEN-5
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/9c9bab15-233b-417d-8286-fa16d88057bc/0.jpg | Close shot of a man in a patterned knit and cream beanie outdoors, headline Men's Knitwear
+output: The brand's knit close up with a category headline
+```
 
-**Best for:** Cold audiences in Reels, Stories and TikTok. You can also add a real review to the end card later, using "[a real customer review, word for word]" with the customer's permission.
+The headline is the category. That sounds dull, but it tells the right person exactly what they will find after the click. Swap in shirts, chinos or outerwear and run one per collection.
 
-## Sizes to render
+### 6. The holiday outfit sale
 
-| Ad | Format | Sizes to render |
+```pair
+id: MEN-6
+template: https://adrender.b-cdn.net/4dbfc391-7bee-4261-bb2a-967060f1ca6e/saved-templates/920fc608-7235-4aa3-ab5a-b8decc5e6de8/0.jpg | Man in a red linen shirt and shorts on a beach with a sale headline
+output: The brand's matching set outdoors with its sale line
+```
+
+A full summer outfit in the place you would wear it, and a sale line across the chest. The background does the selling, so keep your own headline short.
+
+## The same six as Stories
+
+```adset
+ad: The framed offer, Story size (MEN-1S)
+ad: The flat lay, Story size (MEN-2S)
+ad: The dressed-up discount, Story size (MEN-3S)
+ad: The full outfit, seated, Story size (MEN-4S)
+ad: The category close-up, Story size (MEN-5S)
+ad: The holiday outfit sale, Story size (MEN-6S)
+caption: Same six templates with the second size ticked, 1080 x 1920. No redesign and no cropping by hand.
+```
+
+## Make a batch like this for your own brand
+
+1. **Connect your brand.** Paste your website link and press Scan, or connect your Shopify store. Your logo, colors, voice and products come in, photos included. You can upload brand documents and extra pictures of your shirts, tees and trousers as well.
+2. **Pick the ads you like.** In Browse Templates, search 100M+ real ads for "linen shirt men" or "men's t-shirt bundle" and press Use on each one you want. Up to 50 templates fit in one batch.
+3. **Choose the product and sizes.** Pick your brand and your shirt, then tick the sizes. Six templates in Portrait and Story/Reel make 12 ads. You do not have to write a prompt.
+4. **Render, check, download.** The number of ads and the token cost show next to the Render button. When they are ready, check the product, price and claims, then upload to Meta, TikTok or Google.
+
+Want more? Add variations. Six templates, two sizes and five variations is 60 ads from the same press of the button.
+
+## What to search for in the catalogue
+
+| Search | What comes up | Good for |
 | --- | --- | --- |
-| 1. Fabric close-up | Static image | Portrait, Square |
-| 2. Fit by build | Static image | Portrait, Story/Reel |
-| 3. One shirt, three looks | Carousel (3 cards) | Square |
-| 4. Bundle math | Static image | Portrait, Story/Reel |
-| 5. Stretch test video | Video, 15 seconds | Story/Reel, Portrait |
+| t-shirt bundle men | Price per shirt, color stacks | Basics sold in packs |
+| oxford shirt | Clean fabric close-ups | Workwear |
+| men's outfit flat lay | Layouts with no model | Stores with product photos only |
+| men's knitwear | Cold-weather settings | Autumn and winter launches |
 
-## Rules to check before you run men's clothing ads
+Found a brand whose ads you like? On a paid plan, press Track and their new ads are saved to a folder for you.
 
-Checked December 2026. General information, not legal advice.
+## What men's clothing shoppers check first
 
-- **Fiber names and fiber trademarks.** The FTC's textile labeling guide says internet ads are written advertising, and if a written ad names or implies a fiber, the fiber content from the label must appear in the ad, minus the percentages. If you use a fiber trademark, disclose the fiber content at least once in the ad, close to the trademark.
-- **"Made in USA".** The FTC's Made in USA guidance says an unqualified claim means all or virtually all of the product is made in the US, with final assembly or processing here and negligible foreign content. For online textile products, descriptions must say made in USA, imported, or both.
-- **Bundle and sale prices.** The FTC's Guides Against Deceptive Pricing say a former or regular price should be the actual price you offered the item at on a regular basis for a reasonably substantial period.
-- **Creator videos.** The FTC's guide for influencers says free or discounted products count as a material connection, and the disclosure should be in the video itself, not only in the description.
+Put these in your note or your brand document, and they can go straight into the ad.
 
-## Make this pack in AdRender
+- **Fit on their build.** Name the model's height and size, or show two builds.
+- **Fabric.** Weight, weave and stretch in one line.
+- **Care.** "Machine wash, hang dry" can close the sale on a work shirt.
+- **Price per item.** If you sell packs, do the math for them.
 
-1. **Bring your store in.** In Brands & Campaigns, connect your Shopify store (any plan, including Free) or press Add and Scan your website. Logo, colors, voice, audience and products come in, and each product gets hooks, headlines and calls to action with a performance score and a safety check against AdRender's banned-words list and words likely to be banned by Meta.
-2. **Make a campaign for one product or offer.** A campaign is one product, offer or season, such as "Stretch chinos" or "3-pack tees", so its copy stays on that angle.
-3. **Pick men's clothing templates.** Search Templates by keyword, niche and platform, for example "oxford shirt close up" or "chino fit guide", choose image or video, and press Use. On paid plans, Track brands you like and AdRender saves their new ads into a folder.
-4. **Add your photos and render.** In the cockpit, pick your brand and product. A note is optional, and "Improve prompt" expands a short one. Press + to upload your own photos. In Settings, pick Portrait (1080 x 1350), Story/Reel (1080 x 1920) or Square, set variations, and press Render. The token cost shows before you render.
-5. **Make the stretch test video and download.** Use Clone to remake a movement test template for your brand, or Playground to start from your prompt. The video follows the reference's aspect ratio and length and does not keep its music, so add your own. Download PNG, JPG or MP4 with no watermark, upload to Meta, TikTok or Google, and check product, price and every claim on each render.
+## Check before you launch
 
-## What it costs in AdRender
+Checked December 2026. General information, not legal advice. More in our guide to [ad claims and FTC rules](/guides/ad-claims-and-ftc-rules).
 
-The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 for 1,000 tokens and Scale is $299 for 3,500. No plan adds a watermark.
+- **Fiber names.** If your ad names a fiber, the FTC's textile guide wants the label's fiber content in the ad, without the percentages.
+- **Made in USA.** Unqualified, it means all or virtually all of the product was made in the US.
+- **Bundle prices.** The regular price you compare against has to be one you really charged.
 
-## Next step
+## Video works the same way
 
-Render the fit-by-build static and the stretch test video first, and test them against each other on a cold audience. If you sell basics, add the bundle math ad to your retargeting at the same time.
+Videos are made the same way. Switch the cockpit to Video, pick a video ad from the catalogue, choose the same brand and product, and press Render. The new video keeps the template's shape and length.
 
-If you get stuck, talk to us through the customer service chat or send us an email at info@adrender.app.
+## What it costs
 
-[Start free in AdRender](https://app.adrender.app/signup?src=guide-mens-clothing-ad-examples)
+An image ad starts at 1 token, so the 12 ads on a page like this one fit inside the 12 tokens the Free plan gives you every month. No card and no watermark. Solo is $19 a month for 150 tokens, and Growth is $49 for 400.
+
+[Make your first 12 ads free](https://app.adrender.app/signup?src=guide-mens-clothing-ad-examples)

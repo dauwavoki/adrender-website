@@ -1,0 +1,124 @@
+/** The ad pack blocks a guide can hold: the brand, a template next to its finished ad, and a row of ads. Used by guideMarkdown. */
+
+type FenceRow = { key: string; value: string }
+
+/** "key: value" lines. A key may repeat (product, ad). */
+function fenceRows(source: string): FenceRow[] {
+  return source
+    .split(/\r?\n/)
+    .map((line) => /^([A-Za-z][\w -]*):\s*(.*)$/.exec(line.trim()))
+    .filter((match): match is RegExpExecArray => match !== null)
+    .map((match) => ({ key: match[1].trim().toLowerCase(), value: match[2].trim() }))
+}
+
+const rowValue = (rows: FenceRow[], key: string) => rows.find((row) => row.key === key)?.value ?? ''
+
+/** "url | alt text" or, while the picture is still to come, just the alt text. */
+function picture(value: string): { src: string; alt: string } {
+  const [first = '', ...rest] = value.split('|').map((part) => part.trim())
+  return /^(https:\/\/|\/)/.test(first) ? { src: first, alt: rest.join(' ') } : { src: '', alt: first }
+}
+
+function AdTile({ value, waiting }: { value: string; waiting: string }) {
+  const { src, alt } = picture(value)
+  return src ? (
+    <a className="ad-tile" href={src} target="_blank" rel="noopener noreferrer">
+      <img src={src} alt={alt} loading="lazy" decoding="async" />
+    </a>
+  ) : (
+    <div className="ad-tile ad-tile--waiting">
+      <span>{waiting}</span>
+      {alt ? <small>{alt}</small> : null}
+    </div>
+  )
+}
+
+/**
+ * The brand an ad pack was made with. `product` repeats. Pictures are "url | alt"; with no url the tile says what is missing.
+ *
+ *   ```brandkit
+ *   name: Brand name
+ *   logo: /ad-packs/x/logo.png | Brand logo
+ *   colors: #112233, #ffcc00
+ *   product: /ad-packs/x/dress.jpg | Wrap dress
+ *   ```
+ */
+export function BrandKit({ source }: { source: string }) {
+  const rows = fenceRows(source)
+  const name = rowValue(rows, 'name')
+  const colors = rowValue(rows, 'colors')
+    .split(',')
+    .map((color) => color.trim())
+    .filter((color) => /^#[0-9a-f]{3,8}$/i.test(color))
+  return (
+    <figure className="blog-figure brand-kit">
+      <div className="brand-kit-row">
+        <AdTile value={rowValue(rows, 'logo')} waiting="Logo" />
+        {rows
+          .filter((row) => row.key === 'product')
+          .map((row) => (
+            <AdTile key={row.value} value={row.value} waiting="Product photo" />
+          ))}
+      </div>
+      {colors.length > 0 ? (
+        <div className="brand-kit-colors" role="img" aria-label={`Brand colors: ${colors.join(', ')}`}>
+          {colors.map((color) => (
+            <span key={color} style={{ background: color }} />
+          ))}
+        </div>
+      ) : null}
+      <figcaption>
+        {name ? `What we connected for ${name}: logo, colors and product photos.` : 'What we connected: logo, colors and product photos.'}
+      </figcaption>
+    </figure>
+  )
+}
+
+/**
+ * One ad template next to the ad made from it.
+ *
+ *   ```pair
+ *   id: WOM-1
+ *   template: https://... | What the template looks like
+ *   output: /ad-packs/x/wom-1.jpg | What the finished ad shows
+ *   ```
+ *
+ * No template picked yet: write `find:` with the search words instead of a url.
+ */
+export function AdPair({ source }: { source: string }) {
+  const rows = fenceRows(source)
+  const id = rowValue(rows, 'id')
+  const find = rowValue(rows, 'find')
+  return (
+    <figure className="blog-figure ad-pair" data-pair-id={id}>
+      <div className="ad-pair-row">
+        <div>
+          <AdTile value={rowValue(rows, 'template')} waiting={find ? `Template to pick. Search: ${find}` : 'Template to pick'} />
+          <p>The template</p>
+        </div>
+        <div>
+          <AdTile value={rowValue(rows, 'output')} waiting={`Finished ad goes here${id ? ` (${id})` : ''}`} />
+          <p>The finished ad</p>
+        </div>
+      </div>
+    </figure>
+  )
+}
+
+/** A row of finished ads. `ad` repeats: "url | alt". `caption` is optional. */
+export function AdSet({ source }: { source: string }) {
+  const rows = fenceRows(source)
+  const caption = rowValue(rows, 'caption')
+  return (
+    <figure className="blog-figure ad-set">
+      <div className="ad-set-row">
+        {rows
+          .filter((row) => row.key === 'ad')
+          .map((row, index) => (
+            <AdTile key={`${index}-${row.value}`} value={row.value} waiting="Finished ad" />
+          ))}
+      </div>
+      {caption ? <figcaption>{caption}</figcaption> : null}
+    </figure>
+  )
+}
