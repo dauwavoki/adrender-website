@@ -61,6 +61,15 @@ AdCreative.ai is the better fit if you want a performance score on each creative
 
 In AdRender you do not build the ad up from a size, text and a background. You start from one of 100M+ real ads that are already running in your niche, and AdRender remakes it in your brand.
 
+This is what that looks like. On the left is a real sale ad, in the middle our example brand's jacket, on the right what AdRender made from the two. The beach and the layout stayed. The clothes, the logo and the offer are ours.
+
+```pair
+id: MEN-6
+template: /ad-packs/fashion/templates/men-6.webp | Man in a red linen shirt and shorts on a beach with a sale headline
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket, front
+output: /ad-packs/fashion/ads/men-6.webp | A man on a beach in the varsity jacket with "25% off the new varsity" across the middle
+```
+
 1. **Add your brand.** In Brands & Campaigns press Add, type your website address and press Scan. Logo, colors, voice, audience and products fill in. Unlike a manual brand kit, nothing is typed by hand.
 2. **Review the profile.** Check the products and their ready ad copies. AdRender writes hooks, headlines and calls to action per product, and you can upload documents for it to pull copy from.
 3. **Pick templates.** Open Templates, search by niche and platform, and press Use on image or video ads. Each one goes into the cockpit.

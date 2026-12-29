@@ -67,6 +67,15 @@ The cost shows up at volume. Five sizes for three products in four variations is
 
 AdRender is not a general design tool. It is made for one job: ad creatives in your brand, in the sizes you need. You start from one of 100M+ real ads that are already running, not from an empty frame.
 
+Here is one from our example brand. In Figma this is a photo shoot, a cut-out and a few hours of layout. Here it was a template, a product photo and a short note.
+
+```pair
+id: JEW-4
+template: /ad-packs/fashion/templates/jew-4.webp | Hand holding five patterned snake chains in different colors in front of a white shirt
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: /ad-packs/fashion/ads/jew-4.webp | A woman wearing the pendant and holding four more in other stone colors, "The Impossible Pendant" above
+```
+
 1. **Add your brand.** In Brands & Campaigns, press Add, type your website and press Scan. Your logo, colors, voice and products are picked up for you.
 2. **Pick a template.** Search 100M+ real ads by niche and platform and press Use on a layout you like. You can also upload your own Figma export as a reference with the + button.
 3. **Choose product and sizes.** Pick the product, then open Settings to choose the ad sizes and the number of variations. AdRender offers 11 ad sizes covering Facebook, Instagram, LinkedIn, Google, TikTok and more.

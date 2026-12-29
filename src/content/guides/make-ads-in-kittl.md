@@ -91,6 +91,15 @@ Kittl's AI rules also say you cannot generate public figures, recognizable chara
 
 AdRender starts from your real product photos and from ads that are already running in your niche, so you pick a proven layout instead of designing one.
 
+If you design prints in Kittl, this is the next step. The artwork is on the back of a tee from our example brand, and the ad puts it on a person.
+
+```pair
+id: STR-5
+template: /ad-packs/fashion/templates/str-5.webp | Man seen from behind in a white oversized tee with a huge back print, sale text in the corner
+product: /ad-packs/fashion/products/tee-back.webp | Washed black tee, back, with a big wave print
+output: /ad-packs/fashion/ads/str-5.webp | The tee from behind with its wave print filling the frame, sale text in the corners
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in. Shopify stores can connect on every plan, including Free.
 2. **Read the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 3. **Pick templates.** Open Templates, search 100M+ real running ads by niche and platform, and press Use on a few with different angles.

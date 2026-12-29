@@ -94,6 +94,19 @@ The Ad Library is good at showing you what is out there. Turning a format you li
 | New ads from watched brands | You check back by hand | Tracked brands' new ads arrive in a collection |
 | Cost | Free | Free plan with 12 tokens a month; tracking from Solo |
 
+### From an ad you noticed to one of your own
+
+Here is that step in one picture: an ad worth saving, a tee from an example label we set up with our own logo, and the new ad.
+
+```pair
+id: STR-2
+template: /ad-packs/fashion/templates/str-2.webp | Man in a black tee and blue shorts carrying a gym bag, headline Gear for what's next
+product: /ad-packs/fashion/products/tee-front.webp | Washed black oversized tee, front
+output: /ad-packs/fashion/ads/str-2.webp | A man in the washed black tee and a cap carrying a gym bag, headline "Street style for what's next"
+```
+
+The structure carried over: one person, one bag, one line on a dark wall. The words, the clothes and the logo did not.
+
 ## Where the Ad Library fits best
 
 Use the Ad Library when you need the full public record for one advertiser on Meta, including political and issue ads with spend data, or when you want to check a specific ad someone told you about. It is free and it is Meta's own source.

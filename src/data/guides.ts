@@ -81,7 +81,7 @@ function optionalNumber(data: GuideFrontmatter, key: string, source: string): nu
 /** True while an ad pack still has a visual to make, or a picture line without a picture. */
 function hasEmptySlot(content: string): boolean {
   if (/^```visual/m.test(content)) return true
-  const blocks = content.match(/^```(?:brandkit|pair|adset)\r?\n[\s\S]*?^```/gm) ?? []
+  const blocks = content.match(/^```(?:brandkit|pair|adset|adsizes)\r?\n[\s\S]*?^```/gm) ?? []
   return blocks.some((block) =>
     block
       .split(/\r?\n/)

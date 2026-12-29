@@ -134,6 +134,18 @@ AdRender suits this kind of plan because it makes many ads per product quickly, 
 5. **Choose sizes and variations, then press Render.** Square (1080 x 1080), Portrait (1080 x 1350) and Story/Reel (1080 x 1920) cover feeds, Stories and Reels. Several renders run at once, and the token cost shows before you start.
 6. **Watch what competitors run.** On paid plans, press the Track icon on a template card to save a brand's new ads into a folder as they appear.
 
+### One gown, three stages
+
+The gown belongs to an example label we set up with our own logo. What changes from ad to ad is how much the reader is expected to know already.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/wom-3.webp | A woman laughing in the cobalt gown and a white fur jacket at night, "The Cobalt Edit" in script
+ad: /ad-packs/fashion/ads/wom-6.webp | Four women in a row, each in the gown in a different color, "The Art of the Gown" above
+ad: /ad-packs/fashion/ads/wom-2.webp | The cobalt gown on gray with $149 in very large type and "instead of $450" below
+caption: Cold: a mood and a name. Warm: the range and a starting price. Ready to buy: one item and its price.
+```
+
 ## What it costs in AdRender
 
 The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 and Scale $299. No plan adds a watermark.

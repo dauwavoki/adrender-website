@@ -64,6 +64,15 @@ The trade-off is the starting point. A design template gives you a layout, not a
 
 ## Same result in AdRender
 
+Before the steps, here is one we made. A fashion ad with two people and one tall headline, then the same layout with a gown from our example label.
+
+```pair
+id: WOM-1
+template: /ad-packs/fashion/templates/wom-1.webp | Two women in long wool and leather coats leaning together on a tan background, with a tall thin headline and a date
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-1.webp | Two women in the cobalt gown leaning together, "Sartorial Elevation, new season collection now live" across the middle
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products, with ready ad copy for each product. On Shopify, you can connect your store on any plan, including Free.
 2. **Pick a running ad as the template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on a Facebook image ad whose layout and hook you like. It goes into the cockpit, the bar at the bottom of the app.
 3. **Choose brand and product.** In the cockpit, choose image, then pick your brand and the product. Press + if you want to add your own product photos or other references.

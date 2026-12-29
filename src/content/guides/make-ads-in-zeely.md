@@ -87,6 +87,15 @@ The price page shows a second, higher price next to each offer plan ($49.95, $89
 
 In AdRender you do not pick a format from a short list. You pick an ad that is already running and AdRender rebuilds it around your product.
 
+Here is an example with a sneaker from our example brand. You see the shoe from the side and from the front in one photo, because the ad on the left was built that way.
+
+```pair
+id: SHO-5
+template: /ad-packs/fashion/templates/sho-5.webp | Legs from the knee down in gray running shoes resting on a dark block, logo on the left
+product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
+output: /ad-packs/fashion/ads/sho-5.webp | The sneakers on someone's feet, one foot up on a dark block, logo on the left
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Your logo, colors, voice, audience and products fill in, and each product gets hooks, headlines and calls to action with a performance score and a safety check. On Shopify, connect your store on every plan, including Free, and your products come in.
 2. **Pick templates.** Open Templates and search 100M+ real running ads by niche and platform. Press Use on several image or video ads with different angles.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product. Press + to add your own photos.

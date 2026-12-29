@@ -61,6 +61,19 @@ From LinkedIn's ad specs, checked December 2026:
 
 You can run more than one shape in the same campaign as separate ads and see which one gets the better click rate for your audience.
 
+### The three shapes with one ad in them
+
+Same product, same line. The necklace belongs to an example label we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/4x5.webp | Two stone pendants on violet with "Crafted For The Bold", portrait | 4:5 | 1080x1350
+ad: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square | 1:1 | 1080x1080
+row: 1
+ad: /ad-packs/fashion/sizes/1200x628.webp | Two stone pendants on violet with "Crafted For The Bold", wide feed banner | 1200 x 628 | 1200x628
+caption: Vertical, square and horizontal. The horizontal one has room for the words beside the product.
+```
+
 ## What tends to work in a LinkedIn ad
 
 LinkedIn ads compete with posts from colleagues and industry news. A few patterns help:

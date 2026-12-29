@@ -52,7 +52,7 @@ product: /ad-packs/fashion/products/sneakers-back.webp | The sneakers from the b
 
 ## Six shoe ads: template, product, finished ad
 
-How we made them: open the template, pick the product, type the headline and price in the note, press Render. All six are Portrait (4:5), in 2K.
+How we made them: open the template, pick the product, add a note, press Render. AdRender adapted most of the lines from the template. Where we wanted exact words, we typed them into the note. All six are Portrait (4:5), in 2K.
 
 ### 1. The movie poster
 

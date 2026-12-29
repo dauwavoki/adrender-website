@@ -107,6 +107,19 @@ These come from Meta's Advertising Standards in the Transparency Center, checked
 4. **Steer the claim.** In the cockpit, pick brand and product and write a short note such as "describe who it is for, no before-and-after", or press Improve prompt.
 5. **Choose sizes and variations, press Render**, and download from My Ads Library.
 
+### Keep the layout, replace the claim
+
+The ad on the left opens with a weight loss question, the kind of line that gets ads rejected. We kept its grid, its offer and its four icons, and wrote a new headline about the product. The leggings belong to an example label we set up with our own logo.
+
+```pair
+id: ACT-6
+template: /ad-packs/fashion/templates/act-6.webp | Side view of a woman in navy leggings on pink, with a one-plus-one offer, two folded pairs and four small icons
+product: /ad-packs/fashion/products/leggings-side.webp | Striped leggings, side
+output: /ad-packs/fashion/ads/act-6.webp | A woman in the striped set seen from behind, "Made for every step", a one-plus-one offer and four icons
+```
+
+Every line on the new ad is about the leggings, not about the body of the person reading it.
+
 ## What it costs in AdRender
 
 The token cost shows before you render, and failed renders return their tokens. The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, Pro $99 and Scale $299. No plan adds a watermark.

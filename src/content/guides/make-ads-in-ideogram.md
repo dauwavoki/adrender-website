@@ -102,6 +102,15 @@ Ideogram's pricing page says: "We do not claim ownership of your generated image
 
 AdRender starts from your real product photos and from ads that are already running in your niche, and it writes the copy for you.
 
+Lettering is where most image tools slip, so here is an example with plenty of it. The words and the style of the lettering follow the ad on the left, changed to fit our product.
+
+```pair
+id: KID-1
+template: /ad-packs/fashion/templates/kid-1.webp | Two girls in sequin party dresses laughing together among gold lights, with a large silver headline
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
+output: /ad-packs/fashion/ads/kid-1.webp | Two kids in the violet dino set among gold sparks, "Dressed to Sparkle and Play" above
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in. Shopify stores can connect on every plan, including Free.
 2. **Read the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check. Add negative words you never want used.
 3. **Pick templates.** Open Templates, search 100M+ real running ads by niche and platform, and press Use on text-led layouts if that is the style you want.

@@ -74,6 +74,24 @@ Browse Templates, which holds 100M+ real ads that are already running, searchabl
 
 Reusing a few templates keeps the look consistent across the catalog and makes results easier to compare.
 
+### Nine products, nine ads
+
+This is what a small catalog looks like when every product has its own ad. One example label, set up once with our own logo, and one template per product.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/wom-2.webp | The cobalt gown on gray with $149 in very large type and "instead of $450" below
+ad: /ad-packs/fashion/ads/men-4.webp | A man seated in the varsity jacket, shot from above, with the logo and the brand name in white
+ad: /ad-packs/fashion/ads/str-6.webp | The tee from the front on a man and from the back on a woman, with fabric weight and print method listed
+ad: /ad-packs/fashion/ads/act-1.webp | A woman in the striped set walking with a kettlebell, "Move everything" in heavy type across the middle
+ad: /ad-packs/fashion/ads/jew-5.webp | The gold chain and stone pendant floating over snow with a gold ribbon and pine branches
+ad: /ad-packs/fashion/ads/sho-6.webp | A runner in the sneakers in a low starting pose with the word "Unstoppable" as wide as the ad
+ad: /ad-packs/fashion/ads/swi-3.webp | The wave print bikini in four views with the headline "The Wave, now 60% off"
+ad: /ad-packs/fashion/ads/bag-4.webp | A hand holding the orange handbag against a white dress, "50% off the Origami Collection"
+ad: /ad-packs/fashion/ads/kid-4.webp | Eight kids in a row on white, each in the dino set in a different color
+caption: A gown, a jacket, a tee, leggings, a necklace, sneakers, a bikini, a handbag and a children's set.
+```
+
 ## Step 5: Render tier by tier
 
 For each product, choose the brand, the product and the template in the cockpit, set the sizes and variations in Settings, and press Render.

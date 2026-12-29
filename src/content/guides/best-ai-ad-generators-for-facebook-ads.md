@@ -72,6 +72,15 @@ We judged each tool on what matters for paid Meta ads:
 
 AdRender starts from a real ad instead of a blank canvas. You scan your website once, or connect your Shopify store, and AdRender fills in your logo, colors, voice, audience and products. Then you pick a template from 100M+ real ads that are already running, searchable by niche and platform, and AdRender remakes it with your brand and product.
 
+One we made: the ad on the left, a gown from an example label with our own logo, and the ad AdRender rendered.
+
+```pair
+id: WOM-5
+template: /ad-packs/fashion/templates/wom-5.webp | Woman in a black halter dress against a sand-colored wall with a four-word headline
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-5.webp | The cobalt gown against a sand-colored wall with the headline "Made To Turn Heads"
+```
+
 **What it does well for Facebook ads.** One render gives you several of 11 ad sizes, including Portrait (1080 x 1350) for Feed and Story/Reel (1080 x 1920), so you do not rebuild each placement by hand. Every product gets hooks, headlines and calls to action, each with a performance score and a safety check. The safety check compares your copy with a banned-words list plus words likely to be banned by Meta, which helps before you send an ad to review. Video comes from the same cockpit: Clone remakes a template video for your brand, and Playground makes a new video from your prompt, with a template optional. Videos run up to 45 seconds on Pro quality in Saver mode and match the reference video's aspect ratio. Paid plans can track other brands, from 20 on Solo to unlimited on Scale, so new ads from brands you follow land in your folders.
 
 **Where it falls short.** AdRender does not publish ads or manage campaigns. You download PNG, JPG or MP4 files and upload them in Ads Manager. Clone and Playground videos do not keep the reference ad's music, so add your own track if the ad needs one. Fonts follow your notes as closely as the render allows, but exact typefaces are not promised.

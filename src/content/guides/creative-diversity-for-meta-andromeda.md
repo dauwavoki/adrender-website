@@ -83,6 +83,21 @@ These are reasonable readings of a retrieval system that matches ads to people, 
 
 Variations still have a place: once a concept works, testing two headlines on it is how you improve it. The [creative testing framework](/guides/ad-creative-testing-framework) covers that. The point here is the mix: most of the set should be different ideas.
 
+### Six concepts for one gown
+
+This is what a varied set looks like when the product stays the same. Each ad has its own reason to stop: a launch, a price, a mood, an evening out, a headline and a range. The products on this page belong to an example label we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/wom-1.webp | Two women in the cobalt gown leaning together, "Sartorial Elevation, new season collection now live" across the middle
+ad: /ad-packs/fashion/ads/wom-2.webp | The cobalt gown on gray with $149 in very large type and "instead of $450" below
+ad: /ad-packs/fashion/ads/wom-3.webp | A woman laughing in the cobalt gown and a white fur jacket at night, "The Cobalt Edit" in script
+ad: /ad-packs/fashion/ads/wom-4.webp | A woman dancing in the cobalt gown in a dim hotel room, white AdRender logo above her
+ad: /ad-packs/fashion/ads/wom-5.webp | The cobalt gown against a sand-colored wall with the headline "Made To Turn Heads"
+ad: /ad-packs/fashion/ads/wom-6.webp | Four women in a row, each in the gown in a different color, "The Art of the Gown" above
+caption: One product, six ideas. Each one started from a different real ad.
+```
+
 ## Plan a diverse set in four lists
 
 1. **Reasons to buy.** Price, quality, speed, a problem solved, a result, social proof, a gift moment. Write the three or four that are true for your product.

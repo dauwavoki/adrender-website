@@ -58,6 +58,19 @@ If version A has a new hook, a new image and a new offer, and it wins, you do no
 
 Two to five versions is a practical range. More versions need more budget and time before any one of them has enough results to judge.
 
+### What one change looks like
+
+Here is a pair you could test tomorrow. The bags are the same, the offer is the same and so is the four-part layout. Only the mood is different. The products on this page belong to an example label we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/bag-5.webp | Four squares with the handbag in orange and violet, on people and on plinths, sale label in the center
+ad: /ad-packs/fashion/ads/bag-6.webp | Four soft beige and pink squares with the handbag in orange and violet, sale label in the middle
+caption: Same product and same 50% off. Bold color on the left, soft beige and pink on the right.
+```
+
+If one wins clearly, you have learned which mood your buyers like, and you can use that in the next ten ads.
+
 ## Step 3: Set up a fair test
 
 Each platform offers a way to split traffic:

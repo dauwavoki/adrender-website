@@ -78,6 +78,17 @@ Pinterest's feed is a grid of tall images. A 2:3 Pin is the shape Pinterest reco
 
 Ideas-led ads often suit Pinterest better than hard sell. A recipe, a room setup, a routine or a how-to that features your product gives people a reason to save it.
 
+### A finished Pin in 2:3
+
+The template on the left is square. The Pin on the right was rendered at 1000 x 1500, so there is room for the chain above and the line below. The necklace belongs to an example label we set up with our own logo.
+
+```pair
+id: JEW-6
+template: /ad-packs/fashion/templates/jew-6.webp | Two gold medallion necklaces on dark green with the line A gift that means more
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: /ad-packs/fashion/sizes/2x3.webp | Two stone pendants on violet with "Crafted For The Bold", in the tall 2:3 Pin shape
+```
+
 ## Video and carousel Pins
 
 Video works for showing a product in use or a quick tutorial. Pinterest recommends 6 to 15 seconds, and shapes from 1:1 to 9:16 are all supported. A 2:3 or 9:16 video takes up more of the feed.

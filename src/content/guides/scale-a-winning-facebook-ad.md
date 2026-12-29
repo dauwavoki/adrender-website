@@ -118,6 +118,18 @@ Meta's October 2026 article on its ads system recommends supplying more creative
 
 Add the new versions as a batch, alongside the winner, and let the results decide which carry the extra budget.
 
+### A family of three
+
+One jacket, one kind of ad, three offers and three places. If the first one is your winner, the other two are its relatives. The jacket belongs to an example label we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/men-2.webp | A man in the varsity jacket beside a car with "20-60% off almost everything" across his chest
+ad: /ad-packs/fashion/ads/men-3.webp | A man in the varsity jacket in a warm doorway, script logo, $50 off and a code
+ad: /ad-packs/fashion/ads/men-6.webp | A man on a beach in the varsity jacket with "25% off the new varsity" across the middle
+caption: 20 to 60% off outdoors, $50 off with a code indoors, and 25% off at the beach.
+```
+
 ## Common mistakes
 
 - **Doubling the budget overnight.** Meta's game docs say to spread a doubling over four to five days.

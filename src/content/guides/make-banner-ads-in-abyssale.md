@@ -78,6 +78,22 @@ For a whole catalog, repeat step 3 for each product, or set up one campaign per 
 | Bulk | Spreadsheet, API or integrations | Render per product from your scanned or synced catalog |
 | Output types | Images, GIF, MP4, HTML5, print PDF | Static ads in 11 sizes and video ads |
 
+### A banner set from one render
+
+A set from an example label we set up with our own logo. There was no master design to prepare: one real ad, one product photo and one line of text.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/160x600.webp | Two stone pendants on violet with "Crafted For The Bold", skyscraper | 160 x 600 | 160x600
+ad: /ad-packs/fashion/sizes/300x600.webp | Two stone pendants on violet with "Crafted For The Bold", half page | 300 x 600 | 300x600
+ad: /ad-packs/fashion/sizes/300x250.webp | Two stone pendants on violet with "Crafted For The Bold", medium rectangle | 300 x 250 | 300x250
+row: 1
+ad: /ad-packs/fashion/sizes/728x90.webp | Two stone pendants on violet with "Crafted For The Bold", leaderboard | 728 x 90 | 728x90
+row: 1
+ad: /ad-packs/fashion/sizes/320x50.webp | Two stone pendants on violet with "Crafted For The Bold", mobile banner | 320 x 50 | 320x50
+caption: Five banner sizes, each laid out for its shape.
+```
+
 ## What it costs in AdRender
 
 As of December 2026, Free gives you 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads. Growth is $49 for 400 tokens, Pro is $99 for 1,000 and Scale is $299 for 3,500. The token cost shows before you render, and a failed render returns its tokens.

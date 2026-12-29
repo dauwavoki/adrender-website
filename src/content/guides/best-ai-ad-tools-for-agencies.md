@@ -73,6 +73,15 @@ We left out media buying platforms that manage ad accounts and bids. This page i
 
 AdRender starts from 100M+ real ads that are already running, searchable by niche and platform. You pick one that fits a client's niche, choose the client's brand and product, and AdRender renders it in several of 11 ad sizes at once, or as a video. For an agency, the useful parts are around that core:
 
+One we made for an example label with our own logo. Switch the brand in the cockpit and the same template works for the next client.
+
+```pair
+id: STR-2
+template: /ad-packs/fashion/templates/str-2.webp | Man in a black tee and blue shorts carrying a gym bag, headline Gear for what's next
+product: /ad-packs/fashion/products/tee-front.webp | Washed black oversized tee, front
+output: /ad-packs/fashion/ads/str-2.webp | A man in the washed black tee and a cap carrying a gym bag, headline "Street style for what's next"
+```
+
 - **A brand profile per client.** Scan each client's website and the logo, colors, voice, audience and products fill in. Shopify clients can connect their store on every plan, and you can upload assets and brand documents.
 - **Copy per product.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check against a banned-words list and words likely to be banned by Meta. That helps you catch words that can get an ad rejected before you spend.
 - **Brand tracking.** Track a client's competitors, and when they start running new ads, AdRender saves them into a folder for you. Solo tracks 20 brands, Growth 40, Pro 60 and Scale unlimited.

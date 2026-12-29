@@ -98,6 +98,22 @@ AdRender's sizes include the five core display banners: Medium Rectangle (300 x 
 
 The [every ad size page](/lp/every-ad-size) shows how the banners look side by side.
 
+### A finished banner set
+
+Five display sizes from one render. The necklace belongs to an example label we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/160x600.webp | Two stone pendants on violet with "Crafted For The Bold", skyscraper | 160 x 600 | 160x600
+ad: /ad-packs/fashion/sizes/300x600.webp | Two stone pendants on violet with "Crafted For The Bold", half page | 300 x 600 | 300x600
+ad: /ad-packs/fashion/sizes/300x250.webp | Two stone pendants on violet with "Crafted For The Bold", medium rectangle | 300 x 250 | 300x250
+row: 1
+ad: /ad-packs/fashion/sizes/728x90.webp | Two stone pendants on violet with "Crafted For The Bold", leaderboard | 728 x 90 | 728x90
+row: 1
+ad: /ad-packs/fashion/sizes/320x50.webp | Two stone pendants on violet with "Crafted For The Bold", mobile banner | 320 x 50 | 320x50
+caption: 300 x 250, 300 x 600, 160 x 600, 728 x 90 and 320 x 50. Even the smallest one keeps the product, the line and a button.
+```
+
 ## What it costs
 
 AdRender's Free plan includes 12 tokens a month with no card. Solo is $19 a month with 150 tokens, Growth $49 with 400, Pro $99 with 1,000 and Scale $299 with 3,500. Annual plans are cheaper per month and carry unused tokens forward, up to twice the monthly amount.

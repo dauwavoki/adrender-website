@@ -113,6 +113,19 @@ The grid is where Explore ads win or lose. Your ad sits next to organic posts th
 6. **Keep the primary text to the point.** Meta suggests 125 characters. The first line matters most, because the rest is cut off.
 7. **Make several versions.** Explore is built for discovery, so test angles that work for people new to you: the problem, the result, the price, the look.
 
+### An ad that fits the grid
+
+This one looks like a photo from someone's night out, and the gown is still the brightest thing in it. It belongs to an example label we set up with our own logo.
+
+```pair
+id: WOM-3
+template: /ad-packs/fashion/templates/wom-3.webp | Night-time flash photo of two women in sequins and faux fur with a collection name in script across the middle
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-3.webp | A woman laughing in the cobalt gown and a white fur jacket at night, "The Cobalt Edit" in script
+```
+
+Shrink it to a third of your screen and you can still see the dress. That is the test for Explore.
+
 ## Who Explore ads suit
 
 - **Products that are visual.** Fashion, beauty, home, food, travel and gadgets photograph well as a tile.

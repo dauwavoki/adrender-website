@@ -73,6 +73,15 @@ We left out tools that only make product photos, since we cover those in a separ
 
 AdRender starts from a real ad instead of a blank canvas or a prompt. You scan your website, or connect a Shopify store on any plan, and AdRender fills in your logo, colors, voice, audience and products. Then you search 100M+ real ads that are already running, by niche and platform, press Use on one you like, and AdRender remakes it with your brand and product.
 
+One we made: no shoot and no designer, just an ad we liked and photos of a bag from an example label with our own logo.
+
+```pair
+id: BAG-3
+template: /ad-packs/fashion/templates/bag-3.webp | Woman in a straw hat and navy sweatshirt with a tan pouch bag worn across her chest
+product: /ad-packs/fashion/products/bag-orange-corner.webp | Orange handbag, at an angle
+output: /ad-packs/fashion/ads/bag-3.webp | A woman in a straw hat holding the orange handbag to the camera, "Meet the Origami Bag"
+```
+
 **What it does well for a small business.** Setup takes a few minutes, and no prompt is needed. Each product gets hooks, headlines and calls to action written for it, each with a performance score and a safety check against a banned-words list plus words likely to be banned by Meta. You pick several of 11 ad sizes and render them together, so a Feed, Story and banner version come out of one render. Video is on every plan, including Free: Clone remakes a running video ad for your brand, and Playground makes a new video from your prompt. Downloads are PNG, JPG and MP4, with no watermark on any plan.
 
 **Where it falls short.** AdRender does not publish ads or manage campaigns. You download and upload. It is not a free-form design editor either, so if you want to move every element by hand, Canva suits you better. Clone and Playground videos do not keep the reference ad's music, so you add a licensed track yourself.

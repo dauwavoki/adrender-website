@@ -81,6 +81,15 @@ If you are not sure, test it. Run the same ad twice, once with a message-changin
 
 AdRender handles the step before Ads Manager: making the creative that Advantage+ works on. Instead of a blank layout, you start from one of 100M+ real ads that are already running, and AdRender remakes it in your brand.
 
+Here is an example of that step, with leggings from our example brand. Meta can brighten or crop an ad like this for you, but it needs the ad first.
+
+```pair
+id: ACT-4
+template: /ad-packs/fashion/templates/act-4.webp | Black leggings from the waist down with a small rounded photo of the brushed lining
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+output: /ad-packs/fashion/ads/act-4.webp | The striped leggings from the waist down with a small close-up of the hem
+```
+
 1. **Scan your brand once.** In Brands & Campaigns, press Add, type your website and press Scan. Your logo, colors, voice and products fill in, with ad copy lines for each product.
 2. **Pick a proven layout.** Open Templates and search 100M+ real ads by niche and platform. Press Use on one that fits your offer.
 3. **Choose the shapes you need.** In Settings pick the ad sizes, including square, 4:5 and 9:16, and how many variations you want.

@@ -75,6 +75,15 @@ Placeit lists Facebook ad templates built around t-shirt mockups, where your des
 
 ## Same result in AdRender
 
+Placeit is known for mockups, so here is a tee. The ad on the left was made for leggings. We put in a flat photo of a tee from our example brand, and it came back worn, with the headline in place.
+
+```pair
+id: STR-1
+template: /ad-packs/fashion/templates/str-1.webp | Woman in black leggings and a white tee leaving a gym with a bag, headline Skip the outfit change
+product: /ad-packs/fashion/products/tee-front.webp | Washed black oversized tee, front
+output: /ad-packs/fashion/ads/str-1.webp | A man in the washed black tee leaving a gym with a bag, headline "Skip the outfit change"
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products, so your brand is applied without picking fonts and colors by hand. On Shopify, you can connect your store on every plan, including Free.
 2. **Pick a running ad as the template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on an ad whose layout and hook you like. You can add several, image and video.
 3. **Choose brand and product.** In the cockpit, choose image, then your brand and the product. Press + to add your own product photo or mockup as a reference.

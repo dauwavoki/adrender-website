@@ -57,6 +57,15 @@ Canva is the better fit when you want full control of a layout or need the same 
 
 AdRender starts from a different place. Instead of a generic layout, you start from an ad that is already running, and AdRender remakes it for your brand. You pick from 100M+ real ads, so you are not designing the structure yourself.
 
+Here is one we made this way. The ad on the left shows four outfits in a row. Our example label has one gown, so AdRender rendered it in four colors.
+
+```pair
+id: WOM-6
+template: /ad-packs/fashion/templates/wom-6.webp | Four women standing in a row on light gray, each in a different outfit, with a small headline above
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-6.webp | Four women in a row, each in the gown in a different color, "The Art of the Gown" above
+```
+
 1. **Open Brands & Campaigns and add your brand.** Press Add, type your website address and press Scan. Logo, colors, voice, audience and products fill in for you. If you use Shopify, you can also connect your store and pull your catalog in.
 2. **Review the profile.** Check the colors, the voice and the products with their ready ad copies. Change anything that is off.
 3. **Open Templates and pick an ad.** Search the library, then press Use on the image or video ads you like. Each one goes into the cockpit, the bar at the bottom of the app.

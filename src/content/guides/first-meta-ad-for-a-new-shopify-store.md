@@ -68,6 +68,18 @@ Meta's Performance 5 guidance recommends varying creative format, such as image,
 
 Keep claims honest. Meta's advertising standards ban deceptive or exaggerated claims about what a product does, and a new account has no history to fall back on if an ad is rejected.
 
+### Three angles for one sneaker
+
+The sneaker belongs to an example label we set up with our own logo. These three would make a fair first test.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/sho-3.webp | Two hands holding the sneaker beside the headline "The 6pm stride is real"
+ad: /ad-packs/fashion/ads/sho-5.webp | The sneakers on someone's feet, one foot up on a dark block, logo on the left
+ad: /ad-packs/fashion/ads/sho-4.webp | A woman carrying the sneakers, "strike a pose", $129 with $199 crossed out in the corner
+caption: The detail, the product in use, and the price.
+```
+
 ## Launch one simple campaign
 
 - **One campaign aimed at sales**, optimizing for purchases on your website.

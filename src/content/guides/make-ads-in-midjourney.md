@@ -97,6 +97,15 @@ For performance ads the gaps are:
 
 AdRender starts from your real product photos and from ads that are already running, so the layout, copy and brand come with the render.
 
+Here is an example with a jacket from our example brand. The scene is as styled as anything you would prompt for, but the logo, the price and the product are the real ones.
+
+```pair
+id: MEN-5
+template: /ad-packs/fashion/templates/men-5.webp | Man in a dark leather jacket and jeans leaning on a wall of old televisions on a red floor, short brand line beside him
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket, front
+output: /ad-packs/fashion/ads/men-5.webp | A man in the varsity jacket leaning on a wall of old televisions in a violet and orange room
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in. Shopify stores can connect on every plan, including Free.
 2. **Read the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 3. **Pick templates.** Open Templates, search 100M+ real running ads by niche and platform, and press Use on several with different angles.

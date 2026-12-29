@@ -124,6 +124,19 @@ A brief maps closely onto how AdRender works, so most of it becomes settings rat
 5. **Deliverables.** In Settings pick sizes from 11 options, such as Portrait (1080 x 1350) and Story/Reel (1080 x 1920), and the number of variations, then press Render. Video follows the reference clip's length, up to 45 seconds.
 6. **Approval.** Team workspaces, on paid plans, let you invite teammates or clients into a workspace with its own ad library, so the approver sees the ads where they were made.
 
+### A real note and the ad it made
+
+This is how short a brief can be once the layout is chosen. Our note asked for a headline, "Meet the Origami Bag", one line under it, "One bag, folded by hand", the logo at the bottom, and no second bag. The bag belongs to an example label we set up with our own logo.
+
+```pair
+id: BAG-2
+template: /ad-packs/fashion/templates/bag-2.webp | Person in pink trousers and a striped shirt carrying a cream tote past a painted wall, collection headline
+product: /ad-packs/fashion/products/bag-orange-corner.webp | Orange handbag, at an angle
+output: /ad-packs/fashion/ads/bag-2.webp | Someone carrying the orange handbag past a painted wall, "Meet the Origami Bag" across the middle
+```
+
+The template answered everything else: the wall, the pose, the crop and where the words sit.
+
 ## What it costs in AdRender
 
 The Free plan has 12 tokens a month with no card. Solo is $19 a month for 150 tokens, up to 150 image ads or 12 video ads. Growth is $49 for 400 tokens, up to 400 image ads or 33 video ads. Pro is $99 and Scale $299. The token cost is shown before you render, so you can match the deliverables in the brief to your budget.

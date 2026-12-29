@@ -74,6 +74,15 @@ Pixelcut's AI Ads page describes talking-head and UGC-style video ads: you uploa
 
 In AdRender, the product photo is an input, and the layout comes from an ad that is already running.
 
+Here is one: a sale ad with a hand and a bag, a cut-out photo of the bag from our example brand, and the ad they became.
+
+```pair
+id: BAG-4
+template: /ad-packs/fashion/templates/bag-4.webp | Hand holding a small green croc-effect bag against a white pleated dress and tan wall, one-line offer
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag, front
+output: /ad-packs/fashion/ads/bag-4.webp | A hand holding the orange handbag against a white dress, "50% off the Origami Collection"
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products. On Shopify, connect your store on any plan, including Free, and your catalog syncs in with names, images, variants and prices.
 2. **Add a single product from a link if you need to.** In your campaign, open Products, choose Import from URL, paste the product link, press Fetch images, pick the images and press Import. AdRender writes hooks, headlines and calls to action for the product, each with a performance score and a safety check.
 3. **Pick a template.** Open Templates and search 100M+ real running ads by niche and platform. Press Use on the ads you like. You can add several, image and video.

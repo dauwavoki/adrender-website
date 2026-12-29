@@ -83,6 +83,15 @@ Google's help page also lists tools to trim a video into shorter versions and to
 
 AdRender does not ask you to describe the ad. You pick one that is already running and it is rebuilt around your product.
 
+Here is an example without any text on it, which suits Google's image assets well. The template is on the left, and a tee from our example brand went in.
+
+```pair
+id: STR-4
+template: /ad-packs/fashion/templates/str-4.webp | Man in a black tank and shorts standing beside a large black truck outside a brick building, no text
+product: /ad-packs/fashion/products/tee-front.webp | Washed black oversized tee, front
+output: /ad-packs/fashion/ads/str-4.webp | A man in the tee beside a black truck outside a brick building, no text
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products. On Shopify, you can connect your store on every plan, including Free.
 2. **Add the product from a link if you need to.** In your campaign, open Products, choose Import from URL, paste the product link, press Fetch images, choose the images and press Import. Each product gets hooks, headlines and calls to action, each with a performance score and a safety check, which you can trim to Google's text limits.
 3. **Pick templates.** Open Templates and search 100M+ real running ads by niche and platform. Press Use on a few image ads with different angles.

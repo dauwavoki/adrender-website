@@ -70,6 +70,20 @@ Some marketers add an agitate beat that makes the problem feel bigger. Keep it a
 4. **Close-up of the fix.** One tight photo of the problem going away, such as a lint shaver mid-stroke, with minimal text.
 5. **Carousel.** Card 1 shows the problem, card 2 the fix, card 3 the proof, card 4 the product and offer. Each card has to make sense on its own, because people swipe at different speeds.
 
+### A problem line on a finished ad
+
+This is the second layout from the list. The ad on the left names a small pain at the end of the day. Ours talks about the same hour and shows the padding. The sneaker belongs to an example label we set up with our own logo.
+
+```pair
+id: SHO-3
+template: /ad-packs/fashion/templates/sho-3.webp | Two hands folding back the collar of a gray loafer beside a headline about sore ankles
+product: /ad-packs/fashion/products/sneakers-side.webp | The sneaker from the side
+product: /ad-packs/fashion/products/sneakers-back.webp | The sneakers from the back
+output: /ad-packs/fashion/ads/sho-3.webp | Two hands holding the sneaker beside the headline "The 6pm stride is real"
+```
+
+Notice what it does not say. There is no medical promise, only a padded collar you can see.
+
 ## Video script templates
 
 **15 second version**

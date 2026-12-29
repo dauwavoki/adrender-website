@@ -75,6 +75,15 @@ Pencil's help center describes Agents in the left-hand panel of a workspace. Hov
 
 In AdRender you do not write a topic or chat through a brief. You pick an ad that is already running and AdRender rebuilds it around your product.
 
+Here is one from our example brand. The ad on the left frames the photo with the product's own print. AdRender picked up the idea and used our print instead.
+
+```pair
+id: SWI-1
+template: /ad-packs/fashion/templates/swi-1.webp | Floral bikini on a boat inside a white border, with the same floral print around the edge
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+output: /ad-packs/fashion/ads/swi-1.webp | The wave print bikini on a boat, framed by a border in the same print, "Best-sellers"
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products, and writes hooks, headlines and calls to action for each product, each with a performance score and a safety check. On Shopify, you can connect your store on every plan, including Free.
 2. **Pick templates.** Open Templates and search 100M+ real running ads by niche and platform. Press Use on several image or video ads with different angles. An ad that has been running for a long time is a useful signal that it is working for that brand.
 3. **Choose brand and product.** In the cockpit, pick your brand, then the product. Press + to add your own photos.

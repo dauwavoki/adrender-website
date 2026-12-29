@@ -120,6 +120,15 @@ For ads, the trade-offs are:
 
 AdRender takes your real product photos, including any you cleaned up or restaged in Product Studio, and remakes ads that are already running in your niche with your brand and product.
 
+This is the step from photo to ad, with a necklace from our example brand. The photo in the middle is the kind of clean shot Product Studio helps you make.
+
+```pair
+id: JEW-2
+template: /ad-packs/fashion/templates/jew-2.webp | Silver wreath pendant on a chain over wood and old paper in sunlight, a small inset photo, an offer line and a crossed-out price
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: /ad-packs/fashion/ads/jew-2.webp | The stone pendant in sunlight on wood and old paper, "Today only", $129 crossed out and $79
+```
+
 1. **Add your brand.** In Brands & Campaigns, scan your website or click Connect Shopify Store to sync your catalog, on every plan including Free. Logo, colors, voice, audience and products fill in.
 2. **Add the image.** Pick the product from your brand, or press **+** in the cockpit and upload the Product Studio image you downloaded.
 3. **Pick templates.** Search 100M+ real running ads by niche and platform, and press Use on a few with different angles. Clone keeps the template's layout and hook and swaps in your brand and product.

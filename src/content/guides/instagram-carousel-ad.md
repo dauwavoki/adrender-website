@@ -73,6 +73,18 @@ A carousel built for Facebook Feed uses 1:1 cards. On Instagram Feed, an image-o
 
 Do not crop a square design to 4:5 or a 4:5 design to 9:16. Text that sat in the middle ends up near an edge, and in Stories it ends up under the button.
 
+### Three 4:5 cards from one brand
+
+A range carousel: one product per card, one look across all of them. The label is an example we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/wom-5.webp | The cobalt gown against a sand-colored wall with the headline "Made To Turn Heads"
+ad: /ad-packs/fashion/ads/men-4.webp | A man seated in the varsity jacket, shot from above, with the logo and the brand name in white
+ad: /ad-packs/fashion/ads/str-2.webp | A man in the washed black tee and a cap carrying a gym bag, headline "Street style for what's next"
+caption: Three cards at 4:5. Each one makes sense alone, which matters because many people only see the first.
+```
+
 ## How Stories carousels behave
 
 Stories carousels act differently from Feed carousels:

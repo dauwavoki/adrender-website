@@ -89,6 +89,18 @@ You do not always need a whole new concept. Try the smallest change that resets 
 
 Keep the old ad paused rather than deleted, so you can compare and reuse what worked.
 
+### One product, three fresh ads
+
+This is how far you can move without touching the product. It is the same tee in all three. The products on this page belong to an example label we set up with our own logo.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/str-1.webp | A man in the washed black tee leaving a gym with a bag, headline "Skip the outfit change"
+ad: /ad-packs/fashion/ads/str-4.webp | A man in the tee beside a black truck outside a brick building, no text
+ad: /ad-packs/fashion/ads/str-5.webp | The tee from behind with its wave print filling the frame, sale text in the corners
+caption: A headline ad, a photo with no words, and the back print with a sale. The tee does not change.
+```
+
 ## Have replacements ready
 
 Fatigue is easier to handle when the next version already exists. Waiting a week for a designer while costs climb is where most of the money is lost.

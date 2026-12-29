@@ -59,6 +59,15 @@ Adobe Express is the better fit when you want to edit by hand, or when your team
 
 AdRender does not start from a blank layout or a stock template. You start from an ad that is already running in your niche, and AdRender remakes it in your brand. There are 100M+ real ads to search.
 
+Here is one we made. The template is a night-time party photo with a collection name in script. We added a gown from our example label, and this came back.
+
+```pair
+id: WOM-3
+template: /ad-packs/fashion/templates/wom-3.webp | Night-time flash photo of two women in sequins and faux fur with a collection name in script across the middle
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown, front
+output: /ad-packs/fashion/ads/wom-3.webp | A woman laughing in the cobalt gown and a white fur jacket at night, "The Cobalt Edit" in script
+```
+
 1. **Add your brand.** In Brands & Campaigns press Add, type your website address and press Scan. Logo, colors, voice, audience and products fill in. You do not build a brand kit by hand.
 2. **Check the profile.** Review the colors, the voice and the products with their ready ad copies, and fix anything that is off.
 3. **Pick templates.** Open Templates, search by niche or platform, and press Use on the image or video ads you like.

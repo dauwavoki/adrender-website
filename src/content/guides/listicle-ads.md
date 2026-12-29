@@ -57,6 +57,19 @@ The risk is the same as with any list you have seen online: padded items, vague 
 
 A fourth version is a listicle landing page, an article-style page that the ad sends people to. That is a landing page choice, not an ad format. The [native-style static ads guide](/guides/native-style-static-ads) and the [landing page guide](/guides/ad-landing-page-for-shopify) cover it.
 
+### Three facts on one image
+
+This is the single image version. The offer comes first, and three short facts with icons sit at the bottom. The leggings belong to an example label we set up with our own logo.
+
+```pair
+id: ACT-5
+template: /ad-packs/fashion/templates/act-5.webp | Smiling woman in bright blue leggings taking a phone from the pocket, with a one-plus-one offer and three icons
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+output: /ad-packs/fashion/ads/act-5.webp | A smiling woman in the striped set with a one-plus-one offer, three facts and the price
+```
+
+None of the facts is longer than three words. That is what makes it readable on a phone.
+
 ## Carousel or single image
 
 | Question | Single image | Carousel |

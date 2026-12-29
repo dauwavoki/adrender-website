@@ -102,6 +102,17 @@ Meta's developer documentation adds one rule worth knowing: you can only edit an
 - **Match the thumbnails.** If the cover shows a summer look, the products under it should belong to that look.
 - **Leave text light.** The headline and primary text do the explaining.
 
+### A square cover, from template to finished
+
+Two pieces, one line and nothing else, so the product pictures below it can do the selling. The necklace belongs to an example label we set up with our own logo.
+
+```pair
+id: JEW-6
+template: /ad-packs/fashion/templates/jew-6.webp | Two gold medallion necklaces on dark green with the line A gift that means more
+product: /ad-packs/fashion/products/necklace.webp | Gold chain with a violet, magenta and orange stone pendant
+output: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square
+```
+
 ## Common mistakes
 
 - **Storefront with a messy catalog.** Wrong prices or missing images show up in the ad.

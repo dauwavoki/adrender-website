@@ -88,6 +88,19 @@ These are starting points to test, not rules. Your product and audience decide.
 
 The [cold vs warm audiences guide](/guides/ads-for-cold-vs-warm-audiences) covers why the same ad can work for one group and not the other.
 
+### The same necklace, both ways
+
+One pendant from an example label we set up with our own logo, shown as an object and shown on a person.
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/jew-6.webp | Two of the stone pendants on deep violet with the line "Crafted For The Bold"
+ad: /ad-packs/fashion/ads/jew-4.webp | A woman wearing the pendant and holding four more in other stone colors, "The Impossible Pendant" above
+caption: Left: a studio look, all about the stones. Right: worn and held, so you see the size and the colors.
+```
+
+The first tells you what it is made of. The second tells you how big it is and how it looks on. Run both to the same audience and you will know which question your buyers have.
+
 ## How to test lifestyle against studio
 
 1. **Pick one product and one offer.** A test about images only means something if everything else stays the same.

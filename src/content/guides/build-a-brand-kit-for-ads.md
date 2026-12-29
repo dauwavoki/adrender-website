@@ -126,6 +126,26 @@ AdRender turns your website into a brand profile that every ad uses.
 
 After that, picking the brand in the cockpit applies its logo, voice, colors and copy to every ad you render from the 100M+ real ads in Templates, without a prompt.
 
+### One kit, three products
+
+This is the kit of an example label we set up with our own logo, and three ads made with it.
+
+```brandkit
+logo: /ad-packs/fashion/logo.webp | The AdRender logo
+colors: #7b4fd4, #d6409f, #d9778f, #e5484d, #f08a3d
+product: /ad-packs/fashion/products/gown-front.webp | Cobalt satin gown
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket
+product: /ad-packs/fashion/products/bag-orange-front.webp | Orange handbag
+```
+
+```adset
+shape: portrait
+ad: /ad-packs/fashion/ads/wom-4.webp | A woman dancing in the cobalt gown in a dim hotel room, white AdRender logo above her
+ad: /ad-packs/fashion/ads/men-5.webp | A man in the varsity jacket leaning on a wall of old televisions in a violet and orange room
+ad: /ad-packs/fashion/ads/bag-4.webp | A hand holding the orange handbag against a white dress, "50% off the Origami Collection"
+caption: Different products and different layouts. The logo and the brand stay the same.
+```
+
 ## How to check and fix the scan
 
 Treat the scan as a first draft. Open the brand and check each part against your kit:

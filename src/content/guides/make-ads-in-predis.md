@@ -59,6 +59,15 @@ Predis is the better fit if you want ads, captions and a posting calendar in one
 
 AdRender is built around paid ads rather than a content calendar, so the flow starts from an ad that is already running and not from a prompt. You pick it from 100M+ real ads, searchable by niche and platform.
 
+Here is one from our example brand: a holiday sale ad on the left, our bikini in the middle, and our own sale ad on the right.
+
+```pair
+id: SWI-5
+template: /ad-packs/fashion/templates/swi-5.webp | Woman laughing with her hair blowing at the beach, print name and 40% off across the middle
+product: /ad-packs/fashion/products/bikini-front.webp | Wave print bikini, front
+output: /ad-packs/fashion/ads/swi-5.webp | A woman laughing at the beach in the wave print bikini, "AdRender, now 40% off" across the middle
+```
+
 1. **Add your brand from your website.** In Brands & Campaigns press Add, type your website address and press Scan. Logo, colors, voice, audience and products fill in. You can also connect a Shopify store and sync your catalog on every plan, including Free.
 2. **Review the profile.** Check the colors, voice and products with their ready ad copies. AdRender can pull ad copy from your documents too, so you can upload them instead of writing it by hand.
 3. **Pick a template.** Open Templates and search by niche and platform. Press Use on the image or video ads you like.

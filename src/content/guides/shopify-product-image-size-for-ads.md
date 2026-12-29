@@ -105,6 +105,20 @@ Cropping your square photo into those shapes either cuts the product or leaves e
 1. **Leave space around the product.** If the product fills 75 to 90 percent of a square, as Google suggests, there is room to extend the background upward for 4:5 or 9:16 without squeezing it.
 2. **Shoot a few vertical frames too.** A 4:5 or 9:16 lifestyle shot from the same session saves rebuilding a scene later.
 
+### One product photo, four ad shapes
+
+The product photo stayed one square file. The ads around it were laid out for each shape. The necklace belongs to an example label we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/9x16.webp | Two stone pendants on violet with "Crafted For The Bold", tall Story size | 9:16 | 1080x1920
+ad: /ad-packs/fashion/sizes/4x5.webp | Two stone pendants on violet with "Crafted For The Bold", portrait | 4:5 | 1080x1350
+ad: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square | 1:1 | 1080x1080
+row: 1
+ad: /ad-packs/fashion/sizes/1200x628.webp | Two stone pendants on violet with "Crafted For The Bold", wide feed banner | 1200 x 628 | 1200x628
+caption: Stories, feed, square and a wide link ad.
+```
+
 ## Product video
 
 Shopify accepts product videos up to 10 minutes, 1 GB and 4K (4096 x 2160) as MP4, MOV or WebM, according to its help center. Meta's catalog takes video links up to 200 MB, so a long 4K product video may be too heavy for catalog video. For video ads, build short 9:16 and 4:5 cuts rather than reusing the product page video.

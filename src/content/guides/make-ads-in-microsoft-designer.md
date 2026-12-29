@@ -75,6 +75,15 @@ Microsoft's pages do not agree here. One support page describes a Brand kits opt
 
 ## Same result in AdRender
 
+First, an example. The ad on the left shows a family in matching knits. The one on the right has the same moment with a children's set from our example brand.
+
+```pair
+id: KID-5
+template: /ad-packs/fashion/templates/kid-5.webp | A family in matching patterned knits walking through a room, short headline and a button
+product: /ad-packs/fashion/products/kids-front.webp | Violet dino hoodie and joggers, front
+output: /ad-packs/fashion/ads/kid-5.webp | A family walking through a room, three children in the dino set, parents in violet and orange
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. AdRender fills in your logo, colors, voice, audience and products, so you do not rebuild a brand kit by hand. Shopify stores can connect on every plan, including Free.
 2. **Pick a running ad as the template.** Open Templates and search 100M+ real ads by niche and platform. Press Use on a Facebook or Instagram ad whose layout and hook you like.
 3. **Choose brand and product.** In the cockpit, choose image, then your brand and product. Press + to add your own product photos as references.

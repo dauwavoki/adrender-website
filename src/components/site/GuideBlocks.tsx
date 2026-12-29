@@ -1,3 +1,5 @@
+import type { CSSProperties } from 'react'
+
 /** The ad pack blocks a guide can hold: the brand, a template plus a product next to the finished ad, and a row of ads. Used by guideMarkdown. */
 
 type FenceRow = { key: string; value: string }
@@ -123,12 +125,12 @@ export function AdPair({ source }: { source: string }) {
   )
 }
 
-/** A row of finished ads. `ad` repeats: "url | alt". `caption` is optional. */
+/** Finished ads side by side. `ad` repeats: "url | alt". `shape: portrait` = 4:5 tiles (the default is 9:16). `caption` is optional. */
 export function AdSet({ source }: { source: string }) {
   const rows = fenceRows(source)
   const caption = rowValue(rows, 'caption')
   return (
-    <figure className="blog-figure ad-set">
+    <figure className={rowValue(rows, 'shape') === 'portrait' ? 'blog-figure ad-set ad-set--portrait' : 'blog-figure ad-set'}>
       <div className="ad-set-row">
         {rows
           .filter((row) => row.key === 'ad')
@@ -136,6 +138,47 @@ export function AdSet({ source }: { source: string }) {
             <AdTile key={`${index}-${row.value}`} value={row.value} waiting="Finished ad" />
           ))}
       </div>
+      {caption ? <figcaption>{caption}</figcaption> : null}
+    </figure>
+  )
+}
+
+/**
+ * One ad in several sizes, every picture in its real shape. `row` starts a new line; `ad` repeats: "url | alt | label | width x height".
+ *
+ *   ```adsizes
+ *   row: 1
+ *   ad: /ad-packs/x/size-9x16.webp | Necklace ad, tall | 9:16 | 1080x1920
+ *   caption: One template, one product, one render.
+ *   ```
+ */
+export function AdSizes({ source }: { source: string }) {
+  const rows = fenceRows(source)
+  const caption = rowValue(rows, 'caption')
+  const lines: string[][] = []
+  for (const row of rows) {
+    if (row.key === 'row' || (row.key === 'ad' && lines.length === 0)) lines.push([])
+    if (row.key === 'ad') lines[lines.length - 1].push(row.value)
+  }
+  return (
+    <figure className="blog-figure ad-sizes">
+      {lines.map((line, index) => (
+        <div className="ad-sizes-row" key={index}>
+          {line.map((value) => {
+            const [src = '', alt = '', label = '', size = ''] = value.split('|').map((part) => part.trim())
+            const [width, height] = size.split('x').map(Number)
+            const ratio = width > 0 && height > 0 ? width / height : 1
+            return (
+              <div className="ad-size" key={src} style={{ '--ratio': ratio } as CSSProperties}>
+                <a href={src} target="_blank" rel="noopener noreferrer">
+                  <img src={src} alt={alt} width={width || undefined} height={height || undefined} loading="lazy" decoding="async" />
+                </a>
+                <p>{label}</p>
+              </div>
+            )
+          })}
+        </div>
+      ))}
       {caption ? <figcaption>{caption}</figcaption> : null}
     </figure>
   )

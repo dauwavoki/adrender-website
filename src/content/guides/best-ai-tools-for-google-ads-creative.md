@@ -103,6 +103,21 @@ Pomelli builds a Business DNA profile from your website, with fonts, colors, ima
 
 AdRender starts from 100M+ real ads that are already running, searchable by niche and platform. You press Use on a few with different angles, such as a product demo, a review or an offer, and AdRender renders them with your brand and product. That is the variety Performance Max and Demand Gen asset groups need.
 
+Here is one ad in the shapes Google uses most, from a single render. The necklace belongs to an example label we set up with our own logo.
+
+```adsizes
+row: 1
+ad: /ad-packs/fashion/sizes/300x600.webp | Two stone pendants on violet with "Crafted For The Bold", half page | 300 x 600 | 300x600
+ad: /ad-packs/fashion/sizes/4x5.webp | Two stone pendants on violet with "Crafted For The Bold", portrait | 4:5 | 1080x1350
+ad: /ad-packs/fashion/sizes/1x1.webp | Two stone pendants on violet with "Crafted For The Bold", square | 1:1 | 1080x1080
+ad: /ad-packs/fashion/sizes/300x250.webp | Two stone pendants on violet with "Crafted For The Bold", medium rectangle | 300 x 250 | 300x250
+row: 1
+ad: /ad-packs/fashion/sizes/1200x628.webp | Two stone pendants on violet with "Crafted For The Bold", wide feed banner | 1200 x 628 | 1200x628
+row: 1
+ad: /ad-packs/fashion/sizes/728x90.webp | Two stone pendants on violet with "Crafted For The Bold", leaderboard | 728 x 90 | 728x90
+caption: Responsive ad shapes and three banner sizes.
+```
+
 For Google, pick these of its 11 sizes in one render:
 
 - **Feed Banner (1200 x 628)** for the required 1.91:1 landscape image.

@@ -126,6 +126,15 @@ For performance ads, watch for:
 
 AdRender starts from your real product photos and from ads that are already running in your niche, writes the copy and renders every size you pick in one go.
 
+An example with a jacket from our example brand. The warm doorway and the script logo style come from the ad on the left, and the offer and the code are ours.
+
+```pair
+id: MEN-3
+template: /ad-packs/fashion/templates/men-3.webp | Man in a tweed jacket and tie by a doorway, with a script logo and 40% off
+product: /ad-packs/fashion/products/jacket-front.webp | Navy and cream varsity jacket, front
+output: /ad-packs/fashion/ads/men-3.webp | A man in the varsity jacket in a warm doorway, script logo, $50 off and a code
+```
+
 1. **Add your brand.** Open Brands & Campaigns, press Add, type your website and press Scan. Logo, colors, voice, audience and products fill in. You can also upload assets, and Shopify stores can connect on every plan, including Free. The guide on [building a brand kit for ads](/guides/build-a-brand-kit-for-ads) covers what to gather.
 2. **Read the copy.** Each product gets hooks, headlines and calls to action, each with a performance score and a safety check.
 3. **Pick templates.** Open Templates, search 100M+ real running ads by niche and platform, and press Use on a few with different angles.

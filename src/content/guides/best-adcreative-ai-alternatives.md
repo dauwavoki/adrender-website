@@ -71,6 +71,15 @@ Our criteria:
 
 **What it is.** An AI ad maker that starts from one of 100M+ real ads that are already running, image and video, searchable by niche and platform, and remakes it with your brand and product.
 
+One we made: a two-for-one ad, leggings from an example label with our own logo, and the result.
+
+```pair
+id: ACT-5
+template: /ad-packs/fashion/templates/act-5.webp | Smiling woman in bright blue leggings taking a phone from the pocket, with a one-plus-one offer and three icons
+product: /ad-packs/fashion/products/leggings-front.webp | Black leggings with violet, magenta and orange stripes, front
+output: /ad-packs/fashion/ads/act-5.webp | A smiling woman in the striped set with a one-plus-one offer, three facts and the price
+```
+
 **Why switch to it.** Setup is one scan: type your website and press Scan, and your logo, colors, voice, audience and products fill in. Shopify stores can connect on every plan, including Free. Every product gets hooks, headlines and calls to action, each with a performance score and a safety check. Pick several of 11 ad sizes before you render, or press Use on a video template: Clone remakes it for your brand, and Playground makes a new video from your prompt, template optional. Videos run up to 45 seconds on Pro quality in Saver mode. The token cost shows before every render, failed renders return their tokens, and there is no watermark on any plan. You pay per render, not per download, and downloads are PNG, JPG and MP4.
 
 **Where it falls short.** It does not publish ads to your ad accounts, and it does not score the image itself the way AdCreative.ai's creative scoring does. Clone and Playground videos do not keep the reference ad's music, so add your own track.
