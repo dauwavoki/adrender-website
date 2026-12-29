@@ -3918,6 +3918,8 @@ html.dark .site-segment.is-inline button[aria-checked='true'] {
 .site-blog-body {
   width: min(680px, calc(100% - 32px));
   margin-inline: auto;
+  /* Long links and codes wrap instead of running off a phone screen. */
+  overflow-wrap: break-word;
 }
 
 .site-blog-title {
