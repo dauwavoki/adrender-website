@@ -45,11 +45,11 @@ function rememberLanding(): void {
 /**
  * Affiliate link (adr_ref / this visit): add ref, ref_click and ref_at to an app
  * link that has no other code on it, so the app keeps the same click even when
- * the link was rendered before the page knew about it. Founder links never
- * carry an affiliate code, and a link with another code keeps its own.
+ * the link was rendered before the page knew about it. Founding seat links keep
+ * the affiliate ref so the referrer can be credited. A link with another code
+ * keeps its own.
  */
 function addAffiliateRef(url: URL): void {
-  if (url.searchParams.has('founder')) return
   const ref = currentAffiliateRef()
   if (!ref) return
   const existing = url.searchParams.get('ref')

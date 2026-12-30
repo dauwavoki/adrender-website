@@ -1,5 +1,7 @@
 /**
  * Top promo banner. Change the offer, the link, or the last day it shows by editing this object.
+ * `show` hides the banner and the Add Discount! button when false; set it back to true
+ * (and a future `endsAt`) to bring both back.
  * `endsAt` is the last calendar day the banner is visible, through end of day in America/New_York.
  * The banner and the Add Discount! button both read from here.
  */
@@ -20,6 +22,7 @@ export const banner = {
   refCode,
   firstMonthOnly: true,
   href: 'https://app.adrender.app/?ref=' + refCode,
+  show: false as boolean,
   endsAt: '2026-12-31',
   wide: {
     before: '🎄 Holiday prices ✨ ',
@@ -48,7 +51,8 @@ export function bannerCalendarDate(now: Date = new Date()): string {
   return `${value('year')}-${value('month')}-${value('day')}`
 }
 
-/** Visible through the end of `banner.endsAt` in America/New_York. Hidden from the next calendar day. */
+/** Visible through the end of `banner.endsAt` in America/New_York. Hidden from the next calendar day. Hidden whenever `banner.show` is false. */
 export function isBannerActive(now: Date = new Date()): boolean {
+  if (!banner.show) return false
   return bannerCalendarDate(now) <= banner.endsAt
 }

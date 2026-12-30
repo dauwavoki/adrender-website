@@ -3103,6 +3103,174 @@ html.dark .pbf-card > .pbf-num {
   pointer-events: none;
 }
 
+/* Promo code box — same height, radius and fill as the billing switch. */
+.site-promo-code {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.site-promo-code-box {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: min(320px, 100%);
+  max-width: 100%;
+  height: 44px;
+  margin: 0;
+  padding: 2px;
+  overflow: hidden;
+  border: none;
+  border-radius: 8px;
+  background: var(--bg-soft);
+}
+
+.site-promo-code-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  padding: 0 10px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.site-promo-code-input::placeholder {
+  color: var(--text-muted);
+}
+
+.site-promo-code-input:focus {
+  outline: none;
+}
+
+.site-promo-code-box:focus-within {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.site-promo-code-apply {
+  flex: none;
+  height: 100%;
+  margin: 0;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+html.dark .site-promo-code-apply {
+  border-color: var(--border-strong);
+  background: #3a3836;
+  color: #f6f5f4;
+}
+
+.site-promo-code-apply:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.site-promo-code-applied {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0 4px 0 10px;
+}
+
+.site-promo-code-value {
+  flex: none;
+  max-width: 42%;
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.site-promo-code-offer {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.site-promo-code-remove {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.site-promo-code-remove:hover,
+.site-promo-code-remove:focus-visible {
+  color: var(--text-primary);
+  background: var(--bg-hover);
+}
+
+.site-promo-code-msg {
+  margin: 0;
+  max-width: min(320px, 100%);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.site-promo-code-msg.is-empty {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.site-promo-code.is-disabled .site-promo-code-box {
+  filter: grayscale(1) brightness(0.72);
+  pointer-events: none;
+}
+
+.site-promo-code.is-disabled .site-promo-code-msg {
+  color: var(--text-muted);
+}
+
 .site-annual-btn {
   overflow: visible;
 }

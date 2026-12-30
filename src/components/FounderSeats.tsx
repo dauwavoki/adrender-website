@@ -18,22 +18,24 @@ import {
 } from '../lib/founderSeatCounts'
 import { PrimaryLink } from './site/Buttons'
 
-/** Sign-up for a founder seat. Never carries an affiliate ref code. */
-function founderHref(planId: 'solo' | 'growth'): string {
-  const url = new URL(getSignupUrl())
-  url.searchParams.delete('ref')
-  url.searchParams.delete('ref_click')
-  url.searchParams.delete('ref_at')
+/** Sign-up for a founder seat. Keeps the affiliate ref so the link can credit the referrer. */
+function founderHref(planId: 'solo' | 'growth', signupUrl: string): string {
+  const url = new URL(signupUrl)
   url.searchParams.set('founder', planId)
   return url.toString()
 }
 
+/** Same href the prerender writes, so the first client paint matches the HTML. */
+const FOUNDER_SIGNUP_PRERENDER = 'https://app.adrender.app/signup'
+
 export function FounderSeats() {
   const [counts, setCounts] = useState<FounderSeatCounts | null>(null)
+  const [signupUrl, setSignupUrl] = useState(FOUNDER_SIGNUP_PRERENDER)
 
   useEffect(() => {
     if (!founder.show) return
     let cancelled = false
+    setSignupUrl(getSignupUrl())
     fetchFounderSeatCounts().then((next) => {
       if (!cancelled) setCounts(next)
     })
@@ -121,7 +123,7 @@ export function FounderSeats() {
                   {plan.cta}
                 </button>
               ) : (
-                <PrimaryLink href={founderHref(plan.id)} arrow={false} className="site-btn-block">
+                <PrimaryLink href={founderHref(plan.id, signupUrl)} arrow={false} className="site-btn-block">
                   {plan.cta}
                 </PrimaryLink>
               )}

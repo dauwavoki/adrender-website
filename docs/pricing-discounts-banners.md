@@ -9,7 +9,9 @@ Where the live values are kept in code (website repo `dauwavoki/adrender-website
 |---|---|
 | Plan prices, tokens, plan features, taglines | `src/data/pricing.ts` |
 | Token rates, top-up packs, model names | `src/components/TokenBuys.tsx` (`TOKEN_BUYS`) |
-| Promo banner: text, discount, affiliate code, end date | `src/data/banner.ts` |
+| Promo banner: text, discount, affiliate code, end date, on/off | `src/data/banner.ts` |
+| Promo code box | `src/components/PromoCodeBox.tsx` |
+| Promo code lookup | `src/lib/promoCode.ts` |
 | Founder seats: prices, seat limits, on/off | `src/data/founder.ts` (added on branch `feat/founder-seats-discount-button`) |
 | Founder seats card | `src/components/FounderSeats.tsx` |
 | Pricing section (cards, Monthly/Annual switch) | `src/components/Pricing.tsx` |
@@ -61,25 +63,46 @@ What a token sells for, per plan:
 
 - Every site discount is an affiliate code from Mark's in-house affiliate account (adrender.admin@gmail.com), set up in Admin → Affiliates. The website never invents a discount; it only shows and passes on a code.
 - Codes give **X% off the first month of a monthly plan**. Annual plans get no code discount (they are already 20% off).
-- The code travels to the app as `?ref=CODE` on the sign-up link (`getAppUrl` / `getSignupUrl` in `src/lib/appUrl.ts`). It is never shown as visible text on the site.
-- No discount ever applies to the founder seats.
+- The code travels to the app as `?ref=CODE` on the sign-up link (`getAppUrl` / `getSignupUrl` in `src/lib/appUrl.ts`). While the holiday banner is on, the code is not shown as visible text. When the banner is hidden, a typed or auto-filled code may show as visible text in the promo code box.
+- No discount ever applies to the founder seats. Founding seats still earn affiliates **$30** (Solo) or **$60** (Growth), paid once, when the customer comes through the referral link.
 
 ## 4. Promo banner
 
 - Text, discount and code live in `src/data/banner.ts`. Change them there only; the banner and the Add Discount! button both read from that file.
-- Current banner (from Dec 18, 2026): **"Holiday prices"**, **50% off your first month**, same code `BLACKFRIDDZF` as the Black Friday + Cyber Monday banner it replaced, shows through **Dec 31, 2026** (end of day, New York time).
+- `banner.show` is the on/off switch. It is **false** from Dec 30, 2026: the holiday banner and the Add Discount! button are hidden, and the promo code box takes the button's place. Set `show` back to `true` and a future `endsAt` to bring both back. Nothing was deleted.
+- Current banner copy (from Dec 18, 2026): **"Holiday prices"**, **50% off your first month**, same code `BLACKFRIDDZF` as the Black Friday + Cyber Monday banner it replaced, last day **Dec 31, 2026** (end of day, New York time).
 - 50% off the first month on each plan: Solo $9.50, Growth $24.50, Pro $49.50, Scale $149.50 (then the normal monthly price).
 - Look: holiday-colour pixel dither (`BannerDither`: deep red, pine green and gold over dark evergreen) with a dark evergreen pill holding the text and the discount in gold. The same dither runs in the Add Discount! button and the "discounted price" underline. Before Dec 18, 2026 it used the brand colours (blue, violet, orange) over near-black with a black pill; put those back in `BannerDither.tsx` and `site.css` after the holidays.
 - Behaviour: shows at the top on page load and scrolls away with the page. Scroll up and it slides back down to sit directly above the sticky header (both stay stuck at the top). Scroll down and it slides away. At the very top of the page it is in its normal place. Hover or focus on the Add Discount! button fires the window event `adrender:banner-peek` and slides the banner in the same way. It stays while the pointer is on the button and slides away about 1.5s after the pointer leaves, unless you are scrolling up. The motion is a slide (no fade). The page content does not jump. `prefers-reduced-motion` shows and hides it instantly.
-- When `endsAt` has passed, the banner and the Add Discount! button are both hidden, and none of the scroll behaviour runs.
+- When `show` is false, or `endsAt` has passed, the banner and the Add Discount! button are both hidden, and none of the scroll behaviour runs.
 
 ## 5. Add Discount! button (pricing section)
+
+Shown only while `banner.show` is true.
 
 - Sits before the Monthly/Annual switch. Box styled like the switch; inside, a black pill saying **"Add Discount!"** with the banner's dither animation around it.
 - Hover or focus: dispatches `adrender:banner-peek` so the banner slides back into view at the top (that is where the offer details are). It slides away about 1.5s after the pointer leaves, unless you are scrolling up.
 - Click: on Monthly, every paid card's price is struck through, made smaller and moved under; the discounted first-month price pops in with a "discounted price" label, underlined by a thin line running the banner animation. All Start free buttons then carry the banner's code (`?ref=`). The pill then reads **"Discount added"** (same width, so nothing jumps). Click again to remove it and it reads "Add Discount!" again.
 - Annual selected: the button is darkened and can't be clicked (codes are monthly only).
 - Free card never changes.
+
+## 5b. Promo code box (pricing section)
+
+Shown while `banner.show` is false, in the same spot as Add Discount! (before the Monthly/Annual switch). Same height (44px), radius and background as the switch. No dither animation.
+
+- Empty: a field labelled Promo code, placeholder "Promo code", and an Apply button. Enter also applies.
+- Checking: Apply is disabled. The box keeps its width.
+- Applied: shows the code and "X% off first month" from the lookup, with a small remove button.
+- Not valid: "That code isn't active."
+- Lookup failed: "We couldn't check that code. Please try again."
+- Annual selected: greyed out, hint "Codes work on monthly plans".
+- Messages are announced to screen readers.
+
+Lookup: `src/lib/promoCode.ts` posts `{ "p_code": "THECODE" }` to `{VITE_SUPABASE_URL}/rest/v1/rpc/affiliate_code_offer`. One row `{ code, discount_percent }` means the code is active; an empty list means it is not. The code must match `/^[A-Za-z0-9_-]{2,40}$/` before the call. `discount_percent` may be a number or a string, and must be above 0 and up to 100.
+
+Automatic fill-in: after the page has mounted, the box reads `currentAffiliateRef()`. If there is a code, it looks it up. A valid code is filled in and applied with no click. An invalid code or a failed lookup leaves the box empty and shows no error. This runs in an effect so prerendered pages do not hydrate with a filled box. The box never writes or deletes the `adr_ref` cookie.
+
+When a code is applied and Monthly is selected, paid cards show the discounted first-month price the same way Add Discount! does, using the percent from the lookup. The Free card never changes. Start free links on the plan cards carry `?ref=CODE` through `withRef()`. On Annual, prices stay normal and the links keep the code. Removing the code puts prices back. If the visitor came from an affiliate link, the links still carry that affiliate's ref.
 
 ## 6. Monthly / Annual switch
 
@@ -107,7 +130,7 @@ Rules:
 - Founders get the annual 2-month token carry-over during their founder year. It **stops** when the plan turns monthly: carried-over plan tokens do not move into the monthly plan.
 - First year only. It then renews automatically at the regular monthly price. Checkout line: "$99 charged today · then $19/mo after your first year · cancel anytime" (Growth: "$299 charged today · then $49/mo after your first year · cancel anytime").
 - Any plan change during the founder year ends the founder deal: what they paid is kept (no credit) and they pay the new plan's normal price.
-- Not open to affiliate codes, the banner discount or affiliate commission.
+- Not open to affiliate codes or the banner discount. Founding seats earn affiliates $30 for each Solo seat and $60 for each Growth seat, paid once, when the customer comes through the referral link. Founding seat checkout doesn't take codes.
 - Web app only (desktop and phone). Shopify is on hold: Shopify discounts start from the next billing cycle, so it would need private plans (store added by hand in the Partner Dashboard) and a way to move the store to normal pricing after a year. Not decided.
 - Rendered by `src/components/FounderSeats.tsx` inside the pricing section when `founder.show` is true.
 - The "X of 100 claimed" counter shows "0 of 100 claimed · 100 left" for each plan until the app checkout exists (set in `src/data/founder.ts`, `claimed`). After that it must read real numbers from the app.

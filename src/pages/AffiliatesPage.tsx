@@ -23,7 +23,7 @@ const SITE_URL = 'https://adrender.app'
 
 const TITLE = 'AdRender Affiliate Program — Earn 50% Commission'
 const DESCRIPTION =
-  'Join the AdRender affiliate program — 50% commission on referred subscribers before Dec 31, 2026. Run split share campaigns and set your own offers. Real-time dashboard, biweekly payouts, no cap.'
+  'Join the AdRender affiliate program. 50% commission on referred subscribers through January 31, 2027, and your customers get 50% off their first month. Real-time dashboard, biweekly payouts, no cap.'
 
 const PERKS: {
   icon: ComponentType<{ className?: string; weight?: IconWeight; size?: number }>
@@ -108,14 +108,18 @@ const FAQ = [
   },
   {
     q: 'Which purchases don’t earn commission?',
-    a: 'Plans billed through the Shopify app, AppSumo licences and founder seats. You also don’t earn on your own purchases: your own account, an account you own, or a payment card your account uses. Clicks and sign-ups still show in your stats.',
+    a: 'Plans billed through the Shopify app and AppSumo licences. You also don’t earn on your own purchases: your own account, an account you own, or a payment card your account uses. Clicks and sign-ups still show in your stats.',
+  },
+  {
+    q: 'Do founding seats earn commission?',
+    a: 'Yes. $30 for each Solo seat and $60 for each Growth seat, paid once, when the customer comes through your referral link. Founding seat checkout doesn’t take codes.',
   },
   {
     q: 'When do payouts start?',
     a: 'Payouts run every 2 weeks. Your first payout begins after the subscriber’s first month is complete.',
   },
   {
-    q: 'What happens after December 31, 2026?',
+    q: 'What happens after January 31, 2027?',
     a: 'New campaigns will vary after that date, but no standard campaign will ever pay less than 20% commission. AdRender sets the pool for each split share campaign period, and the pool can change from one campaign to the next.',
   },
 ]
@@ -131,8 +135,7 @@ export function AffiliatesPage() {
         lead="Earn with AdRender"
         aside={
           <p className="site-lead">
-            Refer subscribers and earn a share of what they pay — up to 50% when you join before December 31,
-            2026. You&apos;re not just earning commission — you&apos;re getting the tool. Use AdRender itself to
+            Refer subscribers and earn a share of what they pay — 50% through January 31, 2027. You&apos;re not just earning commission — you&apos;re getting the tool. Use AdRender itself to
             render on-brand UGC-style videos and ads promoting your link, in minutes, with the exact same renderer
             you&apos;re recommending to everyone else.
           </p>
@@ -150,11 +153,11 @@ export function AffiliatesPage() {
               items={[
                 {
                   value: '50%',
-                  label: 'commission on every referred subscriber. Sign up before December 31, 2026 to lock in the 50% rate.',
+                  label: 'commission on every subscriber who joins through January 31, 2027. Their rate stays at 50% for up to 12 monthly payments.',
                 },
                 {
                   value: '20%+',
-                  label: 'minimum on standard campaigns after that date. Or run a split share campaign and set your own split.',
+                  label: 'minimum on standard campaigns after that date.',
                 },
               ]}
             />
@@ -192,8 +195,7 @@ export function AffiliatesPage() {
             <SplitShareCalculator />
           </div>
           <p className="pp-slab-note">
-            The current split share pool is {EXAMPLE_POOL}%, for campaigns that end on or before December 31, 2026.
-            AdRender sets the pool for each campaign period, and it can change.
+            Split share campaigns are paused during the New Year's sale, through January 31, 2027. The calculator uses a {EXAMPLE_POOL}% pool as an example. AdRender sets the pool for each campaign period, and it can change.
           </p>
         </div>
       </section>
@@ -335,7 +337,7 @@ export function AffiliatesPage() {
 
       <ClosingCta
         lead="Ready to start earning?"
-        sentence="Create an account at app.adrender.app, then apply under Profile → Affiliate. Early enrollment for 50% commission closes December 31, 2026."
+        sentence="Create an account at app.adrender.app, then apply under Profile → Affiliate. The 50% commission rate runs through January 31, 2027."
         href={signupUrl}
         label="Sign up at app.adrender.app"
         note="Prefer the marketing site first? Visit adrender.app."
