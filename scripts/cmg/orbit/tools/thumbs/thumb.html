@@ -1,0 +1,30 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Inter;src:url(/ads/fonts/inter.woff2);font-weight:100 900}
+*{margin:0;box-sizing:border-box} body{font-family:Inter;color:#fff;overflow:hidden;background:#000}
+#s{position:relative;overflow:hidden} #s>img.bg{filter:brightness(1.14) saturate(1.08);position:absolute;inset:0;width:100%;height:100%}
+.d #sh{position:absolute;inset:0;background:radial-gradient(1010px 640px at 330px 640px,rgba(8,6,16,.95) 0,rgba(8,6,16,.9) 55%,rgba(8,6,16,0) 100%),linear-gradient(90deg,rgba(8,6,16,.5) 0,rgba(8,6,16,.22) 34%,rgba(8,6,16,0) 50%)}
+.p #sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,6,16,.15) 0,rgba(8,6,16,.35) 11%,rgba(8,6,16,.8) 20%,rgba(8,6,16,.84) 44%,rgba(8,6,16,.2) 56%,rgba(8,6,16,0) 64%)}
+.ad{position:absolute;border-radius:20px;box-shadow:0 34px 80px rgba(0,0,0,.6),0 0 0 5px #fff;overflow:hidden} .ad img{display:block;width:100%}
+.t{position:absolute;font-weight:800;letter-spacing:-.045em;line-height:.95}
+.g{background:linear-gradient(95deg,#8b7bff 0,#c65cf0 42%,#ff6f7d 74%,#ffa24a 100%);-webkit-background-clip:text;color:transparent;padding:.02em .08em .12em 0;display:inline-block}
+.k{position:absolute;display:flex;align-items:center;font-weight:700;letter-spacing:-.03em}
+</style><body><div id="s"></div><script>
+const V=new URLSearchParams(location.search).get('v'), s=document.getElementById('s'); s.className=V;
+const ad=(f,x,y,w,r,z=1)=>`<div class="ad" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);z-index:${z}"><img src="${f}"></div>`;
+const B='/ad-packs/beauty/ads/',F='/ad-packs/fashion/ads/',H='/ads/orbit/hd/';
+if(V==='d'){ s.style.cssText='width:1920px;height:1080px';
+ s.innerHTML=`<img class="bg" src="/bg-d.png"><div id="sh"></div>
+ ${ad(F+'bag-3.webp',1078,300,266,-9,2)}${ad(H+'ski-2.webp',1335,212,302,-1,3)}${ad(F+'sho-2.webp',1624,292,266,8,2)}
+ <div class="t" style="left:92px;top:196px;font-size:88px">How to make</div>
+ <div class="t" style="left:84px;top:296px;font-size:204px"><span class="g">Hundreds<br>of ads</span></div>
+ <div class="t" style="left:92px;top:724px;font-size:88px">in under 10 minutes</div>
+ <div class="k" style="left:92px;top:896px;font-size:54px;gap:20px"><img src="/brand/logo/adrender-logo-512.png" style="height:76px">adrender.app</div>`;
+}else{ s.style.cssText='width:1080px;height:1920px';
+ s.innerHTML=`<img class="bg" src="/bg-p.png"><div id="sh"></div>
+ <div class="k" style="left:78px;top:262px;font-size:52px;gap:18px"><img src="/brand/logo/adrender-logo-512.png" style="height:72px">adrender.app</div>
+ <div class="t" style="left:80px;top:384px;font-size:90px">How to make</div>
+ <div class="t" style="left:72px;top:482px;font-size:206px"><span class="g">Hundreds<br>of ads</span></div>
+ <div class="t" style="left:80px;top:916px;font-size:90px">in under 10 minutes</div>
+ ${ad(F+'bag-3.webp',62,1112,318,-9,2)}${ad(H+'ski-2.webp',362,1056,356,-1,3)}${ad(F+'sho-2.webp',704,1112,318,8,2)}`;
+}
+</script>

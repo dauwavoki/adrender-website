@@ -29,6 +29,7 @@ The full how-to is the Project doc "AdRender - How to Make a Live 3D UGC Ad (Pla
 | `smooth.mjs` | measures how smooth the camera is (keep `max` under about 8) |
 | `stitch.py` | puts close-up screenshots of a full-size render back together |
 | `space_tex.py` | paints the planet and the stars |
+| `thumbs/make.mjs` | YouTube thumbnails (desktop and Shorts) from the ad's own scene; words and ads are in `thumbs/thumb.html` |
 | `capture/run.sh` | photographs the app screens again (which templates and ads show: `capture/site.patch`) |
 
 Playback on a real computer: run `ORBIT()` in the ad's own console after 10 seconds. `perSecond` should be 60, `late` close to 0, `level` 0.
