@@ -241,11 +241,11 @@ const LIST: Tutorial[] = [
     tags: ['ad', 'ugc', 'space', 'laptop', 'clone', 'voice', 'phone', 'desktop', 'social'],
     motion: { src: '/ads/orbit', seconds: 39.4 },
     ad: true,
-    test: true,
     learn: [
-      'One voice, music and effects. Turn the sound on with the speaker button.',
-      'Two cuts of the same ad: the wide one, and a phone one with closer, shakier zooms.',
-      'The laptop, the cabin and the planet are live 3D. Every template and finished ad is a real pair from the ad packs.',
+      'Pick proven templates, as many as you like, and add them all in one go.',
+      'Switch to Clone, choose your brand and product, and press Render.',
+      'A template next to the finished ad, then the same for bags, shoes and perfume.',
+      'Turn the sound on with the speaker button.',
     ],
   },
   {
