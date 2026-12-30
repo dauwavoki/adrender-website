@@ -3209,6 +3209,7 @@ html.dark .site-promo-code-apply {
 }
 
 .site-promo-code-offer {
+  display: grid;
   flex: 1 1 auto;
   min-width: 0;
   overflow: hidden;
@@ -3216,8 +3217,17 @@ html.dark .site-promo-code-apply {
   font-size: 13px;
   font-weight: 500;
   line-height: 1;
+}
+
+.site-promo-code-offer > span {
+  grid-area: 1 / 1;
+  overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.site-promo-code-offer > span.is-hidden {
+  visibility: hidden;
 }
 
 .site-promo-code-remove {
@@ -3262,8 +3272,18 @@ html.dark .site-promo-code-apply {
   clip: rect(0, 0, 0, 0);
 }
 
+/* Desktop: keep a wrong-code or failed-lookup line from pushing the switch and cards down. */
+@media (min-width: 900px) {
+  .site-promo-code-msg:not(.is-empty) {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    z-index: 1;
+  }
+}
+
 .site-promo-code.is-disabled .site-promo-code-box {
-  filter: grayscale(1) brightness(0.72);
+  opacity: 0.55;
   pointer-events: none;
 }
 

@@ -72,7 +72,7 @@ What a token sells for, per plan:
 - `banner.show` is the on/off switch. It is **false** from Dec 30, 2026: the holiday banner and the Add Discount! button are hidden, and the promo code box takes the button's place. Set `show` back to `true` and a future `endsAt` to bring both back. Nothing was deleted.
 - Current banner copy (from Dec 18, 2026): **"Holiday prices"**, **50% off your first month**, same code `BLACKFRIDDZF` as the Black Friday + Cyber Monday banner it replaced, last day **Dec 31, 2026** (end of day, New York time).
 - 50% off the first month on each plan: Solo $9.50, Growth $24.50, Pro $49.50, Scale $149.50 (then the normal monthly price).
-- Look: holiday-colour pixel dither (`BannerDither`: deep red, pine green and gold over dark evergreen) with a dark evergreen pill holding the text and the discount in gold. The same dither runs in the Add Discount! button and the "discounted price" underline. Before Dec 18, 2026 it used the brand colours (blue, violet, orange) over near-black with a black pill; put those back in `BannerDither.tsx` and `site.css` after the holidays.
+- Look: holiday-colour pixel dither (`BannerDither`: deep red, pine green and gold over dark evergreen) with a dark evergreen pill holding the text and the discount in gold. The same dither runs in the Add Discount! button and the "discounted price" underline. While `banner.show` is false, that underline uses the brand colours from before Dec 18, 2026 (blue `[31, 95, 214]`, violet `[115, 64, 212]`, orange `[232, 101, 15]` over near-black `[14, 13, 18]`). The holiday colours stay in `BannerDither.tsx` and come back with the banner.
 - Behaviour: shows at the top on page load and scrolls away with the page. Scroll up and it slides back down to sit directly above the sticky header (both stay stuck at the top). Scroll down and it slides away. At the very top of the page it is in its normal place. Hover or focus on the Add Discount! button fires the window event `adrender:banner-peek` and slides the banner in the same way. It stays while the pointer is on the button and slides away about 1.5s after the pointer leaves, unless you are scrolling up. The motion is a slide (no fade). The page content does not jump. `prefers-reduced-motion` shows and hides it instantly.
 - When `show` is false, or `endsAt` has passed, the banner and the Add Discount! button are both hidden, and none of the scroll behaviour runs.
 
@@ -95,8 +95,9 @@ Shown while `banner.show` is false, in the same spot as Add Discount! (before th
 - Applied: shows the code and "X% off first month" from the lookup, with a small remove button.
 - Not valid: "That code isn't active."
 - Lookup failed: "We couldn't check that code. Please try again."
-- Annual selected: greyed out, hint "Codes work on monthly plans".
-- Messages are announced to screen readers.
+- Wrong code or failed lookup: on desktop the message sits under the box without moving the Monthly/Annual switch or the plan cards. On phones, where the row wraps, the message stays in the normal flow.
+- Annual selected: greyed out with opacity 0.55. No message under the box. Empty, the placeholder reads "Monthly plans only". Applied, "Monthly plans only" replaces "50% off first month". Screen readers still hear "Codes work on monthly plans".
+- Messages are announced to screen readers. Clicking Monthly or Annual does not move the switch or the cards.
 
 Lookup: `src/lib/promoCode.ts` posts `{ "p_code": "THECODE" }` to `{VITE_SUPABASE_URL}/rest/v1/rpc/affiliate_code_offer`. One row `{ code, discount_percent }` means the code is active; an empty list means it is not. The code must match `/^[A-Za-z0-9_-]{2,40}$/` before the call. `discount_percent` may be a number or a string, and must be above 0 and up to 100.
 

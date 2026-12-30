@@ -1,11 +1,20 @@
 import { useEffect, useRef } from 'react'
+import { banner } from '../data/banner'
 
 /** Holiday colors (deep red → pine green → gold) over a dark evergreen base. */
-const BASE: [number, number, number] = [11, 26, 19]
-const COLORS: [number, number, number][] = [
+const HOLIDAY_BASE: [number, number, number] = [11, 26, 19]
+const HOLIDAY_COLORS: [number, number, number][] = [
   [190, 30, 45],
   [26, 128, 70],
   [212, 166, 60],
+]
+
+/** Brand colors from before Dec 18, 2026 (logo blue → violet → orange) over a near-black base. */
+const BRAND_BASE: [number, number, number] = [14, 13, 18]
+const BRAND_COLORS: [number, number, number][] = [
+  [31, 95, 214],
+  [115, 64, 212],
+  [232, 101, 15],
 ]
 
 /** 4×4 Bayer matrix, normalised to 0–1 thresholds. */
@@ -16,7 +25,8 @@ const FPS = 18
 
 /**
  * Animated ordered-dither strip behind the promo banner. Solid dots only (no fades or blur):
- * holiday-colored waves sweep across, thinning toward the middle so the text stays readable.
+ * holiday-colored waves sweep across while the banner is on, or brand-colored waves while it is hidden,
+ * thinning toward the middle so the text stays readable.
  * Pauses when off screen or the tab is hidden; draws one still frame for reduced motion.
  */
 export function BannerDither() {
@@ -34,6 +44,8 @@ export function BannerDither() {
     let last = 0
     let visible = true
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const BASE = banner.show ? HOLIDAY_BASE : BRAND_BASE
+    const COLORS = banner.show ? HOLIDAY_COLORS : BRAND_COLORS
 
     const resize = () => {
       const box = canvas.getBoundingClientRect()
@@ -60,7 +72,7 @@ export function BannerDither() {
           const edge = Math.min(1, Math.abs(x - mid) / (width * 0.32))
           const density = wave * (0.28 + 0.72 * edge)
           const on = density > BAYER[(y & 3) * 4 + (x & 3)]
-          // Color band drifts along the strip: red → green → gold → red.
+          // Color band drifts along the strip: holiday red → green → gold, or brand blue → violet → orange.
           const band = (((x / width) * 1.5 - t * 0.08) % 1 + 1) % 1
           const color = on ? COLORS[Math.floor(band * COLORS.length) % COLORS.length] : BASE
           const i = (y * width + x) * 4

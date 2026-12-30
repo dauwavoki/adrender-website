@@ -60,20 +60,20 @@ export function PromoCodeBox({ applied, disabled, onApply, onRemove }: Props) {
 
   const checking = status === 'checking'
   const visibleMessage = disabled
-    ? 'Codes work on monthly plans'
+    ? ''
     : status === 'invalid'
       ? "That code isn't active."
       : status === 'error'
         ? "We couldn't check that code. Please try again."
         : ''
-  const message =
-    visibleMessage ||
-    (applied
-      ? `${applied.code} applied, ${offerLabel(applied.discountPercent)}`
-      : checking
-        ? 'Checking code'
-        : '')
-
+  const message = disabled
+    ? 'Codes work on monthly plans'
+    : visibleMessage ||
+      (applied
+        ? `${applied.code} applied, ${offerLabel(applied.discountPercent)}`
+        : checking
+          ? 'Checking code'
+          : '')
   return (
     <div className={cx('site-promo-code', disabled && 'is-disabled')}>
       <form className="site-promo-code-box" onSubmit={onSubmit}>
@@ -85,7 +85,15 @@ export function PromoCodeBox({ applied, disabled, onApply, onRemove }: Props) {
         {applied ? (
           <div className="site-promo-code-applied" role="group" aria-label="Promo code">
             <span className="site-promo-code-value">{applied.code}</span>
-            <span className="site-promo-code-offer">{offerLabel(applied.discountPercent)}</span>
+            <span className="site-promo-code-offer">
+              {/* Both labels share one grid cell so the box keeps its width on Annual. */}
+              <span className={cx(!disabled && 'is-hidden')} aria-hidden={!disabled}>
+                Monthly plans only
+              </span>
+              <span className={cx(disabled && 'is-hidden')} aria-hidden={disabled}>
+                {applied ? offerLabel(applied.discountPercent) : ''}
+              </span>
+            </span>
             <button
               type="button"
               className="site-promo-code-remove"
@@ -110,7 +118,7 @@ export function PromoCodeBox({ applied, disabled, onApply, onRemove }: Props) {
               name="promo-code"
               autoComplete="off"
               spellCheck={false}
-              placeholder="Promo code"
+              placeholder={disabled ? 'Monthly plans only' : 'Promo code'}
               value={value}
               disabled={disabled}
               aria-invalid={status === 'invalid' || status === 'error'}
