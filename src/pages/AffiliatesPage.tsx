@@ -51,6 +51,7 @@ const PAYOUTS = [
   'Monthly subscribers: commission paid every billing cycle, for up to 12 months per referral.',
   'Yearly subscribers: commission paid once, on that single yearly payment (it already covers 12 months).',
   'Payouts run every 2 weeks.',
+  'You’re paid through Stripe. The minimum payout is $50.',
   'First payout begins after the subscriber’s first month is complete.',
 ]
 
@@ -116,7 +117,7 @@ const FAQ = [
   },
   {
     q: 'When do payouts start?',
-    a: 'Payouts run every 2 weeks. Your first payout begins after the subscriber’s first month is complete.',
+    a: 'Payouts run every 2 weeks. Your first payout begins after the subscriber’s first month is complete. You’re paid through Stripe, and the minimum payout is $50.',
   },
   {
     q: 'What happens after January 31, 2027?',
